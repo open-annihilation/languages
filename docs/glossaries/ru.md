@@ -544,3 +544,12 @@ word `Игрок` in front of the slot, so the verb has a gender
 (`Игрок {name} готов`, `Игрок {name} присоединился`). A line's date is
 `Вт, 3 ноя` (`Пн Вт Ср Чт Пт Сб Вс`, `янв фев мар апр мая июн июл авг сен окт
 ноя дек`).
+
+## 0.9.3
+
+- Enhanced Mode: Улучшенный режим. The switch's revision is Ревизия {n}.
+- match rules, beside a мод: правила боя.
+- Lighter far units: Лёгкие дальние юниты. Simpler bodies far away. Off:
+  Дальние юниты остаются в полном виде.
+- Unit size: Размер юнита.
+- Performance graph: График производительности.

@@ -19098,3 +19098,135 @@
 	zh-Hans={list}和{last};
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	zh-Hans=增强模式;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	zh-Hans=在遭遇战、战役和你主持的战斗房间中使用增强模式，修订号{revision}。从下一局开始生效。;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	zh-Hans=更轻的远处单位;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	zh-Hans=在增强模式的游戏中，显卡用更简单的活动模型绘制远处单位。外观会改变。;
+	}
+
+[Far units keep the full picture.]
+	{
+	zh-Hans=远处单位保持完整画面。;
+	}
+
+[Unit size]
+	{
+	zh-Hans=单位大小;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	zh-Hans=平均单位至少比一个小点大20%时用模型。更远处用小点。;
+	}
+
+[Performance graph]
+	{
+	zh-Hans=性能图;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	zh-Hans=图中显示多少秒的帧。;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	zh-Hans=*** 增强模式：修订号{n}。;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	zh-Hans=*** 增强模式：关闭。;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	zh-Hans=*** 增强模式已关闭：{player}的游戏没有它。;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	zh-Hans=*** 增强模式为修订号{n}：{player}的游戏没有更高修订号。;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	zh-Hans=*** 增强模式的规则不一致。每位玩家必须使用相同的模组和对战规则。;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	zh-Hans=增强模式 · 修订号{n};
+	}
+
+[Enhanced Mode · off]
+	{
+	zh-Hans=增强模式 · 关闭;
+	}
+
+[Revision {n}]
+	{
+	zh-Hans=修订号{n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	zh-Hans={player}的游戏没有它。;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	zh-Hans={player}的游戏没有更高修订号。;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	zh-Hans=此启动保持增强模式关闭。;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	zh-Hans=只有主持者可以更改增强模式。;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	zh-Hans=此游戏需要Open Annihilation {version}或更高版本。;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	zh-Hans=此游戏需要更高版本的Open Annihilation。;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	zh-Hans=请先确认电子邮箱地址：在收件箱中查看Core Prime的邮件。;
+	}

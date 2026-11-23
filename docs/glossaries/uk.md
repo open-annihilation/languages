@@ -24,3 +24,12 @@ Page Down, F1–F12, Win. In a sentence, Space is `пробіл`. Arrows are
 `Стрілка вгору`, `Стрілка вниз`, `Стрілка вліво`, `Стрілка вправо`. Numpad
 is `Цифровий блок`. Mouse buttons: `Ліва кнопка`, `Права кнопка`,
 `Середня кнопка`. Wheel: `Коліщатко вгору`, `Коліщатко вниз`.
+
+## 0.9.3
+
+- Enhanced Mode: Покращений режим. The switch's revision is Ревізія {n}.
+- match rules, beside a мод: правила бою.
+- Lighter far units: Легші далекі підрозділи. Simpler bodies far away.
+  Off: Далекі підрозділи лишаються в повному вигляді.
+- Unit size: Розмір підрозділу.
+- Performance graph: Графік швидкодії.

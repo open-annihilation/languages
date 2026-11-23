@@ -19067,3 +19067,135 @@
 	pl={file} w {folder} nie jest jednym z plików Total Annihilation. W Boneyards gra się tylko na własnej kopii gry Open Annihilation: skopiuj ją ze swojej instalacji albo z CD, by wejść.;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	pl=Tryb ulepszony;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	pl=Gra w trybie ulepszonym, rewizja {revision}, w potyczkach, kampaniach i pokojach bitwy, które prowadzisz. Od następnej gry.;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	pl=Lżejsze dalekie jednostki;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	pl=W grach w trybie ulepszonym rysuje dalekie jednostki prostszymi ruchomymi kadłubami na karcie graficznej. Zmienia to ich wygląd.;
+	}
+
+[Far units keep the full picture.]
+	{
+	pl=Dalekie jednostki zostają przy pełnym obrazie.;
+	}
+
+[Unit size]
+	{
+	pl=Rozmiar jednostki;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	pl=Modele, dopóki przeciętna jednostka jest co najmniej o 20% większa od punktu. Dalej punkty.;
+	}
+
+[Performance graph]
+	{
+	pl=Wykres wydajności;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	pl=Ile sekund klatek pokazuje wykres.;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	pl=*** Tryb ulepszony: rewizja {n}.;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	pl=*** Tryb ulepszony: wył.;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	pl=*** Tryb ulepszony jest wyłączony: gra {player} go nie ma.;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	pl=*** Tryb ulepszony to rewizja {n}: gra {player} nie ma nowszej rewizji.;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	pl=*** Zasady trybu ulepszonego się różnią. Każdy gracz musi użyć tego samego modu i tych samych zasad meczu.;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	pl=Tryb ulepszony · Rewizja {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	pl=Tryb ulepszony · wył.;
+	}
+
+[Revision {n}]
+	{
+	pl=Rewizja {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	pl=Gra {player} go nie ma.;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	pl=Gra {player} nie ma nowszej rewizji.;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	pl=Uruchomienie zostawia tryb ulepszony wyłączony.;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	pl=Tylko gospodarz może zmienić tryb ulepszony.;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	pl=Ta gra wymaga Open Annihilation {version} lub nowszego.;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	pl=Ta gra wymaga nowszego Open Annihilation.;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	pl=Najpierw potwierdź adres e-mail: sprawdź skrzynkę, czy jest list od Core Prime.;
+	}

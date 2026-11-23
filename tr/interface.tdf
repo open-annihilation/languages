@@ -19069,3 +19069,135 @@
 	tr={folder} içindeki {file} Total Annihilation dosyalarından biri değil. Boneyards yalnızca Open Annihilation'ın kendi oyun kopyasıyla oynanır: girmek için onu kendi kurulumundan veya CD'nden kopyala.;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	tr=Gelişmiş mod;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	tr=Çatışmalarda, seferlerde ve kurduğun savaş odalarında Gelişmiş mod, düzeltme {revision} oynar. Sonraki oyundan geçerli olur.;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	tr=Daha hafif uzak birimler;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	tr=Gelişmiş mod oyunlarında uzak birimleri ekran kartında daha sade hareketli gövdelerle çizer. Görünüşlerini değiştirir.;
+	}
+
+[Far units keep the full picture.]
+	{
+	tr=Uzak birimler tam görüntüyü korur.;
+	}
+
+[Unit size]
+	{
+	tr=Birim boyutu;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	tr=Ortalama birim bir noktadan en az 20% büyükken modeller. Daha uzakta noktalar.;
+	}
+
+[Performance graph]
+	{
+	tr=Başarım grafiği;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	tr=Grafiğin kaç saniyelik kare gösterdiği.;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	tr=*** Gelişmiş mod: düzeltme {n}.;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	tr=*** Gelişmiş mod: kapalı.;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	tr=*** Gelişmiş mod kapalı: {player} oyununda yok.;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	tr=*** Gelişmiş mod düzeltme {n}: {player} oyununda daha yeni düzeltme yok.;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	tr=*** Gelişmiş modun kuralları farklı. Her oyuncu aynı modu ve aynı maç kurallarını kullanmalı.;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	tr=Gelişmiş mod · Düzeltme {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	tr=Gelişmiş mod · kapalı;
+	}
+
+[Revision {n}]
+	{
+	tr=Düzeltme {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	tr={player} oyununda yok.;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	tr={player} oyununda daha yeni düzeltme yok.;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	tr=Başlatma gelişmiş modu kapalı tutar.;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	tr=Gelişmiş modu yalnız kurucu değiştirebilir.;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	tr=Bu oyun Open Annihilation {version} veya daha yenisini ister.;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	tr=Bu oyun Open Annihilation'ın daha yeni bir sürümünü ister.;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	tr=Önce e-posta adresini doğrula: gelen kutusunda Core Prime e-postasına bak.;
+	}

@@ -19073,3 +19073,135 @@
 	zh-Hant={folder}中的{file}不是橫掃千軍原版的檔案。Boneyards只會在橫掃千軍原版的檔案上啟動並回報遊戲。請離開Boneyards，並在設定 › 遊戲內容中修復。;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	zh-Hant=增強模式;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	zh-Hant=在遭遇戰、戰役和你主持的戰鬥房間中使用增強模式，修訂號{revision}。從下一局開始生效。;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	zh-Hant=更輕的遠處單位;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	zh-Hant=在增強模式的遊戲中，顯卡用更簡單的活動模型繪製遠處單位。外觀會改變。;
+	}
+
+[Far units keep the full picture.]
+	{
+	zh-Hant=遠處單位保持完整畫面。;
+	}
+
+[Unit size]
+	{
+	zh-Hant=單位大小;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	zh-Hant=平均單位至少比一個小點大20%時用模型。更遠處用小點。;
+	}
+
+[Performance graph]
+	{
+	zh-Hant=性能圖;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	zh-Hant=圖中顯示多少秒的影格。;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	zh-Hant=*** 增強模式：修訂號{n}。;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	zh-Hant=*** 增強模式：關閉。;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	zh-Hant=*** 增強模式已關閉：{player}的遊戲沒有它。;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	zh-Hant=*** 增強模式為修訂號{n}：{player}的遊戲沒有更高修訂號。;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	zh-Hant=*** 增強模式的規則不一致。每位玩家必須使用相同的模組和對戰規則。;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	zh-Hant=增強模式 · 修訂號{n};
+	}
+
+[Enhanced Mode · off]
+	{
+	zh-Hant=增強模式 · 關閉;
+	}
+
+[Revision {n}]
+	{
+	zh-Hant=修訂號{n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	zh-Hant={player}的遊戲沒有它。;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	zh-Hant={player}的遊戲沒有更高修訂號。;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	zh-Hant=此啟動保持增強模式關閉。;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	zh-Hant=只有主持者可以更改增強模式。;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	zh-Hant=此遊戲需要Open Annihilation {version}或更高版本。;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	zh-Hant=此遊戲需要更高版本的Open Annihilation。;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	zh-Hant=請先確認電子郵件地址：在收件匣中查看Core Prime的郵件。;
+	}

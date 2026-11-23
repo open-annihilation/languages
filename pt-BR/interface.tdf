@@ -19092,3 +19092,135 @@
 	{
 	pt-BR=Eles são excluídos e não podem ser desfeitos. Este sistema não tem lixeira.;
 	}
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	pt-BR=Modo aprimorado;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	pt-BR=Joga o Modo aprimorado, revisão {revision}, em escaramuças, campanhas e nas salas de batalha que você hospeda. Vale a partir da próxima partida.;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	pt-BR=Unidades distantes mais leves;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	pt-BR=Em partidas no Modo aprimorado, desenha unidades distantes com corpos animados mais simples na placa de vídeo. Muda como elas aparecem.;
+	}
+
+[Far units keep the full picture.]
+	{
+	pt-BR=Unidades distantes mantêm a imagem completa.;
+	}
+
+[Unit size]
+	{
+	pt-BR=Tamanho da unidade;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	pt-BR=Modelos enquanto a unidade média for pelo menos 20% maior que um ponto. Pontos mais longe.;
+	}
+
+[Performance graph]
+	{
+	pt-BR=Gráfico de desempenho;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	pt-BR=Quantos segundos de quadros o gráfico mostra.;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	pt-BR=*** Modo aprimorado: revisão {n}.;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	pt-BR=*** Modo aprimorado: desligado.;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	pt-BR=*** O Modo aprimorado está desligado: o jogo de {player} não o tem.;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	pt-BR=*** O Modo aprimorado está na revisão {n}: o jogo de {player} não tem revisão posterior.;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	pt-BR=*** As regras do Modo aprimorado diferem. Cada jogador precisa usar o mesmo mod e as mesmas regras da partida.;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	pt-BR=Modo aprimorado · Revisão {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	pt-BR=Modo aprimorado · desligado;
+	}
+
+[Revision {n}]
+	{
+	pt-BR=Revisão {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	pt-BR=O jogo de {player} não o tem.;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	pt-BR=O jogo de {player} não tem revisão posterior.;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	pt-BR=O lançamento deixa o Modo aprimorado desligado.;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	pt-BR=Só o anfitrião pode mudar o Modo aprimorado.;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	pt-BR=Este jogo precisa do Open Annihilation {version} ou posterior.;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	pt-BR=Este jogo precisa de uma versão mais nova do Open Annihilation.;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	pt-BR=Confirme primeiro seu endereço de e-mail: veja a caixa de entrada, há um e-mail da Core Prime.;
+	}

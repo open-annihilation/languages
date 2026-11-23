@@ -402,3 +402,12 @@ Caps Lock, F1–F12 and Win stay Latin. 한/영 stays 한/영.
 | Numpad | 숫자 키 |
 | Left / Right / Middle button | 왼쪽 버튼 / 오른쪽 버튼 / 가운데 버튼 |
 | Wheel up / down | 휠 위 / 휠 아래 |
+
+## 0.9.3
+
+- Enhanced Mode: 향상 모드. The switch's revision is 리비전 {n}.
+- match rules, beside a 모드: 대전 규칙.
+- Lighter far units: 가벼운 먼 유닛. Simpler bodies far away. Off:
+  먼 유닛은 전체 그림을 유지합니다.
+- Unit size: 유닛 크기.
+- Performance graph: 성능 그래프.

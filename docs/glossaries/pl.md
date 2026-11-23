@@ -637,3 +637,12 @@ Nothing in this glossary is left in English except the names section 3 and
 section 8 tell you to keep, key names, acronyms, and the product names.
 ARM, CORE, Kbot, Moho, D-Gun, EMP and mod are the pack's own words, used
 as written here.
+
+## 0.9.3
+
+- Enhanced Mode: Tryb ulepszony. The switch's revision is Rewizja {n}.
+- match rules, beside a mod: zasady meczu.
+- Lighter far units: Lżejsze dalekie jednostki. Simpler bodies far away.
+  Off: Dalekie jednostki zostają przy pełnym obrazie.
+- Unit size: Rozmiar jednostki.
+- Performance graph: Wykres wydajności.
