@@ -19071,3 +19071,135 @@
 	ko=*** 그래도 시작하려면 ‘시작’을 다시 누르세요. 해당 유닛은 이 전투에서 사용할 수 없는 상태로 남습니다.;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	ko=향상 모드;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	ko=스커미시, 캠페인, 그리고 호스트하는 대기실에서 향상 모드, 리비전 {revision}을 플레이합니다. 다음 게임부터 적용됩니다.;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	ko=가벼운 먼 유닛;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	ko=향상 모드 게임에서는 먼 유닛을 그래픽 카드에서 더 단순한 움직이는 몸으로 그립니다. 보이는 모습이 바뀝니다.;
+	}
+
+[Far units keep the full picture.]
+	{
+	ko=먼 유닛은 전체 그림을 유지합니다.;
+	}
+
+[Unit size]
+	{
+	ko=유닛 크기;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	ko=평균 유닛이 점보다 최소 20% 큰 동안은 모델입니다. 더 멀면 점입니다.;
+	}
+
+[Performance graph]
+	{
+	ko=성능 그래프;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	ko=그래프가 몇 초의 프레임을 보여 주는지입니다.;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	ko=*** 향상 모드: 리비전 {n}.;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	ko=*** 향상 모드: 꺼짐.;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	ko=*** 향상 모드가 꺼져 있습니다. {player}의 게임에는 없습니다.;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	ko=*** 향상 모드는 리비전 {n}입니다. {player}의 게임에는 더 새로운 리비전이 없습니다.;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	ko=*** 향상 모드의 규칙이 다릅니다. 모든 플레이어가 같은 모드와 같은 대전 규칙을 써야 합니다.;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	ko=향상 모드 · 리비전 {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	ko=향상 모드 · 꺼짐;
+	}
+
+[Revision {n}]
+	{
+	ko=리비전 {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	ko={player}의 게임에는 없습니다.;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	ko={player}의 게임에는 더 새로운 리비전이 없습니다.;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	ko=실행이 향상 모드를 꺼 둡니다.;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	ko=향상 모드를 바꿀 수 있는 사람은 호스트뿐입니다.;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	ko=이 게임에는 Open Annihilation {version} 이상이 필요합니다.;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	ko=이 게임에는 더 새로운 Open Annihilation이 필요합니다.;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	ko=먼저 이메일 주소를 확인하세요. 받은편지함에서 Core Prime 메일을 확인하세요.;
+	}

@@ -19066,3 +19066,135 @@
 	ja={folder}の{file}はTotal Annihilationのファイルではありません。BoneyardsではOpen Annihilation自身のゲームのコピーだけを使います。入るには、自分のインストールまたはCDからコピーしてください。;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	ja=拡張モード;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	ja=スカーミッシュ、キャンペーン、ホストする対戦ルームで拡張モード、リビジョン{revision}をプレイします。次のゲームから適用されます。;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	ja=遠いユニットを軽く描く;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	ja=拡張モードのゲームでは、遠いユニットをグラフィックカード上でより単純な動く体として描きます。見た目が変わります。;
+	}
+
+[Far units keep the full picture.]
+	{
+	ja=遠いユニットは完全な表示のままです。;
+	}
+
+[Unit size]
+	{
+	ja=ユニットの大きさ;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	ja=平均のユニットが点より少なくとも20%大きいあいだはモデルです。それより遠いと点です。;
+	}
+
+[Performance graph]
+	{
+	ja=パフォーマンスグラフ;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	ja=グラフが表示するフレームの秒数です。;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	ja=*** 拡張モード：リビジョン{n}。;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	ja=*** 拡張モード：オフ。;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	ja=*** 拡張モードはオフです：{player}のゲームにはありません。;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	ja=*** 拡張モードはリビジョン{n}です：{player}のゲームに、より新しいリビジョンはありません。;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	ja=*** 拡張モードのルールが一致しません。全員が同じMODと同じ対戦ルールを使う必要があります。;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	ja=拡張モード · リビジョン{n};
+	}
+
+[Enhanced Mode · off]
+	{
+	ja=拡張モード · オフ;
+	}
+
+[Revision {n}]
+	{
+	ja=リビジョン{n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	ja={player}のゲームにはありません。;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	ja={player}のゲームに、より新しいリビジョンはありません。;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	ja=起動では拡張モードがオフのままです。;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	ja=拡張モードを変更できるのはホストだけです。;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	ja=このゲームにはOpen Annihilation {version}以降が必要です。;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	ja=このゲームには、より新しいOpen Annihilationが必要です。;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	ja=先にメールアドレスを確認してください。受信トレイでCore Primeからのメールを見てください。;
+	}

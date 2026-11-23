@@ -19062,3 +19062,135 @@
 	uk=Їх буде видалено без можливості відновлення. У цій системі немає кошика.;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	uk=Покращений режим;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	uk=Грає в покращеному режимі, ревізія {revision}, у сутичках, кампаніях і кімнатах бою, які ти ведеш. З наступної гри.;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	uk=Легші далекі підрозділи;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	uk=В іграх із покращеним режимом малює далекі підрозділи простішими рухомими корпусами на відеокарті. Це змінює їхній вигляд.;
+	}
+
+[Far units keep the full picture.]
+	{
+	uk=Далекі підрозділи лишаються в повному вигляді.;
+	}
+
+[Unit size]
+	{
+	uk=Розмір підрозділу;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	uk=Моделі, поки середній підрозділ принаймні на 20% більший за точку. Далі точки.;
+	}
+
+[Performance graph]
+	{
+	uk=Графік швидкодії;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	uk=Скільки секунд кадрів показує графік.;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	uk=*** Покращений режим: ревізія {n}.;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	uk=*** Покращений режим: вимк.;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	uk=*** Покращений режим вимкнено: у грі {player} його немає.;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	uk=*** Покращений режим — ревізія {n}: у {player} немає новішої ревізії.;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	uk=*** Правила покращеного режиму різняться. Усі гравці мають грати тим самим модом і тими самими правилами бою.;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	uk=Покращений режим · Ревізія {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	uk=Покращений режим · вимк.;
+	}
+
+[Revision {n}]
+	{
+	uk=Ревізія {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	uk=У грі {player} його немає.;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	uk=У {player} немає новішої ревізії.;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	uk=Запуск лишає покращений режим вимкненим.;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	uk=Лише хост може змінити покращений режим.;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	uk=Цій грі потрібен Open Annihilation {version} або новіший.;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	uk=Цій грі потрібна новіша версія Open Annihilation.;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	uk=Спершу підтвердь адресу електронної пошти: перевір вхідні, там лист від Core Prime.;
+	}

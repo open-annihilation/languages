@@ -513,3 +513,12 @@ The words Open Annihilation 0.8.5 to 0.8.9 added.
 | seat (a player's place in a game) | lugar (`Lugar {n}`) |
 | tab (a screen's tab) | aba |
 | bookmark (a stored view) / marker (the whiteboard's) | marcador / marca |
+
+## 0.9.3
+
+- Enhanced Mode: Modo aprimorado. The switch's revision is Revisão {n}.
+- match rules, beside a mod: regras da partida.
+- Lighter far units: Unidades distantes mais leves. Simpler bodies far
+  away. Off: Unidades distantes mantêm a imagem completa.
+- Unit size: Tamanho da unidade.
+- Performance graph: Gráfico de desempenho. A frame of it is a quadro.

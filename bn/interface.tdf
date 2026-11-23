@@ -19085,3 +19085,135 @@
 	bn=*** তবুও শুরু করতে আবার “শুরু” চাপো। সেই ইউনিটগুলো এই লড়াইয়ে পাওয়া যাবে না।;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	bn=উন্নত মোড;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	bn=লড়াই, অভিযান আর তুমি যে লড়াইয়ের ঘর হোস্ট করো, সেখানে উন্নত মোড, রিভিশন {revision} চলে। পরের খেলা থেকে কাজ করে।;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	bn=দূরের হালকা ইউনিট;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	bn=উন্নত মোডের গেমে দূরের ইউনিট গ্রাফিক্স কার্ডে সহজ চলমান শরীরে আঁকে। দেখতে বদলায়।;
+	}
+
+[Far units keep the full picture.]
+	{
+	bn=দূরের ইউনিট পূর্ণ ছবি রাখে।;
+	}
+
+[Unit size]
+	{
+	bn=ইউনিটের মাপ;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	bn=গড় ইউনিট একটা বিন্দুর চেয়ে অন্তত 20% বড় থাকলে মডেল। তার চেয়ে দূরে বিন্দু।;
+	}
+
+[Performance graph]
+	{
+	bn=কর্মক্ষমতার লেখ;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	bn=লেখ কত সেকেন্ডের ফ্রেম দেখায়।;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	bn=*** উন্নত মোড: রিভিশন {n}।;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	bn=*** উন্নত মোড: বন্ধ।;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	bn=*** উন্নত মোড বন্ধ: {player}-এর গেমে সেটা নেই।;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	bn=*** উন্নত মোড রিভিশন {n}: {player}-এর গেমে তার পরের রিভিশন নেই।;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	bn=*** উন্নত মোডের নিয়ম মেলেনি। প্রত্যেক খেলোয়াড়কে একই মোড আর একই ম্যাচের নিয়ম নিতে হবে।;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	bn=উন্নত মোড · রিভিশন {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	bn=উন্নত মোড · বন্ধ;
+	}
+
+[Revision {n}]
+	{
+	bn=রিভিশন {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	bn={player}-এর গেমে সেটা নেই।;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	bn={player}-এর গেমে তার পরের রিভিশন নেই।;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	bn=লঞ্চ উন্নত মোড বন্ধ রাখে।;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	bn=শুধু হোস্ট উন্নত মোড বদলাতে পারে।;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	bn=এই গেমের Open Annihilation {version} বা তার পরেরটা লাগে।;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	bn=এই গেমের Open Annihilation-এর পরের ভার্সন লাগে।;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	bn=আগে ইমেইল ঠিকানা নিশ্চিত করো: ইনবক্সে Core Prime-এর ইমেইল দেখো।;
+	}

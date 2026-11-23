@@ -532,3 +532,12 @@ every proper unit name. Open Annihilation, Core Prime, Total Annihilation
 and the expansions, Cavedog, and every file name, key name and version.
 Coined place names. These are the words a player already meets in the
 game's own data and in mods, and translating them would hide the unit.
+
+## 0.9.3
+
+- Enhanced Mode: Gelişmiş mod. The switch's revision is Düzeltme {n}.
+- match rules, beside a mod: maç kuralları.
+- Lighter far units: Daha hafif uzak birimler. Simpler bodies far away.
+  Off: Uzak birimler tam görüntüyü korur.
+- Unit size: Birim boyutu.
+- Performance graph: Başarım grafiği.

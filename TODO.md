@@ -220,4 +220,114 @@ the English, the translation the pack uses, and why.
 - "Layouts", the heading in the key editor's More menu: 按键布局, the
   glossary's word, not 布局 alone.
 
+### 0.9.3 words
+
+The packs had no word for Enhanced Mode, so each one below is a new coinage.
+"Lighter far units" means simpler animated bodies far away, not a lighter
+colour. "Unit size" is the Graphics threshold where a unit becomes a dot,
+not a unit's footprint. "match rules" is the room's shared rules of the
+match, said beside "mod", and it is not the pack's older "game rules".
+"Performance graph" and the email line had no earlier term in the pack.
+
+### Bengali (bn)
+
+- "Enhanced Mode": উন্নত মোড. "Revision {n}" on the switch is রিভিশন {n},
+  the full word, while the pack's short "rev {revision}" stays রিভ.
+- "match rules": ম্যাচের নিয়ম.
+- "Lighter far units": দূরের হালকা ইউনিট. "Unit size": ইউনিটের মাপ.
+- "Performance graph": কর্মক্ষমতার লেখ.
+- The sign-in line says ইমেইল and ইনবক্স. The pack had no earlier word for
+  either.
+
+### Japanese (ja)
+
+- "Enhanced Mode": 拡張モード, beside 開発者モード, not the loan エンハンスド.
+- "match rules": 対戦ルール.
+- "Lighter far units": 遠いユニットを軽く描く. "Unit size": ユニットの大きさ.
+- "Performance graph": パフォーマンスグラフ.
+- The sign-in line says メールアドレス and 受信トレイ. The pack had not
+  named an inbox before.
+
+### Korean (ko)
+
+- "Enhanced Mode": 향상 모드. 강화 모드 was the other choice.
+- "match rules": 대전 규칙.
+- "Lighter far units": 가벼운 먼 유닛. "Unit size": 유닛 크기.
+- "Performance graph": 성능 그래프.
+- The sign-in line says 이메일 and 받은편지함. The pack had not named an
+  inbox before.
+
+### Polish (pl)
+
+- "Enhanced Mode": Tryb ulepszony. Tryb rozszerzony was the other choice.
+- "match rules": zasady meczu.
+- "Lighter far units": Lżejsze dalekie jednostki. "Unit size": Rozmiar
+  jednostki.
+- "Performance graph": Wykres wydajności.
+- The sign-in line says adres e-mail and skrzynka. The pack had not named
+  an inbox before.
+
+### Brazilian Portuguese (pt-BR)
+
+- "Enhanced Mode": Modo aprimorado, so it does not say the same as the
+  European pack's Modo melhorado.
+- "match rules": regras da partida.
+- "Lighter far units": Unidades distantes mais leves. "Unit size": Tamanho
+  da unidade.
+- "Performance graph": Gráfico de desempenho.
+- The sign-in line says endereço de e-mail and caixa de entrada. The pack
+  had not named an inbox before.
+
+### European Portuguese (pt-PT)
+
+- "Enhanced Mode": Modo melhorado.
+- "match rules": regras da partida.
+- "Lighter far units": Unidades distantes mais leves. "Unit size": Tamanho
+  da unidade.
+- "Performance graph": Gráfico de desempenho. Frames of the graph are
+  fotogramas.
+- The sign-in line says endereço de e-mail and caixa de entrada.
+
+### Russian (ru)
+
+- "Enhanced Mode": Улучшенный режим.
+- "match rules": правила боя, not the pack's правила игры.
+- "Lighter far units": Лёгкие дальние юниты. "Unit size": Размер юнита.
+- "Performance graph": График производительности.
+- The sign-in line says адрес электронной почты and входящие.
+
+### Turkish (tr)
+
+- "Enhanced Mode": Gelişmiş mod.
+- "match rules": maç kuralları.
+- "Lighter far units": Daha hafif uzak birimler. "Unit size": Birim boyutu.
+- "Performance graph": Başarım grafiği.
+- The sign-in line says e-posta adresi and gelen kutusu. The host stays
+  kurucu, the pack's word.
+
+### Ukrainian (uk)
+
+- "Enhanced Mode": Покращений режим.
+- "match rules": правила бою, not the pack's правила гри.
+- "Lighter far units": Легші далекі підрозділи. "Unit size": Розмір
+  підрозділу.
+- "Performance graph": Графік швидкодії.
+- The sign-in line says адреса електронної пошти and вхідні.
+
+### Simplified Chinese (zh-Hans)
+
+- "Enhanced Mode": 增强模式.
+- "match rules": 对战规则.
+- "Lighter far units": 更轻的远处单位. "Unit size": 单位大小.
+- "Performance graph": 性能图. A frame of that graph is 帧.
+- The sign-in line says 电子邮箱 and 收件箱.
+
+### Traditional Chinese (zh-Hant)
+
+- "Enhanced Mode": 增強模式.
+- "match rules": 對戰規則.
+- "Lighter far units": 更輕的遠處單位. "Unit size": 單位大小.
+- "Performance graph": 性能圖. A frame of that graph is 影格.
+- The sign-in line says 電子郵件 and 收件匣.
+
 - `fonts/engine-faces.json`, `tools/fonts.py` (`ENGINE_FACE_FILES`) and `fonts/README.md` record the engine's four base faces. From 0.9.1 the stack has a fifth, `NotoSansBengali-Bold-Endonyms.ttf`, after the CJK endonym face. Add it to the record and the checks, and make the record again from 0.9.1's `fonts` folder.

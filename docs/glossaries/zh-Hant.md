@@ -156,3 +156,12 @@ Unit names are the simplified pack's names in the forms above. Ranger
 endonym face, `NotoSansCJKsc-Bold-Endonyms.otf`, so the list can draw the
 name before the pack is installed. Locales are `zh-Hant`, `zh-TW`, `zh-HK`
 and `zh-MO`. A bare `zh` stays with the Simplified pack.
+
+## 0.9.3
+
+- Enhanced Mode: 增強模式. The switch's revision is 修訂號{n}.
+- match rules, beside a 模組: 對戰規則.
+- Lighter far units: 更輕的遠處單位. Simpler bodies far away. Off:
+  遠處單位保持完整畫面。
+- Unit size: 單位大小.
+- Performance graph: 性能圖.

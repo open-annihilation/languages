@@ -590,3 +590,13 @@ and section 8 tell you to keep, key names, acronyms, and the product
 names. ARM, CORE, Kbot, Moho, D-Gun, EMP and মোড are the pack's own
 words, used as written here. সেভ, লোড as a verb of a saved game, and
 গেম, are this pack's words (section 6), not English left behind.
+
+## 0.9.3
+
+- Enhanced Mode: উন্নত মোড. The switch's revision is রিভিশন {n}. The short
+  রিভ. stays the pack's "rev".
+- match rules, beside a mod: ম্যাচের নিয়ম.
+- Lighter far units: দূরের হালকা ইউনিট. Simpler bodies far away, not a
+  lighter colour. Off: দূরের ইউনিট পূর্ণ ছবি রাখে।
+- Unit size: ইউনিটের মাপ. The zoom where a unit becomes a dot.
+- Performance graph: কর্মক্ষমতার লেখ.

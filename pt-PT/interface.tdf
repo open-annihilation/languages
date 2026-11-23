@@ -19084,3 +19084,135 @@
 	{
 	pt-PT=O ficheiro {file} em {folder} não é um dos ficheiros de Total Annihilation. O Boneyards só joga com a cópia do jogo do próprio Open Annihilation: copie-a a partir da sua própria instalação ou CD para entrar.;
 	}
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	pt-PT=Modo melhorado;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	pt-PT=Joga o Modo melhorado, revisão {revision}, em escaramuças, campanhas e nas salas de batalha que organiza. Aplica-se a partir da próxima partida.;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	pt-PT=Unidades distantes mais leves;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	pt-PT=Em partidas no Modo melhorado, desenha unidades distantes com corpos animados mais simples na placa gráfica. Muda o aspeto delas.;
+	}
+
+[Far units keep the full picture.]
+	{
+	pt-PT=As unidades distantes mantêm a imagem completa.;
+	}
+
+[Unit size]
+	{
+	pt-PT=Tamanho da unidade;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	pt-PT=Modelos enquanto a unidade média for pelo menos 20% maior do que um ponto. Pontos mais longe.;
+	}
+
+[Performance graph]
+	{
+	pt-PT=Gráfico de desempenho;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	pt-PT=Quantos segundos de fotogramas o gráfico mostra.;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	pt-PT=*** Modo melhorado: revisão {n}.;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	pt-PT=*** Modo melhorado: desligado.;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	pt-PT=*** O Modo melhorado está desligado: o jogo de {player} não o tem.;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	pt-PT=*** O Modo melhorado está na revisão {n}: o jogo de {player} não tem uma revisão posterior.;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	pt-PT=*** As regras do Modo melhorado diferem. Cada jogador tem de usar o mesmo mod e as mesmas regras da partida.;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	pt-PT=Modo melhorado · Revisão {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	pt-PT=Modo melhorado · desligado;
+	}
+
+[Revision {n}]
+	{
+	pt-PT=Revisão {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	pt-PT=O jogo de {player} não o tem.;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	pt-PT=O jogo de {player} não tem uma revisão posterior.;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	pt-PT=O lançamento deixa o Modo melhorado desligado.;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	pt-PT=Só o anfitrião pode alterar o Modo melhorado.;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	pt-PT=Este jogo precisa do Open Annihilation {version} ou posterior.;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	pt-PT=Este jogo precisa de uma versão mais recente do Open Annihilation.;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	pt-PT=Confirme primeiro o seu endereço de e-mail: procure o e-mail da Core Prime na caixa de entrada.;
+	}

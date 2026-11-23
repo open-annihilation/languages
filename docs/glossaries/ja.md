@@ -477,3 +477,12 @@ Caps Lock, F1–F12 and Win stay Latin. The rest:
 | Intl ro | ろ |
 | Left / Right / Middle button | 左ボタン / 右ボタン / 中ボタン |
 | Wheel up / down | ホイール上 / ホイール下 |
+
+## 0.9.3
+
+- Enhanced Mode: 拡張モード. The switch's revision is リビジョン{n}.
+- match rules, beside a MOD: 対戦ルール.
+- Lighter far units: 遠いユニットを軽く描く. Simpler bodies far away. Off:
+  遠いユニットは完全な表示のままです。
+- Unit size: ユニットの大きさ.
+- Performance graph: パフォーマンスグラフ.

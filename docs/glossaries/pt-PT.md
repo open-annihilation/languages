@@ -592,3 +592,12 @@ left is Brazil's; write the right one.
 | celular | telemóvel |
 | aplicativo | aplicação |
 | senha | palavra-passe |
+
+## 0.9.3
+
+- Enhanced Mode: Modo melhorado. The switch's revision is Revisão {n}.
+- match rules, beside a mod: regras da partida.
+- Lighter far units: Unidades distantes mais leves. Simpler bodies far
+  away. Off: As unidades distantes mantêm a imagem completa.
+- Unit size: Tamanho da unidade.
+- Performance graph: Gráfico de desempenho. A frame of it is a fotograma.

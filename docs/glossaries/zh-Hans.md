@@ -28,3 +28,12 @@ End, Page Up, Page Down and Win stay Latin, as the keyboard prints them.
 | Numpad | 小键盘 |
 | Left / Right / Middle button | 左键 / 右键 / 中键 |
 | Wheel up / down | 滚轮向上 / 滚轮向下 |
+
+## 0.9.3
+
+- Enhanced Mode: 增强模式. The switch's revision is 修订号{n}.
+- match rules, beside a 模组: 对战规则.
+- Lighter far units: 更轻的远处单位. Simpler bodies far away. Off:
+  远处单位保持完整画面。
+- Unit size: 单位大小.
+- Performance graph: 性能图.

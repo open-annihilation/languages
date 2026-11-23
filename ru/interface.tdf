@@ -19061,3 +19061,135 @@
 	ru=*** Чтобы всё равно начать бой, нажмите «Начать» ещё раз. Эти юниты в этом бою останутся недоступными.;
 	}
 
+
+// Open Annihilation 0.9.3.
+
+// Settings › Enhanced Mode.
+
+[Enhanced Mode]
+	{
+	ru=Улучшенный режим;
+	}
+
+[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
+	{
+	ru=Играет в улучшенном режиме, ревизия {revision}, в схватках, кампаниях и лобби, которые ты ведёшь. Со следующей игры.;
+	}
+
+// Graphics.
+
+[Lighter far units]
+	{
+	ru=Лёгкие дальние юниты;
+	}
+
+[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
+	{
+	ru=В играх с улучшенным режимом рисует дальние юниты более простыми подвижными корпусами на видеокарте. Это меняет их вид.;
+	}
+
+[Far units keep the full picture.]
+	{
+	ru=Дальние юниты остаются в полном виде.;
+	}
+
+[Unit size]
+	{
+	ru=Размер юнита;
+	}
+
+[Models while the average unit is at least 20% larger than a dot. Dots farther out.]
+	{
+	ru=Модели, пока средний юнит хотя бы на 20% больше точки. Дальше точки.;
+	}
+
+[Performance graph]
+	{
+	ru=График производительности;
+	}
+
+[How many seconds of frames the graph shows.]
+	{
+	ru=Сколько секунд кадров показывает график.;
+	}
+
+// The battle room.
+
+[*** Enhanced Mode: Revision {n}.]
+	{
+	ru=*** Улучшенный режим: ревизия {n}.;
+	}
+
+[*** Enhanced Mode: Off.]
+	{
+	ru=*** Улучшенный режим: выкл.;
+	}
+
+[*** Enhanced Mode is off: {player}'s game doesn't have it.]
+	{
+	ru=*** Улучшенный режим выключен: у {player} в игре его нет.;
+	}
+
+[*** Enhanced Mode is Revision {n}: {player}'s game has no later revision.]
+	{
+	ru=*** Улучшенный режим — ревизия {n}: у {player} нет более новой ревизии.;
+	}
+
+[*** Enhanced Mode rules differ. Every player must use the same mod and match rules.]
+	{
+	ru=*** Правила улучшенного режима различаются. Все игроки должны использовать один и тот же мод и одни и те же правила боя.;
+	}
+
+[Enhanced Mode · Revision {n}]
+	{
+	ru=Улучшенный режим · Ревизия {n};
+	}
+
+[Enhanced Mode · off]
+	{
+	ru=Улучшенный режим · выкл.;
+	}
+
+[Revision {n}]
+	{
+	ru=Ревизия {n};
+	}
+
+[{player}'s game doesn't have it.]
+	{
+	ru=У {player} в игре его нет.;
+	}
+
+[{player}'s game has no later revision.]
+	{
+	ru=У {player} нет более новой ревизии.;
+	}
+
+[The launch keeps Enhanced Mode off.]
+	{
+	ru=Запуск оставляет улучшенный режим выключенным.;
+	}
+
+[Only the host can change Enhanced Mode.]
+	{
+	ru=Только хост может изменить улучшенный режим.;
+	}
+
+// Saves and recordings.
+
+[This game needs Open Annihilation {version} or later.]
+	{
+	ru=Этой игре нужен Open Annihilation {version} или новее.;
+	}
+
+[This game needs a later version of Open Annihilation.]
+	{
+	ru=Этой игре нужна более новая версия Open Annihilation.;
+	}
+
+// Core Prime sign-in.
+
+[Confirm your email address first: check your inbox for the Core Prime email.]
+	{
+	ru=Сначала подтверди адрес электронной почты: проверь входящие, там письмо от Core Prime.;
+	}
