@@ -646,3 +646,6 @@ as written here.
   Off: Dalekie jednostki zostają przy pełnym obrazie.
 - Unit size: Rozmiar jednostki.
 - Performance graph: Wykres wydajności.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: wybór dowolnej misji, after 3.1c's Select Any Mission (Wybierz
+  dowolną misję). The menu is Jeden gracz. DRDEATH stays as written.

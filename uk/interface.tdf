@@ -19194,3 +19194,15 @@
 	{
 	uk=Спершу підтвердь адресу електронної пошти: перевір вхідні, там лист від Core Prime.;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	uk=Вибір будь-якої місії;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	uk=Меню «Одиночна гра» показує вибір будь-якої місії кампанії. Вимк.: його покаже введення DRDEATH у цьому меню.;
+	}

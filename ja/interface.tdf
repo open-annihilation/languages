@@ -19198,3 +19198,15 @@
 	{
 	ja=先にメールアドレスを確認してください。受信トレイでCore Primeからのメールを見てください。;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	ja=ミッション自由選択を表示;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	ja=シングルプレイにミッション自由選択を表示し、キャンペーンの好きなミッションを始められます。オフでは、そこでDRDEATHと入力すると表示されます。;
+	}

@@ -19203,3 +19203,15 @@
 	{
 	ko=먼저 이메일 주소를 확인하세요. 받은편지함에서 Core Prime 메일을 확인하세요.;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	ko=미션 자유 선택 표시;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	ko=싱글 플레이어 메뉴에 미션 자유 선택을 표시해 캠페인의 아무 미션이나 시작할 수 있습니다. 끄면 그 메뉴에서 DRDEATH를 입력해야 표시됩니다.;
+	}

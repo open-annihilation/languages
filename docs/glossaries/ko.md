@@ -411,3 +411,6 @@ Caps Lock, F1–F12 and Win stay Latin. 한/영 stays 한/영.
   먼 유닛은 전체 그림을 유지합니다.
 - Unit size: 유닛 크기.
 - Performance graph: 성능 그래프.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: 미션 자유 선택, after 3.1c's Select Any Mission (미션 자유 선택). The menu
+  is 싱글 플레이어. DRDEATH stays as written.

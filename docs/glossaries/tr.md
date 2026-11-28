@@ -541,3 +541,6 @@ game's own data and in mods, and translating them would hide the unit.
   Off: Uzak birimler tam görüntüyü korur.
 - Unit size: Birim boyutu.
 - Performance graph: Başarım grafiği.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: serbest görev seçimi, after 3.1c's Select Any Mission (İstediğin
+  görevi seç). The menu is Tek oyuncu. DRDEATH stays as written.

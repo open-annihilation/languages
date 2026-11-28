@@ -19205,3 +19205,15 @@
 	{
 	zh-Hant=請先確認電子郵件地址：在收件匣中查看Core Prime的郵件。;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	zh-Hant=顯示任意任務選擇;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	zh-Hant=單人遊戲選單顯示任意任務選擇，可開始戰役中的任意任務。關閉後，在該選單輸入DRDEATH即可顯示。;
+	}

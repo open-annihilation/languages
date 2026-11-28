@@ -522,3 +522,6 @@ The words Open Annihilation 0.8.5 to 0.8.9 added.
   away. Off: Unidades distantes mantêm a imagem completa.
 - Unit size: Tamanho da unidade.
 - Performance graph: Gráfico de desempenho. A frame of it is a quadro.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: escolha de missão, after 3.1c's Select Any Mission (Escolher
+  qualquer missão). The menu is Um jogador. DRDEATH stays as written.

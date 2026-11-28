@@ -486,3 +486,6 @@ Caps Lock, F1–F12 and Win stay Latin. The rest:
   遠いユニットは完全な表示のままです。
 - Unit size: ユニットの大きさ.
 - Performance graph: パフォーマンスグラフ.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: ミッション自由選択, after 3.1c's Select Any Mission (ミッション自由選択). The menu
+  is シングルプレイ. DRDEATH stays as written.

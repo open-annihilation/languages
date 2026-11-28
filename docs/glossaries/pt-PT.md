@@ -601,3 +601,6 @@ left is Brazil's; write the right one.
   away. Off: As unidades distantes mantêm a imagem completa.
 - Unit size: Tamanho da unidade.
 - Performance graph: Gráfico de desempenho. A frame of it is a fotograma.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: escolha de missão, after 3.1c's Select Any Mission (Escolher
+  qualquer missão). The menu is Um jogador. DRDEATH stays as written.

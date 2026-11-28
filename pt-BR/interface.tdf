@@ -19224,3 +19224,15 @@
 	{
 	pt-BR=Confirme primeiro seu endereço de e-mail: veja a caixa de entrada, há um e-mail da Core Prime.;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	pt-BR=Mostrar escolha de missão;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	pt-BR=O menu Um jogador mostra a escolha de missão, para iniciar qualquer missão de uma campanha. Desligado, digitar DRDEATH lá a mostra.;
+	}

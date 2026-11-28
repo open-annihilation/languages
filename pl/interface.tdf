@@ -19199,3 +19199,15 @@
 	{
 	pl=Najpierw potwierdź adres e-mail: sprawdź skrzynkę, czy jest list od Core Prime.;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	pl=Pokaż wybór dowolnej misji;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	pl=Menu Jeden gracz pokazuje wybór dowolnej misji, by zacząć każdą misję kampanii. Wył., pokazuje go wpisanie tam DRDEATH.;
+	}

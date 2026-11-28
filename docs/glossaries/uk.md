@@ -33,3 +33,6 @@ is `Цифровий блок`. Mouse buttons: `Ліва кнопка`, `Пра�
   Off: Далекі підрозділи лишаються в повному вигляді.
 - Unit size: Розмір підрозділу.
 - Performance graph: Графік швидкодії.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: вибір будь-якої місії, after 3.1c's Select Any Mission (Обрати
+  будь-яку місію). The menu is «Одиночна гра». DRDEATH stays as written.

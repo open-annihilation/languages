@@ -19201,3 +19201,15 @@
 	{
 	tr=Önce e-posta adresini doğrula: gelen kutusunda Core Prime e-postasına bak.;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	tr=Serbest görev seçimini göster;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	tr=Tek oyuncu menüsü, bir seferin istediğin görevini başlatmak için serbest görev seçimini gösterir. Kapalıyken orada DRDEATH yazınca görünür.;
+	}

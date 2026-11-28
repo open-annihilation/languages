@@ -165,3 +165,6 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
   遠處單位保持完整畫面。
 - Unit size: 單位大小.
 - Performance graph: 性能圖.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: 任意任務選擇, after 3.1c's Select Any Mission (選擇任意任務). The menu is
+  單人遊戲. DRDEATH stays as written.

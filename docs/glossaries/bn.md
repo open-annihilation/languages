@@ -600,3 +600,6 @@ words, used as written here. সেভ, লোড as a verb of a saved game, and
   lighter colour. Off: দূরের ইউনিট পূর্ণ ছবি রাখে।
 - Unit size: ইউনিটের মাপ. The zoom where a unit becomes a dot.
 - Performance graph: কর্মক্ষমতার লেখ.
+- Play Any Game, the Single Player screen that starts any mission of a
+  campaign: যেকোনো মিশন বাছাই, after 3.1c's Select Any Mission (যেকোনো মিশন
+  বাছো). The menu is একক. DRDEATH stays as written.

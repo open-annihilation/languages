@@ -19217,3 +19217,15 @@
 	{
 	bn=আগে ইমেইল ঠিকানা নিশ্চিত করো: ইনবক্সে Core Prime-এর ইমেইল দেখো।;
 	}
+
+// User Interface's Show Play Any Game.
+
+[Show Play Any Game]
+	{
+	bn=যেকোনো মিশন বাছাই দেখাও;
+	}
+
+[Single Player shows Play Any Game, to start any mission of a campaign. Off, typing DRDEATH there shows it.]
+	{
+	bn=একক মেনুতে যেকোনো মিশন বাছাই দেখায়, অভিযানের যে মিশন চাও শুরু করতে। বন্ধ থাকলে সেখানে DRDEATH লিখলে দেখায়।;
+	}
