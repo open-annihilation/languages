@@ -649,3 +649,4 @@ as written here.
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: wybór dowolnej misji, after 3.1c's Select Any Mission (Wybierz
   dowolną misję). The menu is Jeden gracz. DRDEATH stays as written.
+- A replay's free slot for the watcher: wolne miejsce do obserwowania.

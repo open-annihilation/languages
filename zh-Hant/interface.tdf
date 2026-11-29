@@ -19217,3 +19217,10 @@
 	{
 	zh-Hant=單人遊戲選單顯示任意任務選擇，可開始戰役中的任意任務。關閉後，在該選單輸入DRDEATH即可顯示。;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	zh-Hant=此回放已有全部十名玩家，沒有剩餘的位置可供觀看。;
+	}

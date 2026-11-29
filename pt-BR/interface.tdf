@@ -19236,3 +19236,10 @@
 	{
 	pt-BR=O menu Um jogador mostra a escolha de missão, para iniciar qualquer missão de uma campanha. Desligado, digitar DRDEATH lá a mostra.;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	pt-BR=Este replay tem todos os dez jogadores, então não sobra nenhuma vaga para assisti-lo.;
+	}

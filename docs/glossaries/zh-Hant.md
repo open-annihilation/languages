@@ -168,3 +168,4 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: 任意任務選擇, after 3.1c's Select Any Mission (選擇任意任務). The menu is
   單人遊戲. DRDEATH stays as written.
+- A replay's free slot for the watcher: 可供觀看的位置.

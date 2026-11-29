@@ -19210,3 +19210,10 @@
 	{
 	ja=シングルプレイにミッション自由選択を表示し、キャンペーンの好きなミッションを始められます。オフでは、そこでDRDEATHと入力すると表示されます。;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	ja=このリプレイには10人全員のプレイヤーがいるため、観戦する枠が残っていません。;
+	}

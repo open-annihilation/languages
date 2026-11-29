@@ -603,3 +603,4 @@ words, used as written here. সেভ, লোড as a verb of a saved game, and
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: যেকোনো মিশন বাছাই, after 3.1c's Select Any Mission (যেকোনো মিশন
   বাছো). The menu is একক. DRDEATH stays as written.
+- A replay's free slot for the watcher: দেখার জায়গা.

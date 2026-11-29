@@ -556,3 +556,4 @@ word `Игрок` in front of the slot, so the verb has a gender
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: выбор любой миссии, after 3.1c's Select Any Mission (Выбрать
   любую миссию). The menu is «Одиночная игра». DRDEATH stays as written.
+- A replay's free slot for the watcher: свободное место для просмотра.

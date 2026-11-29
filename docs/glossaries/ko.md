@@ -414,3 +414,4 @@ Caps Lock, F1–F12 and Win stay Latin. 한/영 stays 한/영.
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: 미션 자유 선택, after 3.1c's Select Any Mission (미션 자유 선택). The menu
   is 싱글 플레이어. DRDEATH stays as written.
+- A replay's free slot for the watcher: 관전할 자리.

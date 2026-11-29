@@ -19213,3 +19213,10 @@
 	{
 	tr=Tek oyuncu menüsü, bir seferin istediğin görevini başlatmak için serbest görev seçimini gösterir. Kapalıyken orada DRDEATH yazınca görünür.;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	tr=Bu tekrarda on oyuncunun hepsi var, bu yüzden izlemek için boş yer kalmadı.;
+	}

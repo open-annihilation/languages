@@ -19229,3 +19229,10 @@
 	{
 	bn=একক মেনুতে যেকোনো মিশন বাছাই দেখায়, অভিযানের যে মিশন চাও শুরু করতে। বন্ধ থাকলে সেখানে DRDEATH লিখলে দেখায়।;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	bn=এই রিপ্লেতে দশজন খেলোয়াড়ই আছে, তাই দেখার জন্য কোনো জায়গা বাকি নেই।;
+	}

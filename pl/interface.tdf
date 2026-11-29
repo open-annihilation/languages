@@ -19211,3 +19211,10 @@
 	{
 	pl=Menu Jeden gracz pokazuje wybór dowolnej misji, by zacząć każdą misję kampanii. Wył., pokazuje go wpisanie tam DRDEATH.;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	pl=W tej powtórce gra wszystkich dziesięciu graczy, więc nie zostało wolne miejsce do jej obserwowania.;
+	}

@@ -544,3 +544,4 @@ game's own data and in mods, and translating them would hide the unit.
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: serbest görev seçimi, after 3.1c's Select Any Mission (İstediğin
   görevi seç). The menu is Tek oyuncu. DRDEATH stays as written.
+- A replay's free slot for the watcher: izlemek için boş yer.

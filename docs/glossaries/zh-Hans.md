@@ -40,3 +40,4 @@ End, Page Up, Page Down and Win stay Latin, as the keyboard prints them.
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: 任意任务选择, after 3.1c's Select Any Mission (选择任意任务). The menu is
   单人游戏. DRDEATH stays as written.
+- A replay's free slot for the watcher: 可供观看的位置.

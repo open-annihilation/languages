@@ -525,3 +525,4 @@ The words Open Annihilation 0.8.5 to 0.8.9 added.
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: escolha de missão, after 3.1c's Select Any Mission (Escolher
   qualquer missão). The menu is Um jogador. DRDEATH stays as written.
+- A replay's free slot for the watcher: vaga para assistir.

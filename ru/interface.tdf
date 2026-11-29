@@ -19205,3 +19205,10 @@
 	{
 	ru=Меню «Одиночная игра» показывает выбор любой миссии кампании. «Выкл.»: его покажет ввод DRDEATH в этом меню.;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	ru=В этом повторе все десять игроков, поэтому свободного места для просмотра не осталось.;
+	}

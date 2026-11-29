@@ -19242,3 +19242,10 @@
 	{
 	zh-Hans=单人游戏菜单显示任意任务选择，可开始战役中的任意任务。关闭后，在该菜单输入DRDEATH即可显示。;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	zh-Hans=此回放已有全部十名玩家，没有剩余的位置可供观看。;
+	}

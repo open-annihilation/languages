@@ -489,3 +489,4 @@ Caps Lock, F1–F12 and Win stay Latin. The rest:
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: ミッション自由選択, after 3.1c's Select Any Mission (ミッション自由選択). The menu
   is シングルプレイ. DRDEATH stays as written.
+- A replay's free slot for the watcher: 観戦する枠.

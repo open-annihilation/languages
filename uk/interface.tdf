@@ -19206,3 +19206,10 @@
 	{
 	uk=Меню «Одиночна гра» показує вибір будь-якої місії кампанії. Вимк.: його покаже введення DRDEATH у цьому меню.;
 	}
+
+// The Library's refusal of a ten-player replay.
+
+[This replay holds all ten players, so no slot is left to watch it from.]
+	{
+	uk=У цьому повторі всі десять гравців, тому вільного місця для перегляду не лишилося.;
+	}
