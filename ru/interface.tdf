@@ -164,11 +164,6 @@
 	ru=Выключено: процессор рисует и масштабирует изображение.;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	ru=Переключите на «Выкл.» и обратно или сбросьте настройки.;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	ru=Графический драйвер, давший сбой, пропущен.;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	ru=Используется «Полный»: изображение рисует видеокарта.;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	ru=С «Базовым» видеокарта масштабирует равномерно.;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	ru=Выключено на эту игру: в сетевой игре «Базовый»;
-	}
-
-[takes effect from the next game.]
-	{
-	ru=вступит в силу со следующей игры.;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	ru=До тех пор изображение рисует и масштабирует процессор.;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	ru=Используется «Базовый»: игра не может сохранять свои файлы.;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	ru=Используется «Базовый»: для «Полного» мало памяти.;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	ru=Используется «Базовый»: «Полный» остановлен на этот запуск.;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	ru=Используется «Базовый»: «Полный» уже давал сбой с этим драйвером.;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	ru=Используется «Базовый»: видеокарте не хватает функции для «Полного».;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	ru=«Базовый» на эту игру: в сетевой игре «Полный»;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	ru=Используется «Базовый» с другим драйвером: один дал сбой.;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	ru=Используется «Базовый». Здесь нет сглаживания при отдалении.;
-	}
-
-[Basic in use.]
-	{
-	ru=Используется «Базовый».;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	ru=Выключено на эту игру: в сетевой игре «Полный»;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	ru=Выключено на эту игру: в повторе «Базовый»;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	ru=Выключено на эту игру: в повторе «Полный»;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	ru=«Базовый» на эту игру: в повторе «Полный»;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	ru=Сглаживает отдалённое изображение.;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	ru=Здесь изображение рисуется так же, как без ускорения.;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	ru=Файл oamod.yaml этой папки непригоден для игры — причина указана в журнале.;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	ru=Не удалось использовать видеокарту, поэтому игру рисует процессор. Можно попробовать снова в настройках OA, в разделе «Графика».;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	ru=Графический драйвер дал сбой, поэтому игра теперь использует другой. Можно попробовать его снова в настройках OA, в разделе «Графика».;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	ru=Видеокарта не смогла нарисовать поле боя, поэтому теперь она его только масштабирует. Можно снова попробовать режим «Полный» в настройках OA, в разделе «Графика».;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6364,11 +6274,6 @@
 	ru=Программы;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	ru=Как всегда было в игре: 1/6 обычного размера с аппаратным ускорением «Полный», иначе 1/2.;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	ru=Автоматически: рамка выделения на планшете, прокрутка на телефоне.;
@@ -6732,51 +6637,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	ru=Если OA остановится, в следующий раз копирование продолжится с этого места.;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 16x16 выборок на пиксель и уменьшает их для более гладких краёв.;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 16x16 выборок на пиксель — максимум для этого окна — и уменьшает их.;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 2x2 выборки на пиксель и уменьшает их для более гладких краёв.;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 2x2 выборки на пиксель — максимум для этого окна — и уменьшает их.;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 4x4 выборки на пиксель и уменьшает их для более гладких краёв.;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 4x4 выборки на пиксель — максимум для этого окна — и уменьшает их.;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 8x8 выборок на пиксель и уменьшает их для более гладких краёв.;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	ru=В режиме «Полный» видеокарта рисует 8x8 выборок на пиксель — максимум для этого окна — и уменьшает их.;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	ru=В режиме «Полный» видеокарта рисует изображение 1:1, а более высокий уровень — детальнее, для более гладких краёв.;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	ru=Резкие края, меняющиеся от клетки к клетке, как туман рисовала игра.;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	ru=Мягкие края, когда поле боя рисует видеокарта («Полный»).;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	ru=Требуется аппаратное ускорение «Полный».;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12909,11 +12759,6 @@
 	ru=ДОБАВИТЬ РЕЕСТР…;
 	}
 
-[Allow full 3D mode]
-	{
-	ru=Разрешить полный 3D-режим;
-	}
-
 [Alt]
 	{
 	ru=Alt;
@@ -15893,11 +15738,6 @@
 [New unit shadows]
 	{
 	ru=Новые тени юнитов;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	ru=Более мягкие тени авиации, под каждым юнитом и деревом («Полный»).;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19211,4 +19051,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	ru=В этом повторе все десять игроков, поэтому свободного места для просмотра не осталось.;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	ru=ГРАФИЧЕСКИЙ РЕЖИМ;
+	}
+
+[Renderer]
+	{
+	ru=Рендерер;
+	}
+
+[Software]
+	{
+	ru=Программ.;
+	}
+
+[Hardware 2D]
+	{
+	ru=Аппар. 2D;
+	}
+
+[Legacy 3D]
+	{
+	ru=Старый 3D;
+	}
+
+[Full 3D]
+	{
+	ru=Полный 3D;
+	}
+
+[Graphics card]
+	{
+	ru=Видеокарта;
+	}
+
+[Power saving]
+	{
+	ru=Энергосбережение;
+	}
+
+[High performance]
+	{
+	ru=Высокая производительность;
+	}
+
+[Applies from the next start.]
+	{
+	ru=Применится при следующем запуске.;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	ru=Видеокарты в системе: {cards};
+	}
+
+[One graphics card]
+	{
+	ru=Одна видеокарта;
+	}
+
+[DISPLAY]
+	{
+	ru=ЭКРАН;
+	}
+
+[CAMERA]
+	{
+	ru=КАМЕРА;
+	}
+
+[3D camera]
+	{
+	ru=3D-камера;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	ru=Alt и перетаскивание поворачивают и наклоняют вид.;
+	}
+
+[Needs 3D camera]
+	{
+	ru=Нужна 3D-камера;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	ru=Нужен старый 3D или полный 3D;
+	}
+
+[UNITS]
+	{
+	ru=ЮНИТЫ;
+	}
+
+[EFFECTS]
+	{
+	ru=ЭФФЕКТЫ;
+	}
+
+[WATER]
+	{
+	ru=ВОДА;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	ru=«Программный»: процессор рисует каждый кадр.;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	ru=С «Аппаратным 2D» видеокарта масштабирует равномерно.;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	ru=Переключите на «Программный» и обратно или сбросьте настройки.;
+	}
+
+[Software for this shared game.]
+	{
+	ru=«Программный» на эту сетевую игру.;
+	}
+
+[Software for this replay.]
+	{
+	ru=«Программный» на этот повтор.;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	ru=«Аппаратный 2D» на эту сетевую игру.;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	ru=«Аппаратный 2D» на этот повтор.;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	ru=«Аппаратный 2D» вступит в силу со следующей игры.;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	ru=«Старый 3D» вступит в силу со следующей игры.;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	ru=«Полный 3D» вступит в силу со следующей игры.;
+	}
+
+[Hardware 2D in use.]
+	{
+	ru=Используется «Аппаратный 2D».;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	ru=Используется «Аппаратный 2D»: игра не может сохранять файлы.;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	ru=Используется «Аппаратный 2D»: для 3D мало памяти.;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	ru=Используется «Аппаратный 2D»: 3D остановлен на этот запуск.;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	ru=Используется «Аппаратный 2D»: 3D дал сбой с этим драйвером.;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	ru=Используется «Аппаратный 2D»: видеокарте не хватает функции для 3D.;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	ru=«Аппаратный 2D» с другим драйвером: один дал сбой.;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	ru=Используется «Аппаратный 2D». Здесь нет сглаживания при отдалении.;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	ru=Здесь изображение рисуется так же, как с «Программным».;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	ru=Используется «Старый 3D»: изображение рисует видеокарта.;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	ru=Используется «Старый 3D»: «Полный 3D» здесь не смог запуститься.;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	ru=Используется «Полный 3D»: изображение рисует видеокарта.;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	ru=В 3D видеокарта рисует изображение 1:1, а более высокий уровень — детальнее, для более гладких краёв.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	ru=В 3D видеокарта рисует 2x2 выборки на пиксель и уменьшает их для более гладких краёв.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	ru=В 3D видеокарта рисует 2x2 выборки на пиксель — максимум для этого окна — и уменьшает их.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	ru=В 3D видеокарта рисует 4x4 выборки на пиксель и уменьшает их для более гладких краёв.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	ru=В 3D видеокарта рисует 4x4 выборки на пиксель — максимум для этого окна — и уменьшает их.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	ru=В 3D видеокарта рисует 8x8 выборок на пиксель и уменьшает их для более гладких краёв.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	ru=В 3D видеокарта рисует 8x8 выборок на пиксель — максимум для этого окна — и уменьшает их.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	ru=В 3D видеокарта рисует 16x16 выборок на пиксель и уменьшает их для более гладких краёв.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	ru=В 3D видеокарта рисует 16x16 выборок на пиксель — максимум для этого окна — и уменьшает их.;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	ru=Как всегда было в игре: 1/6 обычного размера с 3D-рендерером, иначе 1/2.;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	ru=Мягкие края, когда поле боя рисует видеокарта (3D).;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	ru=Более мягкие тени авиации, под каждым юнитом и деревом (3D).;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	ru=Не удалось использовать видеокарту, поэтому теперь игра работает с рендерером «Программный». Можно попробовать снова в настройках OA, в разделе «Графика».;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	ru=Видеокарта не смогла нарисовать поле боя, поэтому теперь игра работает с рендерером «Аппаратный 2D». Можно попробовать снова в настройках OA, в разделе «Графика».;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	ru=«Полный 3D» не смог запуститься на этой видеокарте, поэтому теперь игра работает с рендерером «Старый 3D». Можно попробовать снова в настройках OA, в разделе «Графика».;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	ru=В ЛАБОРАТОРИЮ МОЗГОВ;
+	}
+
+[Brain Lab]
+	{
+	ru=Лаборатория мозгов;
+	}
+
+[Every seat is a computer player]
+	{
+	ru=На всех местах — компьютер;
+	}
+
+[{map} · up to {players} players]
+	{
+	ru={map} · до {players} игроков;
+	}
+
+[Previous map]
+	{
+	ru=Предыдущая карта;
+	}
+
+[Next map]
+	{
+	ru=Следующая карта;
+	}
+
+[Seats]
+	{
+	ru=Места;
+	}
+
+[Fewer seats]
+	{
+	ru=Меньше мест;
+	}
+
+[More seats]
+	{
+	ru=Больше мест;
+	}
+
+[Seat {number}]
+	{
+	ru=Место {number};
+	}
+
+[No team]
+	{
+	ru=Без команды;
+	}
+
+[Team {number}]
+	{
+	ru=Команда {number};
+	}
+
+[Start]
+	{
+	ru=Начать;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	ru=На этой карте стартовых позиций: {players}.;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	ru=Все места в одной команде. Разделите их хотя бы на две команды.;
+	}
+
+[No skirmish map is installed.]
+	{
+	ru=Не установлено ни одной карты для схватки.;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	ru=В бою Tab и Shift+Tab — вид каждого места, Q — вся карта.;
 	}

@@ -415,3 +415,16 @@ Caps Lock, F1–F12 and Win stay Latin. 한/영 stays 한/영.
   campaign: 미션 자유 선택, after 3.1c's Select Any Mission (미션 자유 선택). The menu
   is 싱글 플레이어. DRDEATH stays as written.
 - A replay's free slot for the watcher: 관전할 자리.
+
+## 0.9.4
+
+- Renderer: 렌더러. Its four choices, also in sentences: 소프트웨어,
+  하드웨어 2D, 레거시 3D (the turned view as 0.9.3 drew it) and 완전 3D.
+  "a 3D renderer": 3D 렌더러. "In 3D": 3D에서는.
+- Graphics card: 그래픽 카드. Its choices: 자동, 절전, 고성능, as Windows
+  names them.
+- 3D camera, the switch that was Allow full 3D mode: 3D 카메라.
+- The Graphics page's headings: 그래픽 모드, 화면, 카메라, 유닛, 효과, 물.
+- Brain Lab: 브레인 연구소, from the pack's 브레인 and 연구소 (K봇 연구소).
+  Library › Brains › Open in Brain Lab: 브레인 연구소에서 열기.
+- A seat there is 자리, a team 팀 (`팀 {number}`, `팀 없음`).

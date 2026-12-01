@@ -605,3 +605,19 @@ left is Brazil's; write the right one.
   campaign: escolha de missão, after 3.1c's Select Any Mission (Escolher
   qualquer missão). The menu is Um jogador. DRDEATH stays as written.
 - A replay's free slot for the watcher: lugar livre para assistir.
+
+## 0.9.4
+
+- Renderer: Renderizador. Its four choices, also in sentences: Software,
+  Hardware 2D, 3D legado (the turned view as 0.9.3 drew it) and 3D completo,
+  the glossary's Full 3D. "a 3D renderer": um renderizador 3D. "In 3D": Em
+  3D.
+- Graphics card: Placa gráfica. Its choices: Automático, Poupança de
+  energia, Alto desempenho.
+- 3D camera, the switch that was Allow full 3D mode: Câmara 3D.
+- The Graphics page's headings: MODO GRÁFICO, ECRÃ, CÂMARA, UNIDADES,
+  EFEITOS, ÁGUA.
+- Brain Lab: Laboratório de cérebros, from the pack's cérebro and
+  laboratório. Library › Brains › Open in Brain Lab: Abrir no Laboratório de
+  cérebros.
+- A seat there is lugar, a team equipa (`Equipa {number}`, `Sem equipa`).

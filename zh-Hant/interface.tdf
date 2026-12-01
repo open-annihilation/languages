@@ -164,11 +164,6 @@
 	zh-Hant=關閉：由處理器繪製並縮放畫面。;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	zh-Hant=將其設為關閉再改回，或恢復預設設定。;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	zh-Hant=已跳過出錯的圖形驅動程式。;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	zh-Hant=正在使用完整模式：由顯卡繪製畫面。;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	zh-Hant=基礎模式讓顯卡均勻縮放畫面。;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	zh-Hant=本局關閉：在多人遊戲中，基礎模式;
-	}
-
-[takes effect from the next game.]
-	{
-	zh-Hant=從下一局起生效。;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	zh-Hant=在此之前由處理器繪製並縮放畫面。;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	zh-Hant=正在使用基礎模式：遊戲無法儲存其檔案。;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	zh-Hant=正在使用基礎模式：記憶體不足以使用完整模式。;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	zh-Hant=正在使用基礎模式：完整模式在本次運行中已停止。;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	zh-Hant=正在使用基礎模式：完整模式曾在此驅動程式上出錯。;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	zh-Hant=正在使用基礎模式：顯卡缺少完整模式所需功能。;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	zh-Hant=本局使用基礎模式：在多人遊戲中，完整模式;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	zh-Hant=正在使用基礎模式，已換用另一驅動程式：原驅動程式出錯。;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	zh-Hant=正在使用基礎模式；此處縮小視圖時不做平滑。;
-	}
-
-[Basic in use.]
-	{
-	zh-Hant=正在使用基礎模式。;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	zh-Hant=本局關閉：在多人遊戲中，完整模式;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	zh-Hant=本局關閉：在回放中，基礎模式;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	zh-Hant=本局關閉：在回放中，完整模式;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	zh-Hant=本局使用基礎模式：在回放中，完整模式;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	zh-Hant=平滑縮小後的視圖。;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	zh-Hant=此處畫面的繪製與關閉時相同。;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	zh-Hant=其oamod.yaml無法使用；原因見日誌。;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	zh-Hant=無法使用顯卡，因此由處理器繪製遊戲。你可以在OA設定的“圖形”中再次嘗試。;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	zh-Hant=一個圖形驅動程式出錯，遊戲已改用另一個。你可以在OA設定的“圖形”中再次嘗試。;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	zh-Hant=顯卡無法繪製戰場，現在只用它縮放畫面。你可以在OA設定的“圖形”中再次嘗試“完整”。;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6366,11 +6276,6 @@
 	zh-Hant=應用程式;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	zh-Hant=縮小到以往的上限：正常大小的1/6（硬件加速為完整時），否則為1/2。;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	zh-Hant=自動：平板上為框選，手機上為滾動。;
@@ -6734,51 +6639,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	zh-Hant=如果OA中途停止，下次會從這裡繼續複製。;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製16x16個採樣，再縮小以使邊緣更平滑。;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製16x16個採樣，即此視窗允許的上限，再縮小。;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製2x2個採樣，再縮小以使邊緣更平滑。;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製2x2個採樣，即此視窗允許的上限，再縮小。;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製4x4個採樣，再縮小以使邊緣更平滑。;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製4x4個採樣，即此視窗允許的上限，再縮小。;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製8x8個採樣，再縮小以使邊緣更平滑。;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hant=完整模式下顯卡每像素繪製8x8個採樣，即此視窗允許的上限，再縮小。;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	zh-Hant=完整模式下顯卡按1:1繪製畫面；選擇等級可繪製得更精細，邊緣更平滑。;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -9184,11 +9044,6 @@
 	zh-Hant=邊緣生硬，逐格變化，與原版遊戲繪製的迷霧相同。;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	zh-Hant=顯卡繪製戰場時（完整）邊緣柔和過渡。;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9197,11 +9052,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	zh-Hant=需要將硬件加速設為完整。;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12911,11 +12761,6 @@
 	zh-Hant=添加內容源……;
 	}
 
-[Allow full 3D mode]
-	{
-	zh-Hant=允許完整3D模式;
-	}
-
 [Alt]
 	{
 	zh-Hant=Alt;
@@ -15895,11 +15740,6 @@
 [New unit shadows]
 	{
 	zh-Hant=新的單位陰影;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	zh-Hant=更柔和的飛機陰影，鋪在每個單位和每棵樹下（完整）。;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19223,4 +19063,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	zh-Hant=此回放已有全部十名玩家，沒有剩餘的位置可供觀看。;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	zh-Hant=圖形模式;
+	}
+
+[Renderer]
+	{
+	zh-Hant=渲染器;
+	}
+
+[Software]
+	{
+	zh-Hant=軟體;
+	}
+
+[Hardware 2D]
+	{
+	zh-Hant=硬體2D;
+	}
+
+[Legacy 3D]
+	{
+	zh-Hant=舊版3D;
+	}
+
+[Full 3D]
+	{
+	zh-Hant=完整3D;
+	}
+
+[Graphics card]
+	{
+	zh-Hant=顯卡;
+	}
+
+[Power saving]
+	{
+	zh-Hant=省電;
+	}
+
+[High performance]
+	{
+	zh-Hant=高效能;
+	}
+
+[Applies from the next start.]
+	{
+	zh-Hant=下次啟動時生效。;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	zh-Hant=本機顯卡：{cards};
+	}
+
+[One graphics card]
+	{
+	zh-Hant=僅一張顯卡;
+	}
+
+[DISPLAY]
+	{
+	zh-Hant=顯示;
+	}
+
+[CAMERA]
+	{
+	zh-Hant=視角;
+	}
+
+[3D camera]
+	{
+	zh-Hant=3D視角;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	zh-Hant=按住Alt拖動可旋轉和傾斜視角。;
+	}
+
+[Needs 3D camera]
+	{
+	zh-Hant=需要3D視角;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	zh-Hant=需要舊版3D或完整3D;
+	}
+
+[UNITS]
+	{
+	zh-Hant=單位;
+	}
+
+[EFFECTS]
+	{
+	zh-Hant=特效;
+	}
+
+[WATER]
+	{
+	zh-Hant=水面;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	zh-Hant=軟體：由處理器繪製每個影格。;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	zh-Hant=硬體2D讓顯卡均勻縮放畫面。;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	zh-Hant=先切換到軟體再改回，或恢復預設設定。;
+	}
+
+[Software for this shared game.]
+	{
+	zh-Hant=本場多人遊戲使用軟體。;
+	}
+
+[Software for this replay.]
+	{
+	zh-Hant=本次回放使用軟體。;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	zh-Hant=本場多人遊戲使用硬體2D。;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	zh-Hant=本次回放使用硬體2D。;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	zh-Hant=硬體2D從下一局起生效。;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	zh-Hant=舊版3D從下一局起生效。;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	zh-Hant=完整3D從下一局起生效。;
+	}
+
+[Hardware 2D in use.]
+	{
+	zh-Hant=正在使用硬體2D。;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	zh-Hant=正在使用硬體2D：遊戲無法儲存檔案。;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	zh-Hant=正在使用硬體2D：記憶體不足以使用3D。;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	zh-Hant=正在使用硬體2D：3D在本次運行中已停止。;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	zh-Hant=正在使用硬體2D：3D曾在此驅動程式上出錯。;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	zh-Hant=正在使用硬體2D：顯卡缺少3D所需功能。;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	zh-Hant=正在使用硬體2D，已換用另一驅動程式：原驅動程式出錯。;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	zh-Hant=正在使用硬體2D；此處縮小視圖時不做平滑。;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	zh-Hant=此處畫面的繪製與軟體相同。;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	zh-Hant=正在使用舊版3D：由顯卡繪製畫面。;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	zh-Hant=正在使用舊版3D：完整3D無法在此啟動。;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	zh-Hant=正在使用完整3D：由顯卡繪製畫面。;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	zh-Hant=3D下顯卡按1:1繪製畫面；選擇等級可繪製得更精細，邊緣更平滑。;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hant=3D下顯卡每像素繪製2x2個採樣，再縮小以使邊緣更平滑。;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hant=3D下顯卡每像素繪製2x2個採樣，即此視窗允許的上限，再縮小。;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hant=3D下顯卡每像素繪製4x4個採樣，再縮小以使邊緣更平滑。;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hant=3D下顯卡每像素繪製4x4個採樣，即此視窗允許的上限，再縮小。;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hant=3D下顯卡每像素繪製8x8個採樣，再縮小以使邊緣更平滑。;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hant=3D下顯卡每像素繪製8x8個採樣，即此視窗允許的上限，再縮小。;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hant=3D下顯卡每像素繪製16x16個採樣，再縮小以使邊緣更平滑。;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hant=3D下顯卡每像素繪製16x16個採樣，即此視窗允許的上限，再縮小。;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	zh-Hant=縮小到以往的上限：正常大小的1/6（使用3D渲染器時），否則為1/2。;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	zh-Hant=顯卡繪製戰場時（3D）邊緣柔和過渡。;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	zh-Hant=更柔和的飛機陰影，鋪在每個單位和每棵樹下（3D）。;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hant=無法使用顯卡，因此遊戲現已改用“軟體”。你可以在OA設定的“圖形”中再次嘗試。;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hant=顯卡無法繪製戰場，因此遊戲現已改用“硬體2D”。你可以在OA設定的“圖形”中再次嘗試。;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hant=完整3D無法在此顯卡上啟動，因此遊戲現已改用“舊版3D”。你可以在OA設定的“圖形”中再次嘗試。;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	zh-Hant=在大腦實驗室中打開;
+	}
+
+[Brain Lab]
+	{
+	zh-Hant=大腦實驗室;
+	}
+
+[Every seat is a computer player]
+	{
+	zh-Hant=每個席位都是電腦玩家;
+	}
+
+[{map} · up to {players} players]
+	{
+	zh-Hant={map} · 最多{players}名玩家;
+	}
+
+[Previous map]
+	{
+	zh-Hant=上一張地圖;
+	}
+
+[Next map]
+	{
+	zh-Hant=下一張地圖;
+	}
+
+[Seats]
+	{
+	zh-Hant=席位;
+	}
+
+[Fewer seats]
+	{
+	zh-Hant=減少席位;
+	}
+
+[More seats]
+	{
+	zh-Hant=增加席位;
+	}
+
+[Seat {number}]
+	{
+	zh-Hant=席位{number};
+	}
+
+[No team]
+	{
+	zh-Hant=無隊伍;
+	}
+
+[Team {number}]
+	{
+	zh-Hant=隊伍{number};
+	}
+
+[Start]
+	{
+	zh-Hant=開始;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	zh-Hant=此地圖只有{players}個出生位置。;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	zh-Hant=所有席位都在同一隊伍。請將它們分到兩支或更多隊伍。;
+	}
+
+[No skirmish map is installed.]
+	{
+	zh-Hant=未安裝任何遭遇戰地圖。;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	zh-Hant=對戰中，Tab和Shift+Tab可查看每個席位的視角，Q可查看整張地圖。;
 	}

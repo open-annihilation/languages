@@ -164,11 +164,6 @@
 	ko=꺼짐: 프로세서가 화면을 그리고 크기를 조절합니다.;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	ko=꺼짐으로 바꿨다가 다시 되돌리거나 기본값을 복원하세요.;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	ko=오류가 발생한 그래픽 드라이버를 건너뛰었습니다.;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	ko=전체 모드 사용 중: 그래픽 카드가 화면을 그립니다.;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	ko=기본 모드에서는 그래픽 카드가 화면 크기를 균일하게 조절합니다.;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	ko=이번 게임에서는 꺼짐: 멀티플레이 게임에서는 기본 모드가;
-	}
-
-[takes effect from the next game.]
-	{
-	ko=다음 게임부터 적용됩니다.;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	ko=그때까지는 프로세서가 화면을 그리고 크기를 조절합니다.;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	ko=기본 모드 사용 중: 게임이 파일을 저장할 수 없습니다.;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	ko=기본 모드 사용 중: 전체 모드에 필요한 메모리가 부족합니다.;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	ko=기본 모드 사용 중: 이번 실행에서 전체 모드가 중지되었습니다.;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	ko=기본 모드 사용 중: 이 드라이버에서 전체 모드가 실패한 적이 있습니다.;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	ko=기본 모드 사용 중: 그래픽 카드에 전체 모드에 필요한 기능이 없습니다.;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	ko=이번 게임에서는 기본 모드: 멀티플레이 게임에서는 전체 모드가;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	ko=다른 드라이버로 기본 모드 사용 중: 드라이버 하나에 오류가 발생했습니다.;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	ko=기본 모드 사용 중. 이 환경에서는 축소 시 부드럽게 처리되지 않습니다.;
-	}
-
-[Basic in use.]
-	{
-	ko=기본 모드 사용 중.;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	ko=이번 게임에서는 꺼짐: 멀티플레이 게임에서는 전체 모드가;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	ko=이번 게임에서는 꺼짐: 리플레이에서는 기본 모드가;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	ko=이번 게임에서는 꺼짐: 리플레이에서는 전체 모드가;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	ko=이번 게임에서는 기본 모드: 리플레이에서는 전체 모드가;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	ko=축소된 화면을 부드럽게 처리합니다.;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	ko=이 환경에서는 꺼짐일 때와 같은 방식으로 화면을 그립니다.;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	ko=해당 폴더의 oamod.yaml 파일로는 플레이할 수 없습니다. 이유는 로그에서 확인하세요.;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	ko=그래픽 카드를 사용할 수 없어 프로세서가 게임을 그립니다. OA 설정의 ‘그래픽’에서 다시 시도할 수 있습니다.;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	ko=그래픽 드라이버에 오류가 발생해 게임이 이제 다른 드라이버를 사용합니다. OA 설정의 ‘그래픽’에서 다시 시도할 수 있습니다.;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	ko=그래픽 카드가 전장을 그리지 못해 이제 화면 크기 조절만 담당합니다. OA 설정의 ‘그래픽’에서 ‘전체’를 다시 시도할 수 있습니다.;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6364,11 +6274,6 @@
 	ko=응용 프로그램;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	ko=기존 축소 한계 그대로: 하드웨어 가속이 ‘전체’이면 원래 크기의 1/6, 아니면 1/2.;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	ko=자동: 태블릿에서는 선택 상자, 휴대폰에서는 스크롤.;
@@ -6732,51 +6637,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	ko=OA가 중단되더라도 다음에 여기서부터 이어서 복사합니다.;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 16x16 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 16x16 샘플을 그린 뒤 축소합니다.;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 2x2 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 2x2 샘플을 그린 뒤 축소합니다.;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 4x4 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 4x4 샘플을 그린 뒤 축소합니다.;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 8x8 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 8x8 샘플을 그린 뒤 축소합니다.;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	ko=‘전체’ 모드에서는 그래픽 카드가 화면을 1:1로 그립니다. 단계를 고르면 더 세밀하게 그려 가장자리를 매끄럽게 합니다.;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	ko=원래 게임처럼 칸 단위로 끊기는 딱딱한 가장자리입니다.;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	ko=그래픽 카드가 전장을 그릴 때(전체) 부드러운 가장자리입니다.;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	ko=하드웨어 가속이 ‘전체’여야 합니다.;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12909,11 +12759,6 @@
 	ko=저장소 추가…;
 	}
 
-[Allow full 3D mode]
-	{
-	ko=완전 3D 모드 허용;
-	}
-
 [Alt]
 	{
 	ko=Alt;
@@ -15893,11 +15738,6 @@
 [New unit shadows]
 	{
 	ko=유닛의 새 그림자;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	ko=항공기 그림자를 더 부드럽게 하고 모든 유닛과 나무 아래에 그립니다(전체).;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19221,4 +19061,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	ko=이 리플레이에는 플레이어 10명이 모두 있어서 관전할 자리가 남아 있지 않습니다.;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	ko=그래픽 모드;
+	}
+
+[Renderer]
+	{
+	ko=렌더러;
+	}
+
+[Software]
+	{
+	ko=소프트웨어;
+	}
+
+[Hardware 2D]
+	{
+	ko=하드웨어 2D;
+	}
+
+[Legacy 3D]
+	{
+	ko=레거시 3D;
+	}
+
+[Full 3D]
+	{
+	ko=완전 3D;
+	}
+
+[Graphics card]
+	{
+	ko=그래픽 카드;
+	}
+
+[Power saving]
+	{
+	ko=절전;
+	}
+
+[High performance]
+	{
+	ko=고성능;
+	}
+
+[Applies from the next start.]
+	{
+	ko=다음 실행부터 적용됩니다.;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	ko=이 환경의 그래픽 카드: {cards};
+	}
+
+[One graphics card]
+	{
+	ko=그래픽 카드 1개;
+	}
+
+[DISPLAY]
+	{
+	ko=화면;
+	}
+
+[CAMERA]
+	{
+	ko=카메라;
+	}
+
+[3D camera]
+	{
+	ko=3D 카메라;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	ko=Alt를 누른 채 드래그하면 시점을 돌리고 기울입니다.;
+	}
+
+[Needs 3D camera]
+	{
+	ko=3D 카메라 필요;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	ko=레거시 3D 또는 완전 3D 필요;
+	}
+
+[UNITS]
+	{
+	ko=유닛;
+	}
+
+[EFFECTS]
+	{
+	ko=효과;
+	}
+
+[WATER]
+	{
+	ko=물;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	ko=소프트웨어: 프로세서가 모든 프레임을 그립니다.;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	ko=하드웨어 2D에서는 그래픽 카드가 화면 크기를 균일하게 조절합니다.;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	ko=소프트웨어로 바꿨다가 다시 되돌리거나 기본값을 복원하세요.;
+	}
+
+[Software for this shared game.]
+	{
+	ko=이번 멀티플레이 게임에서는 소프트웨어를 씁니다.;
+	}
+
+[Software for this replay.]
+	{
+	ko=이번 리플레이에서는 소프트웨어를 씁니다.;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	ko=이번 멀티플레이 게임에서는 하드웨어 2D를 씁니다.;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	ko=이번 리플레이에서는 하드웨어 2D를 씁니다.;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	ko=하드웨어 2D는 다음 게임부터 적용됩니다.;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	ko=레거시 3D는 다음 게임부터 적용됩니다.;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	ko=완전 3D는 다음 게임부터 적용됩니다.;
+	}
+
+[Hardware 2D in use.]
+	{
+	ko=하드웨어 2D 사용 중.;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	ko=하드웨어 2D 사용 중: 게임이 파일을 저장할 수 없습니다.;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	ko=하드웨어 2D 사용 중: 3D에 필요한 메모리가 부족합니다.;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	ko=하드웨어 2D 사용 중: 이번 실행에서 3D가 중지되었습니다.;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	ko=하드웨어 2D 사용 중: 이 드라이버에서 3D가 실패했습니다.;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	ko=하드웨어 2D 사용 중: 그래픽 카드에 3D 기능이 없습니다.;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	ko=다른 드라이버로 하드웨어 2D 사용 중: 드라이버 하나에 오류가 발생했습니다.;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	ko=하드웨어 2D 사용 중. 이 환경에서는 축소 시 부드럽게 처리되지 않습니다.;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	ko=이 환경에서는 소프트웨어와 같은 방식으로 화면을 그립니다.;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	ko=레거시 3D 사용 중: 그래픽 카드가 화면을 그립니다.;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	ko=레거시 3D 사용 중: 이 환경에서 완전 3D를 시작하지 못했습니다.;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	ko=완전 3D 사용 중: 그래픽 카드가 화면을 그립니다.;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	ko=3D에서는 그래픽 카드가 화면을 1:1로 그립니다. 단계를 고르면 더 세밀하게 그려 가장자리를 매끄럽게 합니다.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 2x2 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 2x2 샘플을 그린 뒤 축소합니다.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 4x4 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 4x4 샘플을 그린 뒤 축소합니다.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 8x8 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 8x8 샘플을 그린 뒤 축소합니다.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 16x16 샘플을 그린 뒤 축소해 가장자리를 매끄럽게 합니다.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	ko=3D에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 16x16 샘플을 그린 뒤 축소합니다.;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	ko=기존 축소 한계 그대로: 3D 렌더러에서는 원래 크기의 1/6, 아니면 1/2.;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	ko=그래픽 카드가 전장을 그릴 때(3D) 부드러운 가장자리입니다.;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	ko=항공기 그림자를 더 부드럽게 하고 모든 유닛과 나무 아래에 그립니다(3D).;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	ko=그래픽 카드를 사용할 수 없어 이제 게임이 소프트웨어를 사용합니다. OA 설정의 ‘그래픽’에서 다시 시도할 수 있습니다.;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	ko=그래픽 카드가 전장을 그리지 못해 이제 게임이 하드웨어 2D를 사용합니다. OA 설정의 ‘그래픽’에서 다시 시도할 수 있습니다.;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	ko=이 그래픽 카드에서 완전 3D를 시작하지 못해 이제 게임이 레거시 3D를 사용합니다. OA 설정의 ‘그래픽’에서 다시 시도할 수 있습니다.;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	ko=브레인 연구소에서 열기;
+	}
+
+[Brain Lab]
+	{
+	ko=브레인 연구소;
+	}
+
+[Every seat is a computer player]
+	{
+	ko=모든 자리가 컴퓨터;
+	}
+
+[{map} · up to {players} players]
+	{
+	ko={map} · 최대 {players}명;
+	}
+
+[Previous map]
+	{
+	ko=이전 맵;
+	}
+
+[Next map]
+	{
+	ko=다음 맵;
+	}
+
+[Seats]
+	{
+	ko=자리;
+	}
+
+[Fewer seats]
+	{
+	ko=자리 줄이기;
+	}
+
+[More seats]
+	{
+	ko=자리 늘리기;
+	}
+
+[Seat {number}]
+	{
+	ko=자리 {number};
+	}
+
+[No team]
+	{
+	ko=팀 없음;
+	}
+
+[Team {number}]
+	{
+	ko=팀 {number};
+	}
+
+[Start]
+	{
+	ko=시작;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	ko=이 맵의 시작 위치는 {players}명분입니다.;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	ko=모든 자리가 한 팀입니다. 두 팀 이상으로 나누세요.;
+	}
+
+[No skirmish map is installed.]
+	{
+	ko=설치된 스커미시 맵이 없습니다.;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	ko=대전 중에는 Tab과 Shift+Tab으로 각 자리의 시점을, Q로 맵 전체를 봅니다.;
 	}

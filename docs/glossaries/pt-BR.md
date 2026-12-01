@@ -526,3 +526,19 @@ The words Open Annihilation 0.8.5 to 0.8.9 added.
   campaign: escolha de missão, after 3.1c's Select Any Mission (Escolher
   qualquer missão). The menu is Um jogador. DRDEATH stays as written.
 - A replay's free slot for the watcher: vaga para assistir.
+
+## 0.9.4
+
+- Renderer: Renderizador. Its four choices, also in sentences: Software,
+  Hardware 2D, 3D legado (the turned view as 0.9.3 drew it) and 3D completo,
+  the glossary's Full 3D. "a 3D renderer": um renderizador 3D. "In 3D": No
+  3D.
+- Graphics card: Placa de vídeo. Its choices: Automático, Economia de
+  energia, Alto desempenho.
+- 3D camera, the switch that was Allow full 3D mode: Câmera 3D.
+- The Graphics page's headings: MODO GRÁFICO, TELA, CÂMERA, UNIDADES,
+  EFEITOS, ÁGUA.
+- Brain Lab: Laboratório de cérebros, from the pack's cérebro and
+  laboratório. Library › Brains › Open in Brain Lab: Abrir no Laboratório de
+  cérebros.
+- A seat there is lugar, a team equipe (`Equipe {number}`, `Sem equipe`).

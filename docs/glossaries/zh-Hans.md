@@ -41,3 +41,16 @@ End, Page Up, Page Down and Win stay Latin, as the keyboard prints them.
   campaign: 任意任务选择, after 3.1c's Select Any Mission (选择任意任务). The menu is
   单人游戏. DRDEATH stays as written.
 - A replay's free slot for the watcher: 可供观看的位置.
+
+## 0.9.4
+
+- Renderer: 渲染器. Its four choices, also in sentences: 软件, 硬件2D, 旧版3D
+  (the turned view as 0.9.3 drew it) and 完整3D. A notice names the one it
+  changed to in “”: 改用“硬件2D”. "a 3D renderer": 3D渲染器. "In 3D": 3D下.
+- Graphics card: 显卡. Its choices: 自动, 节能, 高性能, as Windows names them.
+- 3D camera, the switch that was Allow full 3D mode: 3D视角, as the pack's
+  camera is 视角.
+- The Graphics page's headings: 图形模式, 显示, 视角, 单位, 特效, 水面.
+- Brain Lab: 大脑实验室, from the pack's 大脑 and 实验室. Library › Brains ›
+  Open in Brain Lab: 在大脑实验室中打开.
+- A seat there is 席位, a team 队伍 (`队伍{number}`, `无队伍`).

@@ -164,11 +164,6 @@
 	pt-BR=Desligado: o processador desenha e dimensiona a imagem.;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	pt-BR=Mude para Desligado e volte, ou restaure os padrões.;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	pt-BR=Um driver gráfico que falhou é ignorado.;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	pt-BR=Completo ativo: a placa de vídeo desenha a imagem.;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	pt-BR=Básico deixa a placa de vídeo dimensionar a imagem por igual.;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	pt-BR=Desligado nesta partida: numa partida em rede, Básico;
-	}
-
-[takes effect from the next game.]
-	{
-	pt-BR=vale a partir da próxima partida.;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	pt-BR=Até lá, o processador desenha e dimensiona a imagem.;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	pt-BR=Básico ativo: o jogo não consegue salvar seus arquivos.;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	pt-BR=Básico ativo: há pouca memória para o Completo.;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	pt-BR=Básico ativo: o Completo parou nesta execução.;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	pt-BR=Básico ativo: o Completo já falhou com este driver.;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	pt-BR=Básico ativo: falta à placa um recurso do Completo.;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	pt-BR=Básico nesta partida: numa partida em rede, Completo;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	pt-BR=Básico ativo, com outro driver: um deles falhou.;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	pt-BR=Básico ativo, sem suavização ao afastar aqui.;
-	}
-
-[Basic in use.]
-	{
-	pt-BR=Básico ativo.;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	pt-BR=Desligado nesta partida: numa partida em rede, Completo;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	pt-BR=Desligado nesta partida: num replay, Básico;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	pt-BR=Desligado nesta partida: num replay, Completo;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	pt-BR=Básico nesta partida: num replay, Completo;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	pt-BR=Suaviza a imagem afastada.;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	pt-BR=Aqui a imagem é desenhada como com a aceleração desligada.;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	pt-BR=Não é possível jogar com o oamod.yaml dele. O log diz por quê.;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	pt-BR=Não foi possível usar a placa de vídeo, então o processador desenha o jogo. Você pode tentar de novo em Gráficos, nas configurações do OA.;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	pt-BR=Um driver gráfico falhou, então o jogo agora usa outro. Você pode tentar de novo em Gráficos, nas configurações do OA.;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	pt-BR=A placa de vídeo não conseguiu desenhar o campo de batalha, então agora só o dimensiona. Você pode tentar Completo de novo em Gráficos, nas configurações do OA.;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6365,11 +6275,6 @@
 	pt-BR=Aplicativos;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	pt-BR=Até onde a visão sempre foi: 1/6 do tamanho normal com a aceleração por hardware em Completo, senão 1/2.;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	pt-BR=Automático: caixa de seleção num tablet, rolagem num celular.;
@@ -6733,51 +6638,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	pt-BR=Se o OA parar, a cópia continua daqui na próxima vez.;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	pt-BR=No Completo, a placa desenha 16x16 amostras por pixel e as reduz para bordas mais suaves.;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	pt-BR=No Completo, a placa desenha 16x16 amostras por pixel, o máximo que esta janela permite, e as reduz.;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	pt-BR=No Completo, a placa desenha 2x2 amostras por pixel e as reduz para bordas mais suaves.;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	pt-BR=No Completo, a placa desenha 2x2 amostras por pixel, o máximo que esta janela permite, e as reduz.;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	pt-BR=No Completo, a placa desenha 4x4 amostras por pixel e as reduz para bordas mais suaves.;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	pt-BR=No Completo, a placa desenha 4x4 amostras por pixel, o máximo que esta janela permite, e as reduz.;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	pt-BR=No Completo, a placa desenha 8x8 amostras por pixel e as reduz para bordas mais suaves.;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	pt-BR=No Completo, a placa desenha 8x8 amostras por pixel, o máximo que esta janela permite, e as reduz.;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	pt-BR=No Completo, a placa de vídeo desenha a imagem em 1:1. Um nível a desenha mais fina para bordas mais suaves.;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	pt-BR=Bordas nítidas que passam de célula em célula, como o jogo desenhava a névoa.;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	pt-BR=Bordas suaves onde a placa de vídeo desenha o campo de batalha (Completo).;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	pt-BR=Requer aceleração por hardware em Completo.;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12908,11 +12758,6 @@
 	pt-BR=Adicionar repositório…;
 	}
 
-[Allow full 3D mode]
-	{
-	pt-BR=Permitir modo 3D completo;
-	}
-
 [Alt]
 	{
 	pt-BR=Alt;
@@ -15892,11 +15737,6 @@
 [New unit shadows]
 	{
 	pt-BR=Novas sombras de unidades;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	pt-BR=Sombras de aeronave mais suaves, colocadas sob cada unidade e árvore (Completo).;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19242,4 +19082,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	pt-BR=Este replay tem todos os dez jogadores, então não sobra nenhuma vaga para assisti-lo.;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	pt-BR=MODO GRÁFICO;
+	}
+
+[Renderer]
+	{
+	pt-BR=Renderizador;
+	}
+
+[Software]
+	{
+	pt-BR=Software;
+	}
+
+[Hardware 2D]
+	{
+	pt-BR=Hardware 2D;
+	}
+
+[Legacy 3D]
+	{
+	pt-BR=3D legado;
+	}
+
+[Full 3D]
+	{
+	pt-BR=3D completo;
+	}
+
+[Graphics card]
+	{
+	pt-BR=Placa de vídeo;
+	}
+
+[Power saving]
+	{
+	pt-BR=Economia de energia;
+	}
+
+[High performance]
+	{
+	pt-BR=Alto desempenho;
+	}
+
+[Applies from the next start.]
+	{
+	pt-BR=Vale a partir da próxima inicialização.;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	pt-BR=Placas de vídeo neste computador: {cards};
+	}
+
+[One graphics card]
+	{
+	pt-BR=Uma placa de vídeo;
+	}
+
+[DISPLAY]
+	{
+	pt-BR=TELA;
+	}
+
+[CAMERA]
+	{
+	pt-BR=CÂMERA;
+	}
+
+[3D camera]
+	{
+	pt-BR=Câmera 3D;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	pt-BR=Alt e arrastar giram e inclinam a visão.;
+	}
+
+[Needs 3D camera]
+	{
+	pt-BR=Requer a câmera 3D;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	pt-BR=Requer 3D legado ou 3D completo;
+	}
+
+[UNITS]
+	{
+	pt-BR=UNIDADES;
+	}
+
+[EFFECTS]
+	{
+	pt-BR=EFEITOS;
+	}
+
+[WATER]
+	{
+	pt-BR=ÁGUA;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	pt-BR=Software: o processador desenha cada quadro.;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	pt-BR=Hardware 2D deixa a placa de vídeo dimensionar a imagem por igual.;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	pt-BR=Escolha Software e volte, ou restaure os padrões.;
+	}
+
+[Software for this shared game.]
+	{
+	pt-BR=Software nesta partida em rede.;
+	}
+
+[Software for this replay.]
+	{
+	pt-BR=Software neste replay.;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	pt-BR=Hardware 2D nesta partida em rede.;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	pt-BR=Hardware 2D neste replay.;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	pt-BR=Hardware 2D vale a partir da próxima partida.;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	pt-BR=3D legado vale a partir da próxima partida.;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	pt-BR=3D completo vale a partir da próxima partida.;
+	}
+
+[Hardware 2D in use.]
+	{
+	pt-BR=Hardware 2D ativo.;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	pt-BR=Hardware 2D ativo: o jogo não consegue salvar arquivos.;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	pt-BR=Hardware 2D ativo: há pouca memória para o 3D.;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	pt-BR=Hardware 2D ativo: o 3D parou nesta execução.;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	pt-BR=Hardware 2D ativo: o 3D falhou com este driver.;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	pt-BR=Hardware 2D ativo: falta à placa um recurso de 3D.;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	pt-BR=Hardware 2D com outro driver: um deles falhou.;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	pt-BR=Hardware 2D ativo, sem suavização ao afastar aqui.;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	pt-BR=Aqui a imagem é desenhada como com Software.;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	pt-BR=3D legado ativo: a placa de vídeo desenha a imagem.;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	pt-BR=3D legado ativo: o 3D completo não conseguiu iniciar aqui.;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	pt-BR=3D completo ativo: a placa de vídeo desenha a imagem.;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	pt-BR=No 3D, a placa de vídeo desenha a imagem em 1:1. Um nível a desenha mais fina para bordas mais suaves.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	pt-BR=No 3D, a placa desenha 2x2 amostras por pixel e as reduz para bordas mais suaves.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	pt-BR=No 3D, a placa desenha 2x2 amostras por pixel, o máximo que esta janela permite, e as reduz.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	pt-BR=No 3D, a placa desenha 4x4 amostras por pixel e as reduz para bordas mais suaves.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	pt-BR=No 3D, a placa desenha 4x4 amostras por pixel, o máximo que esta janela permite, e as reduz.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	pt-BR=No 3D, a placa desenha 8x8 amostras por pixel e as reduz para bordas mais suaves.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	pt-BR=No 3D, a placa desenha 8x8 amostras por pixel, o máximo que esta janela permite, e as reduz.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	pt-BR=No 3D, a placa desenha 16x16 amostras por pixel e as reduz para bordas mais suaves.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	pt-BR=No 3D, a placa desenha 16x16 amostras por pixel, o máximo que esta janela permite, e as reduz.;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	pt-BR=Até onde a visão sempre foi: 1/6 do tamanho normal com um renderizador 3D, senão 1/2.;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	pt-BR=Bordas suaves onde a placa de vídeo desenha o campo de batalha (3D).;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	pt-BR=Sombras de aeronave mais suaves, colocadas sob cada unidade e árvore (3D).;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	pt-BR=Não foi possível usar a placa de vídeo, então o jogo agora usa Software. Você pode tentar de novo em Gráficos, nas configurações do OA.;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	pt-BR=A placa de vídeo não conseguiu desenhar o campo de batalha, então o jogo agora usa Hardware 2D. Você pode tentar de novo em Gráficos, nas configurações do OA.;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	pt-BR=O 3D completo não conseguiu iniciar nesta placa de vídeo, então o jogo agora usa o 3D legado. Você pode tentar de novo em Gráficos, nas configurações do OA.;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	pt-BR=Abrir no Laboratório de cérebros;
+	}
+
+[Brain Lab]
+	{
+	pt-BR=Laboratório de cérebros;
+	}
+
+[Every seat is a computer player]
+	{
+	pt-BR=Todos os lugares são do computador;
+	}
+
+[{map} · up to {players} players]
+	{
+	pt-BR={map} · até {players} jogadores;
+	}
+
+[Previous map]
+	{
+	pt-BR=Mapa anterior;
+	}
+
+[Next map]
+	{
+	pt-BR=Próximo mapa;
+	}
+
+[Seats]
+	{
+	pt-BR=Lugares;
+	}
+
+[Fewer seats]
+	{
+	pt-BR=Menos lugares;
+	}
+
+[More seats]
+	{
+	pt-BR=Mais lugares;
+	}
+
+[Seat {number}]
+	{
+	pt-BR=Lugar {number};
+	}
+
+[No team]
+	{
+	pt-BR=Sem equipe;
+	}
+
+[Team {number}]
+	{
+	pt-BR=Equipe {number};
+	}
+
+[Start]
+	{
+	pt-BR=Iniciar;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	pt-BR=Este mapa tem posições iniciais para {players} jogadores.;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	pt-BR=Todos os lugares estão na mesma equipe. Divida-os em duas equipes ou mais.;
+	}
+
+[No skirmish map is installed.]
+	{
+	pt-BR=Nenhum mapa de escaramuça está instalado.;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	pt-BR=Na partida, Tab e Shift+Tab mostram a visão de cada lugar, e Q o mapa inteiro.;
 	}

@@ -545,3 +545,17 @@ game's own data and in mods, and translating them would hide the unit.
   campaign: serbest görev seçimi, after 3.1c's Select Any Mission (İstediğin
   görevi seç). The menu is Tek oyuncu. DRDEATH stays as written.
 - A replay's free slot for the watcher: izlemek için boş yer.
+
+## 0.9.4
+
+- Renderer: Oluşturucu. Its four choices, also in sentences: Yazılım,
+  Donanım 2D, Eski 3D (the turned view as 0.9.3 drew it) and Tam 3D. "a 3D
+  renderer": 3D oluşturucu. "In 3D": 3D'de.
+- Graphics card: Ekran kartı. Its choices: Otomatik, Güç tasarrufu, Yüksek
+  performans, as Windows names them.
+- 3D camera, the switch that was Allow full 3D mode: 3D kamera.
+- The Graphics page's headings: GRAFİK KİPİ, EKRAN, KAMERA, BİRİMLER,
+  EFEKTLER, SU.
+- Brain Lab: Beyin laboratuvarı, from the pack's beyin and laboratuvar.
+  Library › Brains › Open in Brain Lab: Beyin laboratuvarında aç.
+- A seat there is koltuk, a team takım (`Takım {number}`, `Takımsız`).

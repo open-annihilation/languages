@@ -164,11 +164,6 @@
 	ja=オフ：プロセッサーが画面を描画し、拡大縮小します。;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	ja=一度オフにしてから戻すか、初期設定に戻してください。;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	ja=エラーを起こしたグラフィックドライバーはスキップされます。;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	ja=フルを使用中：グラフィックカードが画面を描画します。;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	ja=基本では、グラフィックカードが画面を均等に拡大縮小します。;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	ja=このゲームではオフ：共有ゲームでは、基本は;
-	}
-
-[takes effect from the next game.]
-	{
-	ja=次のゲームから有効になります。;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	ja=それまではプロセッサーが画面を描画し、拡大縮小します。;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	ja=基本を使用中：ゲームがファイルを保存できません。;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	ja=基本を使用中：フルにはメモリが足りません。;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	ja=基本を使用中：今回の起動ではフルが停止しました。;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	ja=基本を使用中：このドライバーでは以前フルが失敗しました。;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	ja=基本を使用中：カードにフルに必要な機能がありません。;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	ja=このゲームでは基本：共有ゲームでは、フルは;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	ja=基本を別のドライバーで使用中：一方が失敗しました。;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	ja=基本を使用中。ここではズームアウト時にスムージングしません。;
-	}
-
-[Basic in use.]
-	{
-	ja=基本を使用中です。;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	ja=このゲームではオフ：共有ゲームでは、フルは;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	ja=このゲームではオフ：リプレイでは、基本は;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	ja=このゲームではオフ：リプレイでは、フルは;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	ja=このゲームでは基本：リプレイでは、フルは;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	ja=ズームアウト時の画面をスムージングします。;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	ja=ここでは、オフのときと同じように画面を描画します。;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	ja=このoamod.yamlは使用できません。理由はログを参照してください。;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	ja=グラフィックカードを使用できなかったため、プロセッサーがゲームを描画します。OAの設定の「グラフィック」で再度試せます。;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	ja=グラフィックドライバーでエラーが発生したため、別のドライバーを使用しています。OAの設定の「グラフィック」で再度試せます。;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	ja=グラフィックカードで戦場を描画できなかったため、現在は拡大縮小のみに使用しています。OAの設定の「グラフィック」でフルを再度試せます。;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6364,11 +6274,6 @@
 	ja=アプリケーション;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	ja=従来どおりの範囲：ハードウェアアクセラレーションがフルなら通常の1/6、それ以外は1/2まで。;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	ja=自動：タブレットでは範囲選択、スマートフォンではスクロール。;
@@ -6732,51 +6637,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	ja=OAが停止しても、次回はここからコピーを再開します。;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	ja=フルでは、グラフィックカードが1ピクセルにつき16x16サンプルを描画して縮小し、縁をなめらかにします。;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	ja=フルでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき16x16サンプルを描画して縮小します。;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	ja=フルでは、グラフィックカードが1ピクセルにつき2x2サンプルを描画して縮小し、縁をなめらかにします。;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	ja=フルでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき2x2サンプルを描画して縮小します。;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	ja=フルでは、グラフィックカードが1ピクセルにつき4x4サンプルを描画して縮小し、縁をなめらかにします。;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	ja=フルでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき4x4サンプルを描画して縮小します。;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	ja=フルでは、グラフィックカードが1ピクセルにつき8x8サンプルを描画して縮小し、縁をなめらかにします。;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	ja=フルでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき8x8サンプルを描画して縮小します。;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	ja=フルでは、グラフィックカードが画面を1:1で描画します。レベルを上げると細かく描画され、縁がなめらかになります。;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	ja=元のゲームと同じく、マス目ごとに段差のある硬い縁です。;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	ja=グラフィックカードが戦場を描画するとき（フル）は、柔らかい縁になります。;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	ja=ハードウェアアクセラレーションをフルにする必要があります。;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12909,11 +12759,6 @@
 	ja=レジストリを追加…;
 	}
 
-[Allow full 3D mode]
-	{
-	ja=フル3Dモードを許可;
-	}
-
 [Alt]
 	{
 	ja=Alt;
@@ -15893,11 +15738,6 @@
 [New unit shadows]
 	{
 	ja=ユニットの新しい影;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	ja=航空機の影をより柔らかくし、すべてのユニットと木の下に描きます（フル）。;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19216,4 +19056,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	ja=このリプレイには10人全員のプレイヤーがいるため、観戦する枠が残っていません。;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	ja=グラフィックモード;
+	}
+
+[Renderer]
+	{
+	ja=レンダラー;
+	}
+
+[Software]
+	{
+	ja=ソフト;
+	}
+
+[Hardware 2D]
+	{
+	ja=ハード2D;
+	}
+
+[Legacy 3D]
+	{
+	ja=レガシー3D;
+	}
+
+[Full 3D]
+	{
+	ja=フル3D;
+	}
+
+[Graphics card]
+	{
+	ja=グラフィックカード;
+	}
+
+[Power saving]
+	{
+	ja=省電力;
+	}
+
+[High performance]
+	{
+	ja=高パフォーマンス;
+	}
+
+[Applies from the next start.]
+	{
+	ja=次回の起動から適用されます。;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	ja=この環境のグラフィックカード：{cards};
+	}
+
+[One graphics card]
+	{
+	ja=グラフィックカードは1枚;
+	}
+
+[DISPLAY]
+	{
+	ja=画面;
+	}
+
+[CAMERA]
+	{
+	ja=カメラ;
+	}
+
+[3D camera]
+	{
+	ja=3Dカメラ;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	ja=Alt+ドラッグで視点を回転・傾斜します。;
+	}
+
+[Needs 3D camera]
+	{
+	ja=3Dカメラが必要;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	ja=レガシー3Dかフル3Dが必要;
+	}
+
+[UNITS]
+	{
+	ja=ユニット;
+	}
+
+[EFFECTS]
+	{
+	ja=エフェクト;
+	}
+
+[WATER]
+	{
+	ja=水;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	ja=ソフト：プロセッサーが毎フレームを描画します。;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	ja=ハード2Dでは、グラフィックカードが画面を均等に拡大縮小します。;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	ja=一度ソフトにしてから戻すか、初期設定に戻してください。;
+	}
+
+[Software for this shared game.]
+	{
+	ja=この共有ゲームではソフトです。;
+	}
+
+[Software for this replay.]
+	{
+	ja=このリプレイではソフトです。;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	ja=この共有ゲームではハード2Dです。;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	ja=このリプレイではハード2Dです。;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	ja=ハード2Dは次のゲームから有効になります。;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	ja=レガシー3Dは次のゲームから有効になります。;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	ja=フル3Dは次のゲームから有効になります。;
+	}
+
+[Hardware 2D in use.]
+	{
+	ja=ハード2Dを使用中です。;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	ja=ハード2Dを使用中：ゲームがファイルを保存できません。;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	ja=ハード2Dを使用中：3Dにはメモリが足りません。;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	ja=ハード2Dを使用中：今回の起動では3Dが停止しました。;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	ja=ハード2Dを使用中：このドライバーでは3Dが失敗しました。;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	ja=ハード2Dを使用中：カードに3Dの機能がありません。;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	ja=ハード2Dを別のドライバーで使用中：一方が失敗しました。;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	ja=ハード2Dを使用中。ここではズームアウト時にスムージングしません。;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	ja=ここでは、ソフトと同じように画面を描画します。;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	ja=レガシー3Dを使用中：グラフィックカードが画面を描画します。;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	ja=レガシー3Dを使用中：ここではフル3Dを起動できませんでした。;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	ja=フル3Dを使用中：グラフィックカードが画面を描画します。;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	ja=3Dでは、グラフィックカードが画面を1:1で描画します。レベルを上げると細かく描画され、縁がなめらかになります。;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	ja=3Dでは、グラフィックカードが1ピクセルにつき2x2サンプルを描画して縮小し、縁をなめらかにします。;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	ja=3Dでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき2x2サンプルを描画して縮小します。;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	ja=3Dでは、グラフィックカードが1ピクセルにつき4x4サンプルを描画して縮小し、縁をなめらかにします。;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	ja=3Dでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき4x4サンプルを描画して縮小します。;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	ja=3Dでは、グラフィックカードが1ピクセルにつき8x8サンプルを描画して縮小し、縁をなめらかにします。;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	ja=3Dでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき8x8サンプルを描画して縮小します。;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	ja=3Dでは、グラフィックカードが1ピクセルにつき16x16サンプルを描画して縮小し、縁をなめらかにします。;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	ja=3Dでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき16x16サンプルを描画して縮小します。;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	ja=従来どおりの範囲：3Dレンダラーなら通常の1/6、それ以外は1/2まで。;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	ja=グラフィックカードが戦場を描画するとき（3D）は、柔らかい縁になります。;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	ja=航空機の影をより柔らかくし、すべてのユニットと木の下に描きます（3D）。;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	ja=グラフィックカードを使用できなかったため、ゲームはソフトを使用しています。OAの設定の「グラフィック」で再度試せます。;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	ja=グラフィックカードで戦場を描画できなかったため、ゲームはハード2Dを使用しています。OAの設定の「グラフィック」で再度試せます。;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	ja=このグラフィックカードではフル3Dを起動できなかったため、ゲームはレガシー3Dを使用しています。OAの設定の「グラフィック」で再度試せます。;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	ja=ブレインラボで開く;
+	}
+
+[Brain Lab]
+	{
+	ja=ブレインラボ;
+	}
+
+[Every seat is a computer player]
+	{
+	ja=すべての席がコンピューター;
+	}
+
+[{map} · up to {players} players]
+	{
+	ja={map} · 最大{players}人;
+	}
+
+[Previous map]
+	{
+	ja=前のマップ;
+	}
+
+[Next map]
+	{
+	ja=次のマップ;
+	}
+
+[Seats]
+	{
+	ja=席;
+	}
+
+[Fewer seats]
+	{
+	ja=席を減らす;
+	}
+
+[More seats]
+	{
+	ja=席を増やす;
+	}
+
+[Seat {number}]
+	{
+	ja=席{number};
+	}
+
+[No team]
+	{
+	ja=チームなし;
+	}
+
+[Team {number}]
+	{
+	ja=チーム{number};
+	}
+
+[Start]
+	{
+	ja=開始;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	ja=このマップの開始位置は{players}人分です。;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	ja=すべての席が同じチームです。2つ以上のチームに分けてください。;
+	}
+
+[No skirmish map is installed.]
+	{
+	ja=スカーミッシュのマップがインストールされていません。;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	ja=対戦中は、TabとShift+Tabで各席の視点を、Qでマップ全体を表示します。;
 	}

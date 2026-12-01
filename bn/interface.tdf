@@ -164,11 +164,6 @@
 	bn=বন্ধ: প্রসেসর দৃশ্য আঁকে এবং মাপ বদলায়।;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	bn=বন্ধ করে আবার বসাও, অথবা ডিফল্টে ফেরো।;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	bn=হয়নি এমন গ্রাফিক্স ড্রাইভার বাদ যায়।;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	bn=পূর্ণ চালু: গ্রাফিক্স কার্ড দৃশ্য আঁকে।;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	bn=মৌলিক গ্রাফিক্স কার্ডকে সমানভাবে মাপ বদলাতে দেয়।;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	bn=এই লড়াইয়ে বন্ধ: শেয়ার করা গেমে মৌলিক;
-	}
-
-[takes effect from the next game.]
-	{
-	bn=পরের লড়াই থেকে কার্যকর।;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	bn=ততক্ষণ প্রসেসর দৃশ্য আঁকে এবং মাপ বদলায়।;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	bn=মৌলিক চালু: গেম নিজের ফাইল সেভ করতে পারে না।;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	bn=মৌলিক চালু: পূর্ণের জন্য মেমরি খুব কম।;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	bn=মৌলিক চালু: এই চালে পূর্ণ থেমেছে।;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	bn=মৌলিক চালু: এই ড্রাইভারে পূর্ণ আগে হয়নি।;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	bn=মৌলিক চালু: কার্ডে পূর্ণের দরকারি এক ক্ষমতা নেই।;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	bn=এই লড়াইয়ে মৌলিক: শেয়ার করা গেমে পূর্ণ;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	bn=মৌলিক চালু, অন্য ড্রাইভারে: একটা হয়নি।;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	bn=মৌলিক চালু। এখানে জুম আউট করলে মসৃণ হয় না।;
-	}
-
-[Basic in use.]
-	{
-	bn=মৌলিক চালু।;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	bn=এই লড়াইয়ে বন্ধ: শেয়ার করা গেমে পূর্ণ;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	bn=এই লড়াইয়ে বন্ধ: রিপ্লেতে মৌলিক;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	bn=এই লড়াইয়ে বন্ধ: রিপ্লেতে পূর্ণ;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	bn=এই লড়াইয়ে মৌলিক: রিপ্লেতে পূর্ণ;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	bn=এটা জুম-আউট দৃশ্য মসৃণ করে।;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	bn=এখানে দৃশ্য আঁকা হয় যেমন বন্ধ থাকলে।;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	bn=এর oamod.yaml দিয়ে খেলা যায় না। লগ বলে কেন।;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	bn=গ্রাফিক্স কার্ড ব্যবহার করা যায়নি, তাই প্রসেসর গেম আঁকে। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	bn=এক গ্রাফিক্স ড্রাইভার হয়নি, তাই গেম এখন অন্যটা ব্যবহার করে। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	bn=গ্রাফিক্স কার্ড যুদ্ধক্ষেত্র আঁকতে পারেনি, তাই এখন শুধু মাপ বদলায়। OA সেটিংসে গ্রাফিক্সের নিচে পূর্ণ আবার চেষ্টা করতে পারো।;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6364,11 +6274,6 @@
 	bn=অ্যাপ্লিকেশন;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	bn=দৃশ্য যতদূর আগে যেত: পুরো হার্ডওয়্যার ত্বরণে সাধারণ মাপের 1/6, নাহলে 1/2।;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	bn=স্বয়ংক্রিয়: ট্যাবলেটে বাছাইয়ের বাক্স, ফোনে স্ক্রল।;
@@ -6732,51 +6637,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	bn=OA বন্ধ হলে কপি পরের বার এখান থেকে চলে।;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 16x16 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 16x16 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 2x2 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 2x2 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 4x4 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 4x4 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 8x8 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 8x8 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	bn=পুরো মোডে গ্রাফিক্স কার্ড দৃশ্য 1:1 আঁকে। একটা ধাপ মসৃণ কিনারার জন্য আরও সূক্ষ্ম আঁকে।;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	bn=শক্ত কিনারা, ঘর থেকে ঘরে, যেমন গেম কুয়াশা আঁকত।;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	bn=নরম কিনারা, যেখানে গ্রাফিক্স কার্ড যুদ্ধক্ষেত্র আঁকে (পুরো)।;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	bn=পুরো হার্ডওয়্যার ত্বরণ লাগে।;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12909,11 +12759,6 @@
 	bn=রেজিস্ট্রি যোগ…;
 	}
 
-[Allow full 3D mode]
-	{
-	bn=পূর্ণ 3D মোড চালু;
-	}
-
 [Alt]
 	{
 	bn=Alt;
@@ -15893,11 +15738,6 @@
 [New unit shadows]
 	{
 	bn=ইউনিটের নতুন ছায়া;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	bn=আরও নরম বিমানের ছায়া, প্রতিটি ইউনিট আর গাছের নিচে (পূর্ণ)।;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19235,4 +19075,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	bn=এই রিপ্লেতে দশজন খেলোয়াড়ই আছে, তাই দেখার জন্য কোনো জায়গা বাকি নেই।;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	bn=গ্রাফিক্স মোড;
+	}
+
+[Renderer]
+	{
+	bn=রেন্ডারার;
+	}
+
+[Software]
+	{
+	bn=সফটওয়্যার;
+	}
+
+[Hardware 2D]
+	{
+	bn=হার্ডওয়্যার 2D;
+	}
+
+[Legacy 3D]
+	{
+	bn=পুরোনো 3D;
+	}
+
+[Full 3D]
+	{
+	bn=পূর্ণ 3D;
+	}
+
+[Graphics card]
+	{
+	bn=গ্রাফিক্স কার্ড;
+	}
+
+[Power saving]
+	{
+	bn=বিদ্যুৎ সাশ্রয়;
+	}
+
+[High performance]
+	{
+	bn=উচ্চ কর্মক্ষমতা;
+	}
+
+[Applies from the next start.]
+	{
+	bn=পরের শুরু থেকে প্রযোজ্য।;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	bn=এখানের গ্রাফিক্স কার্ড: {cards};
+	}
+
+[One graphics card]
+	{
+	bn=একটাই গ্রাফিক্স কার্ড;
+	}
+
+[DISPLAY]
+	{
+	bn=পর্দা;
+	}
+
+[CAMERA]
+	{
+	bn=ক্যামেরা;
+	}
+
+[3D camera]
+	{
+	bn=3D ক্যামেরা;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	bn=Alt চেপে টানলে দৃশ্য ঘোরে আর কাত হয়।;
+	}
+
+[Needs 3D camera]
+	{
+	bn=3D ক্যামেরা লাগে;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	bn=পুরোনো 3D বা পূর্ণ 3D লাগে;
+	}
+
+[UNITS]
+	{
+	bn=ইউনিট;
+	}
+
+[EFFECTS]
+	{
+	bn=ইফেক্ট;
+	}
+
+[WATER]
+	{
+	bn=পানি;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	bn=সফটওয়্যার: প্রসেসর প্রতিটি ফ্রেম আঁকে।;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	bn=হার্ডওয়্যার 2D গ্রাফিক্স কার্ডকে সমানভাবে মাপ বদলাতে দেয়।;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	bn=সফটওয়্যার বেছে আবার আগেরটায় ফেরো, অথবা ডিফল্টে ফেরো।;
+	}
+
+[Software for this shared game.]
+	{
+	bn=এই শেয়ার করা গেমে সফটওয়্যার।;
+	}
+
+[Software for this replay.]
+	{
+	bn=এই রিপ্লেতে সফটওয়্যার।;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	bn=এই শেয়ার করা গেমে হার্ডওয়্যার 2D।;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	bn=এই রিপ্লেতে হার্ডওয়্যার 2D।;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	bn=পরের লড়াই থেকে হার্ডওয়্যার 2D কার্যকর।;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	bn=পরের লড়াই থেকে পুরোনো 3D কার্যকর।;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	bn=পরের লড়াই থেকে পূর্ণ 3D কার্যকর।;
+	}
+
+[Hardware 2D in use.]
+	{
+	bn=হার্ডওয়্যার 2D চালু।;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	bn=হার্ডওয়্যার 2D চালু: গেম ফাইল সেভ করতে পারে না।;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	bn=হার্ডওয়্যার 2D চালু: 3D-র জন্য মেমরি খুব কম।;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	bn=হার্ডওয়্যার 2D চালু: এই চালে 3D থেমেছে।;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	bn=হার্ডওয়্যার 2D চালু: এই ড্রাইভারে 3D হয়নি।;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	bn=হার্ডওয়্যার 2D চালু: কার্ডে 3D-র এক ক্ষমতা নেই।;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	bn=অন্য ড্রাইভারে হার্ডওয়্যার 2D: একটা হয়নি।;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	bn=হার্ডওয়্যার 2D চালু। এখানে জুম আউট করলে মসৃণ হয় না।;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	bn=এখানে দৃশ্য আঁকা হয় সফটওয়্যারের মতো।;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	bn=পুরোনো 3D চালু: গ্রাফিক্স কার্ড দৃশ্য আঁকে।;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	bn=পুরোনো 3D চালু: এখানে পূর্ণ 3D শুরু হতে পারেনি।;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	bn=পূর্ণ 3D চালু: গ্রাফিক্স কার্ড দৃশ্য আঁকে।;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড দৃশ্য 1:1 আঁকে। একটা ধাপ মসৃণ কিনারার জন্য আরও সূক্ষ্ম আঁকে।;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 2x2 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 2x2 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 4x4 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 4x4 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 8x8 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 8x8 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 16x16 স্যাম্পল আঁকে এবং মসৃণ কিনারার জন্য ছোট করে।;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 16x16 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	bn=দৃশ্য যতদূর আগে যেত: 3D রেন্ডারারে সাধারণ মাপের 1/6, নাহলে 1/2।;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	bn=নরম কিনারা, যেখানে গ্রাফিক্স কার্ড যুদ্ধক্ষেত্র আঁকে (3D)।;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	bn=আরও নরম বিমানের ছায়া, প্রতিটি ইউনিট আর গাছের নিচে (3D)।;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	bn=গ্রাফিক্স কার্ড ব্যবহার করা যায়নি, তাই গেম এখন সফটওয়্যার ব্যবহার করে। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	bn=গ্রাফিক্স কার্ড যুদ্ধক্ষেত্র আঁকতে পারেনি, তাই গেম এখন হার্ডওয়্যার 2D ব্যবহার করে। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	bn=এই গ্রাফিক্স কার্ডে পূর্ণ 3D শুরু হতে পারেনি, তাই গেম এখন পুরোনো 3D ব্যবহার করে। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	bn=ব্রেইন ল্যাবে খোলো;
+	}
+
+[Brain Lab]
+	{
+	bn=ব্রেইন ল্যাব;
+	}
+
+[Every seat is a computer player]
+	{
+	bn=প্রতিটি আসনে কম্পিউটার;
+	}
+
+[{map} · up to {players} players]
+	{
+	bn={map} · সর্বোচ্চ {players} জন খেলোয়াড়;
+	}
+
+[Previous map]
+	{
+	bn=আগের ম্যাপ;
+	}
+
+[Next map]
+	{
+	bn=পরের ম্যাপ;
+	}
+
+[Seats]
+	{
+	bn=আসন;
+	}
+
+[Fewer seats]
+	{
+	bn=আসন কমাও;
+	}
+
+[More seats]
+	{
+	bn=আসন বাড়াও;
+	}
+
+[Seat {number}]
+	{
+	bn=আসন {number};
+	}
+
+[No team]
+	{
+	bn=দল নেই;
+	}
+
+[Team {number}]
+	{
+	bn=দল {number};
+	}
+
+[Start]
+	{
+	bn=শুরু;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	bn=এই ম্যাপে {players} জন খেলোয়াড়ের শুরুর জায়গা আছে।;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	bn=সব আসন এক দলে। ওদের দুই বা তার বেশি দলে ভাগ করো।;
+	}
+
+[No skirmish map is installed.]
+	{
+	bn=কোনো লড়াইয়ের ম্যাপ ইনস্টল নেই।;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	bn=ম্যাচে Tab আর Shift+Tab প্রতিটি আসনের দৃশ্য দেখায়, আর Q পুরো ম্যাপ।;
 	}

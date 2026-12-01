@@ -164,11 +164,6 @@
 	tr=Kapalı: işlemci görüntüyü çizer ve ölçekler.;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	tr=Kapalıya alıp geri çevir veya varsayılanlara dön.;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	tr=Başarısız bir grafik sürücüsü atlanır.;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	tr=Tam kullanımda: görüntüyü ekran kartı çizer.;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	tr=Temel, ekran kartının görüntüyü eşit ölçeklemesini sağlar.;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	tr=Bu oyun için kapalı: ortak oyunda Temel;
-	}
-
-[takes effect from the next game.]
-	{
-	tr=sonraki oyundan itibaren geçerli olur.;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	tr=O zamana kadar görüntüyü işlemci çizer ve ölçekler.;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	tr=Temel kullanımda: oyun dosyalarını kaydedemiyor.;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	tr=Temel kullanımda: Tam için bellek çok az.;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	tr=Temel kullanımda: Tam bu çalıştırma için durdu.;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	tr=Temel kullanımda: Tam bu sürücüde daha önce başarısız oldu.;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	tr=Temel kullanımda: kartta Tam için gereken bir özellik yok.;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	tr=Bu oyun için Temel: ortak oyunda Tam;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	tr=Temel kullanımda, başka bir sürücüde: biri başarısız oldu.;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	tr=Temel kullanımda. Burada uzaklaştırınca yumuşatma yok.;
-	}
-
-[Basic in use.]
-	{
-	tr=Temel kullanımda.;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	tr=Bu oyun için kapalı: ortak oyunda Tam;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	tr=Bu oyun için kapalı: bir tekrarda Temel;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	tr=Bu oyun için kapalı: bir tekrarda Tam;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	tr=Bu oyun için Temel: bir tekrarda Tam;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	tr=Uzaklaştırılmış görüntüyü yumuşatır.;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	tr=Burada görüntü, kapalıyken olduğu gibi çizilir.;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	tr=Bu oamod.yaml ile oynanamaz. Nedenini günlük yazar.;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	tr=Ekran kartı kullanılamadı, bu yüzden oyunu işlemci çizer. OA ayarlarında Grafikler bölümünde yeniden dene.;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	tr=Bir grafik sürücüsü başarısız oldu, bu yüzden oyun şimdi başka bir sürücü kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	tr=Ekran kartı savaş alanını çizemedi, bu yüzden şimdi yalnızca ölçekliyor. OA ayarlarında Grafikler bölümünde Tam kipini yeniden dene.;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6364,11 +6274,6 @@
 	tr=Uygulamalar;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	tr=Görünümün her zaman vardığı en uzak: Tam donanım hızlandırmada normal boyutun 1/6 kadarı, değilse 1/2.;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	tr=Otomatik: tablette seçim kutusu, telefonda kaydırma.;
@@ -6732,51 +6637,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	tr=OA durursa kopyalama bir sonraki sefer buradan sürer.;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	tr=Tam kipte kart piksel başına 16x16 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	tr=Tam kipte kart, bu pencerenin izin verdiği en çok olarak piksel başına 16x16 örnek çizer ve küçültür.;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	tr=Tam kipte kart piksel başına 2x2 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	tr=Tam kipte kart, bu pencerenin izin verdiği en çok olarak piksel başına 2x2 örnek çizer ve küçültür.;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	tr=Tam kipte kart piksel başına 4x4 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	tr=Tam kipte kart, bu pencerenin izin verdiği en çok olarak piksel başına 4x4 örnek çizer ve küçültür.;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	tr=Tam kipte kart piksel başına 8x8 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	tr=Tam kipte kart, bu pencerenin izin verdiği en çok olarak piksel başına 8x8 örnek çizer ve küçültür.;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	tr=Tam kipte ekran kartı görünümü 1:1 çizer. Bir düzey kenarlar pürüzsüz olsun diye daha ince çizer.;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	tr=Hücreden hücreye basamaklanan sert kenarlar, oyunun sisi çizdiği gibi.;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	tr=Ekran kartının savaş alanını çizdiği yerde yumuşak kenarlar (Tam).;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	tr=Tam donanım hızlandırma gerekir.;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12909,11 +12759,6 @@
 	tr=Kayıt yeri ekle…;
 	}
 
-[Allow full 3D mode]
-	{
-	tr=Tam 3D kipine izin ver;
-	}
-
 [Alt]
 	{
 	tr=Alt;
@@ -15893,11 +15738,6 @@
 [New unit shadows]
 	{
 	tr=Birimlerin yeni gölgeleri;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	tr=Daha yumuşak uçak gölgeleri, her birimin ve ağacın altında (Tam).;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19219,4 +19059,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	tr=Bu tekrarda on oyuncunun hepsi var, bu yüzden izlemek için boş yer kalmadı.;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	tr=GRAFİK KİPİ;
+	}
+
+[Renderer]
+	{
+	tr=Oluşturucu;
+	}
+
+[Software]
+	{
+	tr=Yazılım;
+	}
+
+[Hardware 2D]
+	{
+	tr=Donanım 2D;
+	}
+
+[Legacy 3D]
+	{
+	tr=Eski 3D;
+	}
+
+[Full 3D]
+	{
+	tr=Tam 3D;
+	}
+
+[Graphics card]
+	{
+	tr=Ekran kartı;
+	}
+
+[Power saving]
+	{
+	tr=Güç tasarrufu;
+	}
+
+[High performance]
+	{
+	tr=Yüksek performans;
+	}
+
+[Applies from the next start.]
+	{
+	tr=Sonraki başlangıçta uygulanır.;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	tr=Buradaki ekran kartları: {cards};
+	}
+
+[One graphics card]
+	{
+	tr=Tek ekran kartı;
+	}
+
+[DISPLAY]
+	{
+	tr=EKRAN;
+	}
+
+[CAMERA]
+	{
+	tr=KAMERA;
+	}
+
+[3D camera]
+	{
+	tr=3D kamera;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	tr=Alt ve sürükleme görünümü döndürür ve eğer.;
+	}
+
+[Needs 3D camera]
+	{
+	tr=3D kamera gerekir;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	tr=Eski 3D veya Tam 3D gerekir;
+	}
+
+[UNITS]
+	{
+	tr=BİRİMLER;
+	}
+
+[EFFECTS]
+	{
+	tr=EFEKTLER;
+	}
+
+[WATER]
+	{
+	tr=SU;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	tr=Yazılım: işlemci her kareyi çizer.;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	tr=Donanım 2D, ekran kartının görüntüyü eşit ölçeklemesini sağlar.;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	tr=Yazılım'a alıp geri çevir veya varsayılanlara dön.;
+	}
+
+[Software for this shared game.]
+	{
+	tr=Bu ortak oyun için Yazılım.;
+	}
+
+[Software for this replay.]
+	{
+	tr=Bu tekrar için Yazılım.;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	tr=Bu ortak oyun için Donanım 2D.;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	tr=Bu tekrar için Donanım 2D.;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	tr=Donanım 2D sonraki oyundan itibaren geçerli olur.;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	tr=Eski 3D sonraki oyundan itibaren geçerli olur.;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	tr=Tam 3D sonraki oyundan itibaren geçerli olur.;
+	}
+
+[Hardware 2D in use.]
+	{
+	tr=Donanım 2D kullanımda.;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	tr=Donanım 2D kullanımda: oyun dosya kaydedemiyor.;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	tr=Donanım 2D kullanımda: 3D için bellek çok az.;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	tr=Donanım 2D kullanımda: 3D bu çalıştırma için durdu.;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	tr=Donanım 2D kullanımda: 3D bu sürücüde başarısız oldu.;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	tr=Donanım 2D kullanımda: kartta bir 3D özelliği eksik.;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	tr=Başka bir sürücüde Donanım 2D: biri başarısız oldu.;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	tr=Donanım 2D kullanımda. Burada uzaklaştırınca yumuşatma yok.;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	tr=Burada görüntü, Yazılım'daki gibi çizilir.;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	tr=Eski 3D kullanımda: görüntüyü ekran kartı çizer.;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	tr=Eski 3D kullanımda: Tam 3D burada başlayamadı.;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	tr=Tam 3D kullanımda: görüntüyü ekran kartı çizer.;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	tr=3D'de ekran kartı görünümü 1:1 çizer. Bir düzey kenarlar pürüzsüz olsun diye daha ince çizer.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	tr=3D'de kart piksel başına 2x2 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	tr=3D'de kart, bu pencerenin izin verdiği en çok olarak piksel başına 2x2 örnek çizer ve küçültür.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	tr=3D'de kart piksel başına 4x4 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	tr=3D'de kart, bu pencerenin izin verdiği en çok olarak piksel başına 4x4 örnek çizer ve küçültür.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	tr=3D'de kart piksel başına 8x8 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	tr=3D'de kart, bu pencerenin izin verdiği en çok olarak piksel başına 8x8 örnek çizer ve küçültür.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	tr=3D'de kart piksel başına 16x16 örnek çizer ve kenarlar pürüzsüz olsun diye küçültür.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	tr=3D'de kart, bu pencerenin izin verdiği en çok olarak piksel başına 16x16 örnek çizer ve küçültür.;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	tr=Görünümün her zaman vardığı en uzak: 3D oluşturucuyla normal boyutun 1/6 kadarı, değilse 1/2.;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	tr=Ekran kartının savaş alanını çizdiği yerde yumuşak kenarlar (3D).;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	tr=Daha yumuşak uçak gölgeleri, her birimin ve ağacın altında (3D).;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	tr=Ekran kartı kullanılamadı, bu yüzden oyun artık Yazılım kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	tr=Ekran kartı savaş alanını çizemedi, bu yüzden oyun artık Donanım 2D kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	tr=Tam 3D bu ekran kartında başlayamadı, bu yüzden oyun artık Eski 3D kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	tr=Beyin laboratuvarında aç;
+	}
+
+[Brain Lab]
+	{
+	tr=Beyin laboratuvarı;
+	}
+
+[Every seat is a computer player]
+	{
+	tr=Her koltukta bilgisayar oynar;
+	}
+
+[{map} · up to {players} players]
+	{
+	tr={map} · en çok {players} oyuncu;
+	}
+
+[Previous map]
+	{
+	tr=Önceki harita;
+	}
+
+[Next map]
+	{
+	tr=Sonraki harita;
+	}
+
+[Seats]
+	{
+	tr=Koltuklar;
+	}
+
+[Fewer seats]
+	{
+	tr=Daha az koltuk;
+	}
+
+[More seats]
+	{
+	tr=Daha çok koltuk;
+	}
+
+[Seat {number}]
+	{
+	tr=Koltuk {number};
+	}
+
+[No team]
+	{
+	tr=Takımsız;
+	}
+
+[Team {number}]
+	{
+	tr=Takım {number};
+	}
+
+[Start]
+	{
+	tr=Başlat;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	tr=Bu haritada {players} oyuncu için başlangıç yeri var.;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	tr=Bütün koltuklar aynı takımda. Onları en az iki takıma böl.;
+	}
+
+[No skirmish map is installed.]
+	{
+	tr=Hiç çatışma haritası kurulu değil.;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	tr=Maçta Tab ve Shift+Tab her koltuğun görünümünü, Q ise bütün haritayı gösterir.;
 	}

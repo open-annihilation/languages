@@ -164,11 +164,6 @@
 	zh-Hans=关闭：由处理器绘制并缩放画面。;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	zh-Hans=将其设为关闭再改回，或恢复默认设置。;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	zh-Hans=已跳过出错的图形驱动。;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	zh-Hans=正在使用完整模式：由显卡绘制画面。;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	zh-Hans=基础模式让显卡均匀缩放画面。;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	zh-Hans=本局关闭：在多人游戏中，基础模式;
-	}
-
-[takes effect from the next game.]
-	{
-	zh-Hans=从下一局起生效。;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	zh-Hans=在此之前由处理器绘制并缩放画面。;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	zh-Hans=正在使用基础模式：游戏无法保存其文件。;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	zh-Hans=正在使用基础模式：内存不足以使用完整模式。;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	zh-Hans=正在使用基础模式：完整模式在本次运行中已停止。;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	zh-Hans=正在使用基础模式：完整模式曾在此驱动上出错。;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	zh-Hans=正在使用基础模式：显卡缺少完整模式所需功能。;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	zh-Hans=本局使用基础模式：在多人游戏中，完整模式;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	zh-Hans=正在使用基础模式，已换用另一驱动：原驱动出错。;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	zh-Hans=正在使用基础模式；此处缩小视图时不做平滑。;
-	}
-
-[Basic in use.]
-	{
-	zh-Hans=正在使用基础模式。;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	zh-Hans=本局关闭：在多人游戏中，完整模式;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	zh-Hans=本局关闭：在回放中，基础模式;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	zh-Hans=本局关闭：在回放中，完整模式;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	zh-Hans=本局使用基础模式：在回放中，完整模式;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	zh-Hans=平滑缩小后的视图。;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	zh-Hans=此处画面的绘制与关闭时相同。;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	zh-Hans=其oamod.yaml无法使用；原因见日志。;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	zh-Hans=无法使用显卡，因此由处理器绘制游戏。你可以在OA设置的“图形”中再次尝试。;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	zh-Hans=一个图形驱动出错，游戏已改用另一个。你可以在OA设置的“图形”中再次尝试。;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	zh-Hans=显卡无法绘制战场，现在只用它缩放画面。你可以在OA设置的“图形”中再次尝试“完整”。;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6366,11 +6276,6 @@
 	zh-Hans=应用程序;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	zh-Hans=缩小到以往的上限：正常大小的1/6（硬件加速为完整时），否则为1/2。;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	zh-Hans=自动：平板上为框选，手机上为滚动。;
@@ -6734,51 +6639,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	zh-Hans=如果OA中途停止，下次会从这里继续复制。;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制16x16个采样，再缩小以使边缘更平滑。;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制16x16个采样，即此窗口允许的上限，再缩小。;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制2x2个采样，再缩小以使边缘更平滑。;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制2x2个采样，即此窗口允许的上限，再缩小。;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制4x4个采样，再缩小以使边缘更平滑。;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制4x4个采样，即此窗口允许的上限，再缩小。;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制8x8个采样，再缩小以使边缘更平滑。;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	zh-Hans=完整模式下显卡每像素绘制8x8个采样，即此窗口允许的上限，再缩小。;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	zh-Hans=完整模式下显卡按1:1绘制画面；选择等级可绘制得更精细，边缘更平滑。;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -9184,11 +9044,6 @@
 	zh-Hans=边缘生硬，逐格变化，与原版游戏绘制的迷雾相同。;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	zh-Hans=显卡绘制战场时（完整）边缘柔和过渡。;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9197,11 +9052,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	zh-Hans=需要将硬件加速设为完整。;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12911,11 +12761,6 @@
 	zh-Hans=添加内容源……;
 	}
 
-[Allow full 3D mode]
-	{
-	zh-Hans=允许完整3D模式;
-	}
-
 [Alt]
 	{
 	zh-Hans=Alt;
@@ -15895,11 +15740,6 @@
 [New unit shadows]
 	{
 	zh-Hans=新的单位阴影;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	zh-Hans=更柔和的飞机阴影，铺在每个单位和每棵树下（完整）。;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19248,4 +19088,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	zh-Hans=此回放已有全部十名玩家，没有剩余的位置可供观看。;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	zh-Hans=图形模式;
+	}
+
+[Renderer]
+	{
+	zh-Hans=渲染器;
+	}
+
+[Software]
+	{
+	zh-Hans=软件;
+	}
+
+[Hardware 2D]
+	{
+	zh-Hans=硬件2D;
+	}
+
+[Legacy 3D]
+	{
+	zh-Hans=旧版3D;
+	}
+
+[Full 3D]
+	{
+	zh-Hans=完整3D;
+	}
+
+[Graphics card]
+	{
+	zh-Hans=显卡;
+	}
+
+[Power saving]
+	{
+	zh-Hans=节能;
+	}
+
+[High performance]
+	{
+	zh-Hans=高性能;
+	}
+
+[Applies from the next start.]
+	{
+	zh-Hans=下次启动时生效。;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	zh-Hans=本机显卡：{cards};
+	}
+
+[One graphics card]
+	{
+	zh-Hans=仅一块显卡;
+	}
+
+[DISPLAY]
+	{
+	zh-Hans=显示;
+	}
+
+[CAMERA]
+	{
+	zh-Hans=视角;
+	}
+
+[3D camera]
+	{
+	zh-Hans=3D视角;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	zh-Hans=按住Alt拖动可旋转和倾斜视角。;
+	}
+
+[Needs 3D camera]
+	{
+	zh-Hans=需要3D视角;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	zh-Hans=需要旧版3D或完整3D;
+	}
+
+[UNITS]
+	{
+	zh-Hans=单位;
+	}
+
+[EFFECTS]
+	{
+	zh-Hans=特效;
+	}
+
+[WATER]
+	{
+	zh-Hans=水面;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	zh-Hans=软件：由处理器绘制每一帧。;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	zh-Hans=硬件2D让显卡均匀缩放画面。;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	zh-Hans=先切换到软件再改回，或恢复默认设置。;
+	}
+
+[Software for this shared game.]
+	{
+	zh-Hans=本场多人游戏使用软件。;
+	}
+
+[Software for this replay.]
+	{
+	zh-Hans=本次回放使用软件。;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	zh-Hans=本场多人游戏使用硬件2D。;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	zh-Hans=本次回放使用硬件2D。;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	zh-Hans=硬件2D从下一局起生效。;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	zh-Hans=旧版3D从下一局起生效。;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	zh-Hans=完整3D从下一局起生效。;
+	}
+
+[Hardware 2D in use.]
+	{
+	zh-Hans=正在使用硬件2D。;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	zh-Hans=正在使用硬件2D：游戏无法保存文件。;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	zh-Hans=正在使用硬件2D：内存不足以使用3D。;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	zh-Hans=正在使用硬件2D：3D在本次运行中已停止。;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	zh-Hans=正在使用硬件2D：3D曾在此驱动上出错。;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	zh-Hans=正在使用硬件2D：显卡缺少3D所需功能。;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	zh-Hans=正在使用硬件2D，已换用另一驱动：原驱动出错。;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	zh-Hans=正在使用硬件2D；此处缩小视图时不做平滑。;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	zh-Hans=此处画面的绘制与软件相同。;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	zh-Hans=正在使用旧版3D：由显卡绘制画面。;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	zh-Hans=正在使用旧版3D：完整3D无法在此启动。;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	zh-Hans=正在使用完整3D：由显卡绘制画面。;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	zh-Hans=3D下显卡按1:1绘制画面；选择等级可绘制得更精细，边缘更平滑。;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hans=3D下显卡每像素绘制2x2个采样，再缩小以使边缘更平滑。;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hans=3D下显卡每像素绘制2x2个采样，即此窗口允许的上限，再缩小。;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hans=3D下显卡每像素绘制4x4个采样，再缩小以使边缘更平滑。;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hans=3D下显卡每像素绘制4x4个采样，即此窗口允许的上限，再缩小。;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hans=3D下显卡每像素绘制8x8个采样，再缩小以使边缘更平滑。;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hans=3D下显卡每像素绘制8x8个采样，即此窗口允许的上限，再缩小。;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	zh-Hans=3D下显卡每像素绘制16x16个采样，再缩小以使边缘更平滑。;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	zh-Hans=3D下显卡每像素绘制16x16个采样，即此窗口允许的上限，再缩小。;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	zh-Hans=缩小到以往的上限：正常大小的1/6（使用3D渲染器时），否则为1/2。;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	zh-Hans=显卡绘制战场时（3D）边缘柔和过渡。;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	zh-Hans=更柔和的飞机阴影，铺在每个单位和每棵树下（3D）。;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hans=无法使用显卡，因此游戏现已改用“软件”。你可以在OA设置的“图形”中再次尝试。;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hans=显卡无法绘制战场，因此游戏现已改用“硬件2D”。你可以在OA设置的“图形”中再次尝试。;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hans=完整3D无法在此显卡上启动，因此游戏现已改用“旧版3D”。你可以在OA设置的“图形”中再次尝试。;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	zh-Hans=在大脑实验室中打开;
+	}
+
+[Brain Lab]
+	{
+	zh-Hans=大脑实验室;
+	}
+
+[Every seat is a computer player]
+	{
+	zh-Hans=每个席位都是电脑玩家;
+	}
+
+[{map} · up to {players} players]
+	{
+	zh-Hans={map} · 最多{players}名玩家;
+	}
+
+[Previous map]
+	{
+	zh-Hans=上一张地图;
+	}
+
+[Next map]
+	{
+	zh-Hans=下一张地图;
+	}
+
+[Seats]
+	{
+	zh-Hans=席位;
+	}
+
+[Fewer seats]
+	{
+	zh-Hans=减少席位;
+	}
+
+[More seats]
+	{
+	zh-Hans=增加席位;
+	}
+
+[Seat {number}]
+	{
+	zh-Hans=席位{number};
+	}
+
+[No team]
+	{
+	zh-Hans=无队伍;
+	}
+
+[Team {number}]
+	{
+	zh-Hans=队伍{number};
+	}
+
+[Start]
+	{
+	zh-Hans=开始;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	zh-Hans=此地图只有{players}个出生位置。;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	zh-Hans=所有席位都在同一队伍。请将它们分到两支或更多队伍。;
+	}
+
+[No skirmish map is installed.]
+	{
+	zh-Hans=未安装任何遭遇战地图。;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	zh-Hans=对战中，Tab和Shift+Tab可查看每个席位的视角，Q可查看整张地图。;
 	}

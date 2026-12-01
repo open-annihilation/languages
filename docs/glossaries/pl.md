@@ -650,3 +650,20 @@ as written here.
   campaign: wybór dowolnej misji, after 3.1c's Select Any Mission (Wybierz
   dowolną misję). The menu is Jeden gracz. DRDEATH stays as written.
 - A replay's free slot for the watcher: wolne miejsce do obserwowania.
+
+## 0.9.4
+
+- Renderer: Renderer. Its four choices, masculine as Podstawowy and Pełny
+  were, and the same in sentences: Programowy, Sprzętowy 2D, Starszy 3D
+  (the turned view as 0.9.3 drew it) and Pełny 3D (`W użyciu Sprzętowy 2D`,
+  `Przy Programowym`, `Wymaga Starszego 3D lub Pełnego 3D`). "a 3D
+  renderer": renderer 3D. "In 3D": W 3D.
+- Graphics card: Karta graficzna. Its choices: Auto, Oszczędzanie energii,
+  Wysoka wydajność.
+- 3D camera, the switch that was Allow full 3D mode: Kamera 3D.
+- The Graphics page's headings: TRYB GRAFIKI, EKRAN, KAMERA, JEDNOSTKI,
+  EFEKTY, WODA.
+- Brain Lab: Laboratorium mózgów, from the pack's mózg and laboratorium.
+  Library › Brains › Open in Brain Lab: Otwórz w Laboratorium mózgów.
+- A seat there is miejsce, a team drużyna (`Drużyna {number}`, `Bez
+  drużyny`).

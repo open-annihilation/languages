@@ -164,11 +164,6 @@
 	pl=Wyłączone: procesor rysuje i skaluje widok.;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	pl=Przełącz na Wył. i z powrotem albo przywróć domyślne.;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	pl=Sterownik grafiki, który zawiódł, jest pomijany.;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	pl=W użyciu Pełny: widok rysuje karta graficzna.;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	pl=Przy Podstawowym karta graficzna skaluje widok równo.;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	pl=Wyłączone na tę partię: w grze wspólnej Podstawowy;
-	}
-
-[takes effect from the next game.]
-	{
-	pl=zadziała od następnej partii.;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	pl=Do tego czasu widok rysuje i skaluje procesor.;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	pl=W użyciu Podstawowy: gra nie może zapisywać swoich plików.;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	pl=W użyciu Podstawowy: za mało pamięci na Pełny.;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	pl=W użyciu Podstawowy: Pełny zatrzymany na to uruchomienie.;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	pl=W użyciu Podstawowy: Pełny już wcześniej zawiódł na tym sterowniku.;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	pl=W użyciu Podstawowy: karcie brakuje funkcji, której wymaga Pełny.;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	pl=Podstawowy na tę partię: w grze wspólnej Pełny;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	pl=W użyciu Podstawowy, na innym sterowniku: jeden zawiódł.;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	pl=W użyciu Podstawowy. Tu bez wygładzania przy oddaleniu.;
-	}
-
-[Basic in use.]
-	{
-	pl=W użyciu Podstawowy.;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	pl=Wyłączone na tę partię: w grze wspólnej Pełny;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	pl=Wyłączone na tę partię: w powtórce Podstawowy;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	pl=Wyłączone na tę partię: w powtórce Pełny;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	pl=Podstawowy na tę partię: w powtórce Pełny;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	pl=Wygładza oddalony widok.;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	pl=Tu widok jest rysowany tak, jak przy wyłączeniu.;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	pl=Nie można grać jego oamod.yaml. Dziennik podaje dlaczego.;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	pl=Nie udało się użyć karty graficznej, więc grę rysuje procesor. Możesz spróbować ponownie w Grafice, w ustawieniach OA.;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	pl=Sterownik grafiki zawiódł, więc gra używa teraz innego. Możesz spróbować ponownie w Grafice, w ustawieniach OA.;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	pl=Karta graficzna nie mogła rysować pola bitwy, więc teraz tylko je skaluje. Możesz spróbować Pełny ponownie w Grafice, w ustawieniach OA.;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6364,11 +6274,6 @@
 	pl=Aplikacje;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	pl=Tak daleko, jak widok zawsze sięgał: 1/6 normalnego rozmiaru przy pełnej akceleracji sprzętowej, inaczej 1/2.;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	pl=Automatycznie: ramka zaznaczenia na tablecie, przewijanie na telefonie.;
@@ -6732,51 +6637,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	pl=Jeśli OA się zatrzyma, kopia następnym razem pójdzie dalej stąd.;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 16x16 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 16x16 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 2x2 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 2x2 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 4x4 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 4x4 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 8x8 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	pl=Przy pełnej akceleracji karta rysuje 8x8 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	pl=Przy pełnej akceleracji karta graficzna rysuje widok 1:1. Poziom rysuje go dokładniej, dla gładszych krawędzi.;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	pl=Twarde krawędzie, które przechodzą z komórki na komórkę, jak gra rysowała mgłę.;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	pl=Miękkie krawędzie tam, gdzie karta graficzna rysuje pole bitwy (Pełna).;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	pl=Wymaga pełnej akceleracji sprzętowej.;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12909,11 +12759,6 @@
 	pl=Dodaj rejestr…;
 	}
 
-[Allow full 3D mode]
-	{
-	pl=Zezwól na pełne 3D;
-	}
-
 [Alt]
 	{
 	pl=Alt;
@@ -15893,11 +15738,6 @@
 [New unit shadows]
 	{
 	pl=Nowe cienie jednostek;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	pl=Miększe cienie lotnictwa, rysowane pod każdą jednostką i każdym drzewem (Pełny).;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19217,4 +19057,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	pl=W tej powtórce gra wszystkich dziesięciu graczy, więc nie zostało wolne miejsce do jej obserwowania.;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	pl=TRYB GRAFIKI;
+	}
+
+[Renderer]
+	{
+	pl=Renderer;
+	}
+
+[Software]
+	{
+	pl=Programowy;
+	}
+
+[Hardware 2D]
+	{
+	pl=Sprzętowy 2D;
+	}
+
+[Legacy 3D]
+	{
+	pl=Starszy 3D;
+	}
+
+[Full 3D]
+	{
+	pl=Pełny 3D;
+	}
+
+[Graphics card]
+	{
+	pl=Karta graficzna;
+	}
+
+[Power saving]
+	{
+	pl=Oszczędzanie energii;
+	}
+
+[High performance]
+	{
+	pl=Wysoka wydajność;
+	}
+
+[Applies from the next start.]
+	{
+	pl=Zadziała od następnego uruchomienia.;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	pl=Karty graficzne w systemie: {cards};
+	}
+
+[One graphics card]
+	{
+	pl=Jedna karta graficzna;
+	}
+
+[DISPLAY]
+	{
+	pl=EKRAN;
+	}
+
+[CAMERA]
+	{
+	pl=KAMERA;
+	}
+
+[3D camera]
+	{
+	pl=Kamera 3D;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	pl=Alt i przeciąganie obracają i pochylają widok.;
+	}
+
+[Needs 3D camera]
+	{
+	pl=Wymaga kamery 3D;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	pl=Wymaga Starszego 3D lub Pełnego 3D;
+	}
+
+[UNITS]
+	{
+	pl=JEDNOSTKI;
+	}
+
+[EFFECTS]
+	{
+	pl=EFEKTY;
+	}
+
+[WATER]
+	{
+	pl=WODA;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	pl=Programowy: procesor rysuje każdą klatkę.;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	pl=Przy Sprzętowym 2D karta graficzna skaluje widok równo.;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	pl=Przełącz na Programowy i z powrotem albo przywróć domyślne.;
+	}
+
+[Software for this shared game.]
+	{
+	pl=Programowy na tę grę wspólną.;
+	}
+
+[Software for this replay.]
+	{
+	pl=Programowy na tę powtórkę.;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	pl=Sprzętowy 2D na tę grę wspólną.;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	pl=Sprzętowy 2D na tę powtórkę.;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	pl=Sprzętowy 2D zadziała od następnej partii.;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	pl=Starszy 3D zadziała od następnej partii.;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	pl=Pełny 3D zadziała od następnej partii.;
+	}
+
+[Hardware 2D in use.]
+	{
+	pl=W użyciu Sprzętowy 2D.;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	pl=W użyciu Sprzętowy 2D: gra nie może zapisywać plików.;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	pl=W użyciu Sprzętowy 2D: za mało pamięci na 3D.;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	pl=W użyciu Sprzętowy 2D: 3D zatrzymane na to uruchomienie.;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	pl=W użyciu Sprzętowy 2D: 3D zawiodło na tym sterowniku.;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	pl=W użyciu Sprzętowy 2D: karcie brakuje funkcji 3D.;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	pl=Sprzętowy 2D na innym sterowniku: jeden zawiódł.;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	pl=W użyciu Sprzętowy 2D. Tu bez wygładzania przy oddaleniu.;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	pl=Tu widok jest rysowany tak, jak przy Programowym.;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	pl=W użyciu Starszy 3D: karta graficzna rysuje widok.;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	pl=W użyciu Starszy 3D: Pełny 3D nie mógł się tu uruchomić.;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	pl=W użyciu Pełny 3D: karta graficzna rysuje widok.;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	pl=W 3D karta graficzna rysuje widok 1:1. Poziom rysuje go dokładniej, dla gładszych krawędzi.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	pl=W 3D karta rysuje 2x2 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	pl=W 3D karta rysuje 2x2 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	pl=W 3D karta rysuje 4x4 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	pl=W 3D karta rysuje 4x4 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	pl=W 3D karta rysuje 8x8 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	pl=W 3D karta rysuje 8x8 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	pl=W 3D karta rysuje 16x16 próbek na piksel i zmniejsza je dla gładszych krawędzi.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	pl=W 3D karta rysuje 16x16 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	pl=Tak daleko, jak widok zawsze sięgał: 1/6 normalnego rozmiaru z rendererem 3D, inaczej 1/2.;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	pl=Miękkie krawędzie tam, gdzie karta graficzna rysuje pole bitwy (3D).;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	pl=Miększe cienie lotnictwa, rysowane pod każdą jednostką i każdym drzewem (3D).;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	pl=Nie udało się użyć karty graficznej, więc gra przeszła na Programowy. Możesz spróbować ponownie w Grafice, w ustawieniach OA.;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	pl=Karta graficzna nie mogła rysować pola bitwy, więc gra przeszła na Sprzętowy 2D. Możesz spróbować ponownie w Grafice, w ustawieniach OA.;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	pl=Pełny 3D nie mógł się uruchomić na tej karcie graficznej, więc gra przeszła na Starszy 3D. Możesz spróbować ponownie w Grafice, w ustawieniach OA.;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	pl=Otwórz w Laboratorium mózgów;
+	}
+
+[Brain Lab]
+	{
+	pl=Laboratorium mózgów;
+	}
+
+[Every seat is a computer player]
+	{
+	pl=Każde miejsce zajmuje komputer;
+	}
+
+[{map} · up to {players} players]
+	{
+	pl={map} · do {players} graczy;
+	}
+
+[Previous map]
+	{
+	pl=Poprzednia mapa;
+	}
+
+[Next map]
+	{
+	pl=Następna mapa;
+	}
+
+[Seats]
+	{
+	pl=Miejsca;
+	}
+
+[Fewer seats]
+	{
+	pl=Mniej miejsc;
+	}
+
+[More seats]
+	{
+	pl=Więcej miejsc;
+	}
+
+[Seat {number}]
+	{
+	pl=Miejsce {number};
+	}
+
+[No team]
+	{
+	pl=Bez drużyny;
+	}
+
+[Team {number}]
+	{
+	pl=Drużyna {number};
+	}
+
+[Start]
+	{
+	pl=Rozpocznij;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	pl=Ta mapa ma pozycje startowe dla {players} graczy.;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	pl=Wszystkie miejsca są w jednej drużynie. Podziel je na co najmniej dwie drużyny.;
+	}
+
+[No skirmish map is installed.]
+	{
+	pl=Nie zainstalowano żadnej mapy do potyczki.;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	pl=W meczu Tab i Shift+Tab pokazują widok każdego miejsca, a Q całą mapę.;
 	}

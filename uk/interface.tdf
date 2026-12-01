@@ -164,11 +164,6 @@
 	uk=Вимкнено: процесор малює й масштабує зображення.;
 	}
 
-[Set it to Off and back, or restore defaults.]
-	{
-	uk=Перемкни на «Вимк.» і назад або віднови типові.;
-	}
-
 [A failed graphics driver is skipped.]
 	{
 	uk=Пропущено графічний драйвер, що дав збій.;
@@ -182,11 +177,6 @@
 [Full in use: the graphics card draws the view.]
 	{
 	uk=Діє «Повний»: зображення малює відеокарта.;
-	}
-
-[Basic lets the graphics card scale it evenly.]
-	{
-	uk=З «Базовим» відеокарта масштабує рівномірно.;
 	}
 
 [For this run only. The setting is kept.]
@@ -207,11 +197,6 @@
 [Off for this game: in a shared game, Basic]
 	{
 	uk=Вимкнено на цю гру: у мережевій грі «Базовий»;
-	}
-
-[takes effect from the next game.]
-	{
-	uk=діятиме з наступної гри.;
 	}
 
 [Not in use: an error stopped it for this run.]
@@ -254,69 +239,9 @@
 	uk=А доти процесор малює й масштабує зображення.;
 	}
 
-[Basic in use: the game cannot save its files.]
-	{
-	uk=Діє «Базовий»: гра не може зберігати свої файли.;
-	}
-
-[Basic in use: there is too little memory for Full.]
-	{
-	uk=Діє «Базовий»: для «Повного» замало памʼяті.;
-	}
-
-[Basic in use: Full stopped for this run.]
-	{
-	uk=Діє «Базовий»: «Повний» зупинено на цей запуск.;
-	}
-
-[Basic in use: Full failed before on this driver.]
-	{
-	uk=Діє «Базовий»: «Повний» уже давав збій із цим драйвером.;
-	}
-
-[Basic in use: the card lacks a feature Full needs.]
-	{
-	uk=Діє «Базовий»: відеокарті бракує функції для «Повного».;
-	}
-
-[Basic for this game: in a shared game, Full]
-	{
-	uk=«Базовий» на цю гру: у мережевій грі «Повний»;
-	}
-
-[Basic in use, on another driver: one failed.]
-	{
-	uk=Діє «Базовий» з іншим драйвером: один дав збій.;
-	}
-
-[Basic in use; no smoothing when zoomed out here.]
-	{
-	uk=Діє «Базовий», тут без згладжування при віддаленні.;
-	}
-
-[Basic in use.]
-	{
-	uk=Діє «Базовий».;
-	}
-
 [Off for this game: in a shared game, Full]
 	{
 	uk=Вимкнено на цю гру: у мережевій грі «Повний»;
-	}
-
-[Off for this game: in a replay, Basic]
-	{
-	uk=Вимкнено на цю гру: у записі «Базовий»;
-	}
-
-[Off for this game: in a replay, Full]
-	{
-	uk=Вимкнено на цю гру: у записі «Повний»;
-	}
-
-[Basic for this game: in a replay, Full]
-	{
-	uk=«Базовий» на цю гру: у записі «Повний»;
 	}
 
 [Smoothed at every zoom.]
@@ -362,11 +287,6 @@
 [It smooths the zoomed-out view.]
 	{
 	uk=Згладжує віддалене зображення.;
-	}
-
-[Here the view is drawn as when it is off.]
-	{
-	uk=Тут зображення малюється, як і без прискорення.;
 	}
 
 [SCREENSHOTS]
@@ -2699,19 +2619,9 @@
 	uk=Файл oamod.yaml цієї папки непридатний для гри — причину вказано в журналі.;
 	}
 
-[The graphics card could not be used, so the processor draws the game. You can try it again under Graphics in the OA settings.]
-	{
-	uk=Не вдалося використати відеокарту, тому гру малює процесор. Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
-	}
-
 [A graphics driver failed, so the game now uses another one. You can try it again under Graphics in the OA settings.]
 	{
 	uk=Графічний драйвер дав збій, тож гра тепер використовує інший. Ти можеш спробувати його знову в налаштуваннях OA, у розділі «Графіка».;
-	}
-
-[The graphics card could not draw the battlefield, so it only scales it now. You can try Full again under Graphics in the OA settings.]
-	{
-	uk=Відеокарта не змогла намалювати поле бою, тож тепер вона його лише масштабує. Ти можеш знову спробувати режим «Повний» у налаштуваннях OA, у розділі «Графіка».;
 	}
 
 [This game includes no skirmish maps, so skirmish is not available.]
@@ -6364,11 +6274,6 @@
 	uk=Програми;
 	}
 
-[As far as the view always went: 1/6 of normal size with Full hardware acceleration, else 1/2.]
-	{
-	uk=Як завжди було в грі: 1/6 звичайного розміру у режимі апаратного прискорення «Повний», інакше 1/2.;
-	}
-
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
 	uk=Автоматично: рамка виділення на планшеті, прокрутка на телефоні.;
@@ -6732,51 +6637,6 @@
 [If OA stops, the copy carries on from here next time.]
 	{
 	uk=Якщо OA зупиниться, наступного разу копіювання продовжиться з цього місця.;
-	}
-
-[In Full the card draws 16x16 samples a pixel and scales them down for smoother edges.]
-	{
-	uk=У режимі «Повний» відеокарта малює 16x16 вибірок на піксель і зменшує їх для гладших країв.;
-	}
-
-[In Full the card draws 16x16 samples a pixel the most this window allows, scaled down.]
-	{
-	uk=У режимі «Повний» відеокарта малює 16x16 вибірок на піксель — максимум для цього вікна — і зменшує їх.;
-	}
-
-[In Full the card draws 2x2 samples a pixel and scales them down for smoother edges.]
-	{
-	uk=У режимі «Повний» відеокарта малює 2x2 вибірки на піксель і зменшує їх для гладших країв.;
-	}
-
-[In Full the card draws 2x2 samples a pixel the most this window allows, scaled down.]
-	{
-	uk=У режимі «Повний» відеокарта малює 2x2 вибірки на піксель — максимум для цього вікна — і зменшує їх.;
-	}
-
-[In Full the card draws 4x4 samples a pixel and scales them down for smoother edges.]
-	{
-	uk=У режимі «Повний» відеокарта малює 4x4 вибірки на піксель і зменшує їх для гладших країв.;
-	}
-
-[In Full the card draws 4x4 samples a pixel the most this window allows, scaled down.]
-	{
-	uk=У режимі «Повний» відеокарта малює 4x4 вибірки на піксель — максимум для цього вікна — і зменшує їх.;
-	}
-
-[In Full the card draws 8x8 samples a pixel and scales them down for smoother edges.]
-	{
-	uk=У режимі «Повний» відеокарта малює 8x8 вибірок на піксель і зменшує їх для гладших країв.;
-	}
-
-[In Full the card draws 8x8 samples a pixel the most this window allows, scaled down.]
-	{
-	uk=У режимі «Повний» відеокарта малює 8x8 вибірок на піксель — максимум для цього вікна — і зменшує їх.;
-	}
-
-[In Full the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
-	{
-	uk=У режимі «Повний» відеокарта малює зображення 1:1, а вищий рівень малює його детальніше для гладших країв.;
 	}
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
@@ -8807,11 +8667,6 @@
 	uk=Різкі краї, що змінюються від клітинки до клітинки, як гра малювала туман.;
 	}
 
-[Soft edges where the graphics card draws the battlefield (Full).]
-	{
-	uk=Мʼякі краї, коли поле бою малює відеокарта («Повний»).;
-	}
-
 // Starting while iCloud downloads the game's files.
 
 [Downloading the game's files from iCloud…]
@@ -9195,11 +9050,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Requires Full hardware acceleration.]
-	{
-	uk=Потрібен режим апаратного прискорення «Повний».;
-	}
 
 [Allow angles outside the ideal range for TA art.]
 	{
@@ -12909,11 +12759,6 @@
 	uk=ДОДАТИ РЕЄСТР…;
 	}
 
-[Allow full 3D mode]
-	{
-	uk=Дозволити повний 3D-режим;
-	}
-
 [Alt]
 	{
 	uk=Alt;
@@ -15893,11 +15738,6 @@
 [New unit shadows]
 	{
 	uk=Нові тіні підрозділів;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (Full).]
-	{
-	uk=Мʼякші тіні авіації під кожним підрозділом і деревом («Повний»).;
 	}
 
 [Units cast the original game's shadows, as trees and rocks do.]
@@ -19212,4 +19052,392 @@
 [This replay holds all ten players, so no slot is left to watch it from.]
 	{
 	uk=У цьому повторі всі десять гравців, тому вільного місця для перегляду не лишилося.;
+	}
+
+
+// Open Annihilation 0.9.4.
+
+// Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
+
+[GRAPHICS MODE]
+	{
+	uk=ГРАФІЧНИЙ РЕЖИМ;
+	}
+
+[Renderer]
+	{
+	uk=Рендерер;
+	}
+
+[Software]
+	{
+	uk=Програмн.;
+	}
+
+[Hardware 2D]
+	{
+	uk=Апарат. 2D;
+	}
+
+[Legacy 3D]
+	{
+	uk=Старий 3D;
+	}
+
+[Full 3D]
+	{
+	uk=Повний 3D;
+	}
+
+[Graphics card]
+	{
+	uk=Відеокарта;
+	}
+
+[Power saving]
+	{
+	uk=Енергозбереження;
+	}
+
+[High performance]
+	{
+	uk=Висока продуктивність;
+	}
+
+[Applies from the next start.]
+	{
+	uk=Діє з наступного запуску.;
+	}
+
+[Graphics cards here: {cards}]
+	{
+	uk=Відеокарти в системі: {cards};
+	}
+
+[One graphics card]
+	{
+	uk=Одна відеокарта;
+	}
+
+[DISPLAY]
+	{
+	uk=ЕКРАН;
+	}
+
+[CAMERA]
+	{
+	uk=КАМЕРА;
+	}
+
+[3D camera]
+	{
+	uk=3D-камера;
+	}
+
+[Alt and a drag turn and tilt the view.]
+	{
+	uk=Alt і перетягування повертають і нахиляють вигляд.;
+	}
+
+[Needs 3D camera]
+	{
+	uk=Потрібна 3D-камера;
+	}
+
+[Needs Legacy 3D or Full 3D]
+	{
+	uk=Потрібен старий 3D або повний 3D;
+	}
+
+[UNITS]
+	{
+	uk=ПІДРОЗДІЛИ;
+	}
+
+[EFFECTS]
+	{
+	uk=ЕФЕКТИ;
+	}
+
+[WATER]
+	{
+	uk=ВОДА;
+	}
+
+// The Renderer's status: its two lines under the choice.
+
+[Software: the processor draws every frame.]
+	{
+	uk=«Програмний»: процесор малює кожен кадр.;
+	}
+
+[Hardware 2D lets the card scale it evenly.]
+	{
+	uk=З «Апаратним 2D» відеокарта масштабує рівномірно.;
+	}
+
+[Choose Software and back, or restore defaults.]
+	{
+	uk=Перемкни на «Програмний» і назад або віднови типові.;
+	}
+
+[Software for this shared game.]
+	{
+	uk=«Програмний» на цю мережеву гру.;
+	}
+
+[Software for this replay.]
+	{
+	uk=«Програмний» на цей повтор.;
+	}
+
+[Hardware 2D for this shared game.]
+	{
+	uk=«Апаратний 2D» на цю мережеву гру.;
+	}
+
+[Hardware 2D for this replay.]
+	{
+	uk=«Апаратний 2D» на цей повтор.;
+	}
+
+[Hardware 2D takes effect from the next game.]
+	{
+	uk=«Апаратний 2D» діятиме з наступної гри.;
+	}
+
+[Legacy 3D takes effect from the next game.]
+	{
+	uk=«Старий 3D» діятиме з наступної гри.;
+	}
+
+[Full 3D takes effect from the next game.]
+	{
+	uk=«Повний 3D» діятиме з наступної гри.;
+	}
+
+[Hardware 2D in use.]
+	{
+	uk=Діє «Апаратний 2D».;
+	}
+
+[Hardware 2D in use: the game cannot save files.]
+	{
+	uk=Діє «Апаратний 2D»: гра не може зберігати файли.;
+	}
+
+[Hardware 2D in use: too little memory for 3D.]
+	{
+	uk=Діє «Апаратний 2D»: для 3D замало памʼяті.;
+	}
+
+[Hardware 2D in use: 3D stopped for this run.]
+	{
+	uk=Діє «Апаратний 2D»: 3D зупинено на цей запуск.;
+	}
+
+[Hardware 2D in use: 3D failed on this driver.]
+	{
+	uk=Діє «Апаратний 2D»: 3D дав збій із цим драйвером.;
+	}
+
+[Hardware 2D in use: the card lacks a 3D feature.]
+	{
+	uk=Діє «Апаратний 2D»: відеокарті бракує функції для 3D.;
+	}
+
+[Hardware 2D on another driver: one failed.]
+	{
+	uk=«Апаратний 2D» з іншим драйвером: один дав збій.;
+	}
+
+[Hardware 2D; no smoothing when zoomed out here.]
+	{
+	uk=Діє «Апаратний 2D», тут без згладжування при віддаленні.;
+	}
+
+[Here the view is drawn as with Software.]
+	{
+	uk=Тут зображення малюється так само, як із «Програмним».;
+	}
+
+[Legacy 3D in use: the card draws the view.]
+	{
+	uk=Діє «Старий 3D»: зображення малює відеокарта.;
+	}
+
+[Legacy 3D in use: Full 3D could not start here.]
+	{
+	uk=Діє «Старий 3D»: «Повний 3D» тут не зміг запуститися.;
+	}
+
+[Full 3D in use: the card draws the view.]
+	{
+	uk=Діє «Повний 3D»: зображення малює відеокарта.;
+	}
+
+// Graphics' hints that named Full: Enhanced anti-aliasing, Maximum zoom out, Fog of War and New unit shadows.
+
+[In 3D the graphics card draws the view 1:1; a level draws it finer for smoother edges.]
+	{
+	uk=У 3D відеокарта малює зображення 1:1, а вищий рівень малює його детальніше для гладших країв.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
+	{
+	uk=У 3D відеокарта малює 2x2 вибірки на піксель і зменшує їх для гладших країв.;
+	}
+
+[In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
+	{
+	uk=У 3D відеокарта малює 2x2 вибірки на піксель — максимум для цього вікна — і зменшує їх.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
+	{
+	uk=У 3D відеокарта малює 4x4 вибірки на піксель і зменшує їх для гладших країв.;
+	}
+
+[In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
+	{
+	uk=У 3D відеокарта малює 4x4 вибірки на піксель — максимум для цього вікна — і зменшує їх.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
+	{
+	uk=У 3D відеокарта малює 8x8 вибірок на піксель і зменшує їх для гладших країв.;
+	}
+
+[In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
+	{
+	uk=У 3D відеокарта малює 8x8 вибірок на піксель — максимум для цього вікна — і зменшує їх.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
+	{
+	uk=У 3D відеокарта малює 16x16 вибірок на піксель і зменшує їх для гладших країв.;
+	}
+
+[In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
+	{
+	uk=У 3D відеокарта малює 16x16 вибірок на піксель — максимум для цього вікна — і зменшує їх.;
+	}
+
+[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
+	{
+	uk=Як завжди було в грі: 1/6 звичайного розміру з 3D-рендерером, інакше 1/2.;
+	}
+
+[Soft edges where the graphics card draws the battlefield (3D).]
+	{
+	uk=Мʼякі краї, коли поле бою малює відеокарта (3D).;
+	}
+
+[Softer aircraft shadows, laid under every unit and tree (3D).]
+	{
+	uk=Мʼякші тіні авіації під кожним підрозділом і деревом (3D).;
+	}
+
+// The main menu's notices when the game falls back to another renderer.
+
+[The graphics card could not be used, so the game now uses Software. You can try it again under Graphics in the OA settings.]
+	{
+	uk=Не вдалося використати відеокарту, тож тепер гра працює з рендерером «Програмний». Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
+	}
+
+[The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
+	{
+	uk=Відеокарта не змогла намалювати поле бою, тож тепер гра працює з рендерером «Апаратний 2D». Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
+	}
+
+[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
+	{
+	uk=«Повний 3D» не зміг запуститися на цій відеокарті, тож тепер гра працює з рендерером «Старий 3D». Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
+	}
+
+// Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
+
+[Open in Brain Lab]
+	{
+	uk=ДО ЛАБОРАТОРІЇ МОЗКІВ;
+	}
+
+[Brain Lab]
+	{
+	uk=Лабораторія мозків;
+	}
+
+[Every seat is a computer player]
+	{
+	uk=На всіх місцях — компʼютер;
+	}
+
+[{map} · up to {players} players]
+	{
+	uk={map} · до {players} гравців;
+	}
+
+[Previous map]
+	{
+	uk=Попередня мапа;
+	}
+
+[Next map]
+	{
+	uk=Наступна мапа;
+	}
+
+[Seats]
+	{
+	uk=Місця;
+	}
+
+[Fewer seats]
+	{
+	uk=Менше місць;
+	}
+
+[More seats]
+	{
+	uk=Більше місць;
+	}
+
+[Seat {number}]
+	{
+	uk=Місце {number};
+	}
+
+[No team]
+	{
+	uk=Без команди;
+	}
+
+[Team {number}]
+	{
+	uk=Команда {number};
+	}
+
+[Start]
+	{
+	uk=Почати;
+	}
+
+[This map has start positions for {players} players.]
+	{
+	uk=На цій мапі стартових позицій: {players}.;
+	}
+
+[Every seat is on one team. Put them on two teams or more.]
+	{
+	uk=Усі місця в одній команді. Розподіли їх хоча б на дві команди.;
+	}
+
+[No skirmish map is installed.]
+	{
+	uk=Не встановлено жодної мапи для сутички.;
+	}
+
+[In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
+	{
+	uk=У бою Tab і Shift+Tab — вигляд кожного місця, Q — уся мапа.;
 	}

@@ -604,3 +604,17 @@ words, used as written here. সেভ, লোড as a verb of a saved game, and
   campaign: যেকোনো মিশন বাছাই, after 3.1c's Select Any Mission (যেকোনো মিশন
   বাছো). The menu is একক. DRDEATH stays as written.
 - A replay's free slot for the watcher: দেখার জায়গা.
+
+## 0.9.4
+
+- Renderer: রেন্ডারার. Its four choices, also in sentences: সফটওয়্যার,
+  হার্ডওয়্যার 2D, পুরোনো 3D (Legacy 3D, the turned view as 0.9.3 drew it)
+  and পূর্ণ 3D. "a 3D renderer": 3D রেন্ডারার. "In 3D": 3D-তে.
+- Graphics card: গ্রাফিক্স কার্ড. Its choices: স্বয়ংক্রিয়, বিদ্যুৎ সাশ্রয়,
+  উচ্চ কর্মক্ষমতা.
+- 3D camera, the switch that was Allow full 3D mode: 3D ক্যামেরা.
+- The Graphics page's headings: গ্রাফিক্স মোড, পর্দা, ক্যামেরা, ইউনিট,
+  ইফেক্ট, পানি.
+- Brain Lab: ব্রেইন ল্যাব, from the pack's ব্রেইন and ল্যাব. Library ›
+  Brains › Open in Brain Lab: ব্রেইন ল্যাবে খোলো.
+- A seat there is আসন, a team দল (`দল {number}`, `দল নেই`).

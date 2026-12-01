@@ -557,3 +557,23 @@ word `Игрок` in front of the slot, so the verb has a gender
   campaign: выбор любой миссии, after 3.1c's Select Any Mission (Выбрать
   любую миссию). The menu is «Одиночная игра». DRDEATH stays as written.
 - A replay's free slot for the watcher: свободное место для просмотра.
+
+## 0.9.4
+
+- Renderer: Рендерер. Its four choices, masculine as «Базовый» and
+  «Полный» were, in «» in a sentence: «Программный», «Аппаратный 2D»,
+  «Старый 3D» (the turned view as 0.9.3 drew it) and «Полный 3D». The
+  Renderer strip's segments hold about nine letters, so it reads Программ.,
+  Аппар. 2D, Старый 3D, Полный 3D. "a 3D renderer": 3D-рендерер. "In 3D":
+  В 3D.
+- Graphics card: Видеокарта. Its choices: Авто, Энергосбережение,
+  Высокая производительность, as Windows names them.
+- 3D camera, the switch that was Allow full 3D mode: 3D-камера.
+- The Graphics page's headings: ГРАФИЧЕСКИЙ РЕЖИМ, ЭКРАН, КАМЕРА, ЮНИТЫ,
+  ЭФФЕКТЫ, ВОДА.
+- Brain Lab: Лаборатория мозгов, from the pack's мозг and лаборатория.
+  Library › Brains › Open in Brain Lab, in capitals beside ИСПОЛЬЗОВАТЬ ПО
+  УМОЛЧАНИЮ: В ЛАБОРАТОРИЮ МОЗГОВ.
+- A seat there is место, a team команда (`Команда {number}`, `Без
+  команды`). A count of players or positions takes the colon
+  (`стартовых позиций: {players}`), or follows до (`до {players} игроков`).

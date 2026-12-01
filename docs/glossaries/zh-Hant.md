@@ -169,3 +169,16 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
   campaign: 任意任務選擇, after 3.1c's Select Any Mission (選擇任意任務). The menu is
   單人遊戲. DRDEATH stays as written.
 - A replay's free slot for the watcher: 可供觀看的位置.
+
+## 0.9.4
+
+- Renderer: 渲染器. Its four choices, also in sentences: 軟體, 硬體2D, 舊版3D
+  (the turned view as 0.9.3 drew it) and 完整3D. Taiwan's 軟體 and 硬體,
+  though the pack's older Hardware acceleration still says 硬件加速. "a 3D
+  renderer": 3D渲染器. "In 3D": 3D下.
+- Graphics card: 顯卡. Its choices: 自動, 省電, 高效能, as Windows in Taiwan
+  names them.
+- 3D camera, the switch that was Allow full 3D mode: 3D視角.
+- The Graphics page's headings: 圖形模式, 顯示, 視角, 單位, 特效, 水面.
+- Brain Lab: 大腦實驗室. Library › Brains › Open in Brain Lab: 在大腦實驗室中打開.
+- A seat there is 席位, a team 隊伍 (`隊伍{number}`, `無隊伍`).

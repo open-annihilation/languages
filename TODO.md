@@ -330,4 +330,88 @@ match, said beside "mod", and it is not the pack's older "game rules".
 - "Performance graph": 性能圖. A frame of that graph is 影格.
 - The sign-in line says 電子郵件 and 收件匣.
 
+### 0.9.4 words
+
+Graphics' Hardware acceleration became a Renderer of four: Software,
+Hardware 2D, Legacy 3D and Full 3D. Legacy 3D is the turned 3D view as
+0.9.3 drew it, the processor placing its pieces. Each pack names the four
+on the Renderer strip and in its sentences alike, as the engine's notices
+do; a strip segment is 76 points at 640x480, so a name over about 68 points
+in the small font does not fit. Brain Lab is named from each pack's own
+words for a brain and a lab; the engine's German, French, Spanish and
+Italian keep "Brain Lab" as a name. These widths were measured from the
+faces' advances, not with the text-fit check, which needs a game build.
+
+### Bengali (bn)
+
+- Legacy 3D: পুরোনো 3D. হার্ডওয়্যার 2D is the strip's widest caption, at
+  about 70 points.
+- Brain Lab: ব্রেইন ল্যাব.
+
+### Japanese (ja)
+
+- Software: ソフト, and Hardware 2D: ハード2D, since ソフトウェア does not fit
+  the strip. Legacy 3D: レガシー3D. 従来3D was the other choice.
+- Brain Lab: ブレインラボ.
+
+### Korean (ko)
+
+- Legacy 3D: 레거시 3D. 기존 3D was the other choice.
+- Brain Lab: 브레인 연구소, with the pack's 연구소 for a lab. 브레인 랩 was the
+  other choice.
+
+### Polish (pl)
+
+- Renderer: Renderer, its choices Programowy, Sprzętowy 2D, Starszy 3D and
+  Pełny 3D. Sprzętowy 2D is the strip's widest caption, at about 70 points.
+- Brain Lab: Laboratorium mózgów, where the engine's other European
+  languages keep Brain Lab.
+
+### Brazilian Portuguese (pt-BR)
+
+- Software and Hardware 2D kept as written, as the engine's Spanish and
+  Italian do. Legacy 3D: 3D legado.
+- Brain Lab: Laboratório de cérebros.
+
+### European Portuguese (pt-PT)
+
+- The same names as the Brazilian pack: Software, Hardware 2D, 3D legado,
+  3D completo.
+- Brain Lab: Laboratório de cérebros.
+
+### Russian (ru)
+
+- The Renderer's choices are «Программный», «Аппаратный 2D», «Старый 3D»
+  and «Полный 3D» in sentences, but the strip reads Программ. and Аппар. 2D:
+  the full words are about 89 and 99 points wide. Полный 3D, at about 70,
+  is the widest whole caption.
+- Legacy 3D: Старый 3D. Прежний 3D does not fit the strip.
+- Library › Brains › Open in Brain Lab: В ЛАБОРАТОРИЮ МОЗГОВ, in capitals
+  beside its neighbours, shorter than ОТКРЫТЬ В ЛАБОРАТОРИИ МОЗГОВ.
+
+### Turkish (tr)
+
+- Renderer: Oluşturucu. Legacy 3D: Eski 3D. Klasik 3D was the other choice.
+- Brain Lab: Beyin laboratuvarı.
+
+### Ukrainian (uk)
+
+- The Renderer's choices are «Програмний», «Апаратний 2D», «Старий 3D» and
+  «Повний 3D» in sentences, but the strip reads Програмн. and Апарат. 2D,
+  as the full words do not fit.
+- Library › Brains › Open in Brain Lab: ДО ЛАБОРАТОРІЇ МОЗКІВ, in capitals
+  beside its neighbours.
+
+### Simplified Chinese (zh-Hans)
+
+- Software: 软件, alone on the Renderer strip, where 软件渲染 would also fit.
+  Legacy 3D: 旧版3D.
+- "This map has start positions for {players} players", shown when there
+  are more seats: 此地图只有{players}个出生位置。
+
+### Traditional Chinese (zh-Hant)
+
+- Software and Hardware: Taiwan's 軟體 and 硬體 (硬體2D), while the pack's
+  older Hardware acceleration still says 硬件加速.
+
 - `fonts/engine-faces.json`, `tools/fonts.py` (`ENGINE_FACE_FILES`) and `fonts/README.md` record the engine's four base faces. From 0.9.1 the stack has a fifth, `NotoSansBengali-Bold-Endonyms.ttf`, after the CJK endonym face. Add it to the record and the checks, and make the record again from 0.9.1's `fonts` folder.

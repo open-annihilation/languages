@@ -490,3 +490,18 @@ Caps Lock, F1–F12 and Win stay Latin. The rest:
   campaign: ミッション自由選択, after 3.1c's Select Any Mission (ミッション自由選択). The menu
   is シングルプレイ. DRDEATH stays as written.
 - A replay's free slot for the watcher: 観戦する枠.
+
+## 0.9.4
+
+- Renderer: レンダラー. Its four choices, also in sentences: ソフト, ハード2D,
+  レガシー3D (the turned view as 0.9.3 drew it) and フル3D. ソフトウェア does not
+  fit the Renderer strip's segment. "a 3D renderer": 3Dレンダラー. "In 3D":
+  3Dでは.
+- Graphics card: グラフィックカード. Its choices: 自動, 省電力,
+  高パフォーマンス, as Windows names them.
+- 3D camera, the switch that was Allow full 3D mode: 3Dカメラ.
+- The Graphics page's headings: グラフィックモード, 画面, カメラ, ユニット,
+  エフェクト, 水.
+- Brain Lab: ブレインラボ, from the pack's ブレイン and ラボ. Library › Brains ›
+  Open in Brain Lab: ブレインラボで開く.
+- A seat there is 席, a team チーム (`チーム{number}`, `チームなし`).

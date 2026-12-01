@@ -37,3 +37,22 @@ is `Цифровий блок`. Mouse buttons: `Ліва кнопка`, `Пра�
   campaign: вибір будь-якої місії, after 3.1c's Select Any Mission (Обрати
   будь-яку місію). The menu is «Одиночна гра». DRDEATH stays as written.
 - A replay's free slot for the watcher: вільне місце для перегляду.
+
+## 0.9.4
+
+- Renderer: Рендерер. Its four choices, masculine as «Базовий» and
+  «Повний» were, in «» in a sentence: «Програмний», «Апаратний 2D»,
+  «Старий 3D» (the turned view as 0.9.3 drew it) and «Повний 3D». The
+  Renderer strip's segments hold about nine letters, so it reads Програмн.,
+  Апарат. 2D, Старий 3D, Повний 3D. "a 3D renderer": 3D-рендерер. "In 3D":
+  У 3D.
+- Graphics card: Відеокарта. Its choices: Авто, Енергозбереження, Висока
+  продуктивність.
+- 3D camera, the switch that was Allow full 3D mode: 3D-камера.
+- The Graphics page's headings: ГРАФІЧНИЙ РЕЖИМ, ЕКРАН, КАМЕРА,
+  ПІДРОЗДІЛИ, ЕФЕКТИ, ВОДА.
+- Brain Lab: Лабораторія мозків, from the pack's мозок and лабораторія.
+  Library › Brains › Open in Brain Lab, in capitals beside ПЕРЕВІРИТИ З ЦИМ
+  МОДОМ: ДО ЛАБОРАТОРІЇ МОЗКІВ.
+- A seat there is місце, a team команда (`Команда {number}`, `Без
+  команди`).
