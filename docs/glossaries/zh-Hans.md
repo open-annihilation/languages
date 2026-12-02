@@ -54,3 +54,10 @@ End, Page Up, Page Down and Win stay Latin, as the keyboard prints them.
 - Brain Lab: 大脑实验室, from the pack's 大脑 and 实验室. Library › Brains ›
   Open in Brain Lab: 在大脑实验室中打开.
 - A seat there is 席位, a team 队伍 (`队伍{number}`, `无队伍`).
+
+## 0.9.5
+
+- Cursor size: 指针大小. The mouse cursor is the pack's word for
+  Pointer: 鼠标指针. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: 显卡, as on the
+  Graphics card row.

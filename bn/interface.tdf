@@ -6629,6 +6629,11 @@
 	bn=Open Annihilation-এর নিজের পর্দা কত বড় আঁকা হয়। স্বয়ংক্রিয় উইন্ডোর উচ্চতার সঙ্গে মানায়।;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	bn=মাউস পয়েন্টার কত বড় করে আঁকা হয়। 100% হলো মূল গেমের মাপ।;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	bn=এক্সপানশন ইনস্টল হচ্ছে;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	bn=দৃশ্য ম্যাপে থাকে, যেমন গেম রাখত। দৃশ্যে ম্যাপের চেয়ে বেশি থাকলে সেটা মাঝে থাকে।;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	bn=উইন্ডোটি চাওয়া কার্ডে নয়, {card}-এ আঁকা হচ্ছে।;
 	}
 
 [This base game is used when the Library closes.]
@@ -13077,6 +13087,11 @@
 [Ctrl]
 	{
 	bn=Ctrl;
+	}
+
+[Cursor size]
+	{
+	bn=পয়েন্টারের মাপ;
 	}
 
 [D]

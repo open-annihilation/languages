@@ -182,3 +182,10 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
 - The Graphics page's headings: 圖形模式, 顯示, 視角, 單位, 特效, 水面.
 - Brain Lab: 大腦實驗室. Library › Brains › Open in Brain Lab: 在大腦實驗室中打開.
 - A seat there is 席位, a team 隊伍 (`隊伍{number}`, `無隊伍`).
+
+## 0.9.5
+
+- Cursor size: 指針大小. The mouse cursor is the pack's word for
+  Pointer: 滑鼠指針. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: 顯卡, as on the
+  Graphics card row.

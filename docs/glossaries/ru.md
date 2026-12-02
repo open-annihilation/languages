@@ -577,3 +577,10 @@ word `Игрок` in front of the slot, so the verb has a gender
 - A seat there is место, a team команда (`Команда {number}`, `Без
   команды`). A count of players or positions takes the colon
   (`стартовых позиций: {players}`), or follows до (`до {players} игроков`).
+
+## 0.9.5
+
+- Cursor size: Размер указателя. The mouse cursor is the pack's word for
+  Pointer: указатель мыши. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: видеокарта, as on the
+  Graphics card row.

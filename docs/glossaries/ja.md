@@ -505,3 +505,10 @@ Caps Lock, F1–F12 and Win stay Latin. The rest:
 - Brain Lab: ブレインラボ, from the pack's ブレイン and ラボ. Library › Brains ›
   Open in Brain Lab: ブレインラボで開く.
 - A seat there is 席, a team チーム (`チーム{number}`, `チームなし`).
+
+## 0.9.5
+
+- Cursor size: ポインターのサイズ. The mouse cursor is the pack's word for
+  Pointer: ポインター. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: カード, as on the
+  Graphics card row.

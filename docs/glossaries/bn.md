@@ -618,3 +618,10 @@ words, used as written here. সেভ, লোড as a verb of a saved game, and
 - Brain Lab: ব্রেইন ল্যাব, from the pack's ব্রেইন and ল্যাব. Library ›
   Brains › Open in Brain Lab: ব্রেইন ল্যাবে খোলো.
 - A seat there is আসন, a team দল (`দল {number}`, `দল নেই`).
+
+## 0.9.5
+
+- Cursor size: পয়েন্টারের মাপ. The mouse cursor is the pack's word for
+  Pointer: পয়েন্টার. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: কার্ড, as on the
+  Graphics card row.

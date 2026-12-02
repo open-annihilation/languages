@@ -6629,6 +6629,11 @@
 	ru=Размер собственных экранов Open Annihilation. «Авто» подбирает его под высоту окна.;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	ru=Насколько крупно рисуется указатель мыши. 100% — размер оригинальной игры.;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	ru=УСТАНОВКА ДОПОЛНЕНИЯ;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	ru=Камера не выходит за пределы карты, как в самой игре. Если карта меньше экрана, она по центру.;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	ru=Окно рисуется на {card}, а не на запрошенной видеокарте.;
 	}
 
 [This base game is used when the Library closes.]
@@ -13077,6 +13087,11 @@
 [Ctrl]
 	{
 	ru=Ctrl;
+	}
+
+[Cursor size]
+	{
+	ru=Размер указателя;
 	}
 
 [D]

@@ -6631,6 +6631,11 @@
 	zh-Hant=Open Annihilation自身介面的繪製大小。“自動”會根據視窗高度選擇。;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	zh-Hant=滑鼠指針繪製的大小。100%為原版遊戲的大小。;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	zh-Hant=正在安裝資料片;
@@ -7044,6 +7049,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	zh-Hant=視野保持在地圖之內，與遊戲原本一致。視野大於地圖時，地圖居中顯示。;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	zh-Hant=視窗在{card}上繪製，而不是所要求的顯卡。;
 	}
 
 [This base game is used when the Library closes.]
@@ -13079,6 +13089,11 @@
 [Ctrl]
 	{
 	zh-Hant=Ctrl;
+	}
+
+[Cursor size]
+	{
+	zh-Hant=指針大小;
 	}
 
 [D]

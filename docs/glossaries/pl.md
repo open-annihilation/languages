@@ -667,3 +667,10 @@ as written here.
   Library › Brains › Open in Brain Lab: Otwórz w Laboratorium mózgów.
 - A seat there is miejsce, a team drużyna (`Drużyna {number}`, `Bez
   drużyny`).
+
+## 0.9.5
+
+- Cursor size: Rozmiar wskaźnika. The mouse cursor is the pack's word for
+  Pointer: wskaźnik. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: karta, as on the
+  Graphics card row.

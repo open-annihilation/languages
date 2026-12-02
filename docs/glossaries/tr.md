@@ -559,3 +559,10 @@ game's own data and in mods, and translating them would hide the unit.
 - Brain Lab: Beyin laboratuvarı, from the pack's beyin and laboratuvar.
   Library › Brains › Open in Brain Lab: Beyin laboratuvarında aç.
 - A seat there is koltuk, a team takım (`Takım {number}`, `Takımsız`).
+
+## 0.9.5
+
+- Cursor size: İşaretçi boyutu. The mouse cursor is the pack's word for
+  Pointer: fare işaretçisi. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: kart, as on the
+  Graphics card row.

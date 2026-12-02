@@ -6629,6 +6629,11 @@
 	uk=Розмір власних екранів Open Annihilation. «Авто» добирає його під висоту вікна.;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	uk=Наскільки великим малюється вказівник миші. 100% — розмір оригінальної гри.;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	uk=ВСТАНОВЛЕННЯ ДОПОВНЕННЯ;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	uk=Камера не виходить за межі мапи, як у самій грі. Якщо мапа менша за екран, її розміщено по центру.;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	uk=Вікно малюється на {card}, а не на запитаній відеокарті.;
 	}
 
 [This base game is used when the Library closes.]
@@ -13077,6 +13087,11 @@
 [Ctrl]
 	{
 	uk=Ctrl;
+	}
+
+[Cursor size]
+	{
+	uk=Розмір вказівника;
 	}
 
 [D]

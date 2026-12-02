@@ -542,3 +542,10 @@ The words Open Annihilation 0.8.5 to 0.8.9 added.
   laboratório. Library › Brains › Open in Brain Lab: Abrir no Laboratório de
   cérebros.
 - A seat there is lugar, a team equipe (`Equipe {number}`, `Sem equipe`).
+
+## 0.9.5
+
+- Cursor size: Tamanho do ponteiro. The mouse cursor is the pack's word for
+  Pointer: ponteiro do mouse. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: placa, as on the
+  Graphics card row.

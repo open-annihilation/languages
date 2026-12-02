@@ -6629,6 +6629,11 @@
 	pt-PT=O tamanho com que os ecrãs do próprio Open Annihilation são desenhados. Auto adapta-se à altura da janela.;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	pt-PT=O tamanho com que o ponteiro do rato é desenhado. 100% é o tamanho do jogo original.;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	pt-PT=A INSTALAR EXPANSÃO;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	pt-PT=A vista fica no mapa, como o jogo a mantinha. Quando cabe mais do que o mapa na vista, este fica centrado.;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	pt-PT=A janela é desenhada em {card}, não na placa pedida.;
 	}
 
 [This base game is used when the Library closes.]
@@ -13075,6 +13085,11 @@
 [Ctrl]
 	{
 	pt-PT=Ctrl;
+	}
+
+[Cursor size]
+	{
+	pt-PT=Tamanho do ponteiro;
 	}
 
 [D]

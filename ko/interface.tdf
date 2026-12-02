@@ -6629,6 +6629,11 @@
 	ko=Open Annihilation 자체 화면을 그리는 크기입니다. ‘자동’은 창 높이에 맞춥니다.;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	ko=마우스 포인터를 그리는 크기입니다. 100%는 원래 게임 크기입니다.;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	ko=확장팩 설치 중;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	ko=원래 게임처럼 화면이 맵 밖으로 나가지 않습니다. 맵 전체보다 넓게 보일 때는 맵이 가운데에 놓입니다.;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	ko=창이 요청한 카드가 아닌 {card}에서 그려집니다.;
 	}
 
 [This base game is used when the Library closes.]
@@ -13077,6 +13087,11 @@
 [Ctrl]
 	{
 	ko=Ctrl;
+	}
+
+[Cursor size]
+	{
+	ko=포인터 크기;
 	}
 
 [D]

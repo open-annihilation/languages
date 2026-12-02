@@ -56,3 +56,10 @@ is `Цифровий блок`. Mouse buttons: `Ліва кнопка`, `Пра�
   МОДОМ: ДО ЛАБОРАТОРІЇ МОЗКІВ.
 - A seat there is місце, a team команда (`Команда {number}`, `Без
   команди`).
+
+## 0.9.5
+
+- Cursor size: Розмір вказівника. The mouse cursor is the pack's word for
+  Pointer: вказівник миші. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: відеокарта, as on the
+  Graphics card row.

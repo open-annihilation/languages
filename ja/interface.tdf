@@ -6629,6 +6629,11 @@
 	ja=Open Annihilation自身の画面を描画する大きさです。「自動」はウィンドウの高さに合わせます。;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	ja=マウスポインターを描く大きさです。100%は元のゲームのサイズです。;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	ja=拡張パックをインストール中;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	ja=元のゲームと同じく、画面はマップ内に留まります。マップより広く表示されるときは中央に配置します。;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	ja=ウィンドウは指定したカードではなく、{card}で描画されています。;
 	}
 
 [This base game is used when the Library closes.]
@@ -13077,6 +13087,11 @@
 [Ctrl]
 	{
 	ja=Ctrl;
+	}
+
+[Cursor size]
+	{
+	ja=ポインターのサイズ;
 	}
 
 [D]

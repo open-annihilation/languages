@@ -6631,6 +6631,11 @@
 	zh-Hans=Open Annihilation自身界面的绘制大小。“自动”会根据窗口高度选择。;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	zh-Hans=鼠标指针绘制的大小。100%为原版游戏的大小。;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	zh-Hans=正在安装资料片;
@@ -7044,6 +7049,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	zh-Hans=视野保持在地图之内，与游戏原本一致。视野大于地图时，地图居中显示。;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	zh-Hans=窗口在{card}上绘制，而不是所请求的显卡。;
 	}
 
 [This base game is used when the Library closes.]
@@ -13079,6 +13089,11 @@
 [Ctrl]
 	{
 	zh-Hans=Ctrl;
+	}
+
+[Cursor size]
+	{
+	zh-Hans=指针大小;
 	}
 
 [D]

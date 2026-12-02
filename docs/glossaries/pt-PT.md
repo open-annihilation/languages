@@ -621,3 +621,10 @@ left is Brazil's; write the right one.
   laboratório. Library › Brains › Open in Brain Lab: Abrir no Laboratório de
   cérebros.
 - A seat there is lugar, a team equipa (`Equipa {number}`, `Sem equipa`).
+
+## 0.9.5
+
+- Cursor size: Tamanho do ponteiro. The mouse cursor is the pack's word for
+  Pointer: ponteiro do rato. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: placa, as on the
+  Graphics card row.

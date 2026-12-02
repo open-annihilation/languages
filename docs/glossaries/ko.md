@@ -428,3 +428,10 @@ Caps Lock, F1–F12 and Win stay Latin. 한/영 stays 한/영.
 - Brain Lab: 브레인 연구소, from the pack's 브레인 and 연구소 (K봇 연구소).
   Library › Brains › Open in Brain Lab: 브레인 연구소에서 열기.
 - A seat there is 자리, a team 팀 (`팀 {number}`, `팀 없음`).
+
+## 0.9.5
+
+- Cursor size: 포인터 크기. The mouse cursor is the pack's word for
+  Pointer: 포인터. 100% stays as the row's choices show it.
+- The window drawn on another graphics card: 카드, as on the
+  Graphics card row.

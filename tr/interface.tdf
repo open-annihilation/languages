@@ -6629,6 +6629,11 @@
 	tr=Open Annihilation kendi ekranlarının çizildiği boyut. Otomatik, pencere yüksekliğine uyar.;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	tr=Fare işaretçisinin ne kadar büyük çizildiği. 100% özgün oyunun boyutudur.;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	tr=GENİŞLEME KURULUYOR;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	tr=Görünüm haritada kalır, oyunun tuttuğu gibi. Görünümde haritadan fazlası varsa harita ortalanır.;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	tr=Pencere istenen kartta değil, {card} üzerinde çiziliyor.;
 	}
 
 [This base game is used when the Library closes.]
@@ -13077,6 +13087,11 @@
 [Ctrl]
 	{
 	tr=Ctrl;
+	}
+
+[Cursor size]
+	{
+	tr=İşaretçi boyutu;
 	}
 
 [D]

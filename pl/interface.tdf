@@ -6629,6 +6629,11 @@
 	pl=Jak duże są rysowane własne ekrany Open Annihilation. Auto dopasowuje się do wysokości okna.;
 	}
 
+[How large the mouse cursor is drawn. 100% is the original game's size.]
+	{
+	pl=Jak duży jest rysowany wskaźnik myszy. 100% to rozmiar oryginalnej gry.;
+	}
+
 [INSTALLING EXPANSION]
 	{
 	pl=INSTALOWANIE DODATKU;
@@ -7042,6 +7047,11 @@
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
 	{
 	pl=Widok zostaje na mapie, jak trzymała go gra. Gdy w widoku jest więcej niż mapa, mapa jest na środku.;
+	}
+
+[The window is drawn on {card}, not the card asked for.]
+	{
+	pl=Okno jest rysowane na {card}, a nie na wybranej karcie.;
 	}
 
 [This base game is used when the Library closes.]
@@ -13077,6 +13087,11 @@
 [Ctrl]
 	{
 	pl=Ctrl;
+	}
+
+[Cursor size]
+	{
+	pl=Rozmiar wskaźnika;
 	}
 
 [D]
