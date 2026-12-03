@@ -19098,7 +19098,7 @@
 
 [Hardware 2D]
 	{
-	tr=Donanım 2D;
+	tr=GPU 2D;
 	}
 
 [Legacy 3D]
@@ -19195,7 +19195,7 @@
 
 [Hardware 2D lets the card scale it evenly.]
 	{
-	tr=Donanım 2D, ekran kartının görüntüyü eşit ölçeklemesini sağlar.;
+	tr=GPU 2D, ekran kartının görüntüyü eşit ölçeklemesini sağlar.;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19215,17 +19215,17 @@
 
 [Hardware 2D for this shared game.]
 	{
-	tr=Bu ortak oyun için Donanım 2D.;
+	tr=Bu ortak oyun için GPU 2D.;
 	}
 
 [Hardware 2D for this replay.]
 	{
-	tr=Bu tekrar için Donanım 2D.;
+	tr=Bu tekrar için GPU 2D.;
 	}
 
 [Hardware 2D takes effect from the next game.]
 	{
-	tr=Donanım 2D sonraki oyundan itibaren geçerli olur.;
+	tr=GPU 2D sonraki oyundan itibaren geçerli olur.;
 	}
 
 [Legacy 3D takes effect from the next game.]
@@ -19240,42 +19240,42 @@
 
 [Hardware 2D in use.]
 	{
-	tr=Donanım 2D kullanımda.;
+	tr=GPU 2D kullanımda.;
 	}
 
 [Hardware 2D in use: the game cannot save files.]
 	{
-	tr=Donanım 2D kullanımda: oyun dosya kaydedemiyor.;
+	tr=GPU 2D kullanımda: oyun dosya kaydedemiyor.;
 	}
 
 [Hardware 2D in use: too little memory for 3D.]
 	{
-	tr=Donanım 2D kullanımda: 3D için bellek çok az.;
+	tr=GPU 2D kullanımda: 3D için bellek çok az.;
 	}
 
 [Hardware 2D in use: 3D stopped for this run.]
 	{
-	tr=Donanım 2D kullanımda: 3D bu çalıştırma için durdu.;
+	tr=GPU 2D kullanımda: 3D bu çalıştırma için durdu.;
 	}
 
 [Hardware 2D in use: 3D failed on this driver.]
 	{
-	tr=Donanım 2D kullanımda: 3D bu sürücüde başarısız oldu.;
+	tr=GPU 2D kullanımda: 3D bu sürücüde başarısız oldu.;
 	}
 
 [Hardware 2D in use: the card lacks a 3D feature.]
 	{
-	tr=Donanım 2D kullanımda: kartta bir 3D özelliği eksik.;
+	tr=GPU 2D kullanımda: kartta bir 3D özelliği eksik.;
 	}
 
 [Hardware 2D on another driver: one failed.]
 	{
-	tr=Başka bir sürücüde Donanım 2D: biri başarısız oldu.;
+	tr=Başka bir sürücüde GPU 2D: biri başarısız oldu.;
 	}
 
 [Hardware 2D; no smoothing when zoomed out here.]
 	{
-	tr=Donanım 2D kullanımda. Burada uzaklaştırınca yumuşatma yok.;
+	tr=GPU 2D kullanımda. Burada uzaklaştırınca yumuşatma yok.;
 	}
 
 [Here the view is drawn as with Software.]
@@ -19369,7 +19369,7 @@
 
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
-	tr=Ekran kartı savaş alanını çizemedi, bu yüzden oyun artık Donanım 2D kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
+	tr=Ekran kartı savaş alanını çizemedi, bu yüzden oyun artık GPU 2D kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
 	}
 
 [Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
