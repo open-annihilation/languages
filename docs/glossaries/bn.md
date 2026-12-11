@@ -625,3 +625,44 @@ words, used as written here. সেভ, লোড as a verb of a saved game, and
   Pointer: পয়েন্টার. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: কার্ড, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- The panels: প্যানেল. The seat bar: আসনের বার, as the pack's উপরের বার.
+  The clock strip's line starts টিক {tick}. The console: কনসোল. The
+  timeline: টাইমলাইন.
+- A tick: টিক, as the pack's photo mode. Step one tick: এক টিক এগোও. Run
+  to tick: টিক পর্যন্ত চালাও, its button Go: যাও. Paused: বিরতি. Normal
+  speed: স্বাভাবিক গতি, Speed {speed}: গতি {speed}.
+- The seat bar's columns: বাহিনী (Army), ফেরত (Refused, as the pack's
+  refused), নির্দেশ (Instructions, the Lua instructions a tick), জমা (Bank,
+  the instructions saved up), Lua মেমরি. A tick's budget: বরাদ্দ.
+- The console's filters: প্রিন্ট, কল, আদেশ, ফেরত, অংশ (brain.section),
+  এলোমেলো সংখ্যা (Random draws, as the pack's random number), থামা (Stops),
+  ডিবাগ (Debug, as ডিবাগ কী), সব আসন.
+- A brain's reload is আবার লোড (ব্রেইন আবার লোড, টিক {tick}-এ আবার লোড
+  হয়েছে). A weapon's Reload in the inspector is রিলোড, the gamer's word,
+  so the two never meet.
+- The unit inspector is titled ইউনিট. Its rows: মালিক, স্বাস্থ্য, নির্মিত,
+  অবস্থান, ভঙ্গি (Stance), ফ্ল্যাগ; its parts: আদেশের সারি, দ্বিতীয় সারি,
+  পথ, অস্ত্র, দেওয়া আদেশ, স্ক্রিপ্টের থ্রেড, টুকরো (a model's pieces);
+  Target লক্ষ্য, Stockpile মজুত.
+- The flags are short lower-case words joined by commas, from the game
+  terms: জীবিত, মরছে, কাঠামো, সশস্ত্র, বিমানঘাঁটি, বাছা যায় না, রাডার
+  সংকেত, জ্যাম করা, আড়াল চালু, আড়াল আটকানো, সক্রিয়, আড়ালে, নির্মাণ ভঙ্গি,
+  ব্যস্ত, চত্বর খোলা, চত্বর খালি করছে (a factory's yard is চত্বর), বহন
+  হচ্ছে, লুকানো.
+- The editor: এডিটর. Its caret: কার্সার, as the pack's Reclaim Cursor.
+  Fold / unfold a block: ব্লক ভাঁজ করো / ব্লকের ভাঁজ খোলো; Unfold all:
+  সব ভাঁজ খোলো. A panel's Collapse / Expand: গুটাও / মেলে ধরো, apart from
+  folding.
+- A pause a brain asks for: brain.debug.pause টিক {tick}-এ থামিয়েছে, the
+  call as written. Ignore pauses: বিরতি উপেক্ষা.
+- Workbench stays as written, the folder's name (Brains/Workbench):
+  {brain}-এর Workbench কপি.
+- A match that cannot start: ব্রেইন ল্যাব শুরু হয়নি: {reason}, each reason
+  a short clause. A brain seated: বসানো (ব্রেইন বসানো যায়নি).
+- The keys: ব্রেইন ল্যাবে বিরতি, ব্রেইন ল্যাবের প্যানেল, পরের / আগের আসনের
+  দৃশ্য, ব্রেইন ল্যাবে পুরো ম্যাপ, ব্রেইন ল্যাবের আঁকা, ব্রেইন ল্যাবের
+  এডিটর. Their descriptions are plain present, as the pack's (দেখায় বা
+  লুকায়).

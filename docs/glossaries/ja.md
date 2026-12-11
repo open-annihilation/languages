@@ -512,3 +512,39 @@ Caps Lock, F1–F12 and Win stay Latin. The rest:
   Pointer: ポインター. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: カード, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- The panels: the seat bar 席バー, the clock strip's buttons, the console
+  コンソール and the timeline タイムライン. Tick: ティック (`ティック{tick}`).
+- The seat bar's columns: 金属, エネルギー, ユニット, 戦力 (Army), 命令,
+  拒否 (Refused), 計算量 (Instructions), 予備 (Bank) and Luaメモリ.
+  Instructions is 計算量, not 命令数, so it does not read as the 命令 column
+  beside it.
+- The console's filters: 出力 (Prints), 呼び出し, 命令, 拒否, セクション, 乱数
+  (Random draws), 停止 (Stops), デバッグ, 全席 (All seats). The editor's
+  `{count}` pauses row points at the same デバッグ.
+- The clock: 一時停止, 再開, ステップ, Run to tick ティックまで進める (also the
+  key's name) and its Go 実行; 一時停止を無視 (Ignore pauses); 一時停止中,
+  ティック{tick}まで進行中, ティック{tick}まで再実行中 (a replay to a tick, not a
+  リプレイ file); 通常速度, 速度{speed}.
+- Reload of a brain's code: 再読み込み, also the Reload brain button and
+  key. A weapon's Reload in the inspector: 装填.
+- The unit inspector: ユニット, 所有者, 体力, 完成度 (Built), 位置, スタンス,
+  フラグ, 命令予約 and 副命令予約 (the glossary's 予約 for a queue), 経路,
+  武器 › 装填, 目標, 備蓄, 受けた命令 (Orders given), スクリプトスレッド, 部品.
+- Flags: short nouns or 〜中, joined by 、 as the engine joins them:
+  生存, 破壊中, 建物, 武装, 航空基地, 選択不可, レーダー探知, 被妨害, クロークオン,
+  クローク固定, 起動中, クローク中, 建設姿勢, 作業中, ヤード開放, ヤード退避中,
+  輸送中, 非表示.
+- The editor: エディター. Fold / unfold: 折りたたむ / 展開 (ブロックを折りたたむ,
+  ブロックを展開, すべて展開), also a panel's Collapse / Expand. The caret is
+  カーソル. Workbench stays as written, the folder's name
+  (`Workbenchにある{brain}のコピー`).
+- A brain.debug.pause stop: `brain.debug.pauseによりティック{tick}で一時停止`.
+- Reasons after a colon keep the plain past or negative and no `。`
+  (`対戦を作成できませんでした`, `{file}を読み取れません`), as the pack's other
+  reasons do. A brain takes its seat: 席に着ける.
+- Keys: ブレインラボの一時停止, 1ティック進める (as photo mode's Step a tick),
+  ブレインラボのパネル, 次の席の視点, 前の席の視点, ブレインラボのマップ全体,
+  ブレインラボの描画, ブレインラボのエディター, 再読み込み; descriptions end in `。`.

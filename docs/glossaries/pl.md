@@ -674,3 +674,49 @@ as written here.
   Pointer: wskaźnik. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: karta, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- A tick is takt, as in photo mode (`Takt {tick}`, `w takcie {tick}`, `do
+  taktu {tick}`). The Brain Lab match is a partia.
+- The panels: the seat bar is pasek miejsc, its columns Armia, Odrzucone,
+  Instrukcje (the Lua instructions a tick), Rezerwa (the brain's
+  instruction bank) and Pam. Lua, which the game's own font draws narrower
+  than Pamięć Lua, so the seat bar fits more at 640x480. The console keeps
+  Konsola; its filters are Wydruki, Wywołania, Rozkazy, Odrzucone, Sekcje,
+  Losowania, Zatrzymania, Diagnostyka and Wszystkie miejsca. The timeline
+  is Oś czasu.
+- The clock strip: Pauza / Wznów / Krok, Graj do taktu with its button
+  Start, Edytor, Wczytaj ponownie and Ignoruj pauzy. The clock's states:
+  Pauza, Granie do taktu {tick}, Powtarzanie do taktu {tick}, Normalna
+  prędkość, Prędkość {speed}.
+- Reload, a brain's code: wczytać ponownie (`Wczytaj ponownie`,
+  `Wczytano ponownie w takcie {tick}.`, `ponowne wczytanie`). A weapon's
+  reload in the inspector is Przeładowanie, a different word.
+- A panel collapses and expands: Zwiń / Rozwiń. A Lua block folds the
+  same way: Zwiń blok, Rozwiń blok, Rozwiń wszystko.
+- The unit inspector is titled Jednostka. Its rows: Właściciel, Zdrowie,
+  Zbudowano, Pozycja, Postawa, Flagi, Kolejka rozkazów, Kolejka
+  dodatkowa, Trasa, Cel, Zapas (a weapon's stockpile), Wydane rozkazy,
+  Wątki skryptu, Części. A script thread Działa, Śpi do taktu {tick},
+  Czeka na obrót / ruch {piece}.
+- The flags are short lower-case words, feminine to agree with
+  jednostka (a piece's ukryta with część): żywa, ginie, budynek,
+  uzbrojona, lądowisko, nie do zaznaczenia, kontakt radarowy,
+  zagłuszona, maskowanie wł., maskowanie zablokowane, aktywna,
+  zamaskowana, postawa budowy, zajęta, plac otwarty, czyści plac,
+  przewożona.
+- The editor is Edytor; the text cursor is kursor. A pause by
+  brain.debug.pause: `Wstrzymano w takcie {tick} przez
+  brain.debug.pause`.
+- Workbench stays as written, as the folder's name: `w folderze
+  Workbench`.
+- A reason after "could not start:" or in a file error starts in lower
+  case, with the slot after its noun (`nie można odczytać pliku {file}`,
+  `mapa {map} nie jest zainstalowana`). A brain in a slot is `mózg
+  {brain}`.
+- The keys name Brain Lab as `w Laboratorium mózgów` or in the genitive:
+  Pauza w Laboratorium mózgów, Krok o jeden takt, Panele Laboratorium
+  mózgów, Widok następnego / poprzedniego miejsca, Cała mapa w
+  Laboratorium mózgów, Rysunki w Laboratorium mózgów, Edytor
+  Laboratorium mózgów.

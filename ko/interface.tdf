@@ -19396,21 +19396,6 @@
 	ko=모든 자리가 컴퓨터;
 	}
 
-[{map} · up to {players} players]
-	{
-	ko={map} · 최대 {players}명;
-	}
-
-[Previous map]
-	{
-	ko=이전 맵;
-	}
-
-[Next map]
-	{
-	ko=다음 맵;
-	}
-
 [Seats]
 	{
 	ko=자리;
@@ -19464,4 +19449,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	ko=대전 중에는 Tab과 Shift+Tab으로 각 자리의 시점을, Q로 맵 전체를 봅니다.;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	ko=맵 선택…;
+	}
+
+[{players} players · {size}]
+	{
+	ko=플레이어 {players}명 · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	ko=시작 위치 {count}곳. 자리에 포인터를 올리면 그 자리의 시작 위치를 보여 줍니다.;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	ko=무작위 시작 위치: 각 자리는 이 {count}곳 중 한 곳에서 시작합니다.;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	ko=자리 {number}: {position}번 시작 위치에서 시작합니다.;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	ko=이 맵에는 자리 {number}의 시작 위치가 없습니다.;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	ko=이 맵은 최대 {players}명까지라 자리 {number}에서는 플레이할 수 없습니다.;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	ko=자리 {number}: 이 {count}곳 중 한 곳에서 무작위로 시작합니다.;
+	}
+
+[This map's start positions could not be read.]
+	{
+	ko=이 맵의 시작 위치를 읽을 수 없습니다.;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	ko=브레인 연구소 · 모드 없음;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	ko=브레인 연구소 · {mod} 플레이 중;
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	ko=브레인 연구소를 시작하지 못했습니다: {reason};
+	}
+
+[{file} cannot be read]
+	{
+	ko={file} 파일을 읽을 수 없음;
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	ko={file} 파일이 {size} KiB를 넘음;
+	}
+
+[{file}: {reason}]
+	{
+	ko={file}: {reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	ko=자리 {number}: 진영 {side}번이 이 게임의 진영 {count}개 중에 없음;
+	}
+
+[the map {map} is not installed]
+	{
+	ko={map} 맵이 설치되어 있지 않음;
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	ko={map} 맵의 시작 위치는 {count}곳으로 자리 {seats}개보다 적음;
+	}
+
+[the match could not be built]
+	{
+	ko=대전을 만들 수 없음;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	ko=자리 {number}: {brain} 브레인이 자리를 맡지 못함: {reason};
+	}
+
+[the brain could not be seated]
+	{
+	ko=브레인이 자리를 맡지 못함;
+	}
+
+[the match view could not open]
+	{
+	ko=대전 화면을 열 수 없음;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	ko=병력;
+	}
+
+[Refused]
+	{
+	ko=거부;
+	}
+
+[Instructions]
+	{
+	ko=연산량;
+	}
+
+[Bank]
+	{
+	ko=예비;
+	}
+
+[Lua memory]
+	{
+	ko=Lua 메모리;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	ko=최근 {ticks}틱 중 한 틱에 쓴 연산량의 최댓값과 한 틱의 한도;
+	}
+
+[Timeline]
+	{
+	ko=타임라인;
+	}
+
+[Prints]
+	{
+	ko=출력;
+	}
+
+[Calls]
+	{
+	ko=호출;
+	}
+
+[Sections]
+	{
+	ko=섹션;
+	}
+
+[Random draws]
+	{
+	ko=난수;
+	}
+
+[Stops]
+	{
+	ko=중단;
+	}
+
+[Debug]
+	{
+	ko=디버그;
+	}
+
+[All seats]
+	{
+	ko=모든 자리;
+	}
+
+[Run to tick]
+	{
+	ko=틱까지 진행;
+	}
+
+[Go]
+	{
+	ko=실행;
+	}
+
+[Tick {tick}]
+	{
+	ko=틱 {tick};
+	}
+
+[Paused]
+	{
+	ko=일시 정지됨;
+	}
+
+[Running to tick {tick}]
+	{
+	ko=틱 {tick}까지 진행 중;
+	}
+
+[Replaying to tick {tick}]
+	{
+	ko=틱 {tick}까지 재실행 중;
+	}
+
+[Normal speed]
+	{
+	ko=보통 속도;
+	}
+
+[Speed {speed}]
+	{
+	ko=속도 {speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	ko=틱 {tick}에 다시 불러오기로 변경됨;
+	}
+
+[Editor]
+	{
+	ko=편집기;
+	}
+
+[Reload brain]
+	{
+	ko=다시 불러오기;
+	}
+
+[Ignore pauses]
+	{
+	ko=일시 정지 무시;
+	}
+
+[No seat plays a brain.]
+	{
+	ko=브레인이 맡은 자리가 없습니다.;
+	}
+
+[Collapse]
+	{
+	ko=접기;
+	}
+
+[Expand]
+	{
+	ko=펼치기;
+	}
+
+[Drag to move]
+	{
+	ko=드래그하여 이동;
+	}
+
+[Drag to resize]
+	{
+	ko=드래그하여 크기 조절;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	ko=유닛;
+	}
+
+[Owner]
+	{
+	ko=소유자;
+	}
+
+[Health]
+	{
+	ko=체력;
+	}
+
+[Built]
+	{
+	ko=완성도;
+	}
+
+[Position]
+	{
+	ko=위치;
+	}
+
+[Stance]
+	{
+	ko=태세;
+	}
+
+[Flags]
+	{
+	ko=플래그;
+	}
+
+[Order queue]
+	{
+	ko=명령 대기열;
+	}
+
+[Secondary queue]
+	{
+	ko=보조 대기열;
+	}
+
+[Path]
+	{
+	ko=경로;
+	}
+
+[Searching for a route]
+	{
+	ko=경로 탐색 중;
+	}
+
+[Reload]
+	{
+	ko=재장전;
+	}
+
+[Target]
+	{
+	ko=목표;
+	}
+
+[Stockpile]
+	{
+	ko=비축;
+	}
+
+[Orders given]
+	{
+	ko=받은 명령;
+	}
+
+[Script threads]
+	{
+	ko=스크립트 스레드;
+	}
+
+[Pieces]
+	{
+	ko=부품;
+	}
+
+[No script]
+	{
+	ko=스크립트 없음;
+	}
+
+[Gone at tick {tick}]
+	{
+	ko=틱 {tick}에 사라짐;
+	}
+
+[Running]
+	{
+	ko=실행 중;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	ko=틱 {tick}까지 슬립;
+	}
+
+[Waiting for {piece} to turn]
+	{
+	ko={piece} 회전 대기;
+	}
+
+[Waiting for {piece} to move]
+	{
+	ko={piece} 이동 대기;
+	}
+
+[Waiting for a script it called]
+	{
+	ko=호출한 스크립트 대기;
+	}
+
+[More orders not shown]
+	{
+	ko=나머지 명령 생략;
+	}
+
+[live]
+	{
+	ko=생존;
+	}
+
+[dying]
+	{
+	ko=파괴 중;
+	}
+
+[structure]
+	{
+	ko=건물;
+	}
+
+[armed]
+	{
+	ko=무장;
+	}
+
+[air base]
+	{
+	ko=항공 기지;
+	}
+
+[not selectable]
+	{
+	ko=선택 불가;
+	}
+
+[radar contact]
+	{
+	ko=레이더 탐지;
+	}
+
+[jammed]
+	{
+	ko=교란됨;
+	}
+
+[cloak on]
+	{
+	ko=은폐 켜짐;
+	}
+
+[cloak locked]
+	{
+	ko=은폐 고정;
+	}
+
+[active]
+	{
+	ko=활성화됨;
+	}
+
+[cloaked]
+	{
+	ko=은폐됨;
+	}
+
+[build stance]
+	{
+	ko=건설 자세;
+	}
+
+[busy]
+	{
+	ko=작업 중;
+	}
+
+[yard open]
+	{
+	ko=야드 열림;
+	}
+
+[clearing its yard]
+	{
+	ko=야드 비우는 중;
+	}
+
+[carried]
+	{
+	ko=수송 중;
+	}
+
+[hidden]
+	{
+	ko=숨김;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	ko=열린 파일이 없습니다.;
+	}
+
+[Click in the text to type]
+	{
+	ko=텍스트를 클릭해 입력;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	ko=입력 중: Esc로 키 반환;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	ko=Workbench의 {brain} 사본을 편집하고 있습니다.;
+	}
+
+[Saved {file}.]
+	{
+	ko={file} 파일을 저장했습니다.;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	ko=디스크의 {file} 파일이 바뀌었습니다. 편집한 내용은 그대로 유지합니다.;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	ko={file} 파일 {line}번째 줄: 이 브레인의 파일이 아님;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	ko=brain.debug.pause로 틱 {tick}에서 일시 정지됨;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	ko=brain.debug.pause로 틱 {tick}에서 일시 정지됨: {message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	ko=일시 정지 {count}건 더: 콘솔의 디버그 줄 참조;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	ko=틱 {tick}에서 다시 불러왔습니다.;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	ko=틱 {tick}에서 다시 불러오지 못함: {reason};
+	}
+
+[{folder} is not a folder]
+	{
+	ko={folder}: 폴더가 아님;
+	}
+
+[{folder} cannot be listed]
+	{
+	ko={folder} 폴더의 목록을 읽을 수 없음;
+	}
+
+[{file} is not a text file]
+	{
+	ko={file} 파일은 텍스트 파일이 아님;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	ko={file} 파일이 {size} MiB를 넘음;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	ko={file} 파일은 UTF-8 텍스트가 아님;
+	}
+
+[{file} cannot be written]
+	{
+	ko={file} 파일에 쓸 수 없음;
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	ko={file} 파일에 쓸 수 없음: {reason};
+	}
+
+[the file does not compile]
+	{
+	ko=파일을 컴파일할 수 없음;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	ko=Workbench에 {brain} 사본을 만들 수 없음;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	ko={file} 파일을 Workbench에 복사할 수 없음;
+	}
+
+[the brain could not be read]
+	{
+	ko=브레인을 읽을 수 없음;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	ko=브레인 연구소 일시 정지;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	ko=브레인 연구소 대전을 일시 정지하거나 계속 진행합니다.;
+	}
+
+[Step one tick]
+	{
+	ko=한 틱 진행;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	ko=브레인 연구소 대전을 일시 정지하고 한 틱 진행합니다.;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	ko=브레인 연구소 대전을 진행할 목표 틱을 입력합니다.;
+	}
+
+[Brain Lab panels]
+	{
+	ko=브레인 연구소 패널;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	ko=자리 표시줄, 콘솔, 타임라인을 표시하거나 숨깁니다.;
+	}
+
+[Next seat's view]
+	{
+	ko=다음 자리 시점;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	ko=브레인 연구소의 다음 자리 시점을 보여 줍니다.;
+	}
+
+[Previous seat's view]
+	{
+	ko=이전 자리 시점;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	ko=브레인 연구소의 이전 자리 시점을 보여 줍니다.;
+	}
+
+[Brain Lab whole map]
+	{
+	ko=브레인 연구소 맵 전체;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	ko=브레인 연구소에서 맵 전체와 모든 유닛을 보여 줍니다.;
+	}
+
+[Brain Lab drawing]
+	{
+	ko=브레인 연구소 그림;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	ko=브레인이 전장 위에 그린 것을 표시하거나 숨깁니다.;
+	}
+
+[Brain Lab editor]
+	{
+	ko=브레인 연구소 편집기;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	ko=자리의 브레인을 편집기로 열거나 편집기를 닫습니다.;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	ko=파일이 바뀐 브레인을 다음 틱 전에 다시 불러옵니다.;
+	}
+
+[Fold block]
+	{
+	ko=블록 접기;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	ko=편집기 커서가 있는 Lua 블록을 접습니다.;
+	}
+
+[Unfold block]
+	{
+	ko=블록 펼치기;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	ko=편집기 커서가 있는 줄의 접힌 블록을 펼칩니다.;
+	}
+
+[Unfold all]
+	{
+	ko=모두 펼치기;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	ko=편집기에 표시된 파일의 블록을 모두 펼칩니다.;
 	}

@@ -63,3 +63,48 @@ is `Цифровий блок`. Mouse buttons: `Ліва кнопка`, `Пра�
   Pointer: вказівник миші. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: відеокарта, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- A tick is такт, as in replays (`Такт {tick}`, `до такту {tick}`, `на
+  такті {tick}`). The clock line's states: Пауза, Гра до такту {tick},
+  Повтор до такту {tick} (replayed from tick 0), Звичайна швидкість,
+  Швидкість {speed}. Run to tick: Грати до такту, its button Пуск. Ignore
+  pauses: Без пауз.
+- Reloading a brain's code is перезавантаження (Перезавантажити мозок,
+  Перезавантажено на такті {tick}, Змінено перезавантаженням на такті
+  {tick}); a weapon's reload is Перезарядка.
+- The seat bar is панель місць; its new columns are Армія, Відмови, Інстр.
+  (instructions; the timeline's graph too), Резерв (the instruction bank,
+  not resource storage) and Пам. Lua, short so that the existing columns
+  keep more of their headings at 640x480. The console's filters: Вивід,
+  Виклики, Накази, Відмови, Розділи (brain.section), Випадкові числа,
+  Зупинки (a brain stopped), Налагодження, Усі місця. The timeline is
+  Шкала часу.
+- A panel's buttons: Згорнути, Розгорнути; its grips: Перетягуй, щоб
+  перемістити / змінити розмір.
+- The unit inspector's title is Підрозділ, as the seat bar's Підрозділи.
+  Its rows and parts: Власник, Здоровʼя, Збудовано, Позиція, Режим (the
+  stances), Прапорці, Черга наказів, Друга черга, Шлях, Перезарядка, Ціль,
+  Боєзапас, Віддані накази, Потоки скрипту, Деталі. A thread Виконується,
+  Спить до такту {tick} or Чекає повороту / руху {piece}. The keys'
+  descriptions keep юніти, as the other key descriptions do.
+- The flags are short lower-case words, masculine for the unit: живий,
+  гине, споруда, озброєний, авіабаза, не виділяється, радарна позначка,
+  заглушений, маскування увімк., маскування заблоковано, активний,
+  замаскований, поза будування, зайнятий, майданчик відкрито, звільняє
+  майданчик, перевозиться. A piece is прихована.
+- The editor is Редактор. Fold and unfold a block of Lua: Згорнути блок,
+  Розгорнути блок, Розгорнути все; the caret is курсор.
+- A pause a brain asks for: Пауза на такті {tick} за викликом
+  brain.debug.pause. brain.debug.pause, Lua, Esc and UTF-8 stay as written.
+- Workbench stays as written, the folder's name: копія мозку {brain} у
+  Workbench.
+- A file the editor cannot use puts the file's slot first with an
+  impersonal verb (`{file} не вдається прочитати`) or a dash (`{file} — не
+  папка`). A reason after a colon is lower case.
+- The keys' names: Пауза в Лабораторії мозків, Крок на один такт (Крок на
+  такт is photo mode's), Панелі Лабораторії мозків, Вигляд наступного /
+  попереднього місця, Уся мапа в Лабораторії мозків, Малюнки в Лабораторії
+  мозків, Редактор Лабораторії мозків. A count takes the colon (`Стартових
+  позицій: {count}`, `Ще пауз: {count}`).

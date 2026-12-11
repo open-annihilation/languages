@@ -566,3 +566,47 @@ game's own data and in mods, and translating them would hide the unit.
   Pointer: fare işaretçisi. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: kart, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- A tick is adım, as everywhere in the pack (`Adım {tick}`, `{tick}.
+  adımda`, `{tick}. adıma kadar`). The ordinal dot keeps every suffix off
+  the slot. Step one tick: Tek adım ilerle, beside photo mode's Bir adım
+  ilerle. The Brain Lab match is a maç.
+- The panels: the seat bar is koltuk çubuğu, its columns Ordu, Reddedilen,
+  Komutlar (the Lua instructions a tick), Birikim (the brain's instruction
+  bank) and Bellek (Lua memory), which the game's own font draws narrower
+  than Lua belleği, so the seat bar fits at 640x480. The console keeps
+  Konsol; its filters are Çıktılar, Çağrılar, Emirler, Reddedilen,
+  Bölümler, Rastgele çekimler, Durmalar, Hata ayıklama and Tüm koltuklar.
+  The timeline is Zaman çizelgesi.
+- The clock strip: Duraklat / Sürdür / Adım, Adıma git with its button
+  Git, Düzenleyici, Yeniden yükle and Duraklamaları atla. The clock's
+  states: Duraklatıldı, {tick}. adıma gidiliyor, {tick}. adıma kadar
+  yeniden oynatılıyor, Normal hız, Hız {speed}.
+- Reload, a brain's code: yeniden yükle (`{tick}. adımda yeniden
+  yüklendi.`). A weapon's reload in the inspector is Dolum, a different
+  word.
+- A panel collapses and expands: Daralt / Genişlet. A Lua block folds the
+  same way: Bloğu daralt, Bloğu genişlet, Tümünü genişlet.
+- The unit inspector is titled Birim. Its rows: Sahip, Sağlık, Tamamlanma
+  (how far built), Konum, Duruş, Bayraklar, Emir sırası, İkincil sıra,
+  Rota, Hedef, Stok (a weapon's stockpile), Verilen emirler, Betik iş
+  parçacıkları, Parçalar. A unit script is a betik, as elsewhere in the
+  pack.
+- The flags are short lower-case words: canlı, ölüyor, yapı, silahlı,
+  uçak pisti, seçilemez, radar teması, karıştırılmış, gizlenme açık,
+  gizlenme kilitli, etkin, gizli, inşa duruşu, meşgul, alan açık, alanını
+  boşaltıyor, taşınıyor. A hidden piece is saklı, so it is not cloaked's
+  gizli.
+- The editor is Düzenleyici; the text cursor is imleç. A pause by
+  brain.debug.pause: `{tick}. adımda brain.debug.pause ile
+  duraklatıldı`.
+- Workbench stays as written, as the folder's name (`{brain} beyninin
+  Workbench kopyası`, `Workbench klasörüne`).
+- A reason after "could not start:" starts in lower case. A slot takes
+  no suffix: `{map} haritası`, `{brain} beyni`, `{piece} parçasının`,
+  `{position} numaralı yer`.
+- The keys: Beyin laboratuvarını duraklat, Beyin laboratuvarı panelleri,
+  Sonraki / Önceki koltuğun görünümü, Beyin laboratuvarında tüm harita,
+  Beyin laboratuvarı çizimleri, Beyin laboratuvarı düzenleyicisi.

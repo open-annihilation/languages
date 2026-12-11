@@ -584,3 +584,48 @@ word `Игрок` in front of the slot, so the verb has a gender
   Pointer: указатель мыши. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: видеокарта, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- A tick is такт, as in replays (`Такт {tick}`, `до такта {tick}`, `на
+  такте {tick}`). The clock line's states: Пауза, Игра до такта {tick},
+  Повтор до такта {tick} (replayed from tick 0), Обычная скорость, Скорость
+  {speed}. Run to tick: Играть до такта, its button Пуск. Ignore pauses: Без
+  пауз.
+- Reloading a brain's code is перезагрузка (Перезагрузить мозг,
+  Перезагружено на такте {tick}, Изменено перезагрузкой на такте {tick}); a
+  weapon's reload is Перезарядка.
+- The seat bar is панель мест; its new columns are Армия, Отказы, Инстр.
+  (instructions; the timeline's graph too), Резерв (the instruction bank,
+  not resource storage) and Пам. Lua, short so that the existing columns
+  keep more of their headings at 640x480. The console's filters: Вывод,
+  Вызовы, Приказы, Отказы, Разделы (brain.section), Случайные числа,
+  Остановки (a brain stopped), Отладка, Все места. The timeline is Шкала
+  времени.
+- A panel's buttons: Свернуть, Развернуть; its grips: Перетащите, чтобы
+  переместить / изменить размер.
+- The unit inspector's title is Юнит. Its rows and parts: Владелец,
+  Здоровье, Построено, Позиция, Режим (the stances), Флаги, Очередь
+  приказов, Вторая очередь, Путь, Перезарядка, Цель, Боезапас, Отданные
+  приказы, Потоки скрипта, Детали. A thread Выполняется, Спит до такта
+  {tick} or Ждёт поворота / движения {piece}.
+- The flags are short lower-case words, a short adjective or participle
+  where one exists, masculine for the unit: жив, гибнет, сооружение,
+  вооружён, авиабаза, не выделяется, радарная отметка, заглушён, маскировка
+  вкл., маскировка заблокирована, активен, замаскирован, поза стройки,
+  занят, площадка открыта, освобождает площадку, перевозится. A piece is
+  скрыта.
+- The editor is Редактор. Fold and unfold a block of Lua: Свернуть блок,
+  Развернуть блок, Развернуть всё; the caret is курсор.
+- A pause a brain asks for: Пауза на такте {tick} по вызову
+  brain.debug.pause. brain.debug.pause, Lua, Esc and UTF-8 stay as written.
+- Workbench stays as written, the folder's name: копия мозга {brain} в
+  Workbench.
+- A file the editor cannot use puts the file's slot first with an
+  impersonal verb (`{file} не удаётся прочитать`) or a dash (`{file} — не
+  папка`). A reason after a colon is lower case.
+- The keys' names: Пауза в Лаборатории мозгов, Шаг на один такт (Шаг на
+  такт is photo mode's), Панели Лаборатории мозгов, Вид следующего /
+  предыдущего места, Вся карта в Лаборатории мозгов, Рисунки в Лаборатории
+  мозгов, Редактор Лаборатории мозгов. A count takes the colon (`Стартовых
+  позиций: {count}`, `Ещё пауз: {count}`).

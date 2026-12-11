@@ -189,3 +189,43 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
   Pointer: 滑鼠指針. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: 顯卡, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- A tick is the pack's 邏輯幀, in full: `邏輯幀{tick}` on the clock, Run to
+  tick 運行至邏輯幀. Step one tick is 前進一個邏輯幀, as the photo keys'
+  Advances one tick; Step a tick keeps 單步前進.
+- The panels: the seat bar 席位欄, the console 控制臺 and the timeline
+  時間軸, Taiwan's word. Collapse 收合, Expand 展開; Drag to move 拖動以移動,
+  Drag to resize 拖動以調整大小.
+- The seat bar's columns: 軍隊, 被拒, 指令 (a Lua instruction, never 命令,
+  the unit order), 儲備 (the bank), Lua記憶體.
+- The console's filters: 輸出, 呼叫, 命令, 被拒, 區段 (brain.section),
+  隨機數, 停止, 偵錯; 所有席位. The pause rows name the 偵錯 filter in “”.
+  Taiwan's 呼叫 for a call and 偵錯 for debug, where the simplified pack
+  says 调用 and 调试.
+- Run to tick's button Go: 前往, not 運行, the pack's Run. Paused 已暫停;
+  Replaying to tick 正在重播至邏輯幀, as the match is played again, not a
+  回放 from the Replays section.
+- A brain's reload is 重新載入: Reload brain 重新載入大腦. A weapon's reload
+  in the inspector is 裝填.
+- A brain takes a seat: 入座 (`大腦未能入座`); a seat a brain plays is
+  由大腦執掌.
+- The unit inspector: Unit 單位, Owner 所屬, Health 生命值, Built 建造進度,
+  Position 位置, Stance 姿態, Flags 旗標 (Taiwan's word), Order queue
+  命令佇列, Secondary queue 次要佇列, Path 路徑, Target 目標, Stockpile 庫存,
+  Orders given 下達的命令, Script threads 腳本執行緒, Pieces 部件.
+- A unit's flags are two to four hanzi each, joined by the engine's commas:
+  存活, 瀕死, 建築, 武裝, 機場, 不可選, 雷達光點, 被干擾, 隱形開啟,
+  隱形鎖定, 已啟用, 已隱形, 建造姿態, 忙碌, 場地開放, 清理場地, 被運載;
+  a hidden piece 隱藏.
+- The editor 編輯器. A block of Lua is 程式碼區塊: Fold block 摺疊程式碼區塊,
+  Unfold block 展開程式碼區塊, Unfold all 全部展開. The caret is 游標. A
+  text file is 文字檔案, UTF-8 text UTF-8文字.
+- A pause by `brain.debug.pause`: `已在邏輯幀{tick}由brain.debug.pause暫停`;
+  Ignore pauses 忽略暫停. The Lua name stays as written.
+- Workbench stays as written, the name of the `Brains/Workbench` folder:
+  `{brain}在Workbench中的副本`.
+- The keys are 大腦實驗室 and the thing: 大腦實驗室暫停, 大腦實驗室面板,
+  大腦實驗室整張地圖, 大腦實驗室繪圖, 大腦實驗室編輯器; a seat's view is
+  席位的視角. Their descriptions end with no 。.

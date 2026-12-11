@@ -435,3 +435,41 @@ Caps Lock, F1–F12 and Win stay Latin. 한/영 stays 한/영.
   Pointer: 포인터. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: 카드, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- The panels: the seat bar 자리 표시줄 (as the resource bar's 자원 표시줄),
+  the clock strip's buttons, the console 콘솔 and the timeline 타임라인.
+  Tick: 틱 (`틱 {tick}`, `{ticks}틱`).
+- The seat bar's columns: 금속, 에너지, 유닛, 병력 (Army), 명령, 거부
+  (Refused), 연산량 (Instructions), 예비 (Bank) and Lua 메모리.
+  Instructions is 연산량, not 명령어, so it does not read as the 명령 column
+  beside it.
+- The console's filters: 출력 (Prints), 호출, 명령, 거부, 섹션, 난수 (Random
+  draws), 중단 (Stops, as a brain that stopped is 중단), 디버그, 모든 자리.
+  The editor's `{count}` pauses row points at the same 디버그.
+- The clock: 일시 정지, 재개, 한 틱 진행, Run to tick 틱까지 진행 (also the
+  key's name) and its Go 실행; 일시 정지 무시 (Ignore pauses); 일시 정지됨,
+  틱 {tick}까지 진행 중, 틱 {tick}까지 재실행 중 (a replay to a tick, not a
+  리플레이 file); 보통 속도, 속도 {speed}.
+- Reload of a brain's code: 다시 불러오기, also the Reload brain button and
+  key, as the pack reloads a mod's data. A weapon's Reload in the
+  inspector: 재장전.
+- The unit inspector: 유닛, 소유자, 체력, 완성도 (Built), 위치, 태세 (Stance),
+  플래그, 명령 대기열 and 보조 대기열, 경로, 무기 › 재장전, 목표, 비축,
+  받은 명령 (Orders given), 스크립트 스레드, 부품.
+- Flags: short nouns or `-됨 / 중` fragments, joined by commas: 생존, 파괴 중,
+  건물, 무장, 항공 기지, 선택 불가, 레이더 탐지, 교란됨, 은폐 켜짐, 은폐 고정,
+  활성화됨, 은폐됨, 건설 자세, 작업 중, 야드 열림, 야드 비우는 중, 수송 중,
+  숨김.
+- The editor: 편집기. Fold / unfold: 접기 / 펼치기 (블록 접기, 블록 펼치기,
+  모두 펼치기), also a panel's Collapse / Expand. The caret is 커서.
+  Workbench stays as written, the folder's name (`Workbench의 {brain} 사본`).
+- A brain.debug.pause stop: `brain.debug.pause로 틱 {tick}에서 일시 정지됨`.
+- Reasons after a colon take the nominal `-음` ending (`대전을 만들 수 없음`),
+  and a path is followed by 파일 (`{file} 파일을 읽을 수 없음`) so no paired
+  particle is needed. A brain takes its seat: 자리를 맡다, as the pack's
+  "the engine plays this seat".
+- Keys: 브레인 연구소 일시 정지, 한 틱 진행 (as the clock's Step), 브레인 연구소
+  패널, 다음 자리 시점, 이전 자리 시점, 브레인 연구소 맵 전체, 브레인 연구소 그림,
+  브레인 연구소 편집기, 다시 불러오기; descriptions end in `.`.

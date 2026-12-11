@@ -19387,21 +19387,6 @@
 	uk=На всіх місцях — компʼютер;
 	}
 
-[{map} · up to {players} players]
-	{
-	uk={map} · до {players} гравців;
-	}
-
-[Previous map]
-	{
-	uk=Попередня мапа;
-	}
-
-[Next map]
-	{
-	uk=Наступна мапа;
-	}
-
 [Seats]
 	{
 	uk=Місця;
@@ -19455,4 +19440,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	uk=У бою Tab і Shift+Tab — вигляд кожного місця, Q — уся мапа.;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	uk=Обрати мапу…;
+	}
+
+[{players} players · {size}]
+	{
+	uk=Гравців: {players} · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	uk=Стартових позицій: {count}. Наведи на місце, щоб побачити його старт.;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	uk=Випадкові стартові позиції: кожне місце стартує на одній із цих {count}.;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	uk=Місце {number} стартує на позиції {position}.;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	uk=Місце {number} не має стартової позиції на цій мапі.;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	uk=На цій мапі до {players} гравців, тож місце {number} не може грати.;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	uk=Місце {number} стартує на випадковій із цих {count}.;
+	}
+
+[This map's start positions could not be read.]
+	{
+	uk=Не вдалося прочитати стартові позиції цієї мапи.;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	uk=Лабораторія мозків · Без моду;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	uk=Лабораторія мозків · мод {mod};
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	uk=Лабораторія мозків не запустилася: {reason};
+	}
+
+[{file} cannot be read]
+	{
+	uk={file} не вдається прочитати;
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	uk={file} більший за {size} КіБ;
+	}
+
+[{file}: {reason}]
+	{
+	uk={file}: {reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	uk=місце {number}: сторони {side} немає в цій грі (сторін: {count});
+	}
+
+[the map {map} is not installed]
+	{
+	uk=мапу {map} не встановлено;
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	uk=на мапі {map} стартових позицій менше, ніж місць: {count} із {seats};
+	}
+
+[the match could not be built]
+	{
+	uk=не вдалося створити бій;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	uk=місце {number}: мозок {brain} не підключився: {reason};
+	}
+
+[the brain could not be seated]
+	{
+	uk=не вдалося підключити мозок;
+	}
+
+[the match view could not open]
+	{
+	uk=не відкрився екран бою;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	uk=Армія;
+	}
+
+[Refused]
+	{
+	uk=Відмови;
+	}
+
+[Instructions]
+	{
+	uk=Інстр.;
+	}
+
+[Bank]
+	{
+	uk=Резерв;
+	}
+
+[Lua memory]
+	{
+	uk=Пам. Lua;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	uk=Максимум інструкцій за один такт із його бюджету. Останніх тактів: {ticks};
+	}
+
+[Timeline]
+	{
+	uk=Шкала часу;
+	}
+
+[Prints]
+	{
+	uk=Вивід;
+	}
+
+[Calls]
+	{
+	uk=Виклики;
+	}
+
+[Sections]
+	{
+	uk=Розділи;
+	}
+
+[Random draws]
+	{
+	uk=Випадкові числа;
+	}
+
+[Stops]
+	{
+	uk=Зупинки;
+	}
+
+[Debug]
+	{
+	uk=Налагодження;
+	}
+
+[All seats]
+	{
+	uk=Усі місця;
+	}
+
+[Run to tick]
+	{
+	uk=Грати до такту;
+	}
+
+[Go]
+	{
+	uk=Пуск;
+	}
+
+[Tick {tick}]
+	{
+	uk=Такт {tick};
+	}
+
+[Paused]
+	{
+	uk=Пауза;
+	}
+
+[Running to tick {tick}]
+	{
+	uk=Гра до такту {tick};
+	}
+
+[Replaying to tick {tick}]
+	{
+	uk=Повтор до такту {tick};
+	}
+
+[Normal speed]
+	{
+	uk=Звичайна швидкість;
+	}
+
+[Speed {speed}]
+	{
+	uk=Швидкість {speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	uk=Змінено перезавантаженням на такті {tick};
+	}
+
+[Editor]
+	{
+	uk=Редактор;
+	}
+
+[Reload brain]
+	{
+	uk=Перезавантажити мозок;
+	}
+
+[Ignore pauses]
+	{
+	uk=Без пауз;
+	}
+
+[No seat plays a brain.]
+	{
+	uk=На жодному місці немає мозку.;
+	}
+
+[Collapse]
+	{
+	uk=Згорнути;
+	}
+
+[Expand]
+	{
+	uk=Розгорнути;
+	}
+
+[Drag to move]
+	{
+	uk=Перетягуй, щоб перемістити;
+	}
+
+[Drag to resize]
+	{
+	uk=Перетягуй, щоб змінити розмір;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	uk=Підрозділ;
+	}
+
+[Owner]
+	{
+	uk=Власник;
+	}
+
+[Health]
+	{
+	uk=Здоровʼя;
+	}
+
+[Built]
+	{
+	uk=Збудовано;
+	}
+
+[Position]
+	{
+	uk=Позиція;
+	}
+
+[Stance]
+	{
+	uk=Режим;
+	}
+
+[Flags]
+	{
+	uk=Прапорці;
+	}
+
+[Order queue]
+	{
+	uk=Черга наказів;
+	}
+
+[Secondary queue]
+	{
+	uk=Друга черга;
+	}
+
+[Path]
+	{
+	uk=Шлях;
+	}
+
+[Searching for a route]
+	{
+	uk=Пошук маршруту;
+	}
+
+[Reload]
+	{
+	uk=Перезарядка;
+	}
+
+[Target]
+	{
+	uk=Ціль;
+	}
+
+[Stockpile]
+	{
+	uk=Боєзапас;
+	}
+
+[Orders given]
+	{
+	uk=Віддані накази;
+	}
+
+[Script threads]
+	{
+	uk=Потоки скрипту;
+	}
+
+[Pieces]
+	{
+	uk=Деталі;
+	}
+
+[No script]
+	{
+	uk=Немає скрипту;
+	}
+
+[Gone at tick {tick}]
+	{
+	uk=Зник на такті {tick};
+	}
+
+[Running]
+	{
+	uk=Виконується;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	uk=Спить до такту {tick};
+	}
+
+[Waiting for {piece} to turn]
+	{
+	uk=Чекає повороту {piece};
+	}
+
+[Waiting for {piece} to move]
+	{
+	uk=Чекає руху {piece};
+	}
+
+[Waiting for a script it called]
+	{
+	uk=Чекає на викликаний скрипт;
+	}
+
+[More orders not shown]
+	{
+	uk=Решту наказів не показано;
+	}
+
+[live]
+	{
+	uk=живий;
+	}
+
+[dying]
+	{
+	uk=гине;
+	}
+
+[structure]
+	{
+	uk=споруда;
+	}
+
+[armed]
+	{
+	uk=озброєний;
+	}
+
+[air base]
+	{
+	uk=авіабаза;
+	}
+
+[not selectable]
+	{
+	uk=не виділяється;
+	}
+
+[radar contact]
+	{
+	uk=радарна позначка;
+	}
+
+[jammed]
+	{
+	uk=заглушений;
+	}
+
+[cloak on]
+	{
+	uk=маскування увімк.;
+	}
+
+[cloak locked]
+	{
+	uk=маскування заблоковано;
+	}
+
+[active]
+	{
+	uk=активний;
+	}
+
+[cloaked]
+	{
+	uk=замаскований;
+	}
+
+[build stance]
+	{
+	uk=поза будування;
+	}
+
+[busy]
+	{
+	uk=зайнятий;
+	}
+
+[yard open]
+	{
+	uk=майданчик відкрито;
+	}
+
+[clearing its yard]
+	{
+	uk=звільняє майданчик;
+	}
+
+[carried]
+	{
+	uk=перевозиться;
+	}
+
+[hidden]
+	{
+	uk=прихована;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	uk=Файл не відкрито.;
+	}
+
+[Click in the text to type]
+	{
+	uk=Торкнися тексту, щоб друкувати;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	uk=Введення тексту: Esc поверне клавіші грі;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	uk=Редагується копія мозку {brain} у Workbench.;
+	}
+
+[Saved {file}.]
+	{
+	uk=Збережено: {file}.;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	uk=Файл {file} змінено на диску. Твої зміни збережено.;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	uk={file} (рядок {line}) не входить до файлів цього мозку;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	uk=Пауза на такті {tick} за викликом brain.debug.pause;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	uk=Пауза на такті {tick} за викликом brain.debug.pause: {message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	uk=Ще пауз: {count}. Дивись рядки «Налагодження» в консолі;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	uk=Перезавантажено на такті {tick}.;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	uk=Не перезавантажено на такті {tick}: {reason};
+	}
+
+[{folder} is not a folder]
+	{
+	uk={folder} — не папка;
+	}
+
+[{folder} cannot be listed]
+	{
+	uk=Не вдається прочитати вміст папки {folder};
+	}
+
+[{file} is not a text file]
+	{
+	uk={file} — не текстовий файл;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	uk={file} більший за {size} МіБ;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	uk={file} — не текст у UTF-8;
+	}
+
+[{file} cannot be written]
+	{
+	uk={file} не вдається записати;
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	uk={file} не вдається записати: {reason};
+	}
+
+[the file does not compile]
+	{
+	uk=файл не компілюється;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	uk=не вдається створити копію мозку {brain} у Workbench;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	uk={file} не вдається скопіювати в Workbench;
+	}
+
+[the brain could not be read]
+	{
+	uk=не вдалося прочитати мозок;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	uk=Пауза в Лабораторії мозків;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	uk=Ставить бій у Лабораторії мозків на паузу або продовжує його;
+	}
+
+[Step one tick]
+	{
+	uk=Крок на один такт;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	uk=Ставить бій у Лабораторії мозків на паузу й просуває його на один такт;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	uk=Вводить такт, до якого триватиме бій у Лабораторії мозків;
+	}
+
+[Brain Lab panels]
+	{
+	uk=Панелі Лабораторії мозків;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	uk=Показує або ховає панель місць, консоль і шкалу часу;
+	}
+
+[Next seat's view]
+	{
+	uk=Вигляд наступного місця;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	uk=Показує вигляд наступного місця в Лабораторії мозків;
+	}
+
+[Previous seat's view]
+	{
+	uk=Вигляд попереднього місця;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	uk=Показує вигляд попереднього місця в Лабораторії мозків;
+	}
+
+[Brain Lab whole map]
+	{
+	uk=Уся мапа в Лабораторії мозків;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	uk=Показує всю мапу й усі юніти в Лабораторії мозків;
+	}
+
+[Brain Lab drawing]
+	{
+	uk=Малюнки в Лабораторії мозків;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	uk=Показує або ховає те, що мозки малюють над полем бою;
+	}
+
+[Brain Lab editor]
+	{
+	uk=Редактор Лабораторії мозків;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	uk=Відкриває або закриває редактор мозку місця;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	uk=Перезавантажує мозки, чиї файли змінилися, до наступного такту;
+	}
+
+[Fold block]
+	{
+	uk=Згорнути блок;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	uk=Згортає блок Lua, у якому стоїть курсор редактора;
+	}
+
+[Unfold block]
+	{
+	uk=Розгорнути блок;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	uk=Розгортає згорнутий блок у рядку курсора редактора;
+	}
+
+[Unfold all]
+	{
+	uk=Розгорнути все;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	uk=Розгортає всі блоки файлу в редакторі;
 	}

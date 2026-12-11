@@ -19394,21 +19394,6 @@
 	tr=Her koltukta bilgisayar oynar;
 	}
 
-[{map} · up to {players} players]
-	{
-	tr={map} · en çok {players} oyuncu;
-	}
-
-[Previous map]
-	{
-	tr=Önceki harita;
-	}
-
-[Next map]
-	{
-	tr=Sonraki harita;
-	}
-
 [Seats]
 	{
 	tr=Koltuklar;
@@ -19462,4 +19447,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	tr=Maçta Tab ve Shift+Tab her koltuğun görünümünü, Q ise bütün haritayı gösterir.;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	tr=Harita seç…;
+	}
+
+[{players} players · {size}]
+	{
+	tr={players} oyuncu · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	tr={count} başlangıç yeri. Bir koltuğun nerede başladığını görmek için üstüne gel.;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	tr=Rastgele başlangıç yerleri: her koltuk bu {count} yerden birinde başlar.;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	tr=Koltuk {number}, {position} numaralı yerde başlar.;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	tr=Koltuk {number} için bu haritada başlangıç yeri yok.;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	tr=Bu harita en çok {players} oyuncu alır, bu yüzden koltuk {number} oynayamaz.;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	tr=Koltuk {number}, bu {count} yerden birinde rastgele başlar.;
+	}
+
+[This map's start positions could not be read.]
+	{
+	tr=Bu haritanın başlangıç yerleri okunamadı.;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	tr=Beyin laboratuvarı · Modsuz;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	tr=Beyin laboratuvarı · {mod} oynanıyor;
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	tr=Beyin laboratuvarı başlatılamadı: {reason};
+	}
+
+[{file} cannot be read]
+	{
+	tr={file} okunamıyor;
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	tr={file}, {size} KiB boyutundan büyük;
+	}
+
+[{file}: {reason}]
+	{
+	tr={file}: {reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	tr=koltuk {number}: taraf {side}, bu oyunun {count} tarafından biri değil;
+	}
+
+[the map {map} is not installed]
+	{
+	tr={map} haritası kurulu değil;
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	tr={map} haritasında {count} başlangıç yeri var, {seats} koltuktan az;
+	}
+
+[the match could not be built]
+	{
+	tr=maç oluşturulamadı;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	tr=koltuk {number}: {brain} beyni koltuğa oturtulamadı: {reason};
+	}
+
+[the brain could not be seated]
+	{
+	tr=beyin koltuğa oturtulamadı;
+	}
+
+[the match view could not open]
+	{
+	tr=maç görünümü açılamadı;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	tr=Ordu;
+	}
+
+[Refused]
+	{
+	tr=Reddedilen;
+	}
+
+[Instructions]
+	{
+	tr=Komutlar;
+	}
+
+[Bank]
+	{
+	tr=Birikim;
+	}
+
+[Lua memory]
+	{
+	tr=Bellek;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	tr=Son {ticks} adımda tek bir adımın kullandığı en çok komut, adım bütçesine göre;
+	}
+
+[Timeline]
+	{
+	tr=Zaman çizelgesi;
+	}
+
+[Prints]
+	{
+	tr=Çıktılar;
+	}
+
+[Calls]
+	{
+	tr=Çağrılar;
+	}
+
+[Sections]
+	{
+	tr=Bölümler;
+	}
+
+[Random draws]
+	{
+	tr=Rastgele çekimler;
+	}
+
+[Stops]
+	{
+	tr=Durmalar;
+	}
+
+[Debug]
+	{
+	tr=Hata ayıklama;
+	}
+
+[All seats]
+	{
+	tr=Tüm koltuklar;
+	}
+
+[Run to tick]
+	{
+	tr=Adıma git;
+	}
+
+[Go]
+	{
+	tr=Git;
+	}
+
+[Tick {tick}]
+	{
+	tr=Adım {tick};
+	}
+
+[Paused]
+	{
+	tr=Duraklatıldı;
+	}
+
+[Running to tick {tick}]
+	{
+	tr={tick}. adıma gidiliyor;
+	}
+
+[Replaying to tick {tick}]
+	{
+	tr={tick}. adıma kadar yeniden oynatılıyor;
+	}
+
+[Normal speed]
+	{
+	tr=Normal hız;
+	}
+
+[Speed {speed}]
+	{
+	tr=Hız {speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	tr={tick}. adımda yeniden yüklemeyle değişti;
+	}
+
+[Editor]
+	{
+	tr=Düzenleyici;
+	}
+
+[Reload brain]
+	{
+	tr=Yeniden yükle;
+	}
+
+[Ignore pauses]
+	{
+	tr=Duraklamaları atla;
+	}
+
+[No seat plays a brain.]
+	{
+	tr=Hiçbir koltukta beyin oynamıyor.;
+	}
+
+[Collapse]
+	{
+	tr=Daralt;
+	}
+
+[Expand]
+	{
+	tr=Genişlet;
+	}
+
+[Drag to move]
+	{
+	tr=Taşımak için sürükle;
+	}
+
+[Drag to resize]
+	{
+	tr=Boyutlandırmak için sürükle;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	tr=Birim;
+	}
+
+[Owner]
+	{
+	tr=Sahip;
+	}
+
+[Health]
+	{
+	tr=Sağlık;
+	}
+
+[Built]
+	{
+	tr=Tamamlanma;
+	}
+
+[Position]
+	{
+	tr=Konum;
+	}
+
+[Stance]
+	{
+	tr=Duruş;
+	}
+
+[Flags]
+	{
+	tr=Bayraklar;
+	}
+
+[Order queue]
+	{
+	tr=Emir sırası;
+	}
+
+[Secondary queue]
+	{
+	tr=İkincil sıra;
+	}
+
+[Path]
+	{
+	tr=Rota;
+	}
+
+[Searching for a route]
+	{
+	tr=Rota aranıyor;
+	}
+
+[Reload]
+	{
+	tr=Dolum;
+	}
+
+[Target]
+	{
+	tr=Hedef;
+	}
+
+[Stockpile]
+	{
+	tr=Stok;
+	}
+
+[Orders given]
+	{
+	tr=Verilen emirler;
+	}
+
+[Script threads]
+	{
+	tr=Betik iş parçacıkları;
+	}
+
+[Pieces]
+	{
+	tr=Parçalar;
+	}
+
+[No script]
+	{
+	tr=Betik yok;
+	}
+
+[Gone at tick {tick}]
+	{
+	tr={tick}. adımda yok oldu;
+	}
+
+[Running]
+	{
+	tr=Çalışıyor;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	tr={tick}. adıma kadar uyuyor;
+	}
+
+[Waiting for {piece} to turn]
+	{
+	tr={piece} parçasının dönmesini bekliyor;
+	}
+
+[Waiting for {piece} to move]
+	{
+	tr={piece} parçasının hareketini bekliyor;
+	}
+
+[Waiting for a script it called]
+	{
+	tr=Çağırdığı betiği bekliyor;
+	}
+
+[More orders not shown]
+	{
+	tr=Diğer emirler gösterilmiyor;
+	}
+
+[live]
+	{
+	tr=canlı;
+	}
+
+[dying]
+	{
+	tr=ölüyor;
+	}
+
+[structure]
+	{
+	tr=yapı;
+	}
+
+[armed]
+	{
+	tr=silahlı;
+	}
+
+[air base]
+	{
+	tr=uçak pisti;
+	}
+
+[not selectable]
+	{
+	tr=seçilemez;
+	}
+
+[radar contact]
+	{
+	tr=radar teması;
+	}
+
+[jammed]
+	{
+	tr=karıştırılmış;
+	}
+
+[cloak on]
+	{
+	tr=gizlenme açık;
+	}
+
+[cloak locked]
+	{
+	tr=gizlenme kilitli;
+	}
+
+[active]
+	{
+	tr=etkin;
+	}
+
+[cloaked]
+	{
+	tr=gizli;
+	}
+
+[build stance]
+	{
+	tr=inşa duruşu;
+	}
+
+[busy]
+	{
+	tr=meşgul;
+	}
+
+[yard open]
+	{
+	tr=alan açık;
+	}
+
+[clearing its yard]
+	{
+	tr=alanını boşaltıyor;
+	}
+
+[carried]
+	{
+	tr=taşınıyor;
+	}
+
+[hidden]
+	{
+	tr=saklı;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	tr=Açık dosya yok.;
+	}
+
+[Click in the text to type]
+	{
+	tr=Yazmak için metne tıkla;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	tr=Yazma: Esc tuşları geri verir;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	tr={brain} beyninin Workbench kopyası düzenleniyor.;
+	}
+
+[Saved {file}.]
+	{
+	tr={file} kaydedildi.;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	tr={file} diskte değişti. Senin değişikliklerin korunuyor.;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	tr={file}, satır {line}: bu beynin dosyalarından biri değil;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	tr={tick}. adımda brain.debug.pause ile duraklatıldı;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	tr={tick}. adımda brain.debug.pause ile duraklatıldı: {message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	tr={count} duraklama daha: konsolun Hata ayıklama satırlarına bak;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	tr={tick}. adımda yeniden yüklendi.;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	tr={tick}. adımda yeniden yüklenemedi: {reason};
+	}
+
+[{folder} is not a folder]
+	{
+	tr={folder} bir klasör değil;
+	}
+
+[{folder} cannot be listed]
+	{
+	tr={folder} listelenemiyor;
+	}
+
+[{file} is not a text file]
+	{
+	tr={file} bir metin dosyası değil;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	tr={file}, {size} MiB boyutundan büyük;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	tr={file} UTF-8 metni değil;
+	}
+
+[{file} cannot be written]
+	{
+	tr={file} yazılamıyor;
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	tr={file} yazılamıyor: {reason};
+	}
+
+[the file does not compile]
+	{
+	tr=dosya derlenmiyor;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	tr={brain} beyninin Workbench kopyası yapılamıyor;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	tr={file}, Workbench klasörüne kopyalanamıyor;
+	}
+
+[the brain could not be read]
+	{
+	tr=beyin okunamadı;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	tr=Beyin laboratuvarını duraklat;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	tr=Beyin laboratuvarı maçını duraklatır veya sürdürür;
+	}
+
+[Step one tick]
+	{
+	tr=Tek adım ilerle;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	tr=Beyin laboratuvarı maçını duraklatır ve bir adım oynatır;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	tr=Beyin laboratuvarı maçının gideceği adım için yazma alanını açar;
+	}
+
+[Brain Lab panels]
+	{
+	tr=Beyin laboratuvarı panelleri;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	tr=Koltuk çubuğunu, konsolu ve zaman çizelgesini gösterir veya gizler;
+	}
+
+[Next seat's view]
+	{
+	tr=Sonraki koltuğun görünümü;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	tr=Beyin laboratuvarında sonraki koltuğun görünümünü gösterir;
+	}
+
+[Previous seat's view]
+	{
+	tr=Önceki koltuğun görünümü;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	tr=Beyin laboratuvarında önceki koltuğun görünümünü gösterir;
+	}
+
+[Brain Lab whole map]
+	{
+	tr=Beyin laboratuvarında tüm harita;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	tr=Beyin laboratuvarında tüm haritayı ve her birimi gösterir;
+	}
+
+[Brain Lab drawing]
+	{
+	tr=Beyin laboratuvarı çizimleri;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	tr=Beyinlerin savaş alanının üstüne çizdiklerini gösterir veya gizler;
+	}
+
+[Brain Lab editor]
+	{
+	tr=Beyin laboratuvarı düzenleyicisi;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	tr=Bir koltuğun beyni için düzenleyiciyi açar veya kapatır;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	tr=Dosyaları değişen beyinleri sonraki adımdan önce yeniden yükler;
+	}
+
+[Fold block]
+	{
+	tr=Bloğu daralt;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	tr=İmlecin bulunduğu Lua bloğunu daraltır;
+	}
+
+[Unfold block]
+	{
+	tr=Bloğu genişlet;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	tr=İmlecin satırındaki daraltılmış bloğu genişletir;
+	}
+
+[Unfold all]
+	{
+	tr=Tümünü genişlet;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	tr=Düzenleyicideki dosyanın her bloğunu genişletir;
 	}

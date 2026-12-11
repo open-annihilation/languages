@@ -19417,21 +19417,6 @@
 	pt-BR=Todos os lugares são do computador;
 	}
 
-[{map} · up to {players} players]
-	{
-	pt-BR={map} · até {players} jogadores;
-	}
-
-[Previous map]
-	{
-	pt-BR=Mapa anterior;
-	}
-
-[Next map]
-	{
-	pt-BR=Próximo mapa;
-	}
-
 [Seats]
 	{
 	pt-BR=Lugares;
@@ -19485,4 +19470,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	pt-BR=Na partida, Tab e Shift+Tab mostram a visão de cada lugar, e Q o mapa inteiro.;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	pt-BR=Escolher mapa…;
+	}
+
+[{players} players · {size}]
+	{
+	pt-BR={players} jogadores · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	pt-BR={count} posições iniciais. Aponte para um lugar e veja onde ele começa.;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	pt-BR=Posições iniciais aleatórias: cada lugar começa numa destas {count}.;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	pt-BR=O lugar {number} começa na posição {position}.;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	pt-BR=O lugar {number} não tem posição inicial neste mapa.;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	pt-BR=Este mapa aceita no máximo {players} jogadores, então o lugar {number} não pode jogar.;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	pt-BR=O lugar {number} começa ao acaso numa destas {count}.;
+	}
+
+[This map's start positions could not be read.]
+	{
+	pt-BR=Não foi possível ler as posições iniciais deste mapa.;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	pt-BR=Laboratório de cérebros · Sem mod;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	pt-BR=Laboratório de cérebros · jogando {mod};
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	pt-BR=Não foi possível iniciar o Laboratório de cérebros: {reason};
+	}
+
+[{file} cannot be read]
+	{
+	pt-BR={file} não pode ser lido;
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	pt-BR={file} tem mais de {size} KiB;
+	}
+
+[{file}: {reason}]
+	{
+	pt-BR={file}: {reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	pt-BR=lugar {number}: o lado {side} não é um dos {count} lados deste jogo;
+	}
+
+[the map {map} is not installed]
+	{
+	pt-BR=o mapa {map} não está instalado;
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	pt-BR=o mapa {map} tem {count} posições iniciais, menos que {seats} lugares;
+	}
+
+[the match could not be built]
+	{
+	pt-BR=não foi possível montar a partida;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	pt-BR=lugar {number}: {brain} não ocupou o lugar: {reason};
+	}
+
+[the brain could not be seated]
+	{
+	pt-BR=o cérebro não conseguiu ocupar o lugar;
+	}
+
+[the match view could not open]
+	{
+	pt-BR=não foi possível abrir a tela da partida;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	pt-BR=Exército;
+	}
+
+[Refused]
+	{
+	pt-BR=Recusadas;
+	}
+
+[Instructions]
+	{
+	pt-BR=Instr.;
+	}
+
+[Bank]
+	{
+	pt-BR=Saldo;
+	}
+
+[Lua memory]
+	{
+	pt-BR=Mem. Lua;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	pt-BR=O máximo de instruções que um tick usou nos últimos {ticks} ticks, em relação ao orçamento de um tick;
+	}
+
+[Timeline]
+	{
+	pt-BR=Linha do tempo;
+	}
+
+[Prints]
+	{
+	pt-BR=Saídas;
+	}
+
+[Calls]
+	{
+	pt-BR=Chamadas;
+	}
+
+[Sections]
+	{
+	pt-BR=Seções;
+	}
+
+[Random draws]
+	{
+	pt-BR=Sorteios;
+	}
+
+[Stops]
+	{
+	pt-BR=Paradas;
+	}
+
+[Debug]
+	{
+	pt-BR=Depuração;
+	}
+
+[All seats]
+	{
+	pt-BR=Todos os lugares;
+	}
+
+[Run to tick]
+	{
+	pt-BR=Ir até o tick;
+	}
+
+[Go]
+	{
+	pt-BR=Ir;
+	}
+
+[Tick {tick}]
+	{
+	pt-BR=Tick {tick};
+	}
+
+[Paused]
+	{
+	pt-BR=Pausado;
+	}
+
+[Running to tick {tick}]
+	{
+	pt-BR=Avançando até o tick {tick};
+	}
+
+[Replaying to tick {tick}]
+	{
+	pt-BR=Repetindo até o tick {tick};
+	}
+
+[Normal speed]
+	{
+	pt-BR=Velocidade normal;
+	}
+
+[Speed {speed}]
+	{
+	pt-BR=Velocidade {speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	pt-BR=Alterada por um recarregamento no tick {tick};
+	}
+
+[Editor]
+	{
+	pt-BR=Editor;
+	}
+
+[Reload brain]
+	{
+	pt-BR=Recarregar cérebro;
+	}
+
+[Ignore pauses]
+	{
+	pt-BR=Ignorar pausas;
+	}
+
+[No seat plays a brain.]
+	{
+	pt-BR=Nenhum lugar é jogado por um cérebro.;
+	}
+
+[Collapse]
+	{
+	pt-BR=Recolher;
+	}
+
+[Expand]
+	{
+	pt-BR=Expandir;
+	}
+
+[Drag to move]
+	{
+	pt-BR=Arraste para mover;
+	}
+
+[Drag to resize]
+	{
+	pt-BR=Arraste para redimensionar;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	pt-BR=Unidade;
+	}
+
+[Owner]
+	{
+	pt-BR=Dono;
+	}
+
+[Health]
+	{
+	pt-BR=Vida;
+	}
+
+[Built]
+	{
+	pt-BR=Construído;
+	}
+
+[Position]
+	{
+	pt-BR=Posição;
+	}
+
+[Stance]
+	{
+	pt-BR=Postura;
+	}
+
+[Flags]
+	{
+	pt-BR=Indicadores;
+	}
+
+[Order queue]
+	{
+	pt-BR=Fila de ordens;
+	}
+
+[Secondary queue]
+	{
+	pt-BR=Fila secundária;
+	}
+
+[Path]
+	{
+	pt-BR=Caminho;
+	}
+
+[Searching for a route]
+	{
+	pt-BR=Procurando um caminho;
+	}
+
+[Reload]
+	{
+	pt-BR=Recarga;
+	}
+
+[Target]
+	{
+	pt-BR=Alvo;
+	}
+
+[Stockpile]
+	{
+	pt-BR=Estoque;
+	}
+
+[Orders given]
+	{
+	pt-BR=Ordens dadas;
+	}
+
+[Script threads]
+	{
+	pt-BR=Threads do script;
+	}
+
+[Pieces]
+	{
+	pt-BR=Peças;
+	}
+
+[No script]
+	{
+	pt-BR=Sem script;
+	}
+
+[Gone at tick {tick}]
+	{
+	pt-BR=Desapareceu no tick {tick};
+	}
+
+[Running]
+	{
+	pt-BR=Executando;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	pt-BR=Dormindo até o tick {tick};
+	}
+
+[Waiting for {piece} to turn]
+	{
+	pt-BR=Aguardando a rotação de {piece};
+	}
+
+[Waiting for {piece} to move]
+	{
+	pt-BR=Aguardando o movimento de {piece};
+	}
+
+[Waiting for a script it called]
+	{
+	pt-BR=Aguardando um script que chamou;
+	}
+
+[More orders not shown]
+	{
+	pt-BR=Mais ordens não mostradas;
+	}
+
+[live]
+	{
+	pt-BR=viva;
+	}
+
+[dying]
+	{
+	pt-BR=morrendo;
+	}
+
+[structure]
+	{
+	pt-BR=estrutura;
+	}
+
+[armed]
+	{
+	pt-BR=armada;
+	}
+
+[air base]
+	{
+	pt-BR=base aérea;
+	}
+
+[not selectable]
+	{
+	pt-BR=não selecionável;
+	}
+
+[radar contact]
+	{
+	pt-BR=contato de radar;
+	}
+
+[jammed]
+	{
+	pt-BR=bloqueada;
+	}
+
+[cloak on]
+	{
+	pt-BR=camuflagem ligada;
+	}
+
+[cloak locked]
+	{
+	pt-BR=camuflagem travada;
+	}
+
+[active]
+	{
+	pt-BR=ativa;
+	}
+
+[cloaked]
+	{
+	pt-BR=camuflada;
+	}
+
+[build stance]
+	{
+	pt-BR=postura de construção;
+	}
+
+[busy]
+	{
+	pt-BR=ocupada;
+	}
+
+[yard open]
+	{
+	pt-BR=pátio aberto;
+	}
+
+[clearing its yard]
+	{
+	pt-BR=liberando o pátio;
+	}
+
+[carried]
+	{
+	pt-BR=transportada;
+	}
+
+[hidden]
+	{
+	pt-BR=oculta;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	pt-BR=Nenhum arquivo aberto.;
+	}
+
+[Click in the text to type]
+	{
+	pt-BR=Clique no texto para digitar;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	pt-BR=Digitando: Esc devolve as teclas;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	pt-BR=Editando a cópia de {brain} na pasta Workbench.;
+	}
+
+[Saved {file}.]
+	{
+	pt-BR={file} salvo.;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	pt-BR={file} mudou no disco. Suas alterações foram mantidas.;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	pt-BR={file}, na linha {line}, não é um dos arquivos deste cérebro;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	pt-BR=Pausado no tick {tick} por brain.debug.pause;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	pt-BR=Pausado no tick {tick} por brain.debug.pause: {message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	pt-BR=Mais {count} pausas: veja as linhas de Depuração do console;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	pt-BR=Recarregado no tick {tick}.;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	pt-BR=Não recarregado no tick {tick}: {reason};
+	}
+
+[{folder} is not a folder]
+	{
+	pt-BR={folder} não é uma pasta;
+	}
+
+[{folder} cannot be listed]
+	{
+	pt-BR={folder} não pode ser listada;
+	}
+
+[{file} is not a text file]
+	{
+	pt-BR={file} não é um arquivo de texto;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	pt-BR={file} tem mais de {size} MiB;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	pt-BR={file} não é texto UTF-8;
+	}
+
+[{file} cannot be written]
+	{
+	pt-BR={file} não pode ser gravado;
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	pt-BR={file} não pode ser gravado: {reason};
+	}
+
+[the file does not compile]
+	{
+	pt-BR=o arquivo não compila;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	pt-BR=não é possível criar a cópia de {brain} na pasta Workbench;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	pt-BR={file} não pode ser copiado para a pasta Workbench;
+	}
+
+[the brain could not be read]
+	{
+	pt-BR=não foi possível ler o cérebro;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	pt-BR=Pausa do Laboratório de cérebros;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	pt-BR=Pausa a partida do Laboratório de cérebros ou a deixa continuar;
+	}
+
+[Step one tick]
+	{
+	pt-BR=Avançar um tick;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	pt-BR=Pausa a partida do Laboratório de cérebros e avança um tick;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	pt-BR=Digita o tick até onde a partida do Laboratório de cérebros deve seguir;
+	}
+
+[Brain Lab panels]
+	{
+	pt-BR=Painéis do Laboratório de cérebros;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	pt-BR=Mostra ou oculta a barra de lugares, o console e a linha do tempo;
+	}
+
+[Next seat's view]
+	{
+	pt-BR=Visão do próximo lugar;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	pt-BR=Mostra a visão do próximo lugar do Laboratório de cérebros;
+	}
+
+[Previous seat's view]
+	{
+	pt-BR=Visão do lugar anterior;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	pt-BR=Mostra a visão do lugar anterior do Laboratório de cérebros;
+	}
+
+[Brain Lab whole map]
+	{
+	pt-BR=Mapa inteiro do Laboratório de cérebros;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	pt-BR=Mostra o mapa inteiro e todas as unidades no Laboratório de cérebros;
+	}
+
+[Brain Lab drawing]
+	{
+	pt-BR=Desenhos do Laboratório de cérebros;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	pt-BR=Mostra ou oculta o que os cérebros desenham sobre o campo de batalha;
+	}
+
+[Brain Lab editor]
+	{
+	pt-BR=Editor do Laboratório de cérebros;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	pt-BR=Abre ou fecha o editor no cérebro de um lugar;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	pt-BR=Recarrega os cérebros cujos arquivos mudaram, antes do próximo tick;
+	}
+
+[Fold block]
+	{
+	pt-BR=Dobrar bloco;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	pt-BR=Dobra o bloco de Lua onde está o cursor do editor;
+	}
+
+[Unfold block]
+	{
+	pt-BR=Desdobrar bloco;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	pt-BR=Desdobra o bloco dobrado na linha do cursor do editor;
+	}
+
+[Unfold all]
+	{
+	pt-BR=Desdobrar tudo;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	pt-BR=Desdobra todos os blocos do arquivo mostrado no editor;
 	}

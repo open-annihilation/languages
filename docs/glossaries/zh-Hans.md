@@ -61,3 +61,40 @@ End, Page Up, Page Down and Win stay Latin, as the keyboard prints them.
   Pointer: 鼠标指针. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: 显卡, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- A tick is the pack's 逻辑帧, in full everywhere: `逻辑帧{tick}` on the
+  clock, Run to tick 运行至逻辑帧, Step one tick 步进一个逻辑帧, as Step a
+  tick. 帧 alone stays the drawn frame.
+- The panels: the seat bar 席位栏, the clock strip's buttons, the console
+  控制台 and the timeline 时间线. Collapse 收起, Expand 展开; Drag to move
+  拖动以移动, Drag to resize 拖动以调整大小.
+- The seat bar's columns: 军队, 被拒, 指令 (a Lua instruction, never 命令,
+  the unit order), 储备 (the bank), Lua内存.
+- The console's filters: 输出, 调用, 命令, 被拒, 区段 (brain.section),
+  随机数, 停止, 调试; 所有席位. The pause rows name the 调试 filter in “”.
+- Run to tick's button Go: 前往, not 运行, the pack's Run. Paused 已暂停;
+  Replaying to tick 正在重放至逻辑帧, as the match is played again, not a
+  回放 from the Replays section.
+- A brain's reload is 重新载入, as the game reloads its data: Reload brain
+  重新载入大脑. A weapon's reload in the inspector is 装填.
+- A brain takes a seat: 入座 (`大脑未能入座`); a seat a brain plays is
+  由大脑执掌, as elsewhere in the pack.
+- The unit inspector: Unit 单位, Owner 所属, Health 生命值, Built 建造进度,
+  Position 位置, Stance 姿态, Flags 标志, Order queue 命令队列, Secondary
+  queue 次要队列, Path 路径, Target 目标, Stockpile 库存, Orders given
+  下达的命令, Script threads 脚本线程, Pieces 部件.
+- A unit's flags are two to four hanzi each, joined by the engine's commas:
+  存活, 濒死, 建筑, 武装, 机场, 不可选, 雷达光点, 被干扰, 隐形开启,
+  隐形锁定, 已激活, 已隐形, 建造姿态, 忙碌, 场地开放, 清理场地, 被运载;
+  a hidden piece 隐藏.
+- The editor 编辑器. A block of Lua is 代码块: Fold block 折叠代码块, Unfold
+  block 展开代码块, Unfold all 全部展开. The caret is 光标.
+- A pause by `brain.debug.pause`: `已在逻辑帧{tick}由brain.debug.pause暂停`;
+  Ignore pauses 忽略暂停. The Lua name stays as written.
+- Workbench stays as written, the name of the `Brains/Workbench` folder:
+  `{brain}在Workbench中的副本`.
+- The keys are 大脑实验室 and the thing: 大脑实验室暂停, 大脑实验室面板,
+  大脑实验室整张地图, 大脑实验室绘图, 大脑实验室编辑器; a seat's view is
+  席位的视角. Their descriptions end with no 。, as the pack's others.

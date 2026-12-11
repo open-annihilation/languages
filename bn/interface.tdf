@@ -19410,21 +19410,6 @@
 	bn=প্রতিটি আসনে কম্পিউটার;
 	}
 
-[{map} · up to {players} players]
-	{
-	bn={map} · সর্বোচ্চ {players} জন খেলোয়াড়;
-	}
-
-[Previous map]
-	{
-	bn=আগের ম্যাপ;
-	}
-
-[Next map]
-	{
-	bn=পরের ম্যাপ;
-	}
-
 [Seats]
 	{
 	bn=আসন;
@@ -19478,4 +19463,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	bn=ম্যাচে Tab আর Shift+Tab প্রতিটি আসনের দৃশ্য দেখায়, আর Q পুরো ম্যাপ।;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	bn=ম্যাপ বেছে নাও…;
+	}
+
+[{players} players · {size}]
+	{
+	bn={players} জন খেলোয়াড় · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	bn={count}টি শুরুর জায়গা। কোনো আসন কোথায় শুরু করে দেখতে তার উপর পয়েন্টার রাখো।;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	bn=এলোমেলো শুরুর জায়গা: প্রতিটি আসন এই {count}টির একটিতে শুরু করে।;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	bn=আসন {number} জায়গা {position}-এ শুরু করে।;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	bn=এই ম্যাপে আসন {number}-এর শুরুর জায়গা নেই।;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	bn=এই ম্যাপ সবচেয়ে বেশি {players} জন খেলোয়াড় নেয়, তাই আসন {number} খেলতে পারে না।;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	bn=আসন {number} এই {count}টির যেকোনো একটিতে এলোমেলোভাবে শুরু করে।;
+	}
+
+[This map's start positions could not be read.]
+	{
+	bn=এই ম্যাপের শুরুর জায়গা পড়া যায়নি।;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	bn=ব্রেইন ল্যাব · মোড নেই;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	bn=ব্রেইন ল্যাব · {mod} খেলছে;
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	bn=ব্রেইন ল্যাব শুরু হয়নি: {reason};
+	}
+
+[{file} cannot be read]
+	{
+	bn={file} পড়া যায় না;
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	bn={file} {size} KiB-এর চেয়ে বড়;
+	}
+
+[{file}: {reason}]
+	{
+	bn={file}: {reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	bn=আসন {number}: পক্ষ {side} এই গেমের {count}টি পক্ষের একটি নয়;
+	}
+
+[the map {map} is not installed]
+	{
+	bn=ম্যাপ {map} ইনস্টল নেই;
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	bn=ম্যাপ {map}-এ {count}টি শুরুর জায়গা, {seats}টি আসনের চেয়ে কম;
+	}
+
+[the match could not be built]
+	{
+	bn=লড়াই সাজানো যায়নি;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	bn=আসন {number}: {brain} বসানো যায়নি: {reason};
+	}
+
+[the brain could not be seated]
+	{
+	bn=ব্রেইন বসানো যায়নি;
+	}
+
+[the match view could not open]
+	{
+	bn=লড়াইয়ের দৃশ্য খোলেনি;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	bn=বাহিনী;
+	}
+
+[Refused]
+	{
+	bn=ফেরত;
+	}
+
+[Instructions]
+	{
+	bn=নির্দেশ;
+	}
+
+[Bank]
+	{
+	bn=জমা;
+	}
+
+[Lua memory]
+	{
+	bn=Lua মেমরি;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	bn=শেষ {ticks} টিকের কোনো এক টিকে সবচেয়ে বেশি যত নির্দেশ লেগেছে, এক টিকের বরাদ্দের তুলনায়;
+	}
+
+[Timeline]
+	{
+	bn=টাইমলাইন;
+	}
+
+[Prints]
+	{
+	bn=প্রিন্ট;
+	}
+
+[Calls]
+	{
+	bn=কল;
+	}
+
+[Sections]
+	{
+	bn=অংশ;
+	}
+
+[Random draws]
+	{
+	bn=এলোমেলো সংখ্যা;
+	}
+
+[Stops]
+	{
+	bn=থামা;
+	}
+
+[Debug]
+	{
+	bn=ডিবাগ;
+	}
+
+[All seats]
+	{
+	bn=সব আসন;
+	}
+
+[Run to tick]
+	{
+	bn=টিক পর্যন্ত চালাও;
+	}
+
+[Go]
+	{
+	bn=যাও;
+	}
+
+[Tick {tick}]
+	{
+	bn=টিক {tick};
+	}
+
+[Paused]
+	{
+	bn=বিরতি;
+	}
+
+[Running to tick {tick}]
+	{
+	bn=টিক {tick} পর্যন্ত চলছে;
+	}
+
+[Replaying to tick {tick}]
+	{
+	bn=টিক {tick} পর্যন্ত রিপ্লে হচ্ছে;
+	}
+
+[Normal speed]
+	{
+	bn=স্বাভাবিক গতি;
+	}
+
+[Speed {speed}]
+	{
+	bn=গতি {speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	bn=টিক {tick}-এ আবার লোডে বদলেছে;
+	}
+
+[Editor]
+	{
+	bn=এডিটর;
+	}
+
+[Reload brain]
+	{
+	bn=ব্রেইন আবার লোড;
+	}
+
+[Ignore pauses]
+	{
+	bn=বিরতি উপেক্ষা;
+	}
+
+[No seat plays a brain.]
+	{
+	bn=কোনো আসনে ব্রেইন খেলছে না।;
+	}
+
+[Collapse]
+	{
+	bn=গুটাও;
+	}
+
+[Expand]
+	{
+	bn=মেলে ধরো;
+	}
+
+[Drag to move]
+	{
+	bn=টেনে সরাও;
+	}
+
+[Drag to resize]
+	{
+	bn=টেনে মাপ বদলাও;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	bn=ইউনিট;
+	}
+
+[Owner]
+	{
+	bn=মালিক;
+	}
+
+[Health]
+	{
+	bn=স্বাস্থ্য;
+	}
+
+[Built]
+	{
+	bn=নির্মিত;
+	}
+
+[Position]
+	{
+	bn=অবস্থান;
+	}
+
+[Stance]
+	{
+	bn=ভঙ্গি;
+	}
+
+[Flags]
+	{
+	bn=ফ্ল্যাগ;
+	}
+
+[Order queue]
+	{
+	bn=আদেশের সারি;
+	}
+
+[Secondary queue]
+	{
+	bn=দ্বিতীয় সারি;
+	}
+
+[Path]
+	{
+	bn=পথ;
+	}
+
+[Searching for a route]
+	{
+	bn=পথ খোঁজা হচ্ছে;
+	}
+
+[Reload]
+	{
+	bn=রিলোড;
+	}
+
+[Target]
+	{
+	bn=লক্ষ্য;
+	}
+
+[Stockpile]
+	{
+	bn=মজুত;
+	}
+
+[Orders given]
+	{
+	bn=দেওয়া আদেশ;
+	}
+
+[Script threads]
+	{
+	bn=স্ক্রিপ্টের থ্রেড;
+	}
+
+[Pieces]
+	{
+	bn=টুকরো;
+	}
+
+[No script]
+	{
+	bn=স্ক্রিপ্ট নেই;
+	}
+
+[Gone at tick {tick}]
+	{
+	bn=টিক {tick}-এ চলে গেছে;
+	}
+
+[Running]
+	{
+	bn=চলছে;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	bn=টিক {tick} পর্যন্ত ঘুমিয়ে;
+	}
+
+[Waiting for {piece} to turn]
+	{
+	bn={piece} ঘোরার অপেক্ষায়;
+	}
+
+[Waiting for {piece} to move]
+	{
+	bn={piece} সরার অপেক্ষায়;
+	}
+
+[Waiting for a script it called]
+	{
+	bn=ডাকা স্ক্রিপ্টের অপেক্ষায়;
+	}
+
+[More orders not shown]
+	{
+	bn=আরও আদেশ দেখানো হয়নি;
+	}
+
+[live]
+	{
+	bn=জীবিত;
+	}
+
+[dying]
+	{
+	bn=মরছে;
+	}
+
+[structure]
+	{
+	bn=কাঠামো;
+	}
+
+[armed]
+	{
+	bn=সশস্ত্র;
+	}
+
+[air base]
+	{
+	bn=বিমানঘাঁটি;
+	}
+
+[not selectable]
+	{
+	bn=বাছা যায় না;
+	}
+
+[radar contact]
+	{
+	bn=রাডার সংকেত;
+	}
+
+[jammed]
+	{
+	bn=জ্যাম করা;
+	}
+
+[cloak on]
+	{
+	bn=আড়াল চালু;
+	}
+
+[cloak locked]
+	{
+	bn=আড়াল আটকানো;
+	}
+
+[active]
+	{
+	bn=সক্রিয়;
+	}
+
+[cloaked]
+	{
+	bn=আড়ালে;
+	}
+
+[build stance]
+	{
+	bn=নির্মাণ ভঙ্গি;
+	}
+
+[busy]
+	{
+	bn=ব্যস্ত;
+	}
+
+[yard open]
+	{
+	bn=চত্বর খোলা;
+	}
+
+[clearing its yard]
+	{
+	bn=চত্বর খালি করছে;
+	}
+
+[carried]
+	{
+	bn=বহন হচ্ছে;
+	}
+
+[hidden]
+	{
+	bn=লুকানো;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	bn=কোনো ফাইল খোলা নেই।;
+	}
+
+[Click in the text to type]
+	{
+	bn=টাইপ করতে লেখার ভিতরে ক্লিক করো;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	bn=টাইপ হচ্ছে: Esc কী ফিরিয়ে দেয়;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	bn={brain}-এর Workbench কপি এডিট হচ্ছে।;
+	}
+
+[Saved {file}.]
+	{
+	bn={file} সেভ হয়েছে।;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	bn=ডিস্কে {file} বদলেছে। তোমার বদল রাখা আছে।;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	bn={file} (লাইন {line}) এই ব্রেইনের কোনো ফাইল নয়;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	bn=brain.debug.pause টিক {tick}-এ থামিয়েছে;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	bn=brain.debug.pause টিক {tick}-এ থামিয়েছে: {message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	bn=আরও {count}টি বিরতি: কনসোলের ডিবাগ লাইন দেখো;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	bn=টিক {tick}-এ আবার লোড হয়েছে।;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	bn=টিক {tick}-এ আবার লোড হয়নি: {reason};
+	}
+
+[{folder} is not a folder]
+	{
+	bn={folder} ফোল্ডার নয়;
+	}
+
+[{folder} cannot be listed]
+	{
+	bn={folder}-এর তালিকা পাওয়া যায় না;
+	}
+
+[{file} is not a text file]
+	{
+	bn={file} টেক্সট ফাইল নয়;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	bn={file} {size} MiB-এর চেয়ে বড়;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	bn={file} UTF-8 টেক্সট নয়;
+	}
+
+[{file} cannot be written]
+	{
+	bn={file} লেখা যায় না;
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	bn={file} লেখা যায় না: {reason};
+	}
+
+[the file does not compile]
+	{
+	bn=ফাইল কম্পাইল হয় না;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	bn={brain}-এর Workbench কপি বানানো যায় না;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	bn={file} Workbench-এ কপি করা যায় না;
+	}
+
+[the brain could not be read]
+	{
+	bn=ব্রেইন পড়া যায়নি;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	bn=ব্রেইন ল্যাবে বিরতি;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	bn=ব্রেইন ল্যাবের লড়াই থামায় বা আবার চালায়;
+	}
+
+[Step one tick]
+	{
+	bn=এক টিক এগোও;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	bn=ব্রেইন ল্যাবের লড়াই থামিয়ে এক টিক চালায়;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	bn=ব্রেইন ল্যাবের লড়াই কোন টিক পর্যন্ত চলবে, তা লিখতে দেয়;
+	}
+
+[Brain Lab panels]
+	{
+	bn=ব্রেইন ল্যাবের প্যানেল;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	bn=আসনের বার, কনসোল আর টাইমলাইন দেখায় বা লুকায়;
+	}
+
+[Next seat's view]
+	{
+	bn=পরের আসনের দৃশ্য;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	bn=ব্রেইন ল্যাবে পরের আসনের দৃশ্য দেখায়;
+	}
+
+[Previous seat's view]
+	{
+	bn=আগের আসনের দৃশ্য;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	bn=ব্রেইন ল্যাবে আগের আসনের দৃশ্য দেখায়;
+	}
+
+[Brain Lab whole map]
+	{
+	bn=ব্রেইন ল্যাবে পুরো ম্যাপ;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	bn=ব্রেইন ল্যাবে পুরো ম্যাপ আর প্রতিটি ইউনিট দেখায়;
+	}
+
+[Brain Lab drawing]
+	{
+	bn=ব্রেইন ল্যাবের আঁকা;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	bn=ব্রেইন যুদ্ধক্ষেত্রের উপর যা আঁকে তা দেখায় বা লুকায়;
+	}
+
+[Brain Lab editor]
+	{
+	bn=ব্রেইন ল্যাবের এডিটর;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	bn=কোনো আসনের ব্রেইনে এডিটর খোলে বা বন্ধ করে;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	bn=যে ব্রেইনের ফাইল বদলেছে, পরের টিকের আগে সেগুলো আবার লোড করে;
+	}
+
+[Fold block]
+	{
+	bn=ব্লক ভাঁজ করো;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	bn=এডিটরের কার্সার যে Lua ব্লকে আছে সেটা ভাঁজ করে;
+	}
+
+[Unfold block]
+	{
+	bn=ব্লকের ভাঁজ খোলো;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	bn=এডিটরের কার্সারের লাইনে ভাঁজ করা ব্লক খোলে;
+	}
+
+[Unfold all]
+	{
+	bn=সব ভাঁজ খোলো;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	bn=এডিটরে দেখানো ফাইলের সব ব্লকের ভাঁজ খোলে;
 	}

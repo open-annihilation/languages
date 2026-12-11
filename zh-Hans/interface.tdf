@@ -19423,21 +19423,6 @@
 	zh-Hans=每个席位都是电脑玩家;
 	}
 
-[{map} · up to {players} players]
-	{
-	zh-Hans={map} · 最多{players}名玩家;
-	}
-
-[Previous map]
-	{
-	zh-Hans=上一张地图;
-	}
-
-[Next map]
-	{
-	zh-Hans=下一张地图;
-	}
-
 [Seats]
 	{
 	zh-Hans=席位;
@@ -19491,4 +19476,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	zh-Hans=对战中，Tab和Shift+Tab可查看每个席位的视角，Q可查看整张地图。;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	zh-Hans=选择地图…;
+	}
+
+[{players} players · {size}]
+	{
+	zh-Hans={players}名玩家 · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	zh-Hans={count}个出生位置。指向某个席位即可查看它的出生位置。;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	zh-Hans=随机出生位置：每个席位出生于这{count}个位置之一。;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	zh-Hans=席位{number}出生于位置{position}。;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	zh-Hans=席位{number}在此地图上没有出生位置。;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	zh-Hans=此地图最多容纳{players}名玩家，因此席位{number}无法参战。;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	zh-Hans=席位{number}随机出生于这{count}个位置之一。;
+	}
+
+[This map's start positions could not be read.]
+	{
+	zh-Hans=无法读取此地图的出生位置。;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	zh-Hans=大脑实验室 · 无模组;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	zh-Hans=大脑实验室 · 正在使用{mod};
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	zh-Hans=大脑实验室未能启动：{reason};
+	}
+
+[{file} cannot be read]
+	{
+	zh-Hans=无法读取{file};
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	zh-Hans={file}大于{size} KiB;
+	}
+
+[{file}: {reason}]
+	{
+	zh-Hans={file}：{reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	zh-Hans=席位{number}：阵营{side}不在本游戏的{count}个阵营之中;
+	}
+
+[the map {map} is not installed]
+	{
+	zh-Hans=未安装地图{map};
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	zh-Hans=地图{map}只有{count}个出生位置，少于{seats}个席位;
+	}
+
+[the match could not be built]
+	{
+	zh-Hans=无法建立对战;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	zh-Hans=席位{number}：{brain}未能入座：{reason};
+	}
+
+[the brain could not be seated]
+	{
+	zh-Hans=大脑未能入座;
+	}
+
+[the match view could not open]
+	{
+	zh-Hans=无法打开对战画面;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	zh-Hans=军队;
+	}
+
+[Refused]
+	{
+	zh-Hans=被拒;
+	}
+
+[Instructions]
+	{
+	zh-Hans=指令;
+	}
+
+[Bank]
+	{
+	zh-Hans=储备;
+	}
+
+[Lua memory]
+	{
+	zh-Hans=Lua内存;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	zh-Hans=最近{ticks}个逻辑帧中单个逻辑帧用掉的最多指令数，与每个逻辑帧的指令预算相比;
+	}
+
+[Timeline]
+	{
+	zh-Hans=时间线;
+	}
+
+[Prints]
+	{
+	zh-Hans=输出;
+	}
+
+[Calls]
+	{
+	zh-Hans=调用;
+	}
+
+[Sections]
+	{
+	zh-Hans=区段;
+	}
+
+[Random draws]
+	{
+	zh-Hans=随机数;
+	}
+
+[Stops]
+	{
+	zh-Hans=停止;
+	}
+
+[Debug]
+	{
+	zh-Hans=调试;
+	}
+
+[All seats]
+	{
+	zh-Hans=所有席位;
+	}
+
+[Run to tick]
+	{
+	zh-Hans=运行至逻辑帧;
+	}
+
+[Go]
+	{
+	zh-Hans=前往;
+	}
+
+[Tick {tick}]
+	{
+	zh-Hans=逻辑帧{tick};
+	}
+
+[Paused]
+	{
+	zh-Hans=已暂停;
+	}
+
+[Running to tick {tick}]
+	{
+	zh-Hans=正在运行至逻辑帧{tick};
+	}
+
+[Replaying to tick {tick}]
+	{
+	zh-Hans=正在重放至逻辑帧{tick};
+	}
+
+[Normal speed]
+	{
+	zh-Hans=正常速度;
+	}
+
+[Speed {speed}]
+	{
+	zh-Hans=速度{speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	zh-Hans=已因逻辑帧{tick}的重新载入而改变;
+	}
+
+[Editor]
+	{
+	zh-Hans=编辑器;
+	}
+
+[Reload brain]
+	{
+	zh-Hans=重新载入大脑;
+	}
+
+[Ignore pauses]
+	{
+	zh-Hans=忽略暂停;
+	}
+
+[No seat plays a brain.]
+	{
+	zh-Hans=没有由大脑执掌的席位。;
+	}
+
+[Collapse]
+	{
+	zh-Hans=收起;
+	}
+
+[Expand]
+	{
+	zh-Hans=展开;
+	}
+
+[Drag to move]
+	{
+	zh-Hans=拖动以移动;
+	}
+
+[Drag to resize]
+	{
+	zh-Hans=拖动以调整大小;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	zh-Hans=单位;
+	}
+
+[Owner]
+	{
+	zh-Hans=所属;
+	}
+
+[Health]
+	{
+	zh-Hans=生命值;
+	}
+
+[Built]
+	{
+	zh-Hans=建造进度;
+	}
+
+[Position]
+	{
+	zh-Hans=位置;
+	}
+
+[Stance]
+	{
+	zh-Hans=姿态;
+	}
+
+[Flags]
+	{
+	zh-Hans=标志;
+	}
+
+[Order queue]
+	{
+	zh-Hans=命令队列;
+	}
+
+[Secondary queue]
+	{
+	zh-Hans=次要队列;
+	}
+
+[Path]
+	{
+	zh-Hans=路径;
+	}
+
+[Searching for a route]
+	{
+	zh-Hans=正在寻找路线;
+	}
+
+[Reload]
+	{
+	zh-Hans=装填;
+	}
+
+[Target]
+	{
+	zh-Hans=目标;
+	}
+
+[Stockpile]
+	{
+	zh-Hans=库存;
+	}
+
+[Orders given]
+	{
+	zh-Hans=下达的命令;
+	}
+
+[Script threads]
+	{
+	zh-Hans=脚本线程;
+	}
+
+[Pieces]
+	{
+	zh-Hans=部件;
+	}
+
+[No script]
+	{
+	zh-Hans=无脚本;
+	}
+
+[Gone at tick {tick}]
+	{
+	zh-Hans=已于逻辑帧{tick}消失;
+	}
+
+[Running]
+	{
+	zh-Hans=运行中;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	zh-Hans=休眠至逻辑帧{tick};
+	}
+
+[Waiting for {piece} to turn]
+	{
+	zh-Hans=等待{piece}转动;
+	}
+
+[Waiting for {piece} to move]
+	{
+	zh-Hans=等待{piece}移动;
+	}
+
+[Waiting for a script it called]
+	{
+	zh-Hans=等待所调用的脚本;
+	}
+
+[More orders not shown]
+	{
+	zh-Hans=还有更多命令未显示;
+	}
+
+[live]
+	{
+	zh-Hans=存活;
+	}
+
+[dying]
+	{
+	zh-Hans=濒死;
+	}
+
+[structure]
+	{
+	zh-Hans=建筑;
+	}
+
+[armed]
+	{
+	zh-Hans=武装;
+	}
+
+[air base]
+	{
+	zh-Hans=机场;
+	}
+
+[not selectable]
+	{
+	zh-Hans=不可选;
+	}
+
+[radar contact]
+	{
+	zh-Hans=雷达光点;
+	}
+
+[jammed]
+	{
+	zh-Hans=被干扰;
+	}
+
+[cloak on]
+	{
+	zh-Hans=隐形开启;
+	}
+
+[cloak locked]
+	{
+	zh-Hans=隐形锁定;
+	}
+
+[active]
+	{
+	zh-Hans=已激活;
+	}
+
+[cloaked]
+	{
+	zh-Hans=已隐形;
+	}
+
+[build stance]
+	{
+	zh-Hans=建造姿态;
+	}
+
+[busy]
+	{
+	zh-Hans=忙碌;
+	}
+
+[yard open]
+	{
+	zh-Hans=场地开放;
+	}
+
+[clearing its yard]
+	{
+	zh-Hans=清理场地;
+	}
+
+[carried]
+	{
+	zh-Hans=被运载;
+	}
+
+[hidden]
+	{
+	zh-Hans=隐藏;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	zh-Hans=没有打开的文件。;
+	}
+
+[Click in the text to type]
+	{
+	zh-Hans=点击文本即可输入;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	zh-Hans=输入中：按Esc交还按键;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	zh-Hans=正在编辑{brain}在Workbench中的副本。;
+	}
+
+[Saved {file}.]
+	{
+	zh-Hans=已保存{file}。;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	zh-Hans={file}已在磁盘上被更改。你的修改已保留。;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	zh-Hans={file}（第{line}行）不是此大脑的文件;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	zh-Hans=已在逻辑帧{tick}由brain.debug.pause暂停;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	zh-Hans=已在逻辑帧{tick}由brain.debug.pause暂停：{message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	zh-Hans=另有{count}次暂停：请查看控制台中的“调试”行;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	zh-Hans=已于逻辑帧{tick}重新载入。;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	zh-Hans=未能于逻辑帧{tick}重新载入：{reason};
+	}
+
+[{folder} is not a folder]
+	{
+	zh-Hans={folder}不是文件夹;
+	}
+
+[{folder} cannot be listed]
+	{
+	zh-Hans=无法列出{folder}的内容;
+	}
+
+[{file} is not a text file]
+	{
+	zh-Hans={file}不是文本文件;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	zh-Hans={file}大于{size} MiB;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	zh-Hans={file}不是UTF-8文本;
+	}
+
+[{file} cannot be written]
+	{
+	zh-Hans=无法写入{file};
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	zh-Hans=无法写入{file}：{reason};
+	}
+
+[the file does not compile]
+	{
+	zh-Hans=文件无法编译;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	zh-Hans=无法创建{brain}在Workbench中的副本;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	zh-Hans=无法将{file}复制到Workbench;
+	}
+
+[the brain could not be read]
+	{
+	zh-Hans=无法读取大脑;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	zh-Hans=大脑实验室暂停;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	zh-Hans=暂停大脑实验室对战或让其继续运行;
+	}
+
+[Step one tick]
+	{
+	zh-Hans=步进一个逻辑帧;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	zh-Hans=暂停大脑实验室对战并运行一个逻辑帧;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	zh-Hans=输入大脑实验室对战要运行到的逻辑帧;
+	}
+
+[Brain Lab panels]
+	{
+	zh-Hans=大脑实验室面板;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	zh-Hans=显示或隐藏席位栏、控制台和时间线;
+	}
+
+[Next seat's view]
+	{
+	zh-Hans=下一个席位的视角;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	zh-Hans=显示大脑实验室中下一个席位的视角;
+	}
+
+[Previous seat's view]
+	{
+	zh-Hans=上一个席位的视角;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	zh-Hans=显示大脑实验室中上一个席位的视角;
+	}
+
+[Brain Lab whole map]
+	{
+	zh-Hans=大脑实验室整张地图;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	zh-Hans=在大脑实验室中显示整张地图和所有单位;
+	}
+
+[Brain Lab drawing]
+	{
+	zh-Hans=大脑实验室绘图;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	zh-Hans=显示或隐藏大脑在战场上绘制的内容;
+	}
+
+[Brain Lab editor]
+	{
+	zh-Hans=大脑实验室编辑器;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	zh-Hans=为某个席位的大脑打开或关闭编辑器;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	zh-Hans=在下一个逻辑帧之前重新载入文件已更改的大脑;
+	}
+
+[Fold block]
+	{
+	zh-Hans=折叠代码块;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	zh-Hans=折叠编辑器光标所在的Lua代码块;
+	}
+
+[Unfold block]
+	{
+	zh-Hans=展开代码块;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	zh-Hans=展开编辑器光标所在行上已折叠的代码块;
+	}
+
+[Unfold all]
+	{
+	zh-Hans=全部展开;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	zh-Hans=展开编辑器所显示文件中的所有代码块;
 	}

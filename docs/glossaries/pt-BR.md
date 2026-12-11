@@ -549,3 +549,50 @@ The words Open Annihilation 0.8.5 to 0.8.9 added.
   Pointer: ponteiro do mouse. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: placa, as on the
   Graphics card row.
+
+## Brain Lab's panels and editor
+
+- The panels: the seat bar is a barra de lugares, its columns Exército,
+  Recusadas (refused orders, also the console's filter), Instr.
+  (instructions; the timeline's graph too), Saldo (the instruction bank's
+  balance) and Mem. Lua: the game's own font draws Instr. and Mem. Lua
+  narrower than Instruções and Memória Lua, so the seat bar fits at
+  640x480. The clock strip's buttons: Editor, Recarregar cérebro and
+  Ignorar pausas. The console is the pack's console, the timeline Linha do
+  tempo. A panel's − and +: Recolher, Expandir. Its grips: Arraste para
+  mover, Arraste para redimensionar.
+- The console's filters: Saídas (what the brain printed), Chamadas,
+  Ordens, Recusadas, Seções, Sorteios (random draws), Paradas (the brain
+  stopped) and Depuração; Todos os lugares. A line that names the Debug
+  filter says Depuração.
+- A tick stays tick: `Tick {tick}`, `no tick {tick}`, `até o tick`. Run to
+  tick: Ir até o tick, its button Ir. The clock: Pausado, Avançando até o
+  tick, Repetindo até o tick (a replay to a tick it passed), Velocidade
+  normal, Velocidade {speed}.
+- Reloading a brain's code: recarregar, recarregamento (`Alterada por um
+  recarregamento no tick {tick}`, `Recarregado no tick {tick}.`). A
+  weapon's reload in the inspector: Recarga.
+- The unit inspector is titled Unidade. Its rows: Dono, Vida, Construído,
+  Posição, Postura, Indicadores; its parts Fila de ordens, Fila secundária,
+  Caminho (Procurando um caminho), Armas with Recarga, Alvo and Estoque,
+  Ordens dadas, Threads do script, Peças. A thread is Executando,
+  Dormindo até o tick, Aguardando a rotação / o movimento de {piece}.
+- The flags are lower case and agree with unidade, feminine: viva,
+  morrendo, estrutura, armada, base aérea, não selecionável, contato de
+  radar, bloqueada (jammed, as the pack's bloqueador), camuflagem ligada,
+  camuflagem travada, ativa, camuflada, postura de construção, ocupada,
+  pátio aberto (a factory's yard), liberando o pátio, transportada. A
+  hidden piece: oculta.
+- The editor: Editor. Lua's blocks fold: Dobrar bloco, Desdobrar bloco,
+  Desdobrar tudo, as code editors say it. The caret is the editor's cursor
+  (`cursor do editor`). A pause a brain asks for: `Pausado no tick {tick}
+  por brain.debug.pause`.
+- Workbench stays as the folder's name: `a cópia de {brain} na pasta
+  Workbench`. A file's and a folder's errors name the slot first and agree
+  with arquivo and pasta (`{file} não pode ser lido`, `{folder} não pode
+  ser listada`). The reasons after "could not start" are lower case.
+- The keys name Brain Lab in full after the action: Pausa do Laboratório
+  de cérebros, Painéis…, Desenhos…, Editor…, Mapa inteiro do Laboratório
+  de cérebros. Step one tick: Avançar um tick, as photo mode's Step a tick.
+  Next / Previous seat's view: Visão do próximo lugar, Visão do lugar
+  anterior.

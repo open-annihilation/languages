@@ -19398,21 +19398,6 @@
 	zh-Hant=每個席位都是電腦玩家;
 	}
 
-[{map} · up to {players} players]
-	{
-	zh-Hant={map} · 最多{players}名玩家;
-	}
-
-[Previous map]
-	{
-	zh-Hant=上一張地圖;
-	}
-
-[Next map]
-	{
-	zh-Hant=下一張地圖;
-	}
-
 [Seats]
 	{
 	zh-Hant=席位;
@@ -19466,4 +19451,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	zh-Hant=對戰中，Tab和Shift+Tab可查看每個席位的視角，Q可查看整張地圖。;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	zh-Hant=選擇地圖…;
+	}
+
+[{players} players · {size}]
+	{
+	zh-Hant={players}名玩家 · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	zh-Hant={count}個出生位置。指向某個席位即可查看它的出生位置。;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	zh-Hant=隨機出生位置：每個席位出生於這{count}個位置之一。;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	zh-Hant=席位{number}出生於位置{position}。;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	zh-Hant=席位{number}在此地圖上沒有出生位置。;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	zh-Hant=此地圖最多容納{players}名玩家，因此席位{number}無法參戰。;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	zh-Hant=席位{number}隨機出生於這{count}個位置之一。;
+	}
+
+[This map's start positions could not be read.]
+	{
+	zh-Hant=無法讀取此地圖的出生位置。;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	zh-Hant=大腦實驗室 · 無模組;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	zh-Hant=大腦實驗室 · 正在使用{mod};
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	zh-Hant=大腦實驗室未能啟動：{reason};
+	}
+
+[{file} cannot be read]
+	{
+	zh-Hant=無法讀取{file};
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	zh-Hant={file}大於{size} KiB;
+	}
+
+[{file}: {reason}]
+	{
+	zh-Hant={file}：{reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	zh-Hant=席位{number}：陣營{side}不在本遊戲的{count}個陣營之中;
+	}
+
+[the map {map} is not installed]
+	{
+	zh-Hant=未安裝地圖{map};
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	zh-Hant=地圖{map}只有{count}個出生位置，少於{seats}個席位;
+	}
+
+[the match could not be built]
+	{
+	zh-Hant=無法建立對戰;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	zh-Hant=席位{number}：{brain}未能入座：{reason};
+	}
+
+[the brain could not be seated]
+	{
+	zh-Hant=大腦未能入座;
+	}
+
+[the match view could not open]
+	{
+	zh-Hant=無法打開對戰畫面;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	zh-Hant=軍隊;
+	}
+
+[Refused]
+	{
+	zh-Hant=被拒;
+	}
+
+[Instructions]
+	{
+	zh-Hant=指令;
+	}
+
+[Bank]
+	{
+	zh-Hant=儲備;
+	}
+
+[Lua memory]
+	{
+	zh-Hant=Lua記憶體;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	zh-Hant=最近{ticks}個邏輯幀中單個邏輯幀用掉的最多指令數，與每個邏輯幀的指令預算相比;
+	}
+
+[Timeline]
+	{
+	zh-Hant=時間軸;
+	}
+
+[Prints]
+	{
+	zh-Hant=輸出;
+	}
+
+[Calls]
+	{
+	zh-Hant=呼叫;
+	}
+
+[Sections]
+	{
+	zh-Hant=區段;
+	}
+
+[Random draws]
+	{
+	zh-Hant=隨機數;
+	}
+
+[Stops]
+	{
+	zh-Hant=停止;
+	}
+
+[Debug]
+	{
+	zh-Hant=偵錯;
+	}
+
+[All seats]
+	{
+	zh-Hant=所有席位;
+	}
+
+[Run to tick]
+	{
+	zh-Hant=運行至邏輯幀;
+	}
+
+[Go]
+	{
+	zh-Hant=前往;
+	}
+
+[Tick {tick}]
+	{
+	zh-Hant=邏輯幀{tick};
+	}
+
+[Paused]
+	{
+	zh-Hant=已暫停;
+	}
+
+[Running to tick {tick}]
+	{
+	zh-Hant=正在運行至邏輯幀{tick};
+	}
+
+[Replaying to tick {tick}]
+	{
+	zh-Hant=正在重播至邏輯幀{tick};
+	}
+
+[Normal speed]
+	{
+	zh-Hant=正常速度;
+	}
+
+[Speed {speed}]
+	{
+	zh-Hant=速度{speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	zh-Hant=已因邏輯幀{tick}的重新載入而改變;
+	}
+
+[Editor]
+	{
+	zh-Hant=編輯器;
+	}
+
+[Reload brain]
+	{
+	zh-Hant=重新載入大腦;
+	}
+
+[Ignore pauses]
+	{
+	zh-Hant=忽略暫停;
+	}
+
+[No seat plays a brain.]
+	{
+	zh-Hant=沒有由大腦執掌的席位。;
+	}
+
+[Collapse]
+	{
+	zh-Hant=收合;
+	}
+
+[Expand]
+	{
+	zh-Hant=展開;
+	}
+
+[Drag to move]
+	{
+	zh-Hant=拖動以移動;
+	}
+
+[Drag to resize]
+	{
+	zh-Hant=拖動以調整大小;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	zh-Hant=單位;
+	}
+
+[Owner]
+	{
+	zh-Hant=所屬;
+	}
+
+[Health]
+	{
+	zh-Hant=生命值;
+	}
+
+[Built]
+	{
+	zh-Hant=建造進度;
+	}
+
+[Position]
+	{
+	zh-Hant=位置;
+	}
+
+[Stance]
+	{
+	zh-Hant=姿態;
+	}
+
+[Flags]
+	{
+	zh-Hant=旗標;
+	}
+
+[Order queue]
+	{
+	zh-Hant=命令佇列;
+	}
+
+[Secondary queue]
+	{
+	zh-Hant=次要佇列;
+	}
+
+[Path]
+	{
+	zh-Hant=路徑;
+	}
+
+[Searching for a route]
+	{
+	zh-Hant=正在尋找路線;
+	}
+
+[Reload]
+	{
+	zh-Hant=裝填;
+	}
+
+[Target]
+	{
+	zh-Hant=目標;
+	}
+
+[Stockpile]
+	{
+	zh-Hant=庫存;
+	}
+
+[Orders given]
+	{
+	zh-Hant=下達的命令;
+	}
+
+[Script threads]
+	{
+	zh-Hant=腳本執行緒;
+	}
+
+[Pieces]
+	{
+	zh-Hant=部件;
+	}
+
+[No script]
+	{
+	zh-Hant=無腳本;
+	}
+
+[Gone at tick {tick}]
+	{
+	zh-Hant=已於邏輯幀{tick}消失;
+	}
+
+[Running]
+	{
+	zh-Hant=運行中;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	zh-Hant=休眠至邏輯幀{tick};
+	}
+
+[Waiting for {piece} to turn]
+	{
+	zh-Hant=等待{piece}轉動;
+	}
+
+[Waiting for {piece} to move]
+	{
+	zh-Hant=等待{piece}移動;
+	}
+
+[Waiting for a script it called]
+	{
+	zh-Hant=等待所呼叫的腳本;
+	}
+
+[More orders not shown]
+	{
+	zh-Hant=還有更多命令未顯示;
+	}
+
+[live]
+	{
+	zh-Hant=存活;
+	}
+
+[dying]
+	{
+	zh-Hant=瀕死;
+	}
+
+[structure]
+	{
+	zh-Hant=建築;
+	}
+
+[armed]
+	{
+	zh-Hant=武裝;
+	}
+
+[air base]
+	{
+	zh-Hant=機場;
+	}
+
+[not selectable]
+	{
+	zh-Hant=不可選;
+	}
+
+[radar contact]
+	{
+	zh-Hant=雷達光點;
+	}
+
+[jammed]
+	{
+	zh-Hant=被干擾;
+	}
+
+[cloak on]
+	{
+	zh-Hant=隱形開啟;
+	}
+
+[cloak locked]
+	{
+	zh-Hant=隱形鎖定;
+	}
+
+[active]
+	{
+	zh-Hant=已啟用;
+	}
+
+[cloaked]
+	{
+	zh-Hant=已隱形;
+	}
+
+[build stance]
+	{
+	zh-Hant=建造姿態;
+	}
+
+[busy]
+	{
+	zh-Hant=忙碌;
+	}
+
+[yard open]
+	{
+	zh-Hant=場地開放;
+	}
+
+[clearing its yard]
+	{
+	zh-Hant=清理場地;
+	}
+
+[carried]
+	{
+	zh-Hant=被運載;
+	}
+
+[hidden]
+	{
+	zh-Hant=隱藏;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	zh-Hant=沒有打開的檔案。;
+	}
+
+[Click in the text to type]
+	{
+	zh-Hant=點擊文字即可輸入;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	zh-Hant=輸入中：按Esc交還按鍵;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	zh-Hant=正在編輯{brain}在Workbench中的副本。;
+	}
+
+[Saved {file}.]
+	{
+	zh-Hant=已儲存{file}。;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	zh-Hant={file}已在磁碟上被更改。你的修改已保留。;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	zh-Hant={file}（第{line}行）不是此大腦的檔案;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	zh-Hant=已在邏輯幀{tick}由brain.debug.pause暫停;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	zh-Hant=已在邏輯幀{tick}由brain.debug.pause暫停：{message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	zh-Hant=另有{count}次暫停：請查看控制臺中的“偵錯”行;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	zh-Hant=已於邏輯幀{tick}重新載入。;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	zh-Hant=未能於邏輯幀{tick}重新載入：{reason};
+	}
+
+[{folder} is not a folder]
+	{
+	zh-Hant={folder}不是資料夾;
+	}
+
+[{folder} cannot be listed]
+	{
+	zh-Hant=無法列出{folder}的內容;
+	}
+
+[{file} is not a text file]
+	{
+	zh-Hant={file}不是文字檔案;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	zh-Hant={file}大於{size} MiB;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	zh-Hant={file}不是UTF-8文字;
+	}
+
+[{file} cannot be written]
+	{
+	zh-Hant=無法寫入{file};
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	zh-Hant=無法寫入{file}：{reason};
+	}
+
+[the file does not compile]
+	{
+	zh-Hant=檔案無法編譯;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	zh-Hant=無法建立{brain}在Workbench中的副本;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	zh-Hant=無法將{file}複製到Workbench;
+	}
+
+[the brain could not be read]
+	{
+	zh-Hant=無法讀取大腦;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	zh-Hant=大腦實驗室暫停;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	zh-Hant=暫停大腦實驗室對戰或讓其繼續運行;
+	}
+
+[Step one tick]
+	{
+	zh-Hant=前進一個邏輯幀;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	zh-Hant=暫停大腦實驗室對戰並運行一個邏輯幀;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	zh-Hant=輸入大腦實驗室對戰要運行到的邏輯幀;
+	}
+
+[Brain Lab panels]
+	{
+	zh-Hant=大腦實驗室面板;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	zh-Hant=顯示或隱藏席位欄、控制臺和時間軸;
+	}
+
+[Next seat's view]
+	{
+	zh-Hant=下一個席位的視角;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	zh-Hant=顯示大腦實驗室中下一個席位的視角;
+	}
+
+[Previous seat's view]
+	{
+	zh-Hant=上一個席位的視角;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	zh-Hant=顯示大腦實驗室中上一個席位的視角;
+	}
+
+[Brain Lab whole map]
+	{
+	zh-Hant=大腦實驗室整張地圖;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	zh-Hant=在大腦實驗室中顯示整張地圖和所有單位;
+	}
+
+[Brain Lab drawing]
+	{
+	zh-Hant=大腦實驗室繪圖;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	zh-Hant=顯示或隱藏大腦在戰場上繪製的內容;
+	}
+
+[Brain Lab editor]
+	{
+	zh-Hant=大腦實驗室編輯器;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	zh-Hant=為某個席位的大腦打開或關閉編輯器;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	zh-Hant=在下一個邏輯幀之前重新載入檔案已更改的大腦;
+	}
+
+[Fold block]
+	{
+	zh-Hant=摺疊程式碼區塊;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	zh-Hant=摺疊編輯器游標所在的Lua程式碼區塊;
+	}
+
+[Unfold block]
+	{
+	zh-Hant=展開程式碼區塊;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	zh-Hant=展開編輯器游標所在行上已摺疊的程式碼區塊;
+	}
+
+[Unfold all]
+	{
+	zh-Hant=全部展開;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	zh-Hant=展開編輯器所顯示檔案中的所有程式碼區塊;
 	}

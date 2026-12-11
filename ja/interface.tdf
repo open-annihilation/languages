@@ -19391,21 +19391,6 @@
 	ja=すべての席がコンピューター;
 	}
 
-[{map} · up to {players} players]
-	{
-	ja={map} · 最大{players}人;
-	}
-
-[Previous map]
-	{
-	ja=前のマップ;
-	}
-
-[Next map]
-	{
-	ja=次のマップ;
-	}
-
 [Seats]
 	{
 	ja=席;
@@ -19459,4 +19444,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	ja=対戦中は、TabとShift+Tabで各席の視点を、Qでマップ全体を表示します。;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	ja=マップを選択…;
+	}
+
+[{players} players · {size}]
+	{
+	ja={players}人 · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	ja=開始位置は{count}か所です。席にポインターを合わせると、その席の開始位置を表示します。;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	ja=開始位置はランダム：各席はこの{count}か所のどこかから開始します。;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	ja=席{number}は開始位置{position}から開始します。;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	ja=このマップには席{number}の開始位置がありません。;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	ja=このマップは最大{players}人用のため、席{number}はプレイできません。;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	ja=席{number}はこの{count}か所のどこかからランダムに開始します。;
+	}
+
+[This map's start positions could not be read.]
+	{
+	ja=このマップの開始位置を読み取れませんでした。;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	ja=ブレインラボ · MODなし;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	ja=ブレインラボ · {mod}をプレイ中;
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	ja=ブレインラボを開始できませんでした：{reason};
+	}
+
+[{file} cannot be read]
+	{
+	ja={file}を読み取れません;
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	ja={file}が{size} KiBを超えています;
+	}
+
+[{file}: {reason}]
+	{
+	ja={file}：{reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	ja=席{number}：このゲームの陣営は{count}つで、陣営{side}はありません;
+	}
+
+[the map {map} is not installed]
+	{
+	ja=マップ{map}はインストールされていません;
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	ja=マップ{map}の開始位置は{count}か所で、{seats}席に足りません;
+	}
+
+[the match could not be built]
+	{
+	ja=対戦を作成できませんでした;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	ja=席{number}：{brain}を席に着けられませんでした：{reason};
+	}
+
+[the brain could not be seated]
+	{
+	ja=ブレインを席に着けられませんでした;
+	}
+
+[the match view could not open]
+	{
+	ja=対戦画面を開けませんでした;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	ja=戦力;
+	}
+
+[Refused]
+	{
+	ja=拒否;
+	}
+
+[Instructions]
+	{
+	ja=計算量;
+	}
+
+[Bank]
+	{
+	ja=予備;
+	}
+
+[Lua memory]
+	{
+	ja=Luaメモリ;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	ja=直近{ticks}ティックで1ティックが使った計算量の最大値と、1ティックの上限;
+	}
+
+[Timeline]
+	{
+	ja=タイムライン;
+	}
+
+[Prints]
+	{
+	ja=出力;
+	}
+
+[Calls]
+	{
+	ja=呼び出し;
+	}
+
+[Sections]
+	{
+	ja=セクション;
+	}
+
+[Random draws]
+	{
+	ja=乱数;
+	}
+
+[Stops]
+	{
+	ja=停止;
+	}
+
+[Debug]
+	{
+	ja=デバッグ;
+	}
+
+[All seats]
+	{
+	ja=全席;
+	}
+
+[Run to tick]
+	{
+	ja=ティックまで進める;
+	}
+
+[Go]
+	{
+	ja=実行;
+	}
+
+[Tick {tick}]
+	{
+	ja=ティック{tick};
+	}
+
+[Paused]
+	{
+	ja=一時停止中;
+	}
+
+[Running to tick {tick}]
+	{
+	ja=ティック{tick}まで進行中;
+	}
+
+[Replaying to tick {tick}]
+	{
+	ja=ティック{tick}まで再実行中;
+	}
+
+[Normal speed]
+	{
+	ja=通常速度;
+	}
+
+[Speed {speed}]
+	{
+	ja=速度{speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	ja=ティック{tick}の再読み込みで変更;
+	}
+
+[Editor]
+	{
+	ja=エディター;
+	}
+
+[Reload brain]
+	{
+	ja=再読み込み;
+	}
+
+[Ignore pauses]
+	{
+	ja=一時停止を無視;
+	}
+
+[No seat plays a brain.]
+	{
+	ja=ブレインがプレイする席がありません。;
+	}
+
+[Collapse]
+	{
+	ja=折りたたむ;
+	}
+
+[Expand]
+	{
+	ja=展開;
+	}
+
+[Drag to move]
+	{
+	ja=ドラッグして移動;
+	}
+
+[Drag to resize]
+	{
+	ja=ドラッグしてサイズ変更;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	ja=ユニット;
+	}
+
+[Owner]
+	{
+	ja=所有者;
+	}
+
+[Health]
+	{
+	ja=体力;
+	}
+
+[Built]
+	{
+	ja=完成度;
+	}
+
+[Position]
+	{
+	ja=位置;
+	}
+
+[Stance]
+	{
+	ja=スタンス;
+	}
+
+[Flags]
+	{
+	ja=フラグ;
+	}
+
+[Order queue]
+	{
+	ja=命令予約;
+	}
+
+[Secondary queue]
+	{
+	ja=副命令予約;
+	}
+
+[Path]
+	{
+	ja=経路;
+	}
+
+[Searching for a route]
+	{
+	ja=経路を探索中;
+	}
+
+[Reload]
+	{
+	ja=装填;
+	}
+
+[Target]
+	{
+	ja=目標;
+	}
+
+[Stockpile]
+	{
+	ja=備蓄;
+	}
+
+[Orders given]
+	{
+	ja=受けた命令;
+	}
+
+[Script threads]
+	{
+	ja=スクリプトスレッド;
+	}
+
+[Pieces]
+	{
+	ja=部品;
+	}
+
+[No script]
+	{
+	ja=スクリプトなし;
+	}
+
+[Gone at tick {tick}]
+	{
+	ja=ティック{tick}で消滅;
+	}
+
+[Running]
+	{
+	ja=実行中;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	ja=ティック{tick}までスリープ;
+	}
+
+[Waiting for {piece} to turn]
+	{
+	ja={piece}の回転待ち;
+	}
+
+[Waiting for {piece} to move]
+	{
+	ja={piece}の移動待ち;
+	}
+
+[Waiting for a script it called]
+	{
+	ja=呼び出したスクリプトの完了待ち;
+	}
+
+[More orders not shown]
+	{
+	ja=ほかの命令は省略;
+	}
+
+[live]
+	{
+	ja=生存;
+	}
+
+[dying]
+	{
+	ja=破壊中;
+	}
+
+[structure]
+	{
+	ja=建物;
+	}
+
+[armed]
+	{
+	ja=武装;
+	}
+
+[air base]
+	{
+	ja=航空基地;
+	}
+
+[not selectable]
+	{
+	ja=選択不可;
+	}
+
+[radar contact]
+	{
+	ja=レーダー探知;
+	}
+
+[jammed]
+	{
+	ja=被妨害;
+	}
+
+[cloak on]
+	{
+	ja=クロークオン;
+	}
+
+[cloak locked]
+	{
+	ja=クローク固定;
+	}
+
+[active]
+	{
+	ja=起動中;
+	}
+
+[cloaked]
+	{
+	ja=クローク中;
+	}
+
+[build stance]
+	{
+	ja=建設姿勢;
+	}
+
+[busy]
+	{
+	ja=作業中;
+	}
+
+[yard open]
+	{
+	ja=ヤード開放;
+	}
+
+[clearing its yard]
+	{
+	ja=ヤード退避中;
+	}
+
+[carried]
+	{
+	ja=輸送中;
+	}
+
+[hidden]
+	{
+	ja=非表示;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	ja=開いているファイルはありません。;
+	}
+
+[Click in the text to type]
+	{
+	ja=テキストをクリックして入力;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	ja=入力中：Escでキーを戻す;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	ja=Workbenchにある{brain}のコピーを編集しています。;
+	}
+
+[Saved {file}.]
+	{
+	ja={file}を保存しました。;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	ja=ディスク上の{file}が変更されました。編集内容はそのまま残っています。;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	ja={file}（{line}行目）は、このブレインのファイルではありません;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	ja=brain.debug.pauseによりティック{tick}で一時停止;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	ja=brain.debug.pauseによりティック{tick}で一時停止：{message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	ja=ほかに{count}件の一時停止：コンソールのデバッグ行を参照;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	ja=ティック{tick}で再読み込みしました。;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	ja=ティック{tick}で再読み込みできませんでした：{reason};
+	}
+
+[{folder} is not a folder]
+	{
+	ja={folder}はフォルダーではありません;
+	}
+
+[{folder} cannot be listed]
+	{
+	ja={folder}の一覧を取得できません;
+	}
+
+[{file} is not a text file]
+	{
+	ja={file}はテキストファイルではありません;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	ja={file}が{size} MiBを超えています;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	ja={file}はUTF-8のテキストではありません;
+	}
+
+[{file} cannot be written]
+	{
+	ja={file}に書き込めません;
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	ja={file}に書き込めません：{reason};
+	}
+
+[the file does not compile]
+	{
+	ja=ファイルをコンパイルできません;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	ja=Workbenchに{brain}のコピーを作成できません;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	ja={file}をWorkbenchにコピーできません;
+	}
+
+[the brain could not be read]
+	{
+	ja=ブレインを読み取れませんでした;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	ja=ブレインラボの一時停止;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	ja=ブレインラボの対戦を一時停止、または再開します。;
+	}
+
+[Step one tick]
+	{
+	ja=1ティック進める;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	ja=ブレインラボの対戦を一時停止し、1ティック進めます。;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	ja=ブレインラボの対戦を進める先のティックを入力します。;
+	}
+
+[Brain Lab panels]
+	{
+	ja=ブレインラボのパネル;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	ja=席バー、コンソール、タイムラインの表示と非表示を切り替えます。;
+	}
+
+[Next seat's view]
+	{
+	ja=次の席の視点;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	ja=ブレインラボで次の席の視点を表示します。;
+	}
+
+[Previous seat's view]
+	{
+	ja=前の席の視点;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	ja=ブレインラボで前の席の視点を表示します。;
+	}
+
+[Brain Lab whole map]
+	{
+	ja=ブレインラボのマップ全体;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	ja=ブレインラボでマップ全体とすべてのユニットを表示します。;
+	}
+
+[Brain Lab drawing]
+	{
+	ja=ブレインラボの描画;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	ja=ブレインが戦場の上に描いたものの表示と非表示を切り替えます。;
+	}
+
+[Brain Lab editor]
+	{
+	ja=ブレインラボのエディター;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	ja=席のブレインをエディターで開くか、エディターを閉じます。;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	ja=ファイルが変更されたブレインを、次のティックの前に再読み込みします。;
+	}
+
+[Fold block]
+	{
+	ja=ブロックを折りたたむ;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	ja=エディターのカーソルがあるLuaのブロックを折りたたみます。;
+	}
+
+[Unfold block]
+	{
+	ja=ブロックを展開;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	ja=エディターのカーソル行にある、折りたたまれたブロックを展開します。;
+	}
+
+[Unfold all]
+	{
+	ja=すべて展開;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	ja=エディターに表示中のファイルのブロックをすべて展開します。;
 	}

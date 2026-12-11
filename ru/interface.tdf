@@ -19386,21 +19386,6 @@
 	ru=На всех местах — компьютер;
 	}
 
-[{map} · up to {players} players]
-	{
-	ru={map} · до {players} игроков;
-	}
-
-[Previous map]
-	{
-	ru=Предыдущая карта;
-	}
-
-[Next map]
-	{
-	ru=Следующая карта;
-	}
-
 [Seats]
 	{
 	ru=Места;
@@ -19454,4 +19439,735 @@
 [In the match, Tab and Shift+Tab show each seat's view, and Q the whole map.]
 	{
 	ru=В бою Tab и Shift+Tab — вид каждого места, Q — вся карта.;
+	}
+
+// Brain Lab's panels, its unit inspector, its editor and its keys.
+
+// Brain Lab's setup: Choose map, the map's facts and its start positions.
+
+[Choose map…]
+	{
+	ru=Выбрать карту…;
+	}
+
+[{players} players · {size}]
+	{
+	ru=Игроков: {players} · {size};
+	}
+
+[{count} start positions. Point at a seat to see where it starts.]
+	{
+	ru=Стартовых позиций: {count}. Наведите на место, чтобы увидеть его старт.;
+	}
+
+[Random start positions: each seat starts at one of these {count}.]
+	{
+	ru=Случайные стартовые позиции: каждое место стартует на одной из этих {count}.;
+	}
+
+[Seat {number} starts at position {position}.]
+	{
+	ru=Место {number} стартует на позиции {position}.;
+	}
+
+[Seat {number} has no start position on this map.]
+	{
+	ru=У места {number} нет стартовой позиции на этой карте.;
+	}
+
+[This map takes {players} players at most, so seat {number} cannot play.]
+	{
+	ru=На этой карте до {players} игроков, поэтому место {number} не может играть.;
+	}
+
+[Seat {number} starts at one of these {count}, at random.]
+	{
+	ru=Место {number} стартует на случайной из этих {count}.;
+	}
+
+[This map's start positions could not be read.]
+	{
+	ru=Не удалось прочитать стартовые позиции этой карты.;
+	}
+
+// The map browser over Brain Lab's setup.
+
+[Brain Lab · No Mod]
+	{
+	ru=Лаборатория мозгов · Без мода;
+	}
+
+[Brain Lab · playing {mod}]
+	{
+	ru=Лаборатория мозгов · мод {mod};
+	}
+
+// Why a Brain Lab match cannot start, in its message box and on the main menu.
+
+[Brain Lab could not start: {reason}]
+	{
+	ru=Лаборатория мозгов не запустилась: {reason};
+	}
+
+[{file} cannot be read]
+	{
+	ru={file} не удаётся прочитать;
+	}
+
+[{file} is longer than {size} KiB]
+	{
+	ru={file} больше {size} КиБ;
+	}
+
+[{file}: {reason}]
+	{
+	ru={file}: {reason};
+	}
+
+[seat {number}: side {side} is not one of this game's {count} sides]
+	{
+	ru=место {number}: стороны {side} нет в этой игре (сторон: {count});
+	}
+
+[the map {map} is not installed]
+	{
+	ru=карта {map} не установлена;
+	}
+
+[the map {map} holds {count} start positions, fewer than {seats} seats]
+	{
+	ru=на карте {map} стартовых позиций меньше, чем мест: {count} из {seats};
+	}
+
+[the match could not be built]
+	{
+	ru=не удалось создать бой;
+	}
+
+[seat {number}: {brain} was not seated: {reason}]
+	{
+	ru=место {number}: мозг {brain} не подключился: {reason};
+	}
+
+[the brain could not be seated]
+	{
+	ru=не удалось подключить мозг;
+	}
+
+[the match view could not open]
+	{
+	ru=не открылся экран боя;
+	}
+
+// Brain Lab's panels: the seat bar, the clock strip, the console and the timeline.
+
+[Army]
+	{
+	ru=Армия;
+	}
+
+[Refused]
+	{
+	ru=Отказы;
+	}
+
+[Instructions]
+	{
+	ru=Инстр.;
+	}
+
+[Bank]
+	{
+	ru=Резерв;
+	}
+
+[Lua memory]
+	{
+	ru=Пам. Lua;
+	}
+
+[The most instructions one tick used in the last {ticks} ticks, out of a tick's budget]
+	{
+	ru=Максимум инструкций за один такт из его бюджета. Последних тактов: {ticks};
+	}
+
+[Timeline]
+	{
+	ru=Шкала времени;
+	}
+
+[Prints]
+	{
+	ru=Вывод;
+	}
+
+[Calls]
+	{
+	ru=Вызовы;
+	}
+
+[Sections]
+	{
+	ru=Разделы;
+	}
+
+[Random draws]
+	{
+	ru=Случайные числа;
+	}
+
+[Stops]
+	{
+	ru=Остановки;
+	}
+
+[Debug]
+	{
+	ru=Отладка;
+	}
+
+[All seats]
+	{
+	ru=Все места;
+	}
+
+[Run to tick]
+	{
+	ru=Играть до такта;
+	}
+
+[Go]
+	{
+	ru=Пуск;
+	}
+
+[Tick {tick}]
+	{
+	ru=Такт {tick};
+	}
+
+[Paused]
+	{
+	ru=Пауза;
+	}
+
+[Running to tick {tick}]
+	{
+	ru=Игра до такта {tick};
+	}
+
+[Replaying to tick {tick}]
+	{
+	ru=Повтор до такта {tick};
+	}
+
+[Normal speed]
+	{
+	ru=Обычная скорость;
+	}
+
+[Speed {speed}]
+	{
+	ru=Скорость {speed};
+	}
+
+[Changed by a reload at tick {tick}]
+	{
+	ru=Изменено перезагрузкой на такте {tick};
+	}
+
+[Editor]
+	{
+	ru=Редактор;
+	}
+
+[Reload brain]
+	{
+	ru=Перезагрузить мозг;
+	}
+
+[Ignore pauses]
+	{
+	ru=Без пауз;
+	}
+
+[No seat plays a brain.]
+	{
+	ru=Ни на одном месте нет мозга.;
+	}
+
+[Collapse]
+	{
+	ru=Свернуть;
+	}
+
+[Expand]
+	{
+	ru=Развернуть;
+	}
+
+[Drag to move]
+	{
+	ru=Перетащите, чтобы переместить;
+	}
+
+[Drag to resize]
+	{
+	ru=Перетащите, чтобы изменить размер;
+	}
+
+// The unit inspector: its parts, its rows and a unit's flags.
+
+[Unit]
+	{
+	ru=Юнит;
+	}
+
+[Owner]
+	{
+	ru=Владелец;
+	}
+
+[Health]
+	{
+	ru=Здоровье;
+	}
+
+[Built]
+	{
+	ru=Построено;
+	}
+
+[Position]
+	{
+	ru=Позиция;
+	}
+
+[Stance]
+	{
+	ru=Режим;
+	}
+
+[Flags]
+	{
+	ru=Флаги;
+	}
+
+[Order queue]
+	{
+	ru=Очередь приказов;
+	}
+
+[Secondary queue]
+	{
+	ru=Вторая очередь;
+	}
+
+[Path]
+	{
+	ru=Путь;
+	}
+
+[Searching for a route]
+	{
+	ru=Поиск маршрута;
+	}
+
+[Reload]
+	{
+	ru=Перезарядка;
+	}
+
+[Target]
+	{
+	ru=Цель;
+	}
+
+[Stockpile]
+	{
+	ru=Боезапас;
+	}
+
+[Orders given]
+	{
+	ru=Отданные приказы;
+	}
+
+[Script threads]
+	{
+	ru=Потоки скрипта;
+	}
+
+[Pieces]
+	{
+	ru=Детали;
+	}
+
+[No script]
+	{
+	ru=Нет скрипта;
+	}
+
+[Gone at tick {tick}]
+	{
+	ru=Исчез на такте {tick};
+	}
+
+[Running]
+	{
+	ru=Выполняется;
+	}
+
+[Sleeping until tick {tick}]
+	{
+	ru=Спит до такта {tick};
+	}
+
+[Waiting for {piece} to turn]
+	{
+	ru=Ждёт поворота {piece};
+	}
+
+[Waiting for {piece} to move]
+	{
+	ru=Ждёт движения {piece};
+	}
+
+[Waiting for a script it called]
+	{
+	ru=Ждёт вызванный скрипт;
+	}
+
+[More orders not shown]
+	{
+	ru=Остальные приказы не показаны;
+	}
+
+[live]
+	{
+	ru=жив;
+	}
+
+[dying]
+	{
+	ru=гибнет;
+	}
+
+[structure]
+	{
+	ru=сооружение;
+	}
+
+[armed]
+	{
+	ru=вооружён;
+	}
+
+[air base]
+	{
+	ru=авиабаза;
+	}
+
+[not selectable]
+	{
+	ru=не выделяется;
+	}
+
+[radar contact]
+	{
+	ru=радарная отметка;
+	}
+
+[jammed]
+	{
+	ru=заглушён;
+	}
+
+[cloak on]
+	{
+	ru=маскировка вкл.;
+	}
+
+[cloak locked]
+	{
+	ru=маскировка заблокирована;
+	}
+
+[active]
+	{
+	ru=активен;
+	}
+
+[cloaked]
+	{
+	ru=замаскирован;
+	}
+
+[build stance]
+	{
+	ru=поза стройки;
+	}
+
+[busy]
+	{
+	ru=занят;
+	}
+
+[yard open]
+	{
+	ru=площадка открыта;
+	}
+
+[clearing its yard]
+	{
+	ru=освобождает площадку;
+	}
+
+[carried]
+	{
+	ru=перевозится;
+	}
+
+[hidden]
+	{
+	ru=скрыта;
+	}
+
+// The editor: its lines, its notes and why a file cannot be opened, saved or copied.
+
+[No file is open.]
+	{
+	ru=Файл не открыт.;
+	}
+
+[Click in the text to type]
+	{
+	ru=Щёлкните по тексту, чтобы печатать;
+	}
+
+[Typing: Esc gives the keys back]
+	{
+	ru=Ввод текста: Esc вернёт клавиши игре;
+	}
+
+[Editing the Workbench copy of {brain}.]
+	{
+	ru=Редактируется копия мозга {brain} в Workbench.;
+	}
+
+[Saved {file}.]
+	{
+	ru=Сохранено: {file}.;
+	}
+
+[{file} changed on disk. Your changes are kept.]
+	{
+	ru=Файл {file} изменён на диске. Ваши изменения сохранены.;
+	}
+
+[{file} at line {line} is not one of this brain's files]
+	{
+	ru={file} (строка {line}) не входит в файлы этого мозга;
+	}
+
+[Paused at tick {tick} by brain.debug.pause]
+	{
+	ru=Пауза на такте {tick} по вызову brain.debug.pause;
+	}
+
+[Paused at tick {tick} by brain.debug.pause: {message}]
+	{
+	ru=Пауза на такте {tick} по вызову brain.debug.pause: {message};
+	}
+
+[{count} more pauses: see the console's Debug lines]
+	{
+	ru=Ещё пауз: {count}. Смотрите строки «Отладка» в консоли;
+	}
+
+[Reloaded at tick {tick}.]
+	{
+	ru=Перезагружено на такте {tick}.;
+	}
+
+[Not reloaded at tick {tick}: {reason}]
+	{
+	ru=Не перезагружено на такте {tick}: {reason};
+	}
+
+[{folder} is not a folder]
+	{
+	ru={folder} — не папка;
+	}
+
+[{folder} cannot be listed]
+	{
+	ru=Не удаётся прочитать содержимое папки {folder};
+	}
+
+[{file} is not a text file]
+	{
+	ru={file} — не текстовый файл;
+	}
+
+[{file} is longer than {size} MiB]
+	{
+	ru={file} больше {size} МиБ;
+	}
+
+[{file} is not UTF-8 text]
+	{
+	ru={file} — не текст в UTF-8;
+	}
+
+[{file} cannot be written]
+	{
+	ru={file} не удаётся записать;
+	}
+
+[{file} cannot be written: {reason}]
+	{
+	ru={file} не удаётся записать: {reason};
+	}
+
+[the file does not compile]
+	{
+	ru=файл не компилируется;
+	}
+
+[the Workbench copy of {brain} cannot be made]
+	{
+	ru=не удаётся создать копию мозга {brain} в Workbench;
+	}
+
+[{file} cannot be copied to the Workbench]
+	{
+	ru={file} не удаётся скопировать в Workbench;
+	}
+
+[the brain could not be read]
+	{
+	ru=не удалось прочитать мозг;
+	}
+
+// Brain Lab's keys: their names and descriptions in Settings › Keys.
+
+[Brain Lab pause]
+	{
+	ru=Пауза в Лаборатории мозгов;
+	}
+
+[Pauses the Brain Lab match or lets it run on]
+	{
+	ru=Ставит бой в Лаборатории мозгов на паузу или продолжает его;
+	}
+
+[Step one tick]
+	{
+	ru=Шаг на один такт;
+	}
+
+[Pauses the Brain Lab match and plays one tick]
+	{
+	ru=Ставит бой в Лаборатории мозгов на паузу и продвигает его на один такт;
+	}
+
+[Types a tick for the Brain Lab match to play on to]
+	{
+	ru=Вводит такт, до которого продолжится бой в Лаборатории мозгов;
+	}
+
+[Brain Lab panels]
+	{
+	ru=Панели Лаборатории мозгов;
+	}
+
+[Shows or hides the seat bar, the console and the timeline]
+	{
+	ru=Показывает или скрывает панель мест, консоль и шкалу времени;
+	}
+
+[Next seat's view]
+	{
+	ru=Вид следующего места;
+	}
+
+[Shows the next Brain Lab seat's view]
+	{
+	ru=Показывает вид следующего места в Лаборатории мозгов;
+	}
+
+[Previous seat's view]
+	{
+	ru=Вид предыдущего места;
+	}
+
+[Shows the previous Brain Lab seat's view]
+	{
+	ru=Показывает вид предыдущего места в Лаборатории мозгов;
+	}
+
+[Brain Lab whole map]
+	{
+	ru=Вся карта в Лаборатории мозгов;
+	}
+
+[Shows the whole map and every unit in Brain Lab]
+	{
+	ru=Показывает всю карту и все юниты в Лаборатории мозгов;
+	}
+
+[Brain Lab drawing]
+	{
+	ru=Рисунки в Лаборатории мозгов;
+	}
+
+[Shows or hides what the brains draw over the battlefield]
+	{
+	ru=Показывает или скрывает то, что мозги рисуют над полем боя;
+	}
+
+[Brain Lab editor]
+	{
+	ru=Редактор Лаборатории мозгов;
+	}
+
+[Opens or closes the editor on a seat's brain]
+	{
+	ru=Открывает или закрывает редактор мозга места;
+	}
+
+[Reloads the brains whose files changed, before the next tick]
+	{
+	ru=Перезагружает мозги, чьи файлы изменились, до следующего такта;
+	}
+
+[Fold block]
+	{
+	ru=Свернуть блок;
+	}
+
+[Folds the block of Lua the editor's caret is in]
+	{
+	ru=Сворачивает блок Lua, в котором стоит курсор редактора;
+	}
+
+[Unfold block]
+	{
+	ru=Развернуть блок;
+	}
+
+[Unfolds the folded block on the editor's caret line]
+	{
+	ru=Разворачивает свёрнутый блок в строке курсора редактора;
+	}
+
+[Unfold all]
+	{
+	ru=Развернуть всё;
+	}
+
+[Unfolds every block of the file the editor shows]
+	{
+	ru=Разворачивает все блоки файла в редакторе;
 	}

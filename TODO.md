@@ -414,4 +414,110 @@ faces' advances, not with the text-fit check, which needs a game build.
 - Software and Hardware: Taiwan's 軟體 and 硬體 (硬體2D), while the pack's
   older Hardware acceleration still says 硬件加速.
 
+
+### Brain Lab's words
+
+Brain Lab's panels, unit inspector, editor and keys came through the
+interface words after 0.9.6: 143 words. The seat bar's columns, the
+console's filters and the clock strip are compact; at 640x480 the seat
+bar's columns give way to the seats' names down to their least widths, so
+in Russian and Ukrainian, Polish too, the first headings (Metal, Energy,
+Units) still end in an ellipsis there, as the English seat names do. At
+1280x720 and wider every heading is whole. A factory's "yard" (YARD_OPEN,
+BUGGER_OFF) had no word in any pack. Workbench stays as written, the
+folder's name.
+
+### Bengali (bn)
+
+- Health: স্বাস্থ্য, the pack's first word for it; প্রাণ could read as lives.
+- Bank: জমা ("saved up"). Stance: ভঙ্গি. Collapse and Expand: গুটাও and
+  মেলে ধরো, kept apart from a Lua block's fold (ভাঁজ).
+- Gone at tick: টিক {tick}-এ চলে গেছে, softer than destroyed. Brain Lab
+  drawing: ব্রেইন ল্যাবের আঁকা, loose as a key name.
+
+### Japanese (ja)
+
+- Instructions: 計算量, not 命令数, which would meet the Orders column's 命令.
+- Bank: 予備; 備蓄 is the weapon's Stockpile. Army: 戦力.
+- Reload brain: 再読み込み alone, for the clock strip. Run to tick:
+  ティックまで進める, long for the strip.
+- Flags: ヤード開放, ヤード退避中, 被妨害 (jammed) and レーダー探知.
+
+### Korean (ko)
+
+- Instructions: 연산량, not 명령어, for the same reason as Japanese.
+- Bank: 예비; 잔고 was the other choice. Army: 병력. Stance: 태세.
+- Reload brain: 다시 불러오기 alone. Sleeping until tick: 슬립, a
+  programmers' loanword.
+- Flags: 야드 열림 and 야드 비우는 중.
+
+### Polish (pl)
+
+- Reload brain: Wczytaj ponownie, without mózg, for the clock strip;
+  przeładować is the weapon's word.
+- Go: Start; Idź reads as walking. Bank: Rezerwa; Zapas is the Stockpile.
+- Prints and Debug: Wydruki and Diagnostyka, as the pack's Klawisze
+  diagnostyczne. Health: Zdrowie, the pack's first word for it.
+- Lua memory: Pam. Lua, so the game's font draws it narrower than Pamięć
+  Lua. The match is a partia, while the 0.9.4 setup line says W meczu.
+
+### Brazilian Portuguese (pt-BR)
+
+- Bank: Saldo, as the engine's Spanish. Prints: Saídas. Random draws:
+  Sorteios, which also suggests a lottery. Stops: Paradas.
+- Flags: Indicadores. Script threads: Threads do script, a loanword.
+- Fold and Unfold: Dobrar and Desdobrar, from code editors.
+- Instructions and Lua memory: Instr. and Mem. Lua, to fit the seat bar at
+  640x480; the timeline's graph says Instr. too.
+
+### European Portuguese (pt-PT)
+
+- The Brazilian pack's choices, with Paragens for Stops and Cronologia for
+  the timeline. Bank is Saldo, as Reserva is the Stockpile.
+- Changed by a reload: Alterada por um recarregamento no tick {tick},
+  feminine for the partida the line does not name.
+
+### Russian (ru)
+
+- Bank: Резерв; Банк reads as a money bank and запас is resource storage.
+- Go: Пуск, as the photo panel's Run. Ignore pauses: Без пауз, short for
+  the strip.
+- Seated: подключился, for "was not seated", to avoid repeating место.
+- Flags: поза стройки (build stance), площадка (a factory's yard),
+  маскировка заблокирована (cloak locked).
+- Instructions and Lua memory: Инстр. and Пам. Lua, so the seat bar's
+  other headings keep more of themselves at 640x480.
+
+### Turkish (tr)
+
+- A tick stays adım, with the ordinal dot keeping suffixes off the slot
+  ({tick}. adımda). Step one tick: Tek adım ilerle.
+- Instructions: Komutlar, which may read beside Emirler (orders);
+  Talimatlar was the other choice. Bank: Birikim, a new term.
+- Ignore pauses: Duraklamaları atla ("skip"). Built: Tamamlanma.
+- Flags: uçak pisti (air base), alan açık and alanını boşaltıyor (the
+  factory's yard). A hidden piece is saklı, apart from cloaked's gizli.
+- Lua memory: Bellek, which the game's font draws narrower than Lua
+  belleği.
+
+### Ukrainian (uk)
+
+- The Russian pack's choices: Резерв, Пуск, Без пауз, підключитися,
+  Інстр. and Пам. Lua.
+- The inspector's title is Підрозділ, as the seat bar's Підрозділи, while
+  the key description keeps юніти, as its existing sibling does.
+
+### Simplified Chinese (zh-Hans)
+
+- Bank: 储备, as the engine's French Réserve; 余额 was the other choice.
+- Replaying to tick: 重放, kept apart from 回放 (a recorded replay).
+- Go: 前往. Owner: 所属. Seated: 入座 (未能入座), a new word.
+- Flags: 机场 (air base, though it is a repair pad), 场地开放 and 清理场地
+  (a factory's yard), 雷达光点 (radar contact).
+
+### Traditional Chinese (zh-Hant)
+
+- The Simplified pack's choices in Taiwan's words: 儲備, 重播, 前往, 所屬,
+  入座, 機場, 場地開放, 清理場地, 雷達光點. Calls is 呼叫, Debug 偵錯.
+
 - `fonts/engine-faces.json`, `tools/fonts.py` (`ENGINE_FACE_FILES`) and `fonts/README.md` record the engine's four base faces. From 0.9.1 the stack has a fifth, `NotoSansBengali-Bold-Endonyms.ttf`, after the CJK endonym face. Add it to the record and the checks, and make the record again from 0.9.1's `fonts` folder.
