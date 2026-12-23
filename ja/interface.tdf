@@ -20176,3 +20176,29 @@
 	{
 	ja=エディターに表示中のファイルのブロックをすべて展開します。;
 	}
+
+// The Boneyards' refusals: a game with mutators, a Developer Mode change to the rules, and a game
+// that plays Enhanced Mode.
+
+[The Boneyards launches and reports games only without mutators. Turn the mutators off to play in the Boneyards.]
+	{
+	ja=Boneyardsでゲームを起動して報告できるのは、ミューテータなしのゲームだけです。Boneyardsでプレイするには、ミューテータをオフにしてください。;
+	}
+
+[Developer Mode changes the game's rules. The Boneyards launches and reports games only on 3.1c's rules. Turn Developer Mode off in Settings › Developer to play in the Boneyards.]
+	{
+	ja=開発者モードはゲームのルールを変えます。Boneyardsでゲームを起動して報告できるのは、3.1cのルールのゲームだけです。Boneyardsでプレイするには、設定 › 開発者で開発者モードをオフにしてください。;
+	}
+
+[This game plays Enhanced Mode. The Boneyards reports games only on 3.1c's rules.]
+	{
+	ja=このゲームは拡張モードでプレイしています。Boneyardsが報告できるのは、3.1cのルールのゲームだけです。;
+	}
+
+// Brain Lab's notice for a brain behind on its turns, every few seconds while it owes time or
+// instructions or loses turns.
+
+[{brain} is behind on its turns: it owes {seconds} s and {millions} million instructions, and {cut} were cut short and {skipped} skipped since the last notice]
+	{
+	ja={brain}のターンが遅れています。{seconds}秒と計算量{millions}百万を借りていて、前回の通知から{cut}ターンが途中で打ち切られ、{skipped}ターンが飛ばされました;
+	}

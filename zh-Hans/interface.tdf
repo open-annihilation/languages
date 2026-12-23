@@ -20208,3 +20208,29 @@
 	{
 	zh-Hans=展开编辑器所显示文件中的所有代码块;
 	}
+
+// The Boneyards' refusals: a game with mutators, a Developer Mode change to the rules, and a game
+// that plays Enhanced Mode.
+
+[The Boneyards launches and reports games only without mutators. Turn the mutators off to play in the Boneyards.]
+	{
+	zh-Hans=Boneyards只在不使用变异器时启动并上报游戏。请关闭变异器，再在Boneyards中游玩。;
+	}
+
+[Developer Mode changes the game's rules. The Boneyards launches and reports games only on 3.1c's rules. Turn Developer Mode off in Settings › Developer to play in the Boneyards.]
+	{
+	zh-Hans=开发者模式会改变游戏规则。Boneyards只在3.1c的规则下启动并上报游戏。请在设置 › 开发者中关闭开发者模式，再在Boneyards中游玩。;
+	}
+
+[This game plays Enhanced Mode. The Boneyards reports games only on 3.1c's rules.]
+	{
+	zh-Hans=这局游戏使用增强模式。Boneyards只上报3.1c规则下的游戏。;
+	}
+
+// Brain Lab's notice for a brain behind on its turns, every few seconds while it owes time or
+// instructions or loses turns.
+
+[{brain} is behind on its turns: it owes {seconds} s and {millions} million instructions, and {cut} were cut short and {skipped} skipped since the last notice]
+	{
+	zh-Hans={brain}的回合落后了：欠下{seconds}秒和{millions}百万条指令，自上次提示以来有{cut}个回合被中途截断，{skipped}个回合被跳过;
+	}

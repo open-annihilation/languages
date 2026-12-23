@@ -20181,3 +20181,29 @@
 	{
 	ko=편집기에 표시된 파일의 블록을 모두 펼칩니다.;
 	}
+
+// The Boneyards' refusals: a game with mutators, a Developer Mode change to the rules, and a game
+// that plays Enhanced Mode.
+
+[The Boneyards launches and reports games only without mutators. Turn the mutators off to play in the Boneyards.]
+	{
+	ko=Boneyards 게임은 뮤테이터가 없을 때만 시작되고 결과가 보고됩니다. Boneyards에서 플레이하려면 뮤테이터를 끄세요.;
+	}
+
+[Developer Mode changes the game's rules. The Boneyards launches and reports games only on 3.1c's rules. Turn Developer Mode off in Settings › Developer to play in the Boneyards.]
+	{
+	ko=개발자 모드는 게임 규칙을 바꿉니다. Boneyards 게임은 3.1c 규칙에서만 시작되고 결과가 보고됩니다. Boneyards에서 플레이하려면 설정 › 개발자에서 개발자 모드를 끄세요.;
+	}
+
+[This game plays Enhanced Mode. The Boneyards reports games only on 3.1c's rules.]
+	{
+	ko=이 게임은 향상 모드로 플레이합니다. Boneyards에는 3.1c 규칙의 게임만 결과가 보고됩니다.;
+	}
+
+// Brain Lab's notice for a brain behind on its turns, every few seconds while it owes time or
+// instructions or loses turns.
+
+[{brain} is behind on its turns: it owes {seconds} s and {millions} million instructions, and {cut} were cut short and {skipped} skipped since the last notice]
+	{
+	ko={brain} 브레인의 턴이 밀려 있습니다. {seconds}초와 연산량 {millions}백만을 빚지고 있으며, 지난 알림 이후 {cut}턴이 중간에 끊기고 {skipped}턴을 건너뛰었습니다;
+	}
