@@ -20221,3 +20221,10 @@
 	{
 	bn={brain} তার পালায় পিছিয়ে আছে: তার ধার {seconds} সেকেন্ড আর {millions} মিলিয়ন নির্দেশ, আর গত বার্তার পর থেকে {cut}টি পালা মাঝপথে কাটা পড়েছে এবং {skipped}টি পালা বাদ গেছে;
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	bn=টিক {tick}-এ বিরতি: আসন {seat} থেমেছে: {message};
+	}

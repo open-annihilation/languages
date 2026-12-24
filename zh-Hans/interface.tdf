@@ -20234,3 +20234,10 @@
 	{
 	zh-Hans={brain}的回合落后了：欠下{seconds}秒和{millions}百万条指令，自上次提示以来有{cut}个回合被中途截断，{skipped}个回合被跳过;
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	zh-Hans=已在逻辑帧{tick}暂停：席位{seat}已停止：{message};
+	}

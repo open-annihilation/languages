@@ -20197,3 +20197,10 @@
 	{
 	ru=Мозг {brain} отстаёт с ходами: долг {seconds} с и {millions} млн инструкций. С прошлого уведомления прервано ходов: {cut}, пропущено: {skipped};
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	ru=Пауза на такте {tick}: место {seat} остановилось: {message};
+	}

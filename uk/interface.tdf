@@ -20198,3 +20198,10 @@
 	{
 	uk=Мозок {brain} відстає з ходами: борг {seconds} с і {millions} млн інструкцій. Від попереднього сповіщення перервано ходів: {cut}, пропущено: {skipped};
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	uk=Пауза на такті {tick}: місце {seat} зупинилося: {message};
+	}

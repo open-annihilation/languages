@@ -20202,3 +20202,10 @@
 	{
 	ja={brain}のターンが遅れています。{seconds}秒と計算量{millions}百万を借りていて、前回の通知から{cut}ターンが途中で打ち切られ、{skipped}ターンが飛ばされました;
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	ja=ティック{tick}で一時停止：席{seat}が停止しました：{message};
+	}

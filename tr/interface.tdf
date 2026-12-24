@@ -20205,3 +20205,10 @@
 	{
 	tr={brain} turlarında geride: {seconds} sn ve {millions} milyon komut borcu var. Son bildirimden beri yarıda kesilen tur: {cut}, atlanan: {skipped};
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	tr={tick}. adımda duraklatıldı: koltuk {seat} durdu: {message};
+	}

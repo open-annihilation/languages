@@ -20203,3 +20203,10 @@
 	{
 	pl={brain} zalega z turami: jest winien {seconds} s i {millions} mln instrukcji. Od ostatniego komunikatu tur przerwanych: {cut}, pominiętych: {skipped};
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	pl=Wstrzymano w takcie {tick}: miejsce {seat} zatrzymało się: {message};
+	}

@@ -20220,3 +20220,10 @@
 	{
 	pt-PT={brain} está atrasado nos turnos: deve {seconds} s e {millions} milhões de instruções. Desde o último aviso, turnos interrompidos: {cut}, saltados: {skipped};
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	pt-PT=Em pausa no tick {tick}: o lugar {seat} parou: {message};
+	}

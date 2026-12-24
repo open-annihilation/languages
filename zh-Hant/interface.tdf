@@ -20209,3 +20209,10 @@
 	{
 	zh-Hant={brain}的回合落後了：欠下{seconds}秒和{millions}百萬條指令，自上次提示以來有{cut}個回合被中途截斷，{skipped}個回合被跳過;
 	}
+
+// Brain Lab's status line when it pauses because a seat's brain stopped; its error fills {message}.
+
+[Paused at tick {tick}: seat {seat} stopped: {message}]
+	{
+	zh-Hant=已在邏輯幀{tick}暫停：席位{seat}已停止：{message};
+	}
