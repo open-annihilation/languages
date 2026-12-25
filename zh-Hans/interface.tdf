@@ -20346,7 +20346,7 @@
 
 [Repair Speed]
 	{
-	zh-Hans=修理速率;
+	zh-Hans=修理倍数;
 	}
 
 [Self-Repair by Hit Points]
@@ -20376,7 +20376,7 @@
 
 [Unit Counters]
 	{
-	zh-Hans=单位计数;
+	zh-Hans=单位上方计数;
 	}
 
 // The countdown of a silent player's window, in a match and in the battle room, after the player's name.

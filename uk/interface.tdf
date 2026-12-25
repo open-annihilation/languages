@@ -20215,7 +20215,7 @@
 
 [Aircraft Repair Spray]
 	{
-	uk=Струмінь ремонту авіації;
+	uk=Ремонтний струмінь авіації;
 	}
 
 [Chat Layout]
@@ -20305,12 +20305,12 @@
 
 [Projectile Pool]
 	{
-	uk=Запас снарядів;
+	uk=Ліміт снарядів;
 	}
 
 [Repair Speed]
 	{
-	uk=Темп ремонту;
+	uk=Множник ремонту;
 	}
 
 [Self-Repair by Hit Points]

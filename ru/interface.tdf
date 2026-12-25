@@ -20214,7 +20214,7 @@
 
 [Aircraft Repair Spray]
 	{
-	ru=Струя ремонта авиации;
+	ru=Ремонтная струя авиации;
 	}
 
 [Chat Layout]
@@ -20234,7 +20234,7 @@
 
 [Drawn Move Formations]
 	{
-	ru=Рисованные построения;
+	ru=Построения вдоль линии;
 	}
 
 [Even Automatic Sharing]
@@ -20304,12 +20304,12 @@
 
 [Projectile Pool]
 	{
-	ru=Запас снарядов;
+	ru=Лимит снарядов;
 	}
 
 [Repair Speed]
 	{
-	ru=Быстрота ремонта;
+	ru=Множитель ремонта;
 	}
 
 [Self-Repair by Hit Points]

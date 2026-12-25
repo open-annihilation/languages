@@ -2916,7 +2916,7 @@
 
 [Take and Give Commands]
 	{
-	pl=Rozkazy przejęcia i oddania;
+	pl=Polecenia przejęcia i oddania;
 	}
 
 [Unit Slot Reuse Delay]
@@ -20220,7 +20220,7 @@
 
 [Aircraft Repair Spray]
 	{
-	pl=Strumień naprawy lotnictwa;
+	pl=Strumień naprawczy lotnictwa;
 	}
 
 [Chat Layout]
@@ -20260,7 +20260,7 @@
 
 [Give Resource Commands]
 	{
-	pl=Rozkazy przekazania zasobów;
+	pl=Polecenia przekazania zasobów;
 	}
 
 [Grid Build]
@@ -20352,5 +20352,5 @@
 
 [will be rejected in %d seconds]
 	{
-	pl=zostanie wyrzucony za %d sekund;
+	pl=zostanie wyrzucony za %d sek.;
 	}

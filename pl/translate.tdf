@@ -985,7 +985,7 @@
 	}
 [will be rejected in %d seconds]
 	{
-	Polish=zostanie wyrzucony za %d sekund;
+	Polish=zostanie wyrzucony za %d sek.;
 	}
 [You do not have a compatible version for this game.]
 	{

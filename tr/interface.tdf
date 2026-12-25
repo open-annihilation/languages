@@ -2916,7 +2916,7 @@
 
 [Take and Give Commands]
 	{
-	tr=Devralma ve verme emirleri;
+	tr=Devralma ve verme komutları;
 	}
 
 [Unit Slot Reuse Delay]
@@ -20222,7 +20222,7 @@
 
 [Aircraft Repair Spray]
 	{
-	tr=Uçak onarım püskürtmesi;
+	tr=Uçakların onarım püskürtmesi;
 	}
 
 [Chat Layout]
@@ -20262,7 +20262,7 @@
 
 [Give Resource Commands]
 	{
-	tr=Kaynak verme emirleri;
+	tr=Kaynak verme komutları;
 	}
 
 [Grid Build]
@@ -20317,7 +20317,7 @@
 
 [Repair Speed]
 	{
-	tr=Onarım sürati;
+	tr=Onarım çarpanı;
 	}
 
 [Self-Repair by Hit Points]

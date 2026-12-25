@@ -2916,7 +2916,7 @@
 
 [Take and Give Commands]
 	{
-	bn=নেওয়া আর দেওয়ার আদেশ;
+	bn=নেওয়া আর দেওয়ার কমান্ড;
 	}
 
 [Unit Slot Reuse Delay]
@@ -20278,7 +20278,7 @@
 
 [Give Resource Commands]
 	{
-	bn=সম্পদ দেওয়ার আদেশ;
+	bn=সম্পদ দেওয়ার কমান্ড;
 	}
 
 [Grid Build]
@@ -20308,7 +20308,7 @@
 
 [Off-Map Aircraft Targets]
 	{
-	bn=মানচিত্রের বাইরের বিমান লক্ষ্য;
+	bn=ম্যাপের বাইরের বিমান লক্ষ্য;
 	}
 
 [Packet Encryption]
@@ -20328,7 +20328,7 @@
 
 [Projectile Pool]
 	{
-	bn=গোলার ধারণক্ষমতা;
+	bn=গোলার সীমা;
 	}
 
 [Repair Speed]
@@ -20370,5 +20370,5 @@
 
 [will be rejected in %d seconds]
 	{
-	bn=%d সেকেন্ডে বের হবে;
+	bn=%d সেকেন্ডে বের করা হবে;
 	}

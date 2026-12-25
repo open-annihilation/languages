@@ -20264,7 +20264,7 @@
 
 [Grid Build]
 	{
-	ja=グリッド建造;
+	ja=グリッド建設;
 	}
 
 [Ground Units Guard Aircraft]
@@ -20284,7 +20284,7 @@
 
 [Nanoframes Give No Sight]
 	{
-	ja=建造中のユニットは視界なし;
+	ja=建設中のユニットは視界なし;
 	}
 
 [Off-Map Aircraft Targets]
@@ -20314,7 +20314,7 @@
 
 [Repair Speed]
 	{
-	ja=修理の速さ;
+	ja=修理倍率;
 	}
 
 [Self-Repair by Hit Points]
