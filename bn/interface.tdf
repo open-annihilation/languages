@@ -20228,3 +20228,147 @@
 	{
 	bn=টিক {tick}-এ বিরতি: আসন {seat} থেমেছে: {message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	bn=আকাশের ধ্বংসাবশেষ পড়ে;
+	}
+
+[Aircraft Repair Spray]
+	{
+	bn=বিমানের মেরামতের ধারা;
+	}
+
+[Chat Layout]
+	{
+	bn=চ্যাটের বিন্যাস;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	bn=গোলাকার প্রতিরোধ এলাকা;
+	}
+
+[Commander Start State]
+	{
+	bn=কমান্ডারের শুরুর অবস্থা;
+	}
+
+[Drawn Move Formations]
+	{
+	bn=আঁকা চলার বিন্যাস;
+	}
+
+[Even Automatic Sharing]
+	{
+	bn=সমান স্বয়ংক্রিয় শেয়ার;
+	}
+
+[Factory Prequeue]
+	{
+	bn=কারখানার আগাম সারি;
+	}
+
+[Five-Colour Health Bars]
+	{
+	bn=পাঁচ রঙের ক্ষতির দণ্ড;
+	}
+
+[Give Resource Commands]
+	{
+	bn=সম্পদ দেওয়ার আদেশ;
+	}
+
+[Grid Build]
+	{
+	bn=ছকে নির্মাণ;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	bn=স্থল ইউনিট বিমান পাহারা দেয়;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	bn=ছোট নম্বরের ইউনিট ঘর রাখে;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	bn=ধাতু খননের উন্নয়ন;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	bn=অসমাপ্ত নির্মাণ দৃষ্টি দেয় না;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	bn=মানচিত্রের বাইরের বিমান লক্ষ্য;
+	}
+
+[Packet Encryption]
+	{
+	bn=প্যাকেট এনক্রিপশন;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	bn=টহলে উদ্ধারের সীমা;
+	}
+
+[Player Mute]
+	{
+	bn=খেলোয়াড়কে নীরব করা;
+	}
+
+[Projectile Pool]
+	{
+	bn=গোলার ধারণক্ষমতা;
+	}
+
+[Repair Speed]
+	{
+	bn=মেরামতের গতি;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	bn=প্রতি সেকেন্ডে নিজে মেরামত;
+	}
+
+[Shading Floor]
+	{
+	bn=আলোছায়ার নিম্নসীমা;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	bn=একত্র বিমানের ক্ষতি;
+	}
+
+[Take-Over Election]
+	{
+	bn=নেওয়ার নির্বাচন;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	bn=দলের রঙের ন্যানোলেদ;
+	}
+
+[Unit Counters]
+	{
+	bn=ইউনিটের গণক;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	bn=%d সেকেন্ডে বের হবে;
+	}

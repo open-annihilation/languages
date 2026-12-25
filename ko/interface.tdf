@@ -20214,3 +20214,147 @@
 	{
 	ko=틱 {tick}에서 일시 정지됨: 자리 {seat} 중단됨: {message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	ko=공중 잔해 낙하;
+	}
+
+[Aircraft Repair Spray]
+	{
+	ko=항공기 수리 분사;
+	}
+
+[Chat Layout]
+	{
+	ko=채팅 배치;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	ko=원형 요격 범위;
+	}
+
+[Commander Start State]
+	{
+	ko=커맨더 시작 상태;
+	}
+
+[Drawn Move Formations]
+	{
+	ko=그려서 만드는 이동 대형;
+	}
+
+[Even Automatic Sharing]
+	{
+	ko=균등 자동 공유;
+	}
+
+[Factory Prequeue]
+	{
+	ko=공장 사전 대기열;
+	}
+
+[Five-Colour Health Bars]
+	{
+	ko=5색 체력 막대;
+	}
+
+[Give Resource Commands]
+	{
+	ko=자원 양도 명령어;
+	}
+
+[Grid Build]
+	{
+	ko=격자 건설;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	ko=지상 유닛의 항공기 호위;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	ko=번호가 낮은 유닛이 칸 유지;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	ko=금속 추출기 업그레이드;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	ko=건설 중 유닛은 시야 없음;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	ko=맵 밖 항공기 조준;
+	}
+
+[Packet Encryption]
+	{
+	ko=패킷 암호화;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	ko=순찰 회수 임계값;
+	}
+
+[Player Mute]
+	{
+	ko=플레이어 음소거;
+	}
+
+[Projectile Pool]
+	{
+	ko=발사체 한도;
+	}
+
+[Repair Speed]
+	{
+	ko=수리 속력;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	ko=초당 회복량 기준 자가 수리;
+	}
+
+[Shading Floor]
+	{
+	ko=음영 하한;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	ko=겹친 항공기 피해;
+	}
+
+[Take-Over Election]
+	{
+	ko=인수자 선출;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	ko=팀 색상 나노 선반;
+	}
+
+[Unit Counters]
+	{
+	ko=유닛 카운터;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	ko=%d초 후 추방됨;
+	}

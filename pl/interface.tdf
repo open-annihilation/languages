@@ -20210,3 +20210,147 @@
 	{
 	pl=Wstrzymano w takcie {tick}: miejsce {seat} zatrzymało się: {message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	pl=Wraki w powietrzu spadają;
+	}
+
+[Aircraft Repair Spray]
+	{
+	pl=Strumień naprawy lotnictwa;
+	}
+
+[Chat Layout]
+	{
+	pl=Układ czatu;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	pl=Okrągły zasięg przechwytywania;
+	}
+
+[Commander Start State]
+	{
+	pl=Stan początkowy Dowódcy;
+	}
+
+[Drawn Move Formations]
+	{
+	pl=Rysowane formacje ruchu;
+	}
+
+[Even Automatic Sharing]
+	{
+	pl=Równe automatyczne udostępnianie;
+	}
+
+[Factory Prequeue]
+	{
+	pl=Wczesna kolejka fabryki;
+	}
+
+[Five-Colour Health Bars]
+	{
+	pl=Pięciokolorowe paski zdrowia;
+	}
+
+[Give Resource Commands]
+	{
+	pl=Rozkazy przekazania zasobów;
+	}
+
+[Grid Build]
+	{
+	pl=Budowa w siatce;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	pl=Jednostki naziemne chronią lotnictwo;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	pl=Niższy numer zachowuje pole;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	pl=Ulepszanie ekstraktorów metalu;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	pl=Budowane jednostki nie dają widoku;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	pl=Cele lotnicze poza mapą;
+	}
+
+[Packet Encryption]
+	{
+	pl=Szyfrowanie pakietów;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	pl=Progi odzysku na patrolu;
+	}
+
+[Player Mute]
+	{
+	pl=Wyciszanie graczy;
+	}
+
+[Projectile Pool]
+	{
+	pl=Pula pocisków;
+	}
+
+[Repair Speed]
+	{
+	pl=Szybkość naprawy;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	pl=Samonaprawa według punktów zdrowia;
+	}
+
+[Shading Floor]
+	{
+	pl=Dolna granica cieniowania;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	pl=Obrażenia skupionego lotnictwa;
+	}
+
+[Take-Over Election]
+	{
+	pl=Wybór przejmującego;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	pl=Nanotokarka w kolorze drużyny;
+	}
+
+[Unit Counters]
+	{
+	pl=Liczniki jednostek;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	pl=zostanie wyrzucony za %d sekund;
+	}

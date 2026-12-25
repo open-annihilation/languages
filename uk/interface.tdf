@@ -20205,3 +20205,147 @@
 	{
 	uk=Пауза на такті {tick}: місце {seat} зупинилося: {message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	uk=Уламки в повітрі падають;
+	}
+
+[Aircraft Repair Spray]
+	{
+	uk=Струмінь ремонту авіації;
+	}
+
+[Chat Layout]
+	{
+	uk=Розташування чату;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	uk=Кругла зона перехоплення;
+	}
+
+[Commander Start State]
+	{
+	uk=Початковий стан Командира;
+	}
+
+[Drawn Move Formations]
+	{
+	uk=Намальовані строї руху;
+	}
+
+[Even Automatic Sharing]
+	{
+	uk=Рівний автоматичний обмін;
+	}
+
+[Factory Prequeue]
+	{
+	uk=Рання черга заводу;
+	}
+
+[Five-Colour Health Bars]
+	{
+	uk=Пʼятиколірні смуги здоровʼя;
+	}
+
+[Give Resource Commands]
+	{
+	uk=Команди передачі ресурсів;
+	}
+
+[Grid Build]
+	{
+	uk=Будівництво сіткою;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	uk=Наземні підрозділи охороняють авіацію;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	uk=Підрозділ із меншим номером тримає клітинку;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	uk=Поліпшення видобувачів металу;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	uk=Недобудоване не дає огляду;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	uk=Повітряні цілі поза мапою;
+	}
+
+[Packet Encryption]
+	{
+	uk=Шифрування пакетів;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	uk=Пороги утилізації в патрулі;
+	}
+
+[Player Mute]
+	{
+	uk=Заглушити гравця;
+	}
+
+[Projectile Pool]
+	{
+	uk=Запас снарядів;
+	}
+
+[Repair Speed]
+	{
+	uk=Темп ремонту;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	uk=Саморемонт за очками здоровʼя;
+	}
+
+[Shading Floor]
+	{
+	uk=Нижня межа затінення;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	uk=Шкода скупченню авіації;
+	}
+
+[Take-Over Election]
+	{
+	uk=Вибір того, хто переймає;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	uk=Нановерстат кольору команди;
+	}
+
+[Unit Counters]
+	{
+	uk=Лічильники підрозділів;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	uk=буде вигнано через %d с;
+	}

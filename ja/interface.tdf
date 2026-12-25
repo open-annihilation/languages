@@ -20209,3 +20209,147 @@
 	{
 	ja=ティック{tick}で一時停止：席{seat}が停止しました：{message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	ja=空中の残骸が落下;
+	}
+
+[Aircraft Repair Spray]
+	{
+	ja=航空機の修理噴射;
+	}
+
+[Chat Layout]
+	{
+	ja=チャットの配置;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	ja=円形の迎撃範囲;
+	}
+
+[Commander Start State]
+	{
+	ja=コマンダーの開始状態;
+	}
+
+[Drawn Move Formations]
+	{
+	ja=描いた移動隊形;
+	}
+
+[Even Automatic Sharing]
+	{
+	ja=均等な自動共有;
+	}
+
+[Factory Prequeue]
+	{
+	ja=工場の事前予約;
+	}
+
+[Five-Colour Health Bars]
+	{
+	ja=5色の体力バー;
+	}
+
+[Give Resource Commands]
+	{
+	ja=資源を渡すコマンド;
+	}
+
+[Grid Build]
+	{
+	ja=グリッド建造;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	ja=地上ユニットが航空機を護衛;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	ja=番号の小さいユニットがマスを保持;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	ja=金属抽出機のアップグレード;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	ja=建造中のユニットは視界なし;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	ja=マップ外の航空機を標的に;
+	}
+
+[Packet Encryption]
+	{
+	ja=パケットの暗号化;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	ja=巡回時の回収しきい値;
+	}
+
+[Player Mute]
+	{
+	ja=プレイヤーのミュート;
+	}
+
+[Projectile Pool]
+	{
+	ja=発射体の上限;
+	}
+
+[Repair Speed]
+	{
+	ja=修理の速さ;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	ja=毎秒回復量による自己修復;
+	}
+
+[Shading Floor]
+	{
+	ja=陰影の下限;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	ja=重なった航空機へのダメージ;
+	}
+
+[Take-Over Election]
+	{
+	ja=引き継ぎ役の選出;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	ja=チーム色のナノ旋盤;
+	}
+
+[Unit Counters]
+	{
+	ja=ユニットのカウンター;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	ja=は%d秒後に除外されます;
+	}

@@ -20212,3 +20212,147 @@
 	{
 	tr={tick}. adımda duraklatıldı: koltuk {seat} durdu: {message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	tr=Havadaki enkaz düşer;
+	}
+
+[Aircraft Repair Spray]
+	{
+	tr=Uçak onarım püskürtmesi;
+	}
+
+[Chat Layout]
+	{
+	tr=Sohbet düzeni;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	tr=Dairesel önleme alanı;
+	}
+
+[Commander Start State]
+	{
+	tr=Komutan başlangıç durumu;
+	}
+
+[Drawn Move Formations]
+	{
+	tr=Çizilen hareket düzenleri;
+	}
+
+[Even Automatic Sharing]
+	{
+	tr=Eşit otomatik paylaşım;
+	}
+
+[Factory Prequeue]
+	{
+	tr=Fabrika ön sırası;
+	}
+
+[Five-Colour Health Bars]
+	{
+	tr=Beş renkli sağlık çubukları;
+	}
+
+[Give Resource Commands]
+	{
+	tr=Kaynak verme emirleri;
+	}
+
+[Grid Build]
+	{
+	tr=Izgara inşası;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	tr=Kara birimleri uçakları korur;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	tr=Küçük numaralı birim hücreyi tutar;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	tr=Metal çıkarıcı yükseltmesi;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	tr=Yapım aşamasındakiler görüş vermez;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	tr=Harita dışı uçak hedefleri;
+	}
+
+[Packet Encryption]
+	{
+	tr=Paket şifreleme;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	tr=Devriyede geri alma eşikleri;
+	}
+
+[Player Mute]
+	{
+	tr=Oyuncuyu sustur;
+	}
+
+[Projectile Pool]
+	{
+	tr=Mermi havuzu;
+	}
+
+[Repair Speed]
+	{
+	tr=Onarım sürati;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	tr=Sağlık puanına göre kendini onarma;
+	}
+
+[Shading Floor]
+	{
+	tr=Gölgeleme alt sınırı;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	tr=Üst üste uçaklara hasar;
+	}
+
+[Take-Over Election]
+	{
+	tr=Devralma seçimi;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	tr=Takım renginde nanotorna;
+	}
+
+[Unit Counters]
+	{
+	tr=Birim sayaçları;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	tr=%d saniye içinde reddedilecek;
+	}

@@ -20204,3 +20204,147 @@
 	{
 	ru=Пауза на такте {tick}: место {seat} остановилось: {message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	ru=Обломки в воздухе падают;
+	}
+
+[Aircraft Repair Spray]
+	{
+	ru=Струя ремонта авиации;
+	}
+
+[Chat Layout]
+	{
+	ru=Расположение чата;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	ru=Круглая зона перехвата;
+	}
+
+[Commander Start State]
+	{
+	ru=Начальное состояние Командира;
+	}
+
+[Drawn Move Formations]
+	{
+	ru=Рисованные построения;
+	}
+
+[Even Automatic Sharing]
+	{
+	ru=Равная автоматическая передача;
+	}
+
+[Factory Prequeue]
+	{
+	ru=Ранняя очередь завода;
+	}
+
+[Five-Colour Health Bars]
+	{
+	ru=Пятицветные полосы здоровья;
+	}
+
+[Give Resource Commands]
+	{
+	ru=Команды передачи ресурсов;
+	}
+
+[Grid Build]
+	{
+	ru=Строительство сеткой;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	ru=Наземные юниты охраняют авиацию;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	ru=Юнит с меньшим номером держит клетку;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	ru=Улучшение экстракторов металла;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	ru=Недостроенное не даёт обзора;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	ru=Воздушные цели за краем карты;
+	}
+
+[Packet Encryption]
+	{
+	ru=Шифрование пакетов;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	ru=Пороги утилизации в патруле;
+	}
+
+[Player Mute]
+	{
+	ru=Заглушить игрока;
+	}
+
+[Projectile Pool]
+	{
+	ru=Запас снарядов;
+	}
+
+[Repair Speed]
+	{
+	ru=Быстрота ремонта;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	ru=Саморемонт по очкам здоровья;
+	}
+
+[Shading Floor]
+	{
+	ru=Нижний предел затенения;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	ru=Урон скоплению авиации;
+	}
+
+[Take-Over Election]
+	{
+	ru=Выбор принимающего юниты;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	ru=Наносборщик цвета команды;
+	}
+
+[Unit Counters]
+	{
+	ru=Счётчики юнитов;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	ru=будет исключён через %d с;
+	}

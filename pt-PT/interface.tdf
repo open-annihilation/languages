@@ -4028,7 +4028,7 @@
 	}
 [Show Active Only ({active}/{total})]
 	{
-	pt-PT=Mostrar só os ativos ({active}/{total});
+	pt-PT=Ver só os ativos ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -20226,4 +20226,148 @@
 [Paused at tick {tick}: seat {seat} stopped: {message}]
 	{
 	pt-PT=Em pausa no tick {tick}: o lugar {seat} parou: {message};
+	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	pt-PT=Destroços no ar caem;
+	}
+
+[Aircraft Repair Spray]
+	{
+	pt-PT=Jato de reparação das aeronaves;
+	}
+
+[Chat Layout]
+	{
+	pt-PT=Disposição do chat;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	pt-PT=Cobertura circular de interceção;
+	}
+
+[Commander Start State]
+	{
+	pt-PT=Estado inicial do Comandante;
+	}
+
+[Drawn Move Formations]
+	{
+	pt-PT=Formações de movimento desenhadas;
+	}
+
+[Even Automatic Sharing]
+	{
+	pt-PT=Partilha automática equitativa;
+	}
+
+[Factory Prequeue]
+	{
+	pt-PT=Fila antecipada da fábrica;
+	}
+
+[Five-Colour Health Bars]
+	{
+	pt-PT=Barras de vida de cinco cores;
+	}
+
+[Give Resource Commands]
+	{
+	pt-PT=Comandos de dar recursos;
+	}
+
+[Grid Build]
+	{
+	pt-PT=Construção em grelha;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	pt-PT=Unidades terrestres protegem aeronaves;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	pt-PT=Unidade de menor número mantém a célula;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	pt-PT=Melhoria dos extratores de metal;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	pt-PT=Unidades em construção não dão visão;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	pt-PT=Alvos aéreos fora do mapa;
+	}
+
+[Packet Encryption]
+	{
+	pt-PT=Encriptação de pacotes;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	pt-PT=Limiares de reciclagem em patrulha;
+	}
+
+[Player Mute]
+	{
+	pt-PT=Silenciar jogador;
+	}
+
+[Projectile Pool]
+	{
+	pt-PT=Reserva de projéteis;
+	}
+
+[Repair Speed]
+	{
+	pt-PT=Velocidade de reparação;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	pt-PT=Autorreparação por pontos de vida;
+	}
+
+[Shading Floor]
+	{
+	pt-PT=Limite mínimo de sombreamento;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	pt-PT=Dano a aeronaves sobrepostas;
+	}
+
+[Take-Over Election]
+	{
+	pt-PT=Eleição de quem assume;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	pt-PT=Nanotorno na cor da equipa;
+	}
+
+[Unit Counters]
+	{
+	pt-PT=Contadores de unidades;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	pt-PT=será expulso em %d segundos;
 	}

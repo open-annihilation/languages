@@ -20216,3 +20216,147 @@
 	{
 	zh-Hant=已在邏輯幀{tick}暫停：席位{seat}已停止：{message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	zh-Hant=空中殘骸墜落;
+	}
+
+[Aircraft Repair Spray]
+	{
+	zh-Hant=飛機修理噴射;
+	}
+
+[Chat Layout]
+	{
+	zh-Hant=聊天布局;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	zh-Hant=圓形攔截範圍;
+	}
+
+[Commander Start State]
+	{
+	zh-Hant=指揮官開局狀態;
+	}
+
+[Drawn Move Formations]
+	{
+	zh-Hant=繪製移動隊形;
+	}
+
+[Even Automatic Sharing]
+	{
+	zh-Hant=平均自動共享;
+	}
+
+[Factory Prequeue]
+	{
+	zh-Hant=工廠預先排隊;
+	}
+
+[Five-Colour Health Bars]
+	{
+	zh-Hant=五色傷害條;
+	}
+
+[Give Resource Commands]
+	{
+	zh-Hant=贈送資源命令;
+	}
+
+[Grid Build]
+	{
+	zh-Hant=網格建造;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	zh-Hant=地面單位護衛飛機;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	zh-Hant=編號較小的單位保留格子;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	zh-Hant=金屬採集器升級;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	zh-Hant=未建成單位不提供視野;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	zh-Hant=地圖外飛機目標;
+	}
+
+[Packet Encryption]
+	{
+	zh-Hant=資料包加密;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	zh-Hant=巡邏回收閾值;
+	}
+
+[Player Mute]
+	{
+	zh-Hant=玩家靜音;
+	}
+
+[Projectile Pool]
+	{
+	zh-Hant=彈丸上限;
+	}
+
+[Repair Speed]
+	{
+	zh-Hant=修理速率;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	zh-Hant=按每秒生命值自我修復;
+	}
+
+[Shading Floor]
+	{
+	zh-Hant=光影下限;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	zh-Hant=重疊飛機傷害;
+	}
+
+[Take-Over Election]
+	{
+	zh-Hant=接管者推選;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	zh-Hant=隊伍顏色納米車床;
+	}
+
+[Unit Counters]
+	{
+	zh-Hant=單位計數;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	zh-Hant=將在 %d 秒後被拒絕;
+	}

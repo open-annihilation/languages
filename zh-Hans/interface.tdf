@@ -20241,3 +20241,147 @@
 	{
 	zh-Hans=已在逻辑帧{tick}暂停：席位{seat}已停止：{message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	zh-Hans=空中残骸坠落;
+	}
+
+[Aircraft Repair Spray]
+	{
+	zh-Hans=飞机修理喷射;
+	}
+
+[Chat Layout]
+	{
+	zh-Hans=聊天布局;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	zh-Hans=圆形拦截范围;
+	}
+
+[Commander Start State]
+	{
+	zh-Hans=指挥官开局状态;
+	}
+
+[Drawn Move Formations]
+	{
+	zh-Hans=绘制移动队形;
+	}
+
+[Even Automatic Sharing]
+	{
+	zh-Hans=平均自动共享;
+	}
+
+[Factory Prequeue]
+	{
+	zh-Hans=工厂预先排队;
+	}
+
+[Five-Colour Health Bars]
+	{
+	zh-Hans=五色血条;
+	}
+
+[Give Resource Commands]
+	{
+	zh-Hans=赠送资源命令;
+	}
+
+[Grid Build]
+	{
+	zh-Hans=网格建造;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	zh-Hans=地面单位护卫飞机;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	zh-Hans=编号较小的单位保留格子;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	zh-Hans=金属采集器升级;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	zh-Hans=未建成单位不提供视野;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	zh-Hans=地图外飞机目标;
+	}
+
+[Packet Encryption]
+	{
+	zh-Hans=数据包加密;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	zh-Hans=巡逻回收阈值;
+	}
+
+[Player Mute]
+	{
+	zh-Hans=玩家静音;
+	}
+
+[Projectile Pool]
+	{
+	zh-Hans=弹丸上限;
+	}
+
+[Repair Speed]
+	{
+	zh-Hans=修理速率;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	zh-Hans=按每秒生命值自我修复;
+	}
+
+[Shading Floor]
+	{
+	zh-Hans=光影下限;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	zh-Hans=重叠飞机伤害;
+	}
+
+[Take-Over Election]
+	{
+	zh-Hans=接管者推选;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	zh-Hans=队伍颜色纳米车床;
+	}
+
+[Unit Counters]
+	{
+	zh-Hans=单位计数;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	zh-Hans=将在 %d 秒后被拒绝;
+	}

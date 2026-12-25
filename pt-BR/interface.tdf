@@ -20235,3 +20235,147 @@
 	{
 	pt-BR=Pausado no tick {tick}: o lugar {seat} parou: {message};
 	}
+
+// The names of the standard hacks 0.9.12 adds.
+
+[Airborne Wrecks Fall]
+	{
+	pt-BR=Destroços no ar caem;
+	}
+
+[Aircraft Repair Spray]
+	{
+	pt-BR=Jato de reparo das aeronaves;
+	}
+
+[Chat Layout]
+	{
+	pt-BR=Disposição do chat;
+	}
+
+[Circular Interceptor Coverage]
+	{
+	pt-BR=Cobertura circular de interceptação;
+	}
+
+[Commander Start State]
+	{
+	pt-BR=Estado inicial do Comandante;
+	}
+
+[Drawn Move Formations]
+	{
+	pt-BR=Formações de movimento desenhadas;
+	}
+
+[Even Automatic Sharing]
+	{
+	pt-BR=Compartilhamento automático igualitário;
+	}
+
+[Factory Prequeue]
+	{
+	pt-BR=Fila antecipada da fábrica;
+	}
+
+[Five-Colour Health Bars]
+	{
+	pt-BR=Barras de vida de cinco cores;
+	}
+
+[Give Resource Commands]
+	{
+	pt-BR=Comandos de dar recursos;
+	}
+
+[Grid Build]
+	{
+	pt-BR=Construção em grade;
+	}
+
+[Ground Units Guard Aircraft]
+	{
+	pt-BR=Unidades terrestres protegem aeronaves;
+	}
+
+[Lower Unit Keeps Its Cell]
+	{
+	pt-BR=Unidade de menor número mantém a célula;
+	}
+
+[Metal Extractor Upgrade]
+	{
+	pt-BR=Melhoria dos extratores de metal;
+	}
+
+[Nanoframes Give No Sight]
+	{
+	pt-BR=Unidades em construção não dão visão;
+	}
+
+[Off-Map Aircraft Targets]
+	{
+	pt-BR=Alvos aéreos fora do mapa;
+	}
+
+[Packet Encryption]
+	{
+	pt-BR=Criptografia de pacotes;
+	}
+
+[Patrol Reclaim Thresholds]
+	{
+	pt-BR=Limiares de reciclagem em patrulha;
+	}
+
+[Player Mute]
+	{
+	pt-BR=Silenciar jogador;
+	}
+
+[Projectile Pool]
+	{
+	pt-BR=Reserva de projéteis;
+	}
+
+[Repair Speed]
+	{
+	pt-BR=Velocidade de reparo;
+	}
+
+[Self-Repair by Hit Points]
+	{
+	pt-BR=Autorreparo por pontos de vida;
+	}
+
+[Shading Floor]
+	{
+	pt-BR=Limite mínimo de sombreamento;
+	}
+
+[Stacked Aircraft Damage]
+	{
+	pt-BR=Dano a aeronaves empilhadas;
+	}
+
+[Take-Over Election]
+	{
+	pt-BR=Eleição de quem assume;
+	}
+
+[Team-Coloured Nanolathe]
+	{
+	pt-BR=Nanotorno na cor da equipe;
+	}
+
+[Unit Counters]
+	{
+	pt-BR=Contadores de unidades;
+	}
+
+// The countdown of a silent player's window, in a match and in the battle room, after the player's name.
+
+[will be rejected in %d seconds]
+	{
+	pt-BR=será expulso em %d segundos;
+	}
