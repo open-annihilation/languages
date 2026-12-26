@@ -3111,7 +3111,7 @@
 
 [Kandran Carcass]
 	{
-	Korean=칸드란 사체;
+	Korean=칸드란 시체;
 	}
 
 [Stone Kandran]
@@ -3151,7 +3151,7 @@
 
 [Ghoul Carcass]
 	{
-	Korean=구울 사체;
+	Korean=구울 시체;
 	}
 
 [Stone Ghoul]
@@ -4026,7 +4026,7 @@
 
 [Lich Carcass]
 	{
-	Korean=리치 사체;
+	Korean=리치 시체;
 	}
 
 [Stone Lich]
@@ -4041,7 +4041,7 @@
 
 [Mage Carcass]
 	{
-	Korean=마법사 사체;
+	Korean=마법사 시체;
 	}
 
 [Stone Fire Mage]
@@ -4056,7 +4056,7 @@
 
 [Mind Mage Carcass]
 	{
-	Korean=정신 마법사 사체;
+	Korean=정신 마법사 시체;
 	}
 
 [Stone Mind Mage]
@@ -4081,7 +4081,7 @@
 
 [Dark Priest Carcass]
 	{
-	Korean=어둠의 사제 사체;
+	Korean=어둠의 사제 시체;
 	}
 
 [Stone Dark Priest]
@@ -4171,7 +4171,7 @@
 
 [Zombie Carcass]
 	{
-	Korean=좀비 사체;
+	Korean=좀비 시체;
 	}
 
 [Stone Zombie]
@@ -6493,7 +6493,7 @@
 
 [Centaur Corpse]
 	{
-	Korean=켄타우로스 시체;
+	Korean=켄타우로스 사체;
 	}
 
 [Palace]

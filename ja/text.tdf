@@ -3111,7 +3111,7 @@
 
 [Kandran Carcass]
 	{
-	Japanese=カンドランの死骸;
+	Japanese=カンドランの死体;
 	}
 
 [Stone Kandran]
@@ -3151,7 +3151,7 @@
 
 [Ghoul Carcass]
 	{
-	Japanese=グールの死骸;
+	Japanese=グールの死体;
 	}
 
 [Stone Ghoul]
@@ -4026,7 +4026,7 @@
 
 [Lich Carcass]
 	{
-	Japanese=リッチの死骸;
+	Japanese=リッチの死体;
 	}
 
 [Stone Lich]
@@ -4041,7 +4041,7 @@
 
 [Mage Carcass]
 	{
-	Japanese=魔術師の死骸;
+	Japanese=魔術師の死体;
 	}
 
 [Stone Fire Mage]
@@ -4056,7 +4056,7 @@
 
 [Mind Mage Carcass]
 	{
-	Japanese=心の魔術師の死骸;
+	Japanese=心の魔術師の死体;
 	}
 
 [Stone Mind Mage]
@@ -4081,7 +4081,7 @@
 
 [Dark Priest Carcass]
 	{
-	Japanese=闇の司祭の死骸;
+	Japanese=闇の司祭の死体;
 	}
 
 [Stone Dark Priest]
@@ -4171,7 +4171,7 @@
 
 [Zombie Carcass]
 	{
-	Japanese=ゾンビの死骸;
+	Japanese=ゾンビの死体;
 	}
 
 [Stone Zombie]
@@ -6493,7 +6493,7 @@
 
 [Centaur Corpse]
 	{
-	Japanese=ケンタウロスの死体;
+	Japanese=ケンタウロスの死骸;
 	}
 
 [Palace]

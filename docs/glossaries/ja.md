@@ -587,8 +587,8 @@ plain nouns.
   獣騎兵 (Rider); ロック鳥, ドレイク, オルム, 貪食獣 (Devourer), 火吹き獣 (Fire
   Spout).
 - **Unit names** have at most 31 bytes, ten characters and one more byte.
-- **What a unit leaves:** の死体 of a person, の死骸 of a beast; 石化した and
-  凍りついた before the unit's name.
+- **What a unit leaves:** の死体 of a person, the undead among them, の死骸
+  of a beast or a demon; 石化した and 凍りついた before the unit's name.
 - **A map's size** is `6 x 6、2-4人、32 MB`, in the Crusades followed by
   `、ダリエン聖戦マップ。` and the story.
 - **Narrow captions:** the Ready mark is 済. The big first letter of Chapter is

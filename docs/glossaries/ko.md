@@ -512,8 +512,8 @@ nominal status words; units and buildings are plain nouns.
   군주 (Lord), 야수 기수 (Rider); 로크새, 드레이크, 오르므, 포식수 (Devourer),
   불뿜는 짐승 (Fire Spout).
 - **Unit names** have at most 31 bytes: ten syllables, spaces counting one byte.
-- **What a unit leaves:** 시체 of a person, 사체 of a beast; 석화된 and 얼어붙은
-  before the unit's name.
+- **What a unit leaves:** 시체 of a person, the undead among them, 사체 of a
+  beast or a demon; 석화된 and 얼어붙은 before the unit's name.
 - **A map's size** is `6 x 6, 2-4인, 32 MB`, in the Crusades followed by
   `, 다리엔 성전 맵.` and the story.
 - **Particles** after a slot: a counter or 님 stands between (`%s 님은`,
