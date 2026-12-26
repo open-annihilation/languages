@@ -6985,7 +6985,7 @@
 
 [BYPAGE_NOT_BONEYARDS]
 	{
-	Portuguese=O comando de chamado só funciona em partidas iniciadas pelos Boneyards.;
+	Portuguese=O comando de chamado só funciona em partidas iniciadas pelo Boneyards.;
 	}
 
 [BYPAGE_SYNTAX]
@@ -7255,7 +7255,7 @@
 
 [Exit Boneyards]
 	{
-	Portuguese=Sair dos Boneyards;
+	Portuguese=Sair do Boneyards;
 	}
 
 [Darien Crusades]
@@ -7280,7 +7280,7 @@
 
 [Boneyards Help]
 	{
-	Portuguese=Ajuda dos Boneyards;
+	Portuguese=Ajuda do Boneyards;
 	}
 
 [Search]
@@ -7555,7 +7555,7 @@
 
 [Boneyardian Update]
 	{
-	Portuguese=Atualização dos Boneyards;
+	Portuguese=Atualização do Boneyards;
 	}
 
 [Cancel Update]
@@ -9400,6 +9400,11 @@
 	Portuguese=10 x 10, 4 jogadores, 32 MB;
 	}
 
+[berms of glyn]
+	{
+	Portuguese=Taludes de Glyn;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Portuguese=10 x 10, 4 jogadores, 32 MB;
@@ -9500,9 +9505,19 @@
 	Portuguese=8 x 9, 2-4 jogadores, 32 MB;
 	}
 
+[icy peaks]
+	{
+	Portuguese=Picos Gelados;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Portuguese=14 x 14, 2-8 jogadores, 64 MB;
+	}
+
+[kingmaker isle]
+	{
+	Portuguese=Ilha do Fazedor de Reis;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Portuguese=12 x 14, 2-4 jogadores, 32 MB;
 	}
 
+[signal pointe]
+	{
+	Portuguese=Ponta do Sinal;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Portuguese=14 x 12, 2-5 jogadores, 32 MB;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Portuguese=18 x 4, 2 jogadores, 32 MB;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Portuguese=Dois jogadores;
+	}
+
+[Three Player]
+	{
+	Portuguese=Três jogadores;
+	}
+
+[Clash of Nations]
+	{
+	Portuguese=Choque de Nações;
+	}
+
+[Duel]
+	{
+	Portuguese=Duelo;
+	}
+
+[Winner Takes All]
+	{
+	Portuguese=O vencedor leva tudo;
+	}
+
+[About You ...]
+	{
+	Portuguese=Sobre você...;
+	}
+
+[Ladder Standings]
+	{
+	Portuguese=Classificações;
+	}
+
+[Your Profile]
+	{
+	Portuguese=Seu perfil;
+	}
+
+[Winner Take All]
+	{
+	Portuguese=O vencedor leva tudo;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Portuguese=Aperte 's' no mapa de Darien, você não vai se arrepender!;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Portuguese=A tecla '~' no mapa de Darien alterna entre os modos de informação do mapa;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Portuguese=O som do letreiro incomoda? Use "+marqueesound" para ligar ou desligar;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Portuguese=Quem está no topo? Use "+sortpeoplebyrank" na janela de chat;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Portuguese=Uma dica: silencie jogadores no menu do botão direito, na lista de pessoas;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Portuguese=Uma dica: use "+w <user>" para sussurrar rapidinho;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Portuguese=O mouse é lento demais para você? Use CTRL-Enter para agir rápido;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Portuguese=Uma dica: entre no servidor mais próximo para ter menos problemas de conexão;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Portuguese=Não encontra alguém? Procure ou chame a pessoa;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Portuguese=Simplifique a vida: use os menus do botão direito;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Portuguese=Melhore no Kingdoms: treine de olhos vendados;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Portuguese=Uma dica: clique em mim para ver mais;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Portuguese=Simplifique a vida: use as teclas CTRL 1-4 para trocar de painel;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Portuguese=Procure pessoas e entre nas partidas delas. Estamos esperando você;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Portuguese=Como subo de posto? Consulte a Ajuda;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Portuguese=Veja seu perfil. Mude seu perfil. Tudo isso e muito mais em Notícias e informações;
+	}
+
+[Disco is down, but not out]
+	{
+	Portuguese=A disco music caiu, mas ainda não morreu;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Portuguese=Uma dica: pule sempre antes de olhar;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Portuguese=Acredite se quiser: você também pode mudar de reunião;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Portuguese=Fique por dentro das novidades em Notícias e informações;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Portuguese=Já ouviu aquela do Gigante de Pedra e do Dragão Dourado? Consulte a Ajuda;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Portuguese=Procurando atualizações...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Portuguese=boneyards.hpi: início da verificação (tamanho: 460225);
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Portuguese=boneyards2.hpi: início da verificação (tamanho: 48535);
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Portuguese=Jersey.hpi: início da verificação (tamanho: 67469);
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Portuguese=V2Rocket.hpi: início da verificação (tamanho: 486289);
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Portuguese=V3Rocket.hpi: início da verificação (tamanho: 2735599);
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Portuguese=meta.hpi: início da verificação (tamanho: 2105720);
+	}
+
+[Update sequence complete]
+	{
+	Portuguese=Atualização concluída;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Portuguese=Bem-vindo ao Boneyards.;
+	}
+
+[Enter your username and]
+	{
+	Portuguese=Digite seu nome de jogador e;
+	}
+
+[password, or press the]
+	{
+	Portuguese=sua senha, ou pressione o;
+	}
+
+[Register button at the]
+	{
+	Portuguese=botão Registrar-se, no canto;
+	}
+
+[upper right corner to]
+	{
+	Portuguese=superior direito, para criar;
+	}
+
+[register.]
+	{
+	Portuguese=uma conta.;
+	}
+
+[If this is your first time]
+	{
+	Portuguese=Se é sua primeira vez aqui,;
+	}
+
+[here, press the Register]
+	{
+	Portuguese=pressione o botão Registrar-se;
+	}
+
+[button at the upper right]
+	{
+	Portuguese=no canto superior direito,;
+	}
+
+[corner to register.]
+	{
+	Portuguese=para criar uma conta.;
+	}
+
+[Searching for a Server]
+	{
+	Portuguese=Procurando um servidor;
+	}
+
+[Server System Found...]
+	{
+	Portuguese=Servidor encontrado...;
+	}
+
+[Requesting Permission]
+	{
+	Portuguese=Pedindo permissão;
+	}
+
+[Permission Granted]
+	{
+	Portuguese=Permissão concedida;
+	}
+
+[PERMISSION DENIED]
+	{
+	Portuguese=PERMISSÃO NEGADA;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Portuguese=Se você já tem conta, confira o nome de jogador e a senha.;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Portuguese=Se não tem, pressione o botão Registrar-se para criar uma.;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Portuguese=Sem convidados. Crie uma conta em Registrar-se.;
+	}
+
+[Type your username and password]
+	{
+	Portuguese=Digite seu nome de jogador e sua senha;
+	}
+
+[Signing in...]
+	{
+	Portuguese=Entrando...;
+	}
+
+[Contacting Central Command]
+	{
+	Portuguese=Contatando o Comando Central;
+	}
+
+[Contact Established]
+	{
+	Portuguese=Contato estabelecido;
+	}
+
+[Verifying Clearance]
+	{
+	Portuguese=Verificando a autorização;
+	}
+
+[Transimision aborted by request.]
+	{
+	Portuguese=Transmissão cancelada a pedido.;
+	}
+
+[Server Not responding]
+	{
+	Portuguese=O servidor não responde;
+	}
+
+[Try a different server or come back later]
+	{
+	Portuguese=Tente outro servidor ou volte mais tarde;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Portuguese=Não foi possível acessar o dossiê, entrada cancelada;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Portuguese=Não foi possível entrar no Boneyards. Tente novamente mais tarde.;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Portuguese=O nome de jogador não é válido (use letras, números e o sublinhado).;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Portuguese=Outro jogador já está usando esse nome (de convidado). Escolha outro.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Portuguese=A senha não corresponde ao nome de jogador.  Confira os dois e tente novamente.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Portuguese=A senha não corresponde ao nome de jogador.  Confira os dois e tente novamente. Esqueceu a senha? Redefina-a em coreprime.net/forgot;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Portuguese=Alguém já entrou com esse nome (registrado).;
+	}
+
+[The registered username provided was not found.]
+	{
+	Portuguese=O nome registrado não foi encontrado.;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Portuguese=A entrada como convidado está desativada no momento.;
+	}
+
+[Please choose another username and try again.]
+	{
+	Portuguese=Escolha outro nome de jogador e tente novamente.;
+	}
+
+[Open this page in your browser]
+	{
+	Portuguese=Abra esta página no navegador;
+	}
+
+[Register here for the]
+	{
+	Portuguese=Registre-se aqui no;
+	}
+
+[Boneyards. If you've already]
+	{
+	Portuguese=Boneyards. Se você já se;
+	}
+
+[registered for TA97 you]
+	{
+	Portuguese=registrou no TA97, pode usar o;
+	}
+
+[may register with the same]
+	{
+	Portuguese=mesmo nome de jogador e a;
+	}
+
+[username and password.]
+	{
+	Portuguese=mesma senha.;
+	}
+
+[Submitting Registration Request]
+	{
+	Portuguese=Enviando o pedido de registro;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Portuguese=ALISTE-SE NA WEB;
+	}
+
+[Scan the code, or open]
+	{
+	Portuguese=Leia o código, ou abra;
+	}
+
+[the address in a browser]
+	{
+	Portuguese=o endereço no navegador;
+	}
+
+[Then log in here]
+	{
+	Portuguese=Depois entre aqui;
+	}
+
+[with your new name]
+	{
+	Portuguese=com seu novo nome;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Portuguese=NÃO PRECISA DE CHAVE DO CD;
+	}
+
+[No proof of ownership is asked]
+	{
+	Portuguese=Nenhuma prova de compra é pedida;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Portuguese=LEIA PARA SE REGISTRAR;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Portuguese=Um só endereço serve para todos os servidores do Core Prime.;
+	}
+
+[IN-GAME FORM]
+	{
+	Portuguese=FORMULÁRIO NO JOGO;
+	}
+
+[Back to login]
+	{
+	Portuguese=Voltar à entrada;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Portuguese=Sua senha segue como um resumo cifrado, nunca em texto aberto.;
+	}
+
+[Ready to enlist.]
+	{
+	Portuguese=Tudo pronto para se alistar.;
+	}
+
+[Enter a name.]
+	{
+	Portuguese=Digite um nome.;
+	}
+
+[The passwords do not match.]
+	{
+	Portuguese=As senhas não são iguais.;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Portuguese=A senha não pode conter apóstrofo.;
+	}
+
+[Enter a password.]
+	{
+	Portuguese=Digite uma senha.;
+	}
+
+[Enter an e-mail address.]
+	{
+	Portuguese=Digite um e-mail.;
+	}
+
+[This server does not take]
+	{
+	Portuguese=Este servidor ainda não aceita;
+	}
+
+[registrations from the game yet.]
+	{
+	Portuguese=registros feitos pelo jogo.;
+	}
+
+[Please use the web page.]
+	{
+	Portuguese=Use a página da web.;
+	}
+
+[That name is taken.]
+	{
+	Portuguese=Esse nome já está em uso.;
+	}
+
+[Please choose another.]
+	{
+	Portuguese=Escolha outro.;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Portuguese=Não foi possível carregar a Sala de guerra.;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Portuguese=Não foi possível anexar a Sala de guerra. Feche outros programas e tente novamente.;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Portuguese=Não foi possível iniciar a Sala de guerra. Feche outros programas e tente novamente.;
+	}
+
+[An unexpected network]
+	{
+	Portuguese=A conexão de rede caiu;
+	}
+
+[disconnect has occurred.]
+	{
+	Portuguese=inesperadamente.;
+	}
+
+[Unable to connect to]
+	{
+	Portuguese=Não foi possível conectar ao;
+	}
+
+[login server.]
+	{
+	Portuguese=servidor de entrada.;
+	}
+
+[Boneyards server.]
+	{
+	Portuguese=servidor do Boneyards.;
+	}
+
+[Please try again later.]
+	{
+	Portuguese=Tente novamente mais tarde.;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Portuguese=<Bem-vindo ao BETA ABERTO do Boneyards de TA Kingdoms. Se precisar, use a ajuda no canto inferior direito da tela.>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Portuguese=<Bem-vindo às Cruzadas de Darien.>;
+	}
+
+[War Room: {gathering}]
+	{
+	Portuguese=Sala de guerra: {gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Portuguese=<Você entrou na reunião: {gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Portuguese=<Não foi possível voltar à reunião. Chat desativado por enquanto>;
+	}
+
+[<Game: {text}>]
+	{
+	Portuguese=<Jogo: {text}>;
+	}
+
+[<Whispered>]
+	{
+	Portuguese=<Sussurrado>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Portuguese=<Você sussurrou para {player}> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Portuguese=<Você chamou {player}> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Portuguese=<Responder ao chamado>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Portuguese=<Lista de pessoas por nome>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Portuguese=<Lista de pessoas por posto>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Portuguese=<Lista de pessoas por tempo online>;
+	}
+
+[No Battles]
+	{
+	Portuguese=Sem batalhas;
+	}
+
+[{count} Battle]
+	{
+	Portuguese={count} batalha;
+	}
+
+[{count} Battles]
+	{
+	Portuguese={count} batalhas;
+	}
+
+[View Profile]
+	{
+	Portuguese=Ver perfil;
+	}
+
+[Whisper Lock]
+	{
+	Portuguese=Fixar sussurro;
+	}
+
+[Whisper UnLock]
+	{
+	Portuguese=Soltar sussurro;
+	}
+
+[Mute User]
+	{
+	Portuguese=Silenciar;
+	}
+
+[Un-Mute User]
+	{
+	Portuguese=Deixar de silenciar;
+	}
+
+[Invite into House]
+	{
+	Portuguese=Convidar para a casa;
+	}
+
+[View Gathering]
+	{
+	Portuguese=Ver reunião;
+	}
+
+[Enter Gathering]
+	{
+	Portuguese=Entrar na reunião;
+	}
+
+[Hide Gathering]
+	{
+	Portuguese=Ocultar reunião;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Portuguese=Não foi possível entrar na reunião.;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Portuguese=Voltando à reunião anterior.;
+	}
+
+[Returning to default gathering.]
+	{
+	Portuguese=Voltando à reunião padrão.;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Portuguese=O Boneyards está cheio demais agora.;
+	}
+
+[Please try again, later.]
+	{
+	Portuguese=Tente novamente mais tarde.;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Portuguese=Esta versão não permite ir para outro servidor.;
+	}
+
+[The gathering could not be created.]
+	{
+	Portuguese=Não foi possível criar a reunião.;
+	}
+
+[Persistent]
+	{
+	Portuguese=Permanente;
+	}
+
+[Debriefing]
+	{
+	Portuguese=Pós-batalha;
+	}
+
+[User Created]
+	{
+	Portuguese=De um jogador;
+	}
+
+[Invalid]
+	{
+	Portuguese=Inválida;
+	}
+
+[Required]
+	{
+	Portuguese=Obrigatória;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Portuguese=As Cruzadas de Darien, a batalha épica entre a honra e o terror, já estão prontas para a ação. Venha lutar!;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Portuguese=Casas (em breve);
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Portuguese=Partida rápida (em breve);
+	}
+
+[Map of Darien]
+	{
+	Portuguese=Mapa de Darien;
+	}
+
+[Entered '{gathering}']
+	{
+	Portuguese=Você entrou em '{gathering}';
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Portuguese=Falha ao entrar em '{gathering}';
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Portuguese=Falha ao entrar em '{gathering}' - Tentando a reunião padrão;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Portuguese=Falha ao entrar em '{gathering}' - A frequência não existe mais;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Portuguese=Não foi possível entrar no chat deste planeta. Tente outro.;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Portuguese=Não foi possível criar a nova frequência;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Portuguese=Sussurro solto;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Portuguese=Sussurro fixado em '{player}';
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Portuguese=O sussurro falhou - Mensagem não enviada;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Portuguese=<<<< Resumo dos comandos >>>>>;
+	}
+
+[Show this list:]
+	{
+	Portuguese=Mostrar esta lista:;
+	}
+
+[Whisper msg to user:]
+	{
+	Portuguese=Sussurrar uma mensagem a um jogador:;
+	}
+
+[Lock whisper on user:]
+	{
+	Portuguese=Fixar o sussurro em um jogador:;
+	}
+
+[Clear whisper lock:]
+	{
+	Portuguese=Soltar o sussurro:;
+	}
+
+[Page msg to user:]
+	{
+	Portuguese=Chamar um jogador:;
+	}
+
+[Muzzle user:]
+	{
+	Portuguese=Silenciar um jogador:;
+	}
+
+[Stop muzzling user:]
+	{
+	Portuguese=Deixar de silenciar um jogador:;
+	}
+
+[Locate user:]
+	{
+	Portuguese=Localizar um jogador:;
+	}
+
+[Create frequency:]
+	{
+	Portuguese=Criar uma frequência:;
+	}
+
+[Create private frequency:]
+	{
+	Portuguese=Criar uma frequência privada:;
+	}
+
+[Go to frequency:]
+	{
+	Portuguese=Ir para uma frequência:;
+	}
+
+[Usage:]
+	{
+	Portuguese=Uso:;
+	}
+
+[User name too long]
+	{
+	Portuguese=Nome de jogador longo demais;
+	}
+
+[Room name too long]
+	{
+	Portuguese=Nome de sala longo demais;
+	}
+
+[Room password too long]
+	{
+	Portuguese=Senha de sala longa demais;
+	}
+
+[Room description too long]
+	{
+	Portuguese=Descrição de sala longa demais;
+	}
+
+[Room creation failed]
+	{
+	Portuguese=Falha ao criar a sala;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Portuguese='{player}' não está nesta sala de chat.;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Portuguese=Não há frequência '{gathering}' nesta área de chat.;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Portuguese=A frequência '{gathering}' exige senha.;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Portuguese=Você já está na frequência '{gathering}';
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Portuguese=Já tentando entrar na frequência '{gathering}';
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Portuguese=Só jogadores registrados têm acesso a este recurso.;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Portuguese=Vá ao console de Registro para se registrar.;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Portuguese={player} não está online agora.;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Portuguese={player} está no chat do planeta {area}, frequência {gathering}.;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Portuguese={player} está vendo as batalhas do planeta {area}.;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Portuguese={player} está na batalha {game}, no planeta {area}.;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Portuguese={player} está no servidor {server}.;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Portuguese={player} não existe.  Confira a grafia e tente novamente.;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Portuguese={player} está vendo o mapa, as notícias, a ajuda, as classificações ou o reconhecimento.;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Portuguese=Houve um erro no sistema de localização.  Tente novamente mais tarde.;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Portuguese=Pressione o botão do localizador, logo abaixo, para procurar jogadores ou partidas.;
+	}
+
+[Right click for quick access.]
+	{
+	Portuguese=Clique com o botão direito para acesso rápido.;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Portuguese=Jogador não encontrado: {player}.;
+	}
+
+[Unable to find game: {game}.]
+	{
+	Portuguese=Partida não encontrada: {game}.;
+	}
+
+[This person is chatting.]
+	{
+	Portuguese=Esta pessoa está no chat.;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Portuguese=Esta pessoa está nas Cruzadas de Darien.;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Portuguese=Esta pessoa está em batalha nas Cruzadas de Darien.;
+	}
+
+[This person is engaged in battle.]
+	{
+	Portuguese=Esta pessoa está em batalha.;
+	}
+
+[This person is logged in on another server:]
+	{
+	Portuguese=Esta pessoa está em outro servidor:;
+	}
+
+[This person is reading news or help.]
+	{
+	Portuguese=Esta pessoa está lendo as notícias ou a ajuda.;
+	}
+
+[This person does not exist.]
+	{
+	Portuguese=Esta pessoa não existe.;
+	}
+
+[This person could not be found.]
+	{
+	Portuguese=Não foi possível encontrar esta pessoa.;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Portuguese=Esta é uma batalha das Cruzadas de Darien.;
+	}
+
+[Area: {area}]
+	{
+	Portuguese=Área: {area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Portuguese=Reunião: {gathering};
+	}
+
+[Go to]
+	{
+	Portuguese=Ir até lá;
+	}
+
+[Go to Server]
+	{
+	Portuguese=Ir para o servidor;
+	}
+
+[Page]
+	{
+	Portuguese=Chamar;
+	}
+
+[Page Person]
+	{
+	Portuguese=Chamar pessoa;
+	}
+
+[Find Battle]
+	{
+	Portuguese=Procurar batalha;
+	}
+
+[View Battle]
+	{
+	Portuguese=Ver batalha;
+	}
+
+[Join Battle]
+	{
+	Portuguese=Entrar na batalha;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Portuguese=Por diversão;
+	}
+
+[Crusades Units Testing]
+	{
+	Portuguese=Teste de unidades das Cruzadas;
+	}
+
+[Revised Balance]
+	{
+	Portuguese=Regras revistas;
+	}
+
+[Creon Game]
+	{
+	Portuguese=Partida com Creon;
+	}
+
+[Unknown]
+	{
+	Portuguese=Desconhecido;
+	}
+
+[DeathMatch]
+	{
+	Portuguese=Mata-mata;
+	}
+
+[Game Time: Not Available]
+	{
+	Portuguese=Tempo de jogo: não disponível;
+	}
+
+[{count} Minutes]
+	{
+	Portuguese={count} minutos;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Portuguese=A partida antes conhecida como '{game}' acabou;
+	}
+
+[User already in game]
+	{
+	Portuguese=O jogador já está na partida;
+	}
+
+[Wrong password for game]
+	{
+	Portuguese=Senha da partida incorreta;
+	}
+
+[Game is full]
+	{
+	Portuguese=A partida está cheia;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Portuguese=Você não pode entrar nesta batalha. Não são permitidas batalhas de Terror contra Terror nem de Honra contra Honra.;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Portuguese=Você não pode entrar nesta partida. Ela já tem cruzados demais da sua facção.;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Portuguese=INTERNO:  o jogador não é do tipo certo para criar esse tipo de partida ou entrar nela nessa área de batalha;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Portuguese=INTERNO:  ID de área inválido ou jogador na área errada;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Portuguese=INTERNO:  não foi possível criar a estrutura de dados da partida ou incluí-la no dicionário de partidas;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Portuguese=INTERNO:  algumas opções indicadas pelo jogador não correspondem ao tipo de partida pedido;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Portuguese=INTERNO:  falha desconhecida;
+	}
+
+[Favourite map]
+	{
+	Portuguese=Mapa favorito;
+	}
+
+[Any side]
+	{
+	Portuguese=Qualquer lado;
+	}
+
+[Any map]
+	{
+	Portuguese=Qualquer mapa;
+	}
+
+[Stop searching]
+	{
+	Portuguese=Parar a busca;
+	}
+
+[Searching for a battle...]
+	{
+	Portuguese=Procurando uma batalha...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Portuguese=A Partida rápida não está aberta para esta conta.;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Portuguese=Essa batalha não é permitida neste planeta.;
+	}
+
+[You are already in a battle.]
+	{
+	Portuguese=Você já está em uma batalha.;
+	}
+
+[That battle has filled.]
+	{
+	Portuguese=Essa batalha já lotou.;
+	}
+
+[That battle was abandoned.]
+	{
+	Portuguese=Essa batalha foi abandonada.;
+	}
+
+[The queue dropped this search.]
+	{
+	Portuguese=A fila descartou esta busca.;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Portuguese=Essas configurações não podem entrar na fila.;
+	}
+
+[The search could not be started.]
+	{
+	Portuguese=Não foi possível iniciar a busca.;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Portuguese=Visão geral;
+	}
+
+[Achievements]
+	{
+	Portuguese=Conquistas;
+	}
+
+[Page Member]
+	{
+	Portuguese=Chamar membro;
+	}
+
+[Set Champion]
+	{
+	Portuguese=Nomear campeão;
+	}
+
+[Boot Member]
+	{
+	Portuguese=Expulsar membro;
+	}
+
+[Pledge Fealty]
+	{
+	Portuguese=Jurar lealdade;
+	}
+
+[Set Leader]
+	{
+	Portuguese=Nomear líder;
+	}
+
+[Reject User]
+	{
+	Portuguese=Rejeitar jogador;
+	}
+
+[Leave House]
+	{
+	Portuguese=Sair da casa;
+	}
+
+[Boot User: {player}?]
+	{
+	Portuguese=Deseja expulsar {player}?;
+	}
+
+[Make {player} the house champion?]
+	{
+	Portuguese=Deseja nomear {player} para campeão da casa?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Portuguese=Deseja passar a liderança da sua casa para {player}? Você continua nela como membro.;
+	}
+
+[Reject {player} from your house?]
+	{
+	Portuguese=Deseja recusar a entrada de {player} na sua casa?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Portuguese=Deseja recusar todos os que esperam para entrar na sua casa?;
+	}
+
+[Invite {player} into your House?]
+	{
+	Portuguese=Deseja convidar {player} para a sua casa?;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Portuguese=Você receberá um aviso quando {player} aceitar ou recusar o convite.;
+	}
+
+[Leave the house {house}?]
+	{
+	Portuguese=Deseja sair da casa {house}?;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Portuguese=O campeão dela passa a ser o líder.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Portuguese=O membro mais antigo passa a ser o líder.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Portuguese=Você é o único membro, então a casa será desfeita.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Portuguese=Você recebeu um convite para entrar na casa {house}.;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Portuguese=Criar sua própria casa encerra o convite.;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Portuguese={player} recebeu a honra de ser campeão da casa.;
+	}
+
+[Your answer:]
+	{
+	Portuguese=Sua resposta:;
+	}
+
+[Join the House]
+	{
+	Portuguese=Entrar na casa;
+	}
+
+[Decline]
+	{
+	Portuguese=Recusar;
+	}
+
+[Answer Later]
+	{
+	Portuguese=Responder depois;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Portuguese=Sua entrada em uma casa está pendente. Você pode criar sua própria casa, mas isso cancela a entrada pendente.;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Portuguese=Sua entrada em uma casa está pendente. É preciso chegar ao posto 4 para criar sua própria casa.;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Portuguese=Para entrar em uma casa, é preciso o convite de um membro dela. Você pode criar sua própria casa.;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Portuguese=Para entrar em uma casa, é preciso o convite de um membro dela. Para criar uma, é preciso chegar ao posto 4.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Portuguese=Não foi possível entrar nesta casa agora. O convite pode ter expirado.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Portuguese=Não foi possível recusar este convite agora. Ele pode ter expirado.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Portuguese=Não foi possível sair da casa agora. Tente novamente mais tarde.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Portuguese=Não foi possível nomear o líder da casa agora. Tente novamente mais tarde.;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Portuguese=Não foi possível nomear o campeão da casa agora. Tente novamente mais tarde.;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Portuguese=Não foi possível recusar este jogador na sua casa agora. Tente novamente mais tarde.;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Portuguese=Não foi possível jurar lealdade agora. Tente novamente mais tarde.;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Portuguese=Não foi possível expulsar o jogador agora. Não se preocupe, você ainda pode expulsá-lo depois.;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Portuguese=Não foi possível indicar este jogador agora. Tente novamente mais tarde.;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Portuguese=Não foi possível gravar os dados do membro da casa. Tente novamente mais tarde.;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Portuguese=O brasão escolhido já está reservado. Selecione outro.;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Portuguese=O nome de casa digitado já está reservado. Escolha outro.;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Portuguese=O nome e o brasão da sua casa já estão em uso. Escolha outro nome e outro brasão.;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Portuguese=Não foi possível criar a casa. Tente novamente mais tarde.;
+	}
+
+[Could not find a valid default house]
+	{
+	Portuguese=Não foi encontrada uma casa padrão válida;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Portuguese=Atenção: não foi possível gravar os dados da casa. Tente gravá-los novamente mais tarde.;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Portuguese=Esta versão não permite chamar uma casa.;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Portuguese=Esta versão não permite chamar um membro.;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Portuguese="{player}" não está nesta classificação.;
+	}
+
+[{player}'s Profile]
+	{
+	Portuguese=Perfil de {player};
+	}
+
+[Edit Profile]
+	{
+	Portuguese=Editar perfil;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Portuguese=Facção alterada.;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Portuguese=Não foi possível alterar a facção.;
+	}
+
+[Profile updated successfully.]
+	{
+	Portuguese=Perfil atualizado.;
+	}
+
+[Profile could not be updated.]
+	{
+	Portuguese=Não foi possível atualizar o perfil.;
+	}
+
+[Registration updated successfully.]
+	{
+	Portuguese=Registro atualizado.;
+	}
+
+[Registration could not be updated.]
+	{
+	Portuguese=Não foi possível atualizar o registro.;
+	}
+
+[Try again later.]
+	{
+	Portuguese=Tente novamente mais tarde.;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Portuguese=Mudar de facção custa um posto. Pressione Ok para continuar.;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Portuguese=Você é membro de uma casa e, enquanto for, não pode mudar de facção. Para deixar sua casa, pressione Ok.;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Portuguese=Você está prestes a sair da sua casa. Pressione Ok para confirmar.;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Portuguese=Parabéns, você chegou até aqui. Só que esta parte ainda não está pronta. Não fique triste, vá falar com o Jeff: ele paga um café;
+	}
+
+[Search News]
+	{
+	Portuguese=Buscar notícias;
+	}
+
+[Search Ladders]
+	{
+	Portuguese=Buscar classificações;
+	}
+
+[Help Keyword]
+	{
+	Portuguese=Palavra-chave;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Portuguese=Aguardando o carregamento do índice.;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Portuguese=Aguardando o carregamento do índice pela internet.;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Portuguese=Não foi possível carregar o índice.;
+	}
+
+[The page could not be loaded.]
+	{
+	Portuguese=Não foi possível carregar a página.;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Portuguese=Para ver os detalhes de uma casa, selecione-a na lista.;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Portuguese=Use o botão de filtro para refinar a busca.;
+	}
+
+[You must enter a ladder name]
+	{
+	Portuguese=Digite o nome de uma classificação;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Portuguese=Palavra-chave não encontrada: {word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Portuguese=As Cruzadas de Darien;
+	}
+
+[begun anew since your last]
+	{
+	Portuguese=recomeçaram desde sua;
+	}
+
+[visit. Click this button to]
+	{
+	Portuguese=última visita. Clique aqui;
+	}
+
+[see what you missed.]
+	{
+	Portuguese=para ver o que perdeu.;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Portuguese=Este é um território em disputa, o único;
+	}
+
+[only place where battles may be fought.]
+	{
+	Portuguese=tipo de lugar onde se travam batalhas.;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Portuguese=Suas vitórias e derrotas contam para o;
+	}
+
+[control of this land. Right click on the]
+	{
+	Portuguese=controle desta terra. Clique com o botão;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Portuguese=direito no território para lutar aqui. A;
+	}
+
+[cycle through additional information]
+	{
+	Portuguese=tecla ~ mostra, uma a uma, outras;
+	}
+
+[about the territories.]
+	{
+	Portuguese=informações sobre os territórios.;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Portuguese=Este território não está em disputa: hoje;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Portuguese=não se pode lutar aqui. Os territórios;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Portuguese=verdes e azuis são da Ordem da Honra. As;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Portuguese=terras marrons e beges são do Conselho do;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Portuguese=Terror.;
+	}
+
+[This gives additional information about the contested]
+	{
+	Portuguese=Aqui há mais informações sobre o território em;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Portuguese=disputa que você selecionou. A escala embaixo mostra;
+	}
+
+[measures how close the territory is from being]
+	{
+	Portuguese=o quanto falta para o território ser tomado pela;
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Portuguese=Honra (verde) ou pelo Terror (marrom).;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Portuguese=O serviço das Cruzadas não está disponível nesta versão.;
+	}
+
+[Land]
+	{
+	Portuguese=Terrestre;
+	}
+
+[Coastal]
+	{
+	Portuguese=Costeiro;
+	}
+
+[Enter Territory]
+	{
+	Portuguese=Entrar no território;
+	}
+
+[Details]
+	{
+	Portuguese=Detalhes;
+	}
+
+[Go to Battles]
+	{
+	Portuguese=Ir para as batalhas;
+	}
+
+[Contested]
+	{
+	Portuguese=Em disputa;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Portuguese=Vantagem: {side} ( {lead} / {all} );
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Portuguese=Em disputa há {days}d {hours}h {minutes}m;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Portuguese={days} dias, {hours} horas e {minutes} minutos;
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Portuguese={territory} tem novo domínio: {side}. As maiores honras desta terra são de {holder}.;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Portuguese=A guerra acabou - A Honra venceu.;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Portuguese=A guerra acabou - O Terror venceu.;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Portuguese=Não foi possível entrar nas Cruzadas de Darien. Volte mais tarde;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Portuguese=Não foi possível sair do metajogo. Tente novamente mais tarde;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Portuguese=Atenção: ao tentar entrar no metajogo, você já estava dentro dele;
+	}
+
+[Peace]
+	{
+	Portuguese=Paz;
+	}
+
+[Not Today]
+	{
+	Portuguese=Hoje não;
+	}
+
+[Not in Darien]
+	{
+	Portuguese=Não em Darien;
+	}
+
+[Darien]
+	{
+	Portuguese=Darien;
+	}
+
+[Darien is at War]
+	{
+	Portuguese=Darien está em guerra;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Portuguese=As linhas de batalha estão traçadas;
+	}
+
+[Sir, News from the East...]
+	{
+	Portuguese=Senhor, notícias do leste...;
+	}
+
+[The Dead Walk]
+	{
+	Portuguese=Os mortos caminham;
+	}
+
+[My Lord, they are Coming]
+	{
+	Portuguese=Meu senhor, eles estão vindo;
+	}
+
+[They are Here]
+	{
+	Portuguese=Eles chegaram;
+	}
+
+[The end will come...]
+	{
+	Portuguese=O fim virá...;
+	}
+
+[Choose your side wisely]
+	{
+	Portuguese=Escolha bem o seu lado;
+	}
+
+[Welcome to the]
+	{
+	Portuguese=Bem-vindo às;
+	}
+
+[Silence]
+	{
+	Portuguese=Silêncio;
+	}
+
+[The War is Over]
+	{
+	Portuguese=A guerra acabou;
+	}
+
+[The Order of Honor]
+	{
+	Portuguese=A Ordem da Honra;
+	}
+
+[Lies in Ruins!]
+	{
+	Portuguese=Está em ruínas!;
+	}
+
+[The Council of Terror]
+	{
+	Portuguese=O Conselho do Terror;
+	}
+
+[Reigns Supreme]
+	{
+	Portuguese=Reina supremo;
+	}
+
+[Has been Crushed!]
+	{
+	Portuguese=Foi esmagado!;
+	}
+
+[Downloading {file}...]
+	{
+	Portuguese=Baixando {file}...;
+	}
+
+[No replay is available for this war.]
+	{
+	Portuguese=Não há replay disponível para esta guerra.;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Portuguese=Erro HTTP: tente novamente mais tarde;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Portuguese=Área de trabalho;
+	}
+
+[Custom]
+	{
+	Portuguese=Personalizado;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Portuguese=Jogue de graça pela internet no Boneyards. Acha que é bom? Então prove.;
+	}
+
+[A game is already open.]
+	{
+	Portuguese=Já há uma partida aberta.;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Portuguese=Não foi possível anunciar a partida de Kingdoms.;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Portuguese=Não foi possível pedir o mapa ao anfitrião.;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Portuguese=Não foi possível fechar a partida de Kingdoms a novos jogadores.;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Portuguese=Não foi possível confirmar as configurações do convidado.;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Portuguese=Não foi possível entrar na partida de Kingdoms.;
+	}
+
+[Could not open the network connection.]
+	{
+	Portuguese=Não foi possível abrir a conexão de rede.;
+	}
+
+[Could not register the local player.]
+	{
+	Portuguese=Não foi possível registrar o jogador local.;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Portuguese=Não foi possível resolver o endereço local ou o do anfitrião.;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Portuguese=Não foi possível procurar partidas de Kingdoms.;
+	}
+
+[Could not send the changed setting.]
+	{
+	Portuguese=Não foi possível enviar a configuração alterada.;
+	}
+
+[Could not send the chat line.]
+	{
+	Portuguese=Não foi possível enviar a linha de chat.;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Portuguese=Não foi possível enviar a verificação dos arquivos do jogo do convidado.;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Portuguese=Não foi possível enviar as configurações do convidado.;
+	}
+
+[Could not send the mission settings.]
+	{
+	Portuguese=Não foi possível enviar as configurações da missão.;
+	}
+
+[Could not send the player's settings.]
+	{
+	Portuguese=Não foi possível enviar as configurações do jogador.;
+	}
+
+[Could not send the selected colour.]
+	{
+	Portuguese=Não foi possível enviar a cor selecionada.;
+	}
+
+[Could not send the selected map.]
+	{
+	Portuguese=Não foi possível enviar o mapa selecionado.;
+	}
+
+[Could not send the selected side.]
+	{
+	Portuguese=Não foi possível enviar o lado selecionado.;
+	}
+
+[Could not send the selected team.]
+	{
+	Portuguese=Não foi possível enviar a equipe selecionada.;
+	}
+
+[Could not send the unit limit.]
+	{
+	Portuguese=Não foi possível enviar o limite de unidades.;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Portuguese=Não foi possível enviar os dados de unidades deste computador.;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Portuguese=Não foi possível avisar os jogadores de quem foi expulso da sala.;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Portuguese=Falha na troca dos nomes das unidades selecionadas.;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Portuguese=Falha na troca dos dados das unidades.;
+	}
+
+[Invalid network unit name.]
+	{
+	Portuguese=Nome de unidade de rede inválido.;
+	}
+
+[Invalid team selection.]
+	{
+	Portuguese=Seleção de equipe inválida.;
+	}
+
+[Missing starting commander.]
+	{
+	Portuguese=Falta o monarca inicial.;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Portuguese=Não há catálogo de unidades para esta missão.;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Portuguese=Só o anfitrião pode mudar as configurações antes da partida.;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Portuguese=Só o anfitrião pode escolher o mapa antes da partida.;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Portuguese=Só o anfitrião pode definir o limite de unidades antes da partida.;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Portuguese=Só o convidado sentado pode indicar se está pronto.;
+	}
+
+[The battle room was not kept.]
+	{
+	Portuguese=A sala de batalha não foi mantida.;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Portuguese=A senha da partida tem mais de 15 caracteres.;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Portuguese=O anfitrião não conseguiu iniciar a batalha lançada.;
+	}
+
+[The host did not send the map.]
+	{
+	Portuguese=O anfitrião não enviou o mapa.;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Portuguese=O anfitrião usa o jogo original, que não funciona com um perfil de mod.;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Portuguese=O anfitrião tirou este jogador da sala de batalha.;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Portuguese=O anfitrião começou antes de chegarem o mod, o perfil e os mutadores dele.;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Portuguese=A lista de mutadores do anfitrião chegou incompleta.;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Portuguese=Não foi possível enviar os últimos registros do carregamento.;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Portuguese=O nome do mapa do lançamento é longo demais para uma sala.;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Portuguese=Os nomes do lançamento são longos demais para uma sala.;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Portuguese=A senha do lançamento é longa demais para uma sala.;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Portuguese=As regras do lançamento chegaram depois de a sala ser aberta.;
+	}
+
+[The network match did not finish loading.]
+	{
+	Portuguese=A partida em rede não terminou de carregar.;
+	}
+
+[The network mission is not selected.]
+	{
+	Portuguese=A missão em rede não está selecionada.;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Portuguese=O outro jogador de Kingdoms não começou a carregar.;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Portuguese=O outro jogador usa o jogo original, que não funciona com um perfil de mod.;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Portuguese=O outro jogador usa o jogo original, que não funciona com mutadores.;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Portuguese=Não foi possível posicionar o monarca do outro jogador.;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Portuguese=O nome do jogador tem mais de 12 caracteres.;
+	}
+
+[The players selected different unit files.]
+	{
+	Portuguese=Os jogadores selecionaram arquivos de unidades diferentes.;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Portuguese=A gravação terá no nome a data, a hora e o mapa.;
+	}
+
+[The recording will be named {name}.]
+	{
+	Portuguese=A gravação vai se chamar {name}.;
+	}
+
+[The room has no such setting.]
+	{
+	Portuguese=A sala não tem essa configuração.;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Portuguese=O mapa selecionado não está disponível nesta sala.;
+	}
+
+[There is no chat line to send.]
+	{
+	Portuguese=Não há linha de chat para enviar.;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Portuguese=Não há outro jogador na sala de batalha.;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Portuguese=Esta partida está sendo gravada como {name}.;
+	}
+
+[This game is not being recorded.]
+	{
+	Portuguese=Esta partida não está sendo gravada.;
+	}
+
+[This installation has no online battle room.]
+	{
+	Portuguese=Esta instalação não tem sala de batalha online.;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Portuguese=Não foi possível enviar o mod, o perfil ou os mutadores deste computador.;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Portuguese=O mapa do anfitrião não chegou a tempo.;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Portuguese=O outro jogador de Kingdoms não respondeu a tempo.;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Portuguese=Os dados de unidades do outro jogador não chegaram a tempo.;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Portuguese=O catálogo de unidades do outro jogador não chegou a tempo.;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Portuguese=N;
 	}
