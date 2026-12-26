@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Russian, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Russian=Игрок %s пал в бою.;
+	}
+
+[DEATH2]
+	{
+	Russian=Игрок %s повержен.;
+	}
+
+[DEATH3]
+	{
+	Russian=Игрока %s больше нет.;
+	}
+
+[DEATH4]
+	{
+	Russian=Игрок %s разбит.;
+	}
+
+[Activate]
+	{
+	Russian=Включить;
+	}
+
+[Attack]
+	{
+	Russian=Атака;
+	}
+
+[Clear]
+	{
+	Russian=Расчистка;
+	}
+
+[Cloak]
+	{
+	Russian=Скрыться;
+	}
+
+[Closed]
+	{
+	Russian=Закрыты;
+	}
+
+[Deactivate]
+	{
+	Russian=Выключить;
+	}
+
+[Defensive]
+	{
+	Russian=Оборона;
+	}
+
+[Game Speed Normal]
+	{
+	Russian=Обычная скорость игры;
+	}
+
+[Game Time]
+	{
+	Russian=Время игры;
+	}
+
+[Guard]
+	{
+	Russian=Охрана;
+	}
+
+[Heal]
+	{
+	Russian=Лечение;
+	}
+
+[Load]
+	{
+	Russian=Погрузка;
+	}
+
+[Move]
+	{
+	Russian=Движение;
+	}
+
+[Offensive]
+	{
+	Russian=Наступление;
+	}
+
+[Open]
+	{
+	Russian=Открыты;
+	}
+
+[Passive]
+	{
+	Russian=Не атаковать;
+	}
+
+[Patrol]
+	{
+	Russian=Патруль;
+	}
+
+[Stop]
+	{
+	Russian=Стоп;
+	}
+
+[UnCloak]
+	{
+	Russian=Показаться;
+	}
+
+[Unload]
+	{
+	Russian=Выгрузка;
+	}
+
+[Adjust maximum number of units]
+	{
+	Russian=Наибольшее число юнитов;
+	}
+
+[Allow non-playing observers]
+	{
+	Russian=Пускать зрителей;
+	}
+
+[Blocked]
+	{
+	Russian=Закрыто;
+	}
+
+[Click to create teams]
+	{
+	Russian=Щёлкните, чтобы составить команды;
+	}
+
+[Click to select color]
+	{
+	Russian=Щёлкните, чтобы выбрать цвет;
+	}
+
+[Click to select side]
+	{
+	Russian=Щёлкните, чтобы выбрать сторону;
+	}
+
+[Click when ready to play]
+	{
+	Russian=Щёлкните, когда будете готовы;
+	}
+
+[Color]
+	{
+	Russian=Цвет;
+	}
+
+[_MPColor_]
+	{
+	Russian=Цвет;
+	}
+
+[Empty]
+	{
+	Russian=Пусто;
+	}
+
+[Fog of War]
+	{
+	Russian=Туман войны;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Russian=Игра продолжается после гибели монарха;
+	}
+
+[Game Information]
+	{
+	Russian=Сведения об игре;
+	}
+
+[Go]
+	{
+	Russian=Гот.;
+	}
+
+[_MPGo_]
+	{
+	Russian=Гот.;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Russian=Свой ИИ;
+	}
+
+[Line of Sight]
+	{
+	Russian=Обзор;
+	}
+
+[Map Revealed]
+	{
+	Russian=Карта открыта;
+	}
+
+[Maximum number of units]
+	{
+	Russian=Наибольшее число юнитов;
+	}
+
+[Monarch Expendable]
+	{
+	Russian=Игра без монарха;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Russian=Монархи начинают в случайных местах карты;
+	}
+
+[Name]
+	{
+	Russian=Имя;
+	}
+
+[_MPName_]
+	{
+	Russian=Имя;
+	}
+
+[Network latency]
+	{
+	Russian=Задержка сети;
+	}
+
+[Options]
+	{
+	Russian=Параметры;
+	}
+
+[Permanent alliances]
+	{
+	Russian=Постоянные союзы;
+	}
+
+[Ping]
+	{
+	Russian=Пинг;
+	}
+
+[_MPPing_]
+	{
+	Russian=Пинг;
+	}
+
+[Play custom scenario]
+	{
+	Russian=Играть по сценарию карты;
+	}
+
+[Player]
+	{
+	Russian=Игрок;
+	}
+
+[Previous Screen]
+	{
+	Russian=Назад;
+	}
+
+[Random Start Locations]
+	{
+	Russian=Случайные позиции;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Russian=Чужой ИИ;
+	}
+
+[Select Map]
+	{
+	Russian=Выбрать карту;
+	}
+
+[Select map]
+	{
+	Russian=Выбрать карту;
+	}
+
+[Selected map]
+	{
+	Russian=Выбранная карта;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Russian=Выберите игрока или ИИ;
+	}
+
+[Select player or AI]
+	{
+	Russian=Выберите игрока или ИИ;
+	}
+
+[Side]
+	{
+	Russian=Сторона;
+	}
+
+[_MPSide_]
+	{
+	Russian=Сторона;
+	}
+
+[Start Game]
+	{
+	Russian=Начать игру;
+	}
+
+[Team]
+	{
+	Russian=Команда;
+	}
+
+[Team 1]
+	{
+	Russian=Ком. 1;
+	}
+
+[Team 2]
+	{
+	Russian=Ком. 2;
+	}
+
+[Team 3]
+	{
+	Russian=Ком. 3;
+	}
+
+[Team 4]
+	{
+	Russian=Ком. 4;
+	}
+
+[_MPTeam_]
+	{
+	Russian=Команда;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Russian=Местность видна с начала игры;
+	}
+
+[Unbreakable Teams]
+	{
+	Russian=Нерушимые союзы;
+	}
+
+[Unit los reveals map]
+	{
+	Russian=Карта открывается по обзору юнитов;
+	}
+
+[Units]
+	{
+	Russian=Юниты;
+	}
+
+[_MPUnits_]
+	{
+	Russian=Юниты;
+	}
+
+[Use Map Script]
+	{
+	Russian=Сценарий карты;
+	}
+
+[View Map]
+	{
+	Russian=Обзор карты;
+	}
+
+[Watching]
+	{
+	Russian=Зритель;
+	}
+
+[_SPColor_]
+	{
+	Russian=Цвет;
+	}
+
+[Map description]
+	{
+	Russian=Описание карты;
+	}
+
+[Map Name]
+	{
+	Russian=Название карты;
+	}
+
+[Map view]
+	{
+	Russian=Вид карты;
+	}
+
+[_SPName_]
+	{
+	Russian=Имя;
+	}
+
+[Power Codes]
+	{
+	Russian=Чит-коды;
+	}
+
+[Power codes are allowed]
+	{
+	Russian=Чит-коды разрешены;
+	}
+
+[_SPSide_]
+	{
+	Russian=Сторона;
+	}
+
+[_SPTeam_]
+	{
+	Russian=Команда;
+	}
+
+[Book of]
+	{
+	Russian=Книга;
+	}
+
+[C]
+	{
+	Russian=Г;
+	}
+
+[HAPTER]
+	{
+	Russian=ЛАВА;
+	}
+
+[Change User Name]
+	{
+	Russian=Сменить игрока;
+	}
+
+[Load Game]
+	{
+	Russian=Загрузить игру;
+	}
+
+[Next Chapter]
+	{
+	Russian=Следующая глава;
+	}
+
+[Player Name]
+	{
+	Russian=Имя игрока;
+	}
+
+[Previous Chapter]
+	{
+	Russian=Предыдущая глава;
+	}
+
+[Map]
+	{
+	Russian=Карта;
+	}
+
+[Kills]
+	{
+	Russian=Убито;
+	}
+
+[Losses]
+	{
+	Russian=Потери;
+	}
+
+[Main Menu]
+	{
+	Russian=Главное меню;
+	}
+
+[Score]
+	{
+	Russian=Счёт;
+	}
+
+[Time]
+	{
+	Russian=Время;
+	}
+
+[Defeat]
+	{
+	Russian=Поражение;
+	}
+
+[Paused]
+	{
+	Russian=Пауза;
+	}
+
+[Reject]
+	{
+	Russian=Выгнать;
+	}
+
+[Victory]
+	{
+	Russian=Победа;
+	}
+
+[Chat]
+	{
+	Russian=Чат;
+	}
+
+[Mana]
+	{
+	Russian=Мана;
+	}
+
+[None]
+	{
+	Russian=Нет;
+	}
+
+[Share]
+	{
+	Russian=Поделиться;
+	}
+
+[Team Victory]
+	{
+	Russian=Победа команды;
+	}
+
+[_DIPUnits_]
+	{
+	Russian=Юниты;
+	}
+
+[Vision]
+	{
+	Russian=Обзор;
+	}
+
+[Cancel]
+	{
+	Russian=Отмена;
+	}
+
+[Enter Password]
+	{
+	Russian=Введите пароль;
+	}
+
+[OK]
+	{
+	Russian=OK;
+	}
+
+[Enter IP Address]
+	{
+	Russian=Введите IP-адрес;
+	}
+
+[Leave blank to search subnet]
+	{
+	Russian=Пусто — поиск в своей сети;
+	}
+
+[Control]
+	{
+	Russian=Управление;
+	}
+
+[Diplomacy]
+	{
+	Russian=Дипломатия;
+	}
+
+[Quit Game]
+	{
+	Russian=Выйти из игры;
+	}
+
+[Resume Game]
+	{
+	Russian=Продолжить игру;
+	}
+
+[Exit]
+	{
+	Russian=Выход;
+	}
+
+[Exit/Restart Game]
+	{
+	Russian=Выйти / начать заново;
+	}
+
+[Save Game]
+	{
+	Russian=Сохранить игру;
+	}
+
+[Briefing]
+	{
+	Russian=Брифинг;
+	}
+
+[Fixed]
+	{
+	Russian=Заданные;
+	}
+
+[Game Attribute]
+	{
+	Russian=Свойство игры;
+	}
+
+[Game Settings]
+	{
+	Russian=Настройки игры;
+	}
+
+[Line of Sight:]
+	{
+	Russian=Обзор:;
+	}
+
+[Map Revealed:]
+	{
+	Russian=Карта открыта:;
+	}
+
+[Max Units:]
+	{
+	Russian=Макс. юнитов:;
+	}
+
+[Monarch Expendable:]
+	{
+	Russian=Игра без монарха:;
+	}
+
+[Random]
+	{
+	Russian=Случайные;
+	}
+
+[Setting]
+	{
+	Russian=Значение;
+	}
+
+[Start Locations:]
+	{
+	Russian=Позиции:;
+	}
+
+[Game Name]
+	{
+	Russian=Название игры;
+	}
+
+[Password]
+	{
+	Russian=Пароль;
+	}
+
+[Default Settings]
+	{
+	Russian=По умолчанию;
+	}
+
+[Game Speed]
+	{
+	Russian=Скорость игры;
+	}
+
+[Right-Click Interface]
+	{
+	Russian=Приказы правой кнопкой;
+	}
+
+[Scroll Speed]
+	{
+	Russian=Прокрутка;
+	}
+
+[Text Delay]
+	{
+	Russian=Показ текста;
+	}
+
+[Text Lines]
+	{
+	Russian=Строки текста;
+	}
+
+[Unit Chat On]
+	{
+	Russian=Доклады войск;
+	}
+
+[Delete selected game]
+	{
+	Russian=Удалить выбранную игру;
+	}
+
+[Game Time:]
+	{
+	Russian=Время игры:;
+	}
+
+[Map:]
+	{
+	Russian=Карта:;
+	}
+
+[Side:]
+	{
+	Russian=Сторона:;
+	}
+
+[Exit to Windows]
+	{
+	Russian=Выход в систему;
+	}
+
+[Play an Opponent]
+	{
+	Russian=Сразиться с соперником;
+	}
+
+[Play the Adventure]
+	{
+	Russian=Начать приключение;
+	}
+
+[Play the Machine]
+	{
+	Russian=Сразиться с компьютером;
+	}
+
+[v]
+	{
+	Russian=v;
+	}
+
+[Allow Watching]
+	{
+	Russian=Пускать зрителей;
+	}
+
+[Boot]
+	{
+	Russian=Выгнать;
+	}
+
+[Exit Battle]
+	{
+	Russian=Выйти из боя;
+	}
+
+[Exit Program]
+	{
+	Russian=Выход из программы;
+	}
+
+[Music On]
+	{
+	Russian=Музыка вкл.;
+	}
+
+[Music Volume]
+	{
+	Russian=Громк. музыки;
+	}
+
+[Interface]
+	{
+	Russian=Интерфейс;
+	}
+
+[Music]
+	{
+	Russian=Музыка;
+	}
+
+[Sound]
+	{
+	Russian=Звук;
+	}
+
+[Visual]
+	{
+	Russian=Графика;
+	}
+
+[Chapter]
+	{
+	Russian=Глава;
+	}
+
+[Delete user name]
+	{
+	Russian=Удалить игрока;
+	}
+
+[Enter Your Name]
+	{
+	Russian=Введите своё имя;
+	}
+
+[List of user names]
+	{
+	Russian=Список игроков;
+	}
+
+[Game Name:]
+	{
+	Russian=Название игры:;
+	}
+
+[Connect to Boneyards]
+	{
+	Russian=Бесплатная игра по интернету от Cavedog;
+	}
+
+[Death:]
+	{
+	Russian=Смерть:;
+	}
+
+[Find Game Using IP Address]
+	{
+	Russian=Найти игру по IP-адресу;
+	}
+
+[Game:]
+	{
+	Russian=Игра:;
+	}
+
+[Game Continues]
+	{
+	Russian=Игра идёт;
+	}
+
+[Game Ends]
+	{
+	Russian=Конец игры;
+	}
+
+[Host]
+	{
+	Russian=Хост;
+	}
+
+[Host:]
+	{
+	Russian=Хост:;
+	}
+
+[Host a Game]
+	{
+	Russian=Создать игру;
+	}
+
+[Join Selected Game]
+	{
+	Russian=Войти в выбранную игру;
+	}
+
+[LoS:]
+	{
+	Russian=Обзор:;
+	}
+
+[Mapping:]
+	{
+	Russian=Рельеф:;
+	}
+
+[Mplayer.com]
+	{
+	Russian=Бесплатная игра по интернету на Mplayer.com;
+	}
+
+[Off]
+	{
+	Russian=Выкл.;
+	}
+
+[On]
+	{
+	Russian=Вкл.;
+	}
+
+[Players:]
+	{
+	Russian=Игроки:;
+	}
+
+[Scripted:]
+	{
+	Russian=Сценарий:;
+	}
+
+[Status:]
+	{
+	Russian=Статус:;
+	}
+
+[Update List]
+	{
+	Russian=Обновить список;
+	}
+
+[Restart]
+	{
+	Russian=Заново;
+	}
+
+[Sound On]
+	{
+	Russian=Звук вкл.;
+	}
+
+[Master Volume]
+	{
+	Russian=Громкость;
+	}
+
+[Unit Sounds]
+	{
+	Russian=Звуки юнитов;
+	}
+
+[Anti-Aliasing]
+	{
+	Russian=Сглаживание;
+	}
+
+[Hardware Cursor]
+	{
+	Russian=Аппарат. курсор;
+	}
+
+[Health Bars]
+	{
+	Russian=Полосы здоровья;
+	}
+
+[Screen Size]
+	{
+	Russian=Размер экрана;
+	}
+
+[Shading]
+	{
+	Russian=Затенение;
+	}
+
+[Shadows]
+	{
+	Russian=Тени;
+	}
+
+[Show Blood]
+	{
+	Russian=Кровь;
+	}
+
+[No]
+	{
+	Russian=Нет;
+	}
+
+[Yes]
+	{
+	Russian=Да;
+	}
+
+[Campaign]
+	{
+	Russian=Кампания;
+	}
+
+[List of campaign names]
+	{
+	Russian=Список кампаний;
+	}
+
+[List of campaigns]
+	{
+	Russian=Список кампаний;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Russian=Сменить игрока или кампанию;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Russian=Вставьте компакт-диск «Железная чума» и повторите попытку.;
+	}
+
+[book of darien.tdf]
+	{
+	Russian=Книга Дариена;
+	}
+
+[the iron plague.tdf]
+	{
+	Russian=Железная чума;
+	}
+
+[Creon:]
+	{
+	Russian=Креон:;
+	}
+
+[Allow Creon]
+	{
+	Russian=С Креоном;
+	}
+
+[Allowed]
+	{
+	Russian=Разрешён;
+	}
+
+[Not Allowed]
+	{
+	Russian=Запрещён;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Russian=Чтобы войти в игру с Креоном, нужно установить дополнение «Железная чума».;
+	}
+
+[Crusades Balance]
+	{
+	Russian=Баланс походов;
+	}
+
+[Use Crusades Units]
+	{
+	Russian=Юниты с балансом Крестовых походов;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Russian=Имя;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Russian=Счёт;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Russian=Убито;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Russian=Потери;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Russian=Юниты;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Russian=выходит в лидеры;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Russian=Получение списка юнитов;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Russian=Скачивание карты;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Russian=Текстуры;
+	}
+
+[LOAD_POCKY]
+	{
+	Russian=Данные игры;
+	}
+
+[LOAD_MAP]
+	{
+	Russian=Карта;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Russian=Рельеф;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Russian=Данные карты;
+	}
+
+[LOAD_UNITS]
+	{
+	Russian=Юниты;
+	}
+
+[LOAD_FEATURES]
+	{
+	Russian=Объекты;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Russian=Данные движения;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Russian=Ожидание игрока;
+	}
+
+[SLOWING DOWN]
+	{
+	Russian=Игра замедлена, ожидание игрока;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Russian=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Russian=Неизвестный хост;
+	}
+
+[MESG_BOX_YES]
+	{
+	Russian=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Russian=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Russian=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Russian=Для игры в Kingdoms нужна другая версия DirectX.  Установите DX 6.1;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Russian=Ошибка установки;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Russian=Компакт-диск TA: Kingdoms не найден.  Вставьте его в дисковод.;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Russian=Не хватает данных игры;
+	}
+
+[Slow Game]
+	{
+	Russian=Игра медленнее;
+	}
+
+[Degrade Performance]
+	{
+	Russian=Снижает быстродействие;
+	}
+
+[Map Description]
+	{
+	Russian=Описание карты;
+	}
+
+[Unit LOS reveals map]
+	{
+	Russian=Карта открывается по обзору юнитов;
+	}
+
+[Select Map to Play]
+	{
+	Russian=Выберите карту для игры;
+	}
+
+[Game]
+	{
+	Russian=Игра;
+	}
+
+[Searching for games...]
+	{
+	Russian=Поиск игр...;
+	}
+
+[Host Name]
+	{
+	Russian=Имя хоста;
+	}
+
+[Max Velocity]
+	{
+	Russian=Макс. скорость;
+	}
+
+[Acceleration]
+	{
+	Russian=Ускорение;
+	}
+
+[Turn Rate]
+	{
+	Russian=Поворот;
+	}
+
+[Unit Info]
+	{
+	Russian=О юните;
+	}
+
+[Bilinear Filter]
+	{
+	Russian=Билин. фильтр;
+	}
+
+[Bilinear Filtering]
+	{
+	Russian=Билинейная фильтрация;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Russian=Игрок %s будет исключён через %d с;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Russian=У игроков разные версии этой карты;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Russian=Хост исключил вас из игры.;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Russian=Наибольшее число игроков для этой карты: %d.;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Russian=В лобби нет ни одного игрока-человека.;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Russian=В лобби нет ни одного противника.;
+	}
+
+[INSERT_CD]
+	{
+	Russian=Вставьте компакт-диск TA: Kingdoms и повторите попытку.;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Russian=Выкл.;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Russian=Недопустимое имя файла.;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Russian=Включён аппаратный курсор.  Если курсора не видно или он движется рывками, нажмите ESC, чтобы отменить изменение.  Если всё в порядке, нажмите OK.;
+	}
+
+[AI_NAME]
+	{
+	Russian=ИИ %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Russian=В файле настроек указана неизвестная карта.  Выбрана карта по умолчанию.;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Russian=Удалить игрока «%s»?;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Russian=Все игроки в одной команде, игра не начнётся.;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Russian=Выбор сетевой игры;
+	}
+
+[GAME_LAUNCH]
+	{
+	Russian=Запуск игры;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Russian=Лобби схватки;
+	}
+
+[REPLAY_MISSION]
+	{
+	Russian=Сыграть миссию снова;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Russian=Следующая миссия;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Russian=Победный ролик;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Russian=Меню «Управление» сброшено, так как изменилось число игроков.;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Russian=Меню «Дипломатия» сброшено, так как изменилось число игроков.;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Russian=Нет подходящих карт.;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Russian=Поиск игр...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Russian=Поиск игр по адресу TCP/IP %s...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Russian=Вы проиграли!  Остаться и наблюдать за игрой?;
+	}
+
+[WATCH_MODE]
+	{
+	Russian=Вы переведены в режим наблюдения, потому что являетесь хостом компьютерных игроков, которые ещё в игре.  Если вы выйдете, они будут отключены.;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Russian=Сдаться в этом бою и выйти в главное меню?;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Russian=Выйти из боя?;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Russian=Сдаться в этом бою и выйти в систему?;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Russian=Старый формат TED больше не поддерживается!;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Russian=Нет сохранённых игр.;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Russian=Файл сохранённой игры повреждён.;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Russian=Перед игрой нужно завести новую книгу.;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Russian=Нет карт на выбор.;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Russian=Нет кампаний на выбор.;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Russian=Миссия %s не существует.;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Russian=Не удалось открыть файл Quickstart.tdf.  Увы!;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Russian=Действительно исключить этого игрока?;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Russian=Нужно ввести название игры.;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Russian=Нужно ввести имя.;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Russian=Нужно ввести своё имя.;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Russian=Не удалось войти в игру.;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Russian=У вас нет совместимой версии для этой игры.\nВаша версия = %s (%i).\nВерсия хоста = %s (%i).;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Russian=Карта %s не существует.;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Russian=У вас нет карты %s.;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Russian=У игрока %d нет этой карты.;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Russian=Запрошенный файл кампании %s не существует.;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Russian=Запрошенный файл миссии %s не существует.;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Russian=Нет описания миссии %s.;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Russian=Файл миссии %s повреждён (не найден заголовок).;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Russian=Это выдуманная строка Ингрид для проверки больших и длинных сообщений на других языках.;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Russian=Хост покинул игру.  Возврат к выбору игры.;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Russian=Истекло время ожидания хоста.  Возврат к выбору игры.;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Russian=Ожидание ответа хоста.;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Russian=Адрес TCP/IP записан неверно.;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Russian=Похоже, этот адрес TCP/IP зарезервирован.;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Russian=Адрес TCP/IP верный.;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Russian=Игра закрыта или уже идёт.;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Russian=Неверный пароль.;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Russian=цена;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Russian=Перевозит;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Russian=Мана;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Russian=Не удалось запустить звуковую систему, звук будет отключён. Закройте все другие программы и запустите игру снова. Код ошибки:;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Russian=Ошибка TA: Kingdoms;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Russian=Расход %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Russian=Отдача %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Russian=Действительно исключить игрока %s?  Отменить это нельзя.;
+	}
+
+[ZON]
+	{
+	Russian=Жон;
+	}
+
+[Zon]
+	{
+	Russian=Жон;
+	}
+
+[No Narration]
+	{
+	Russian=Без голоса;
+	}
+
+[Narration]
+	{
+	Russian=Озвучка;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Russian=будет исключён через %d с;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Russian=У вас нет совместимой версии для этой игры.;
+	}
+
+[is not responding]
+	{
+	Russian=не отвечает;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Russian=Истекло время ожидания подключения к лобби DirectPlay!;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Russian=Ошибка при выполнении действия кнопки.;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Russian=Служба «%s» дала сбой или%sотвечала слишком долго. Подробности см.%sв файле readme.;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Russian=Не удалось подключиться к лобби DirectPlay.;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Russian=Не удалось открыть адрес: %s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Russian=Не удалось вызвать DLL: %s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Russian=Не удалось выполнить команду: %s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Russian=Не удалось сопоставить тип оружия «%s» для синхронизации!;
+	}
+
+[Updating...]
+	{
+	Russian=Обновление...;
+	}
+
+[You must enter a game name]
+	{
+	Russian=Нужно ввести название игры;
+	}
+
+[You must enter your name]
+	{
+	Russian=Нужно ввести своё имя;
+	}
+
+[You were rejected from the game]
+	{
+	Russian=Вас исключили из игры;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Russian=Служба %s дала сбой или%sотвечала слишком долго. Подробности см.%sв файле readme.;
+	}
+
+[Direct Connections]
+	{
+	Russian=Прямые соединения;
+	}
+
+[Internet Access]
+	{
+	Russian=Доступ к интернету;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Russian=Нет сетевых игр;
+	}
+
+[Player has left the game]
+	{
+	Russian=Игрок покинул игру;
+	}
+
+[Player is joining the game]
+	{
+	Russian=Игрок присоединяется к игре;
+	}
+
+[Player has disconnected]
+	{
+	Russian=Игрок отключился;
+	}
+
+[Player %s has disconnected]
+	{
+	Russian=Игрок %s отключился;
+	}
+
+[You did not have the correct password]
+	{
+	Russian=Вы ввели неверный пароль;
+	}
+
+[Waiting for other players]
+	{
+	Russian=Ожидание других игроков;
+	}
+
+[10 seconds]
+	{
+	Russian=10 секунд;
+	}
+
+[Please Select Provider]
+	{
+	Russian=Тип соединения;
+	}
+
+[Select Provider]
+	{
+	Russian=Выбрать;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Russian=Внимание!\n\nНе удалось зарегистрировать %1 для DirectPlay.;
+	}
+
+[Unidentified object]
+	{
+	Russian=Неопознанный объект;
+	}
+
+[Error]
+	{
+	Russian=Ошибка;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Russian=Для этой карты включено слишком много игроков;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Russian=Нужен хотя бы один игрок-человек и один противник ИИ;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Russian=Нужен хотя бы один игрок и один компьютерный противник;
+	}
+
+[You have lost connection with the game]
+	{
+	Russian=Вы потеряли связь с игрой;
+	}
+
+[Lost connection with game]
+	{
+	Russian=Связь с игрой потеряна;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Russian=Для этой игры нужен юнит, которого у вас нет;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Russian=Чтобы войти, нужна более новая версия игры;
+	}
+
+[No watching is allowed for this game]
+	{
+	Russian=Наблюдать за этой игрой нельзя;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Russian=Не хватает памяти! Возможно, жёсткий диск заполнен.;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Russian=Запрошенный файл кампании %s не существует.;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Russian=Ошибка — миссия без названия;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Russian=Запрошенный файл миссии %s не существует.;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Russian=В файле миссии нет блока GlobalHeader!;
+	}
+
+[No description available]
+	{
+	Russian=Нет описания;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Russian=В файле миссии нет подходящего типа схемы!;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Russian=Очень плохие новости!  Нет MSG!;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Russian=Эй, балбес!  Стандартные данные метеоритного дождя неверны!;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Russian=Не удалось открыть видеофайл. Проверьте имя файла в INI.;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Russian=Не удалось настроить Direct Draw для воспроизведения видео.;
+	}
+
+[Unsupported pixel format.]
+	{
+	Russian=Неподдерживаемый формат пикселей.;
+	}
+
+[Smacker Error]
+	{
+	Russian=Ошибка Smacker;
+	}
+
+[Summary]
+	{
+	Russian=Итоги;
+	}
+
+[getbuilt]
+	{
+	Russian=строится;
+	}
+
+[TransportDrop]
+	{
+	Russian=Высадка с транспорта;
+	}
+
+[QueryTransport]
+	{
+	Russian=Запрос транспорта;
+	}
+
+[EndTransport]
+	{
+	Russian=Конец перевозки;
+	}
+
+[QueryLandingPad]
+	{
+	Russian=Запрос посадочной площадки;
+	}
+
+[Landing aborted]
+	{
+	Russian=Посадка прервана;
+	}
+
+[Invalid logo setting]
+	{
+	Russian=Недопустимая настройка логотипа;
+	}
+
+[Unable to start the thread!]
+	{
+	Russian=Не удалось запустить поток!;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Russian=В файлах объектов нет записи «%s»;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Russian=При попытке использовать эту службу произошла ошибка;
+	}
+
+[expecting int]
+	{
+	Russian=ожидается целое число;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Russian=ошибка разбора профиля ИИ %s\n%s\nпоследняя строка =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Russian=Найдены несовместимые юниты.  Они будут проигнорированы.  Скачайте последнюю версию игры.;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Russian=Не удалось загрузить MOVEINFO.TDF;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Russian=Не удалось загрузить GAMEDATA.TDF;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Russian=Соединение  (ESC — прервать);
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Russian=Для игры не хватает игровых компакт-дисков;
+	}
+
+[You must select a map before starting]
+	{
+	Russian=Перед началом выберите карту;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Russian=\nПеред началом выберите карту\n\n;
+	}
+
+[n/a]
+	{
+	Russian=н/д;
+	}
+
+[N/A]
+	{
+	Russian=Н/Д;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Russian=Не удалось найти карту для сетевой игры!!;
+	}
+
+[does not have this map]
+	{
+	Russian=не имеет этой карты;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Russian=Нет сохранённых списков;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Russian=отключение игрока из-за TIMEOUT_SECS;
+	}
+
+[%s is joining the game...]
+	{
+	Russian=%s присоединяется к игре...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Russian=игрок отключён через DPSYS_;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Russian=игроку «%s» назначена стартовая позиция %d\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Russian=Вы выбыли!  Продолжить наблюдение?;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Russian=Нет карт для схватки;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Russian=Нет карт для сетевой игры;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Russian=Рельеф выбранной карты не существует.;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Russian=Нельзя объединять всех игроков в одну союзную группу.;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Russian=Ошибка:  не удалось инициализировать звуковую систему.;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Russian=%s выходит в лидеры. Убито: %d;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Russian=выходит в лидеры. Убито: %d;
+	}
+
+[has taken the lead with]
+	{
+	Russian=выходит в лидеры со счётом;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Russian=Номер игрока %d недопустим для юнита %s;
+	}
+
+[deg/s]
+	{
+	Russian=град/с;
+	}
+
+[Invalid savegame file]
+	{
+	Russian=Недопустимый файл сохранения;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Russian=Не удалось запустить поток загрузки!;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Russian=Не удалось зарегистрировать DirectPlay.;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Russian=Внимание!  Версия вашего файла Revision.GPF не подходит к этой программе.  Если продолжить игру, возможны неполадки.  Скачайте последнее обновление TA с www.cavedog.com и установите его заново.;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Russian=Нельзя добавить ещё одного игрока, когда игра закрыта.;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Russian=Direct Play не удалось добавить нового игрока.\n\nРекомендуется вернуться на предыдущий экран и создать игровой сеанс заново.\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Russian=Direct Play не удалось добавить нового игрока.\n\nРекомендуется вернуться на предыдущий экран и снова присоединиться к игровому сеансу.\n;
+	}
+
+[has joined the]
+	{
+	Russian=присоединяется к группе;
+	}
+
+[has left the]
+	{
+	Russian=покидает группу;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Russian=Вы переведены в режим наблюдения, потому что являетесь хостом компьютерных игроков, которые ещё в игре.  Если вы выйдете, они будут отключены.;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Russian=Не удалось инициализировать отправку результатов.;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Russian=Нет доступного звукового драйвера.\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Russian=Отладка:  для воспроизведения видео нужен полноэкранный режим.;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Russian=Старый формат TED больше не поддерживается!;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Russian=Нельзя начать игру, когда все игроки в одной команде.;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Russian=Ремонт прерван;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Russian=Ремонт не удался;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Russian=Ремонт сорван;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Russian=Строительство остановлено;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Russian=Строительство прекращено;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Russian=Достигнут предел: новых юнитов не создать;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Russian=Мне не добраться до места строительства;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Russian=Жду, пока место освободится;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Russian=Место занято;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Russian=Мне туда не добраться;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Russian=Расчистка не удалась;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Russian=Воскрешение не удалось;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Russian=Перевозка сорвана;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Russian=Этого перевезти нельзя;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Russian=В готовности;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Russian=Бродит;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Russian=Движение строем;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Russian=Движение;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Russian=Поиск транспорта;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Russian=Охрана;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Russian=Подавляющий огонь;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Russian=Атака;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Russian=Стоянка;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Russian=Патрулирование;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Russian=Погрузка;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Russian=Выгрузка;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Russian=Сотворение;
+	}
+
+[Being Conjured]
+	{
+	Russian=Сотворяется;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Russian=Ремонт;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Russian=Подъём мёртвых;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Russian=Расчистка;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Russian=Расчистка местности;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Russian=Разворот;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Russian=Остановка;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Russian=Включить;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Russian=Выключить;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Russian=Скрывается;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Russian=Показывается;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Russian=Слушаюсь;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Russian=Покидает вас;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Russian=Покидает вас;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Russian=Парализован;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Russian=Бесплотная масса;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Russian=Перевозится;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Russian=Юнит свободен;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Russian=Ожидание;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Russian=Ожидание атаки;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Russian=Готов;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Russian=Готов к приказам;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Russian=Удар с воздуха;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Russian=Атака цели;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Russian=Уклонение;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Russian=Выход на атаку;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Russian=Выход на охрану;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Russian=Поиск места посадки;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Russian=Уход от других летунов;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Russian=Глава;
+	}
+
+[takx01_dh]
+	{
+	Russian=Кровь и золото;
+	}
+
+[takx02_ph]
+	{
+	Russian=Тёмные корпуса;
+	}
+
+[takx03_ph]
+	{
+	Russian=Присоединяйтесь;
+	}
+
+[takx04_ph]
+	{
+	Russian=Грехи державы;
+	}
+
+[takx05_ph]
+	{
+	Russian=Жестяные боги;
+	}
+
+[takx06_dh]
+	{
+	Russian=Вражьи руки;
+	}
+
+[takx07_ph]
+	{
+	Russian=Сомкнуть ряды;
+	}
+
+[takx08_ph]
+	{
+	Russian=Чёрная буря;
+	}
+
+[takx09_mt]
+	{
+	Russian=Испытание;
+	}
+
+[takx10_mt]
+	{
+	Russian=Игрушки войны;
+	}
+
+[takx11_mt]
+	{
+	Russian=Холмы королевских курганов;
+	}
+
+[takx12_mt]
+	{
+	Russian=Тайны раскрыты;
+	}
+
+[takx13_mt]
+	{
+	Russian=Смелый и опасный замысел;
+	}
+
+[takx14_mt]
+	{
+	Russian=Жёлтые мундиры;
+	}
+
+[takx15_dh]
+	{
+	Russian=Союз;
+	}
+
+[takx16_mt]
+	{
+	Russian=Ночные кошмары;
+	}
+
+[takx17_ph]
+	{
+	Russian=Наука выше магии;
+	}
+
+[takx18_ph]
+	{
+	Russian=Луч надежды;
+	}
+
+[takx19_dh]
+	{
+	Russian=Коварные ветры;
+	}
+
+[takx20_dh]
+	{
+	Russian=Чудовищное надругательство;
+	}
+
+[takx21_dh]
+	{
+	Russian=Возвращение некроманта;
+	}
+
+[takx22_mt]
+	{
+	Russian=Сын Гаракая;
+	}
+
+[takx23_ph]
+	{
+	Russian=Марш на рассвете;
+	}
+
+[takx24_mt]
+	{
+	Russian=Непреклонный Мудрец;
+	}
+
+[takx25_dh]
+	{
+	Russian=Шаткое равновесие;
+	}
+
+[takx26_dh]
+	{
+	Russian=День отца;
+	}
+
+[takmission01_mt]
+	{
+	Russian=Ад вырвался на волю;
+	}
+
+[takmission02_mt]
+	{
+	Russian=Жертвы, а не победители;
+	}
+
+[takmission03_mt]
+	{
+	Russian=Попранный порядок;
+	}
+
+[takmission04_ph]
+	{
+	Russian=Клин;
+	}
+
+[takmission05_dh]
+	{
+	Russian=Чёрный мир;
+	}
+
+[takmission06_ph]
+	{
+	Russian=Крики джунглей;
+	}
+
+[takmission07_ph]
+	{
+	Russian=Очищение;
+	}
+
+[takmission08_dh]
+	{
+	Russian=Без пощады;
+	}
+
+[takmission09_dh]
+	{
+	Russian=Незримые руки;
+	}
+
+[takmission10_dh]
+	{
+	Russian=Легионы кошмаров;
+	}
+
+[takmission11_dh]
+	{
+	Russian=Нечестивый поход;
+	}
+
+[takmission12_mt]
+	{
+	Russian=Ярость эфира;
+	}
+
+[takmission13_ph]
+	{
+	Russian=Безумие и мор;
+	}
+
+[takmission14_ph]
+	{
+	Russian=Незваные гости;
+	}
+
+[takmission15_ph]
+	{
+	Russian=Бурлящие океаны;
+	}
+
+[takmission16_mt]
+	{
+	Russian=Новый флот;
+	}
+
+[takmission17_mt]
+	{
+	Russian=Ходячие башни;
+	}
+
+[takmission18_ph]
+	{
+	Russian=Война;
+	}
+
+[takmission19_ph]
+	{
+	Russian=Один меч;
+	}
+
+[takmission20_ph]
+	{
+	Russian=Высадка;
+	}
+
+[takmission21_ph]
+	{
+	Russian=Корабли рока;
+	}
+
+[takmission22_ph]
+	{
+	Russian=Учебная стрельба;
+	}
+
+[takmission23_ph]
+	{
+	Russian=Мясник из Закума;
+	}
+
+[takmission24_mt]
+	{
+	Russian=Страшная находка;
+	}
+
+[takmission25_dh]
+	{
+	Russian=Предательство;
+	}
+
+[takmission26_dh]
+	{
+	Russian=Будущее — это мы;
+	}
+
+[takmission27_mt]
+	{
+	Russian=Земля не для людей;
+	}
+
+[takmission28_dh]
+	{
+	Russian=Схороните мёртвых;
+	}
+
+[takmission29_dh]
+	{
+	Russian=Пустые улицы;
+	}
+
+[takmission30_dh]
+	{
+	Russian=Отряды смерти;
+	}
+
+[takmission31_dh]
+	{
+	Russian=Резня в Шекелеше;
+	}
+
+[takmission32_mt]
+	{
+	Russian=Приманка;
+	}
+
+[takmission33_mt]
+	{
+	Russian=Один тихий человек;
+	}
+
+[takmission34_mt]
+	{
+	Russian=Отмщение;
+	}
+
+[takmission35_mt]
+	{
+	Russian=Послание Эмена;
+	}
+
+[takmission36_mt]
+	{
+	Russian=Простой народ;
+	}
+
+[takmission37_mt]
+	{
+	Russian=Сердце Теша;
+	}
+
+[takmission38_mt]
+	{
+	Russian=Сплетение сил;
+	}
+
+[takmission39a_mt]
+	{
+	Russian=Огненный след в истории;
+	}
+
+[takmission39_mt]
+	{
+	Russian=Великолепные крылья;
+	}
+
+[takmission40_dh]
+	{
+	Russian=Крушение;
+	}
+
+[takmission41_dh]
+	{
+	Russian=Бегство;
+	}
+
+[takmission42_dh]
+	{
+	Russian=Драгоценный груз;
+	}
+
+[takmission43_ph]
+	{
+	Russian=Петля затягивается;
+	}
+
+[takmission44_dh]
+	{
+	Russian=В кольце опасностей;
+	}
+
+[takmission45_ph]
+	{
+	Russian=Сердце Элама;
+	}
+
+[takmission46_dh]
+	{
+	Russian=«Тень моря»;
+	}
+
+[takmission47_ph]
+	{
+	Russian=Небеса содрогнутся;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Russian=Крылатый зодчий;
+	}
+
+[Builder Corpse]
+	{
+	Russian=Труп строителя;
+	}
+
+[Stone Builder]
+	{
+	Russian=Окаменевший строитель;
+	}
+
+[Grenadier]
+	{
+	Russian=Гренадер;
+	}
+
+[Grenadier Corpse]
+	{
+	Russian=Труп гренадера;
+	}
+
+[Stone Grenadier]
+	{
+	Russian=Окаменевший гренадер;
+	}
+
+[Explosive]
+	{
+	Russian=Разрывная граната;
+	}
+
+[Incendiary]
+	{
+	Russian=Зажигательная граната;
+	}
+
+[Stun]
+	{
+	Russian=Оглушающая граната;
+	}
+
+[Rolling Tower]
+	{
+	Russian=Осадная башня;
+	}
+
+[Ark]
+	{
+	Russian=Ковчег;
+	}
+
+[Alchemist]
+	{
+	Russian=Алхимик;
+	}
+
+[Alchemist Corpse]
+	{
+	Russian=Труп алхимика;
+	}
+
+[Stone Alchemist]
+	{
+	Russian=Окаменевший алхимик;
+	}
+
+[Ayla]
+	{
+	Russian=Айла;
+	}
+
+[Ayla Corpse]
+	{
+	Russian=Труп Айлы;
+	}
+
+[Stone Ayla]
+	{
+	Russian=Окаменевшая Айла;
+	}
+
+[Basic Demon]
+	{
+	Russian=Демон;
+	}
+
+[Demon Carcass]
+	{
+	Russian=Труп демона;
+	}
+
+[Stone Demon]
+	{
+	Russian=Окаменевший демон;
+	}
+
+[Beggar]
+	{
+	Russian=Нищий;
+	}
+
+[Beggar Corpse]
+	{
+	Russian=Труп нищего;
+	}
+
+[Stone Beggar]
+	{
+	Russian=Окаменевший нищий;
+	}
+
+[Bird]
+	{
+	Russian=Птица;
+	}
+
+[Bird Carcass]
+	{
+	Russian=Туша птицы;
+	}
+
+[Stone Bird]
+	{
+	Russian=Окаменевшая птица;
+	}
+
+[Bottle Wagon]
+	{
+	Russian=Воз с бутылью;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Russian=Окаменевший воз с бутылью;
+	}
+
+[Buck]
+	{
+	Russian=Самец оленя;
+	}
+
+[Buck Carcass]
+	{
+	Russian=Туша самца оленя;
+	}
+
+[Stone Buck]
+	{
+	Russian=Окаменевший самец оленя;
+	}
+
+[Cow]
+	{
+	Russian=Корова;
+	}
+
+[Cow Carcass]
+	{
+	Russian=Туша коровы;
+	}
+
+[Stone Cow]
+	{
+	Russian=Окаменевшая корова;
+	}
+
+[Crow]
+	{
+	Russian=Ворона;
+	}
+
+[Crow Carcass]
+	{
+	Russian=Туша вороны;
+	}
+
+[Stone Crow]
+	{
+	Russian=Окаменевшая ворона;
+	}
+
+[Deer]
+	{
+	Russian=Олень;
+	}
+
+[Deer Carcass]
+	{
+	Russian=Туша оленя;
+	}
+
+[Stone Deer]
+	{
+	Russian=Окаменевший олень;
+	}
+
+[Devourer]
+	{
+	Russian=Пожиратель;
+	}
+
+[Devourer Carcass]
+	{
+	Russian=Туша пожирателя;
+	}
+
+[Stone Devourer]
+	{
+	Russian=Окаменевший пожиратель;
+	}
+
+[Duma Goh]
+	{
+	Russian=Дума Го;
+	}
+
+[Duma Goh Corpse]
+	{
+	Russian=Труп Думы Го;
+	}
+
+[Stone Duma Goh]
+	{
+	Russian=Окаменевший Дума Го;
+	}
+
+[Emen the Messenger]
+	{
+	Russian=Гонец Эмен;
+	}
+
+[Emen Corpse]
+	{
+	Russian=Труп Эмена;
+	}
+
+[Stone Emen]
+	{
+	Russian=Окаменевший Эмен;
+	}
+
+[Farmer]
+	{
+	Russian=Фермер;
+	}
+
+[Farmer Corpse]
+	{
+	Russian=Труп фермера;
+	}
+
+[Stone Farmer]
+	{
+	Russian=Окаменевший фермер;
+	}
+
+[Feral Kandran]
+	{
+	Russian=Дикий кандран;
+	}
+
+[Kandran Carcass]
+	{
+	Russian=Труп кандрана;
+	}
+
+[Stone Kandran]
+	{
+	Russian=Окаменевший кандран;
+	}
+
+[Field Hand]
+	{
+	Russian=Батрак;
+	}
+
+[Field Hand Corpse]
+	{
+	Russian=Труп батрака;
+	}
+
+[Stone Field Hand]
+	{
+	Russian=Окаменевший батрак;
+	}
+
+[Flag]
+	{
+	Russian=Флаг;
+	}
+
+[Flag Corpse]
+	{
+	Russian=Обломки флага;
+	}
+
+[Ghoul]
+	{
+	Russian=Упырь;
+	}
+
+[Ghoul Carcass]
+	{
+	Russian=Труп упыря;
+	}
+
+[Stone Ghoul]
+	{
+	Russian=Окаменевший упырь;
+	}
+
+[Giant Boar]
+	{
+	Russian=Гигантский вепрь;
+	}
+
+[Boar Carcass]
+	{
+	Russian=Туша вепря;
+	}
+
+[Stone Boar]
+	{
+	Russian=Окаменевший вепрь;
+	}
+
+[Gryphon]
+	{
+	Russian=Грифон;
+	}
+
+[Gryphon Carcass]
+	{
+	Russian=Туша грифона;
+	}
+
+[Stone Gryphon]
+	{
+	Russian=Окаменевший грифон;
+	}
+
+[Heart of Thesh]
+	{
+	Russian=Сердце Теша;
+	}
+
+[Joreth of Heldain]
+	{
+	Russian=Джорет;
+	}
+
+[Joreth]
+	{
+	Russian=Джорет;
+	}
+
+[Joreth Corpse]
+	{
+	Russian=Труп Джорета;
+	}
+
+[Stone Joreth]
+	{
+	Russian=Окаменевший Джорет;
+	}
+
+[Baron Leimar]
+	{
+	Russian=Барон Леймар;
+	}
+
+[Leim Corpse]
+	{
+	Russian=Труп Леймара;
+	}
+
+[Stone Leim]
+	{
+	Russian=Окаменевший Леймар;
+	}
+
+[Lord Buriash]
+	{
+	Russian=Лорд Буриаш;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Russian=Труп лорда Буриаша;
+	}
+
+[Stone Buriash]
+	{
+	Russian=Окаменевший Буриаш;
+	}
+
+[Lordling Dernhest]
+	{
+	Russian=Лорд Дернхест;
+	}
+
+[Dernhest Corpse]
+	{
+	Russian=Труп Дернхеста;
+	}
+
+[Stone Dernhest]
+	{
+	Russian=Окаменевший Дернхест;
+	}
+
+[Merchant]
+	{
+	Russian=Торговец;
+	}
+
+[Merchant Corpse]
+	{
+	Russian=Труп торговца;
+	}
+
+[Stone Merchant]
+	{
+	Russian=Окаменевший торговец;
+	}
+
+[Mirazi Heket]
+	{
+	Russian=Мирази Хекет;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Russian=Труп Мирази Хекет;
+	}
+
+[Stone Heket]
+	{
+	Russian=Окаменевшая Хекет;
+	}
+
+[Non-human Farmer]
+	{
+	Russian=Нелюдь-фермер;
+	}
+
+[Non-human Corpse]
+	{
+	Russian=Труп нелюдя;
+	}
+
+[Nyrian Hunter]
+	{
+	Russian=Охотник-нириец;
+	}
+
+[Nyrian Corpse]
+	{
+	Russian=Труп нирийца;
+	}
+
+[Stone Hunter]
+	{
+	Russian=Окаменевший охотник;
+	}
+
+[Peasant]
+	{
+	Russian=Крестьянин;
+	}
+
+[Peasant Corpse]
+	{
+	Russian=Труп крестьянина;
+	}
+
+[Stone Peasant]
+	{
+	Russian=Окаменевший крестьянин;
+	}
+
+[Piranha]
+	{
+	Russian=Пиранья;
+	}
+
+[Piranha Carcass]
+	{
+	Russian=Туша пираньи;
+	}
+
+[Stone Piranha]
+	{
+	Russian=Окаменевшая пиранья;
+	}
+
+[Prisoner I]
+	{
+	Russian=Пленник I;
+	}
+
+[Prisoner Corpse]
+	{
+	Russian=Труп пленника;
+	}
+
+[Stone Prisoner]
+	{
+	Russian=Окаменевший пленник;
+	}
+
+[Prisoner]
+	{
+	Russian=Пленник;
+	}
+
+[Refugee]
+	{
+	Russian=Беженец;
+	}
+
+[Refugee Corpse]
+	{
+	Russian=Труп беженца;
+	}
+
+[Stone Refugee]
+	{
+	Russian=Окаменевший беженец;
+	}
+
+[Restless Spirit]
+	{
+	Russian=Неупокоенный дух;
+	}
+
+[Dead Spirit]
+	{
+	Russian=Угасший дух;
+	}
+
+[Stone Spirit]
+	{
+	Russian=Окаменевший дух;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Russian=Саблезубый тигр;
+	}
+
+[Tiger Carcass]
+	{
+	Russian=Туша тигра;
+	}
+
+[Stone Tiger]
+	{
+	Russian=Окаменевший тигр;
+	}
+
+[Sailor]
+	{
+	Russian=Матрос;
+	}
+
+[Sailor Corpse]
+	{
+	Russian=Труп матроса;
+	}
+
+[Stone Sailor]
+	{
+	Russian=Окаменевший матрос;
+	}
+
+[Satyr]
+	{
+	Russian=Сатир;
+	}
+
+[Satyr Carcass]
+	{
+	Russian=Туша сатира;
+	}
+
+[Stone Satyr]
+	{
+	Russian=Окаменевший сатир;
+	}
+
+[Seagull]
+	{
+	Russian=Чайка;
+	}
+
+[Seagull Carcass]
+	{
+	Russian=Туша чайки;
+	}
+
+[Stone Seagull]
+	{
+	Russian=Окаменевшая чайка;
+	}
+
+[Sea Shadow]
+	{
+	Russian=Тень моря;
+	}
+
+[Serf]
+	{
+	Russian=Крепостной;
+	}
+
+[Serf Corpse]
+	{
+	Russian=Труп крепостного;
+	}
+
+[Stone Serf]
+	{
+	Russian=Окаменевший крепостной;
+	}
+
+[Ship Eater]
+	{
+	Russian=Пожиратель судов;
+	}
+
+[Ship Eater Carcass]
+	{
+	Russian=Туша пожирателя судов;
+	}
+
+[Stone Ship Eater]
+	{
+	Russian=Окаменевший пожиратель судов;
+	}
+
+[Shopkeeper]
+	{
+	Russian=Лавочник;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Russian=Труп лавочника;
+	}
+
+[Stone Shopkeeper]
+	{
+	Russian=Окаменевший лавочник;
+	}
+
+[Small Livestock]
+	{
+	Russian=Мелкий скот;
+	}
+
+[Dead Livestock]
+	{
+	Russian=Павшая скотина;
+	}
+
+[Stone Livestock]
+	{
+	Russian=Окаменевшая скотина;
+	}
+
+[Smuggler Ship]
+	{
+	Russian=Контрабандист;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Russian=Флагман Рикса;
+	}
+
+[Stone Solan Rixx]
+	{
+	Russian=Окаменевший Солан Рикс;
+	}
+
+[Temple]
+	{
+	Russian=Храм;
+	}
+
+[Vagrant]
+	{
+	Russian=Бродяга;
+	}
+
+[Vagrant Corpse]
+	{
+	Russian=Труп бродяги;
+	}
+
+[Stone Vagrant]
+	{
+	Russian=Окаменевший бродяга;
+	}
+
+[Wolf]
+	{
+	Russian=Волк;
+	}
+
+[Wolf Carcass]
+	{
+	Russian=Туша волка;
+	}
+
+[Stone Wolf]
+	{
+	Russian=Окаменевший волк;
+	}
+
+[Wreckage]
+	{
+	Russian=Обломки;
+	}
+
+[Zhonian Tribesman]
+	{
+	Russian=Жонский туземец;
+	}
+
+[Zhonian Corpse]
+	{
+	Russian=Труп жонца;
+	}
+
+[Stone Tribesman]
+	{
+	Russian=Окаменевший туземец;
+	}
+
+[Rictus]
+	{
+	Russian=Риктус;
+	}
+
+[Stone Rictus]
+	{
+	Russian=Окаменевший риктус;
+	}
+
+[Dark Hand]
+	{
+	Russian=Тёмная рука;
+	}
+
+[Dark Hand Corpse]
+	{
+	Russian=Труп Тёмной руки;
+	}
+
+[Archer]
+	{
+	Russian=Лучник;
+	}
+
+[Archer Corpse]
+	{
+	Russian=Труп лучника;
+	}
+
+[Stone Archer]
+	{
+	Russian=Окаменевший лучник;
+	}
+
+[Watch Tower]
+	{
+	Russian=Дозорная башня;
+	}
+
+[Mage Archer]
+	{
+	Russian=Маг-лучник;
+	}
+
+[Mage Archer Corpse]
+	{
+	Russian=Труп мага-лучника;
+	}
+
+[Stone Mage Archer]
+	{
+	Russian=Окаменевший маг-лучник;
+	}
+
+[Barbarian]
+	{
+	Russian=Варвар;
+	}
+
+[Barbarian Corpse]
+	{
+	Russian=Труп варвара;
+	}
+
+[Stone Barbarian]
+	{
+	Russian=Окаменевший варвар;
+	}
+
+[Mage Builder]
+	{
+	Russian=Маг-строитель;
+	}
+
+[Mage Builder Corpse]
+	{
+	Russian=Труп мага-строителя;
+	}
+
+[Cannoneer]
+	{
+	Russian=Канонир;
+	}
+
+[Stone Cannoneer]
+	{
+	Russian=Окаменевший канонир;
+	}
+
+[Keep]
+	{
+	Russian=Замок;
+	}
+
+[Gold Dragon]
+	{
+	Russian=Золотой дракон;
+	}
+
+[Dragon Carcass]
+	{
+	Russian=Туша дракона;
+	}
+
+[Stone Gold Dragon]
+	{
+	Russian=Окаменевший золотой дракон;
+	}
+
+[Spyhawk]
+	{
+	Russian=Сокол-шпион;
+	}
+
+[Spyhawk Carcass]
+	{
+	Russian=Туша сокола-шпиона;
+	}
+
+[Stone Spyhawk]
+	{
+	Russian=Окаменевший сокол-шпион;
+	}
+
+[Avatar of Anu]
+	{
+	Russian=Аватар Ану;
+	}
+
+[Avatar Corpse]
+	{
+	Russian=Труп аватара;
+	}
+
+[Barracks]
+	{
+	Russian=Казармы;
+	}
+
+[Elsin]
+	{
+	Russian=Элсин;
+	}
+
+[Elsin Corpse]
+	{
+	Russian=Труп Элсина;
+	}
+
+[Horseman]
+	{
+	Russian=Всадник;
+	}
+
+[Horseman Corpse]
+	{
+	Russian=Труп всадника;
+	}
+
+[Stone Horseman]
+	{
+	Russian=Окаменевший всадник;
+	}
+
+[Lodestone]
+	{
+	Russian=Камень маны;
+	}
+
+[Divine Lodestone]
+	{
+	Russian=Священный камень;
+	}
+
+[Gate]
+	{
+	Russian=Ворота;
+	}
+
+[Knight]
+	{
+	Russian=Рыцарь;
+	}
+
+[Knight Corpse]
+	{
+	Russian=Труп рыцаря;
+	}
+
+[Stone Knight]
+	{
+	Russian=Окаменевший рыцарь;
+	}
+
+[Acolyte]
+	{
+	Russian=Послушник;
+	}
+
+[Acolyte Corpse]
+	{
+	Russian=Труп послушника;
+	}
+
+[Stone Acolyte]
+	{
+	Russian=Окаменевший послушник;
+	}
+
+[Acolyte of Anu]
+	{
+	Russian=Послушник Ану;
+	}
+
+[Catapult]
+	{
+	Russian=Катапульта;
+	}
+
+[Stone Catapult]
+	{
+	Russian=Окаменевшая катапульта;
+	}
+
+[Titan]
+	{
+	Russian=Титан;
+	}
+
+[Titan Corpse]
+	{
+	Russian=Труп титана;
+	}
+
+[Stone Titan]
+	{
+	Russian=Окаменевший титан;
+	}
+
+[Assassin]
+	{
+	Russian=Ассасин;
+	}
+
+[Assassin Corpse]
+	{
+	Russian=Труп ассасина;
+	}
+
+[Stone Assassin]
+	{
+	Russian=Окаменевший ассасин;
+	}
+
+[Stronghold]
+	{
+	Russian=Твердыня;
+	}
+
+[Swordsman]
+	{
+	Russian=Мечник;
+	}
+
+[Swordsman Corpse]
+	{
+	Russian=Труп мечника;
+	}
+
+[Stone Swordsman]
+	{
+	Russian=Окаменевший мечник;
+	}
+
+[Trebuchet]
+	{
+	Russian=Требушет;
+	}
+
+[Stone Trebuchet]
+	{
+	Russian=Окаменевший требушет;
+	}
+
+[Stone Wall]
+	{
+	Russian=Каменная стена;
+	}
+
+[War Galley]
+	{
+	Russian=Боевая галера;
+	}
+
+[Skeleton Archer]
+	{
+	Russian=Скелет-лучник;
+	}
+
+[Bones]
+	{
+	Russian=Кости;
+	}
+
+[Stone Skeleton]
+	{
+	Russian=Окаменевший скелет;
+	}
+
+[Iron Beak]
+	{
+	Russian=Железный клюв;
+	}
+
+[Iron Beak Carcass]
+	{
+	Russian=Туша железного клюва;
+	}
+
+[Stone Iron Beak]
+	{
+	Russian=Окаменевший железный клюв;
+	}
+
+[Black Knight]
+	{
+	Russian=Чёрный рыцарь;
+	}
+
+[Black Knight Corpse]
+	{
+	Russian=Труп чёрного рыцаря;
+	}
+
+[Stone Black Knight]
+	{
+	Russian=Окаменевший чёрный рыцарь;
+	}
+
+[Caged Demon]
+	{
+	Russian=Демон в клетке;
+	}
+
+[Cabal]
+	{
+	Russian=Капище;
+	}
+
+[Blade Demon]
+	{
+	Russian=Демон клинков;
+	}
+
+[Stone Blade Demon]
+	{
+	Russian=Окаменевший демон клинков;
+	}
+
+[Black Dragon]
+	{
+	Russian=Чёрный дракон;
+	}
+
+[Stone Black Dragon]
+	{
+	Russian=Окаменевший чёрный дракон;
+	}
+
+[Abyss]
+	{
+	Russian=Бездна;
+	}
+
+[Fire Demon]
+	{
+	Russian=Огненный демон;
+	}
+
+[Fire Demon Carcass]
+	{
+	Russian=Труп огненного демона;
+	}
+
+[Stone Fire Demon]
+	{
+	Russian=Окаменевший огненный демон;
+	}
+
+[Gargoyle]
+	{
+	Russian=Горгулья;
+	}
+
+[Gargoyle Carcass]
+	{
+	Russian=Туша горгульи;
+	}
+
+[Stone Gargoyle]
+	{
+	Russian=Окаменевшая горгулья;
+	}
+
+[Spawn of Belial]
+	{
+	Russian=Отродье Белиала;
+	}
+
+[Spawn Corpse]
+	{
+	Russian=Труп отродья;
+	}
+
+[Sky Knight]
+	{
+	Russian=Небесный рыцарь;
+	}
+
+[Sky Knight Corpse]
+	{
+	Russian=Труп небесного рыцаря;
+	}
+
+[Stone Sky Knight]
+	{
+	Russian=Окаменевший небесный рыцарь;
+	}
+
+[Lich]
+	{
+	Russian=Лич;
+	}
+
+[Lich Carcass]
+	{
+	Russian=Труп лича;
+	}
+
+[Stone Lich]
+	{
+	Russian=Окаменевший лич;
+	}
+
+[Fire Mage]
+	{
+	Russian=Маг огня;
+	}
+
+[Mage Carcass]
+	{
+	Russian=Труп мага;
+	}
+
+[Stone Fire Mage]
+	{
+	Russian=Окаменевший маг огня;
+	}
+
+[Mind Mage]
+	{
+	Russian=Маг разума;
+	}
+
+[Mind Mage Carcass]
+	{
+	Russian=Труп мага разума;
+	}
+
+[Stone Mind Mage]
+	{
+	Russian=Окаменевший маг разума;
+	}
+
+[Lokken]
+	{
+	Russian=Локкен;
+	}
+
+[Lokken Corpse]
+	{
+	Russian=Труп Локкена;
+	}
+
+[Dark Priest]
+	{
+	Russian=Тёмный жрец;
+	}
+
+[Dark Priest Carcass]
+	{
+	Russian=Труп тёмного жреца;
+	}
+
+[Stone Dark Priest]
+	{
+	Russian=Окаменевший тёмный жрец;
+	}
+
+[Darkest Priest]
+	{
+	Russian=Темнейший жрец;
+	}
+
+[Mage Tower]
+	{
+	Russian=Башня магов;
+	}
+
+[Ghost Ship]
+	{
+	Russian=Корабль-призрак;
+	}
+
+[Fire Spout]
+	{
+	Russian=Огненный смерч;
+	}
+
+[Fire Spout Carcass]
+	{
+	Russian=Останки огненного смерча;
+	}
+
+[Stone Fire Spout]
+	{
+	Russian=Окаменевший огненный смерч;
+	}
+
+[Dark Mason]
+	{
+	Russian=Тёмный каменщик;
+	}
+
+[Dark Mason Corpse]
+	{
+	Russian=Труп тёмного каменщика;
+	}
+
+[Stone Dark Mason]
+	{
+	Russian=Окаменевший тёмный каменщик;
+	}
+
+[Executioner]
+	{
+	Russian=Палач;
+	}
+
+[Executioner Corpse]
+	{
+	Russian=Труп палача;
+	}
+
+[Stone Executioner]
+	{
+	Russian=Окаменевший палач;
+	}
+
+[Weather Witch]
+	{
+	Russian=Ведьма бурь;
+	}
+
+[Witch Corpse]
+	{
+	Russian=Труп ведьмы;
+	}
+
+[Stone Witch]
+	{
+	Russian=Окаменевшая ведьма;
+	}
+
+[Zombie]
+	{
+	Russian=Зомби;
+	}
+
+[Zombie Carcass]
+	{
+	Russian=Труп зомби;
+	}
+
+[Stone Zombie]
+	{
+	Russian=Окаменевший зомби;
+	}
+
+[Crossbowman]
+	{
+	Russian=Арбалетчик;
+	}
+
+[Crossbowman Corpse]
+	{
+	Russian=Труп арбалетчика;
+	}
+
+[Stone Crossbowman]
+	{
+	Russian=Окаменевший арбалетчик;
+	}
+
+[Sea Fort]
+	{
+	Russian=Морской форт;
+	}
+
+[Guard Tower]
+	{
+	Russian=Сторожевая башня;
+	}
+
+[Dirigible]
+	{
+	Russian=Дирижабль;
+	}
+
+[Stone Dirigible]
+	{
+	Russian=Окаменевший дирижабль;
+	}
+
+[Berserker]
+	{
+	Russian=Берсерк;
+	}
+
+[Berserker Corpse]
+	{
+	Russian=Труп берсерка;
+	}
+
+[Stone Berserker]
+	{
+	Russian=Окаменевший берсерк;
+	}
+
+[Citadel]
+	{
+	Russian=Цитадель;
+	}
+
+[Crusader]
+	{
+	Russian=Крестоносец;
+	}
+
+[Crusader Corpse]
+	{
+	Russian=Труп крестоносца;
+	}
+
+[Stone Crusader]
+	{
+	Russian=Окаменевший крестоносец;
+	}
+
+[Sea Dragon]
+	{
+	Russian=Морской дракон;
+	}
+
+[Stone Dragon]
+	{
+	Russian=Окаменевший дракон;
+	}
+
+[Flagship]
+	{
+	Russian=Флагман;
+	}
+
+[Floating Tower]
+	{
+	Russian=Плавучая башня;
+	}
+
+[Angel of Lihr]
+	{
+	Russian=Ангел Лира;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Russian=Труп ангела Лира;
+	}
+
+[Harpoon Ship]
+	{
+	Russian=Гарпунное судно;
+	}
+
+[Enclave]
+	{
+	Russian=Анклав;
+	}
+
+[Amazon Knight]
+	{
+	Russian=Рыцарь-амазонка;
+	}
+
+[Amazon Corpse]
+	{
+	Russian=Труп амазонки;
+	}
+
+[Stone Amazon]
+	{
+	Russian=Окаменевшая амазонка;
+	}
+
+[Priestess]
+	{
+	Russian=Жрица;
+	}
+
+[Priestess Corpse]
+	{
+	Russian=Труп жрицы;
+	}
+
+[Stone Priestess]
+	{
+	Russian=Окаменевшая жрица;
+	}
+
+[Priest of Lihr]
+	{
+	Russian=Жрец Лира;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Russian=Труп жреца Лира;
+	}
+
+[Stone Priest]
+	{
+	Russian=Окаменевший жрец;
+	}
+
+[Kirenna]
+	{
+	Russian=Киренна;
+	}
+
+[Kirenna Corpse]
+	{
+	Russian=Труп Киренны;
+	}
+
+[Man of War]
+	{
+	Russian=Линейный корабль;
+	}
+
+[Mortar]
+	{
+	Russian=Мортира;
+	}
+
+[Stone Mortar]
+	{
+	Russian=Окаменевшая мортира;
+	}
+
+[Musketeer]
+	{
+	Russian=Мушкетёр;
+	}
+
+[Musketeer Corpse]
+	{
+	Russian=Труп мушкетёра;
+	}
+
+[Stone Musketeer]
+	{
+	Russian=Окаменевший мушкетёр;
+	}
+
+[Parrot]
+	{
+	Russian=Попугай;
+	}
+
+[Parrot Carcass]
+	{
+	Russian=Туша попугая;
+	}
+
+[Stone Parrot]
+	{
+	Russian=Окаменевший попугай;
+	}
+
+[Pillar of Light]
+	{
+	Russian=Столп света;
+	}
+
+[Skiff]
+	{
+	Russian=Ялик;
+	}
+
+[Warrior]
+	{
+	Russian=Воин;
+	}
+
+[Warrior Corpse]
+	{
+	Russian=Труп воина;
+	}
+
+[Stone Warrior]
+	{
+	Russian=Окаменевший воин;
+	}
+
+[Bastion]
+	{
+	Russian=Бастион;
+	}
+
+[Transport Ship]
+	{
+	Russian=Грузовой корабль;
+	}
+
+[Trebuchet Ship]
+	{
+	Russian=Корабль-требушет;
+	}
+
+[Basilisk]
+	{
+	Russian=Василиск;
+	}
+
+[Basilisk Carcass]
+	{
+	Russian=Туша василиска;
+	}
+
+[Bat]
+	{
+	Russian=Летучая мышь;
+	}
+
+[Bat Carcass]
+	{
+	Russian=Туша летучей мыши;
+	}
+
+[Stone Bat]
+	{
+	Russian=Окаменевшая летучая мышь;
+	}
+
+[Ancient Dragon]
+	{
+	Russian=Древний дракон;
+	}
+
+[Drake]
+	{
+	Russian=Дрейк;
+	}
+
+[Drake Carcass]
+	{
+	Russian=Туша дрейка;
+	}
+
+[Stone Drake]
+	{
+	Russian=Окаменевший дрейк;
+	}
+
+[Sacred Fire]
+	{
+	Russian=Священный огонь;
+	}
+
+[Wisp]
+	{
+	Russian=Огонёк;
+	}
+
+[Wisp Carcass]
+	{
+	Russian=Угасший огонёк;
+	}
+
+[Stone Wisp]
+	{
+	Russian=Окаменевший огонёк;
+	}
+
+[Stone Giant]
+	{
+	Russian=Каменный великан;
+	}
+
+[Stone Giant Carcass]
+	{
+	Russian=Останки каменного великана;
+	}
+
+[Death Totem]
+	{
+	Russian=Тотем смерти;
+	}
+
+[Goblin]
+	{
+	Russian=Гоблин;
+	}
+
+[Goblin Carcass]
+	{
+	Russian=Труп гоблина;
+	}
+
+[Stone Goblin]
+	{
+	Russian=Окаменевший гоблин;
+	}
+
+[Wrath of Tammuz]
+	{
+	Russian=Гнев Таммуза;
+	}
+
+[Wrath Corpse]
+	{
+	Russian=Труп Гнева Таммуза;
+	}
+
+[Beast Handler]
+	{
+	Russian=Зверовод;
+	}
+
+[Handler Corpse]
+	{
+	Russian=Труп зверовода;
+	}
+
+[Stone Handler]
+	{
+	Russian=Окаменевший зверовод;
+	}
+
+[Harpy]
+	{
+	Russian=Гарпия;
+	}
+
+[Harpy Carcass]
+	{
+	Russian=Туша гарпии;
+	}
+
+[Stone Harpy]
+	{
+	Russian=Окаменевшая гарпия;
+	}
+
+[Thirsha]
+	{
+	Russian=Тирша;
+	}
+
+[Thirsha Corpse]
+	{
+	Russian=Труп Тирши;
+	}
+
+[Injured Thirsha]
+	{
+	Russian=Раненая Тирша;
+	}
+
+[Kraken]
+	{
+	Russian=Кракен;
+	}
+
+[Kraken Carcass]
+	{
+	Russian=Туша кракена;
+	}
+
+[Stone Kraken]
+	{
+	Russian=Окаменевший кракен;
+	}
+
+[Beast Lord]
+	{
+	Russian=Владыка зверей;
+	}
+
+[Beast Lord Corpse]
+	{
+	Russian=Труп владыки зверей;
+	}
+
+[Stone Beast Lord]
+	{
+	Russian=Окаменевший владыка зверей;
+	}
+
+[Jungle Orc]
+	{
+	Russian=Орк джунглей;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Russian=Труп орка джунглей;
+	}
+
+[Stone Orc]
+	{
+	Russian=Окаменевший орк;
+	}
+
+[Roc]
+	{
+	Russian=Рух;
+	}
+
+[Roc Carcass]
+	{
+	Russian=Туша руха;
+	}
+
+[Stone Roc]
+	{
+	Russian=Окаменевший рух;
+	}
+
+[Shaman]
+	{
+	Russian=Шаман;
+	}
+
+[Shaman Corpse]
+	{
+	Russian=Труп шамана;
+	}
+
+[Stone Shaman]
+	{
+	Russian=Окаменевший шаман;
+	}
+
+[Hunter]
+	{
+	Russian=Охотник;
+	}
+
+[Hunter Corpse]
+	{
+	Russian=Труп охотника;
+	}
+
+[Beast Tamer]
+	{
+	Russian=Укротитель;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Russian=Труп укротителя;
+	}
+
+[Stone Beast Tamer]
+	{
+	Russian=Окаменевший укротитель;
+	}
+
+[Troll]
+	{
+	Russian=Тролль;
+	}
+
+[Troll Carcass]
+	{
+	Russian=Труп тролля;
+	}
+
+[Stone Troll]
+	{
+	Russian=Окаменевший тролль;
+	}
+
+[Standard Arrow]
+	{
+	Russian=Простая стрела;
+	}
+
+[Tracking Arrow]
+	{
+	Russian=Самонаводящаяся стрела;
+	}
+
+[Paralyze Arrow]
+	{
+	Russian=Парализующая стрела;
+	}
+
+[Fire Breath]
+	{
+	Russian=Огненное дыхание;
+	}
+
+[Fire Ball]
+	{
+	Russian=Огненный шар;
+	}
+
+[Earthquake]
+	{
+	Russian=Землетрясение;
+	}
+
+[Lightning]
+	{
+	Russian=Молния;
+	}
+
+[Meteor]
+	{
+	Russian=Метеор;
+	}
+
+[Earthen Wave]
+	{
+	Russian=Земляная волна;
+	}
+
+[Hail Shower]
+	{
+	Russian=Град;
+	}
+
+[Turn To Stone]
+	{
+	Russian=Окаменение;
+	}
+
+[Ring of Fire]
+	{
+	Russian=Огненное кольцо;
+	}
+
+[Death Breath]
+	{
+	Russian=Дыхание смерти;
+	}
+
+[Fire Swirl]
+	{
+	Russian=Огненный вихрь;
+	}
+
+[Fire Storm]
+	{
+	Russian=Огненная буря;
+	}
+
+[Area Mind Control]
+	{
+	Russian=Власть над толпой;
+	}
+
+[Individual Mind Control]
+	{
+	Russian=Власть над разумом;
+	}
+
+[Guided Fire Ball]
+	{
+	Russian=Управляемый огненный шар;
+	}
+
+[Fire Wave]
+	{
+	Russian=Волна огня;
+	}
+
+[Ball Lightning]
+	{
+	Russian=Шаровая молния;
+	}
+
+[Fire Bomb]
+	{
+	Russian=Огненная бомба;
+	}
+
+[Tornado]
+	{
+	Russian=Торнадо;
+	}
+
+[Thunderbolt]
+	{
+	Russian=Удар грома;
+	}
+
+[Ice Storm]
+	{
+	Russian=Ледяная буря;
+	}
+
+[Water Ball]
+	{
+	Russian=Водяной шар;
+	}
+
+[Tsunami]
+	{
+	Russian=Цунами;
+	}
+
+[Water Burst]
+	{
+	Russian=Водяной взрыв;
+	}
+
+[Water Blast]
+	{
+	Russian=Удар воды;
+	}
+
+[Lightning Ball]
+	{
+	Russian=Шар молний;
+	}
+
+[Shockring]
+	{
+	Russian=Кольцо разрядов;
+	}
+
+[Wind Wave]
+	{
+	Russian=Волна ветра;
+	}
+
+[Ballista]
+	{
+	Russian=Баллиста;
+	}
+
+[Stone Ballista]
+	{
+	Russian=Окаменевшая баллиста;
+	}
+
+[Centaur]
+	{
+	Russian=Кентавр;
+	}
+
+[Centaur Carcass]
+	{
+	Russian=Туша кентавра;
+	}
+
+[Stone Centaur]
+	{
+	Russian=Окаменевший кентавр;
+	}
+
+[Lighthouse]
+	{
+	Russian=Маяк;
+	}
+
+[Flame Beam]
+	{
+	Russian=Луч пламени;
+	}
+
+[Paralyze Beam]
+	{
+	Russian=Парализующий луч;
+	}
+
+[Mer Warrior]
+	{
+	Russian=Морской воин;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Russian=Труп морского воина;
+	}
+
+[Stone Mer Warrior]
+	{
+	Russian=Окаменевший морской воин;
+	}
+
+[Giant Orm]
+	{
+	Russian=Гигантский орм;
+	}
+
+[Orm Carcass]
+	{
+	Russian=Туша орма;
+	}
+
+[Stone Orm]
+	{
+	Russian=Окаменевший орм;
+	}
+
+[Giant Barracuda]
+	{
+	Russian=Барракуда;
+	}
+
+[Barracuda Carcass]
+	{
+	Russian=Туша барракуды;
+	}
+
+[Stone Barracuda]
+	{
+	Russian=Окаменевшая барракуда;
+	}
+
+[Trapdoor Spider]
+	{
+	Russian=Паук-засадник;
+	}
+
+[Spider Carcass]
+	{
+	Russian=Туша паука;
+	}
+
+[Swamp Beast]
+	{
+	Russian=Болотная тварь;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Russian=Туша болотной твари;
+	}
+
+[Stone Swamp Beast]
+	{
+	Russian=Окаменевшая болотная тварь;
+	}
+
+[Spirit Wolf]
+	{
+	Russian=Волк-призрак;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Russian=Окаменевший волк-призрак;
+	}
+
+[Risen Wolf]
+	{
+	Russian=Восставший волк;
+	}
+
+[Bow and Arrows]
+	{
+	Russian=Лук и стрелы;
+	}
+
+[Arrow]
+	{
+	Russian=Стрела;
+	}
+
+[Sword]
+	{
+	Russian=Меч;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Russian=Молот храма каменщиков;
+	}
+
+[Cannon]
+	{
+	Russian=Пушка;
+	}
+
+[Magical Sword]
+	{
+	Russian=Волшебный меч;
+	}
+
+[Flail]
+	{
+	Russian=Кистень;
+	}
+
+[Cannonball]
+	{
+	Russian=Ядро;
+	}
+
+[Mounted Ballista]
+	{
+	Russian=Станковая баллиста;
+	}
+
+[Anti-Air Arrows]
+	{
+	Russian=Зенитные стрелы;
+	}
+
+[Hammer]
+	{
+	Russian=Молот;
+	}
+
+[Deadly Dagger]
+	{
+	Russian=Смертельный кинжал;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Russian=Ядра;
+	}
+
+[cannon]
+	{
+	Russian=Пушка;
+	}
+
+[Academy]
+	{
+	Russian=Академия;
+	}
+
+[Aerial Juggernaut]
+	{
+	Russian=Небесный колосс;
+	}
+
+[anti-air arrows]
+	{
+	Russian=Зенитные стрелы;
+	}
+
+[Automaton]
+	{
+	Russian=Автоматон;
+	}
+
+[Barnstormer]
+	{
+	Russian=Воздушный лихач;
+	}
+
+[Beast Rider]
+	{
+	Russian=Наездник;
+	}
+
+[Beast Claws]
+	{
+	Russian=Звериные когти;
+	}
+
+[Bomb Sprinkler]
+	{
+	Russian=Бомбометатель;
+	}
+
+[Chief Engineer]
+	{
+	Russian=Главный инженер;
+	}
+
+[Taser]
+	{
+	Russian=Разрядник;
+	}
+
+[Freeze Blast]
+	{
+	Russian=Ледяной удар;
+	}
+
+[Long Term Stun]
+	{
+	Russian=Долгое оглушение;
+	}
+
+[Neo Dragon]
+	{
+	Russian=Неодракон;
+	}
+
+[Blue Flame]
+	{
+	Russian=Синее пламя;
+	}
+
+[Freezing Breath]
+	{
+	Russian=Ледяное дыхание;
+	}
+
+[Freezing Storm]
+	{
+	Russian=Морозная буря;
+	}
+
+[Fire Wagon]
+	{
+	Russian=Огненный фургон;
+	}
+
+[Real fire]
+	{
+	Russian=Настоящий огонь;
+	}
+
+[Gatling Crossbow]
+	{
+	Russian=Арбалет Гатлинга;
+	}
+
+[Ghost of Garacaius]
+	{
+	Russian=Призрак Гаракая;
+	}
+
+[Supernatural Staff]
+	{
+	Russian=Чудесный посох;
+	}
+
+[Earthquakes]
+	{
+	Russian=Землетрясения;
+	}
+
+[Ice Storms]
+	{
+	Russian=Ледяные бури;
+	}
+
+[Iron Clad]
+	{
+	Russian=Броненосец;
+	}
+
+[Mana Refinery]
+	{
+	Russian=Очиститель маны;
+	}
+
+[Mana Amplifier]
+	{
+	Russian=Усилитель маны;
+	}
+
+[Mechanic]
+	{
+	Russian=Механик;
+	}
+
+[Freeze Beam]
+	{
+	Russian=Ледяной луч;
+	}
+
+[Navy Yard]
+	{
+	Russian=Верфь;
+	}
+
+[Prismatic Mirror]
+	{
+	Russian=Призма-зеркало;
+	}
+
+[Lightbeam]
+	{
+	Russian=Луч света;
+	}
+
+[Sage]
+	{
+	Russian=Мудрец;
+	}
+
+[Energy Blast]
+	{
+	Russian=Удар силы;
+	}
+
+[Shock Trooper]
+	{
+	Russian=Штурмовик;
+	}
+
+[Smithy]
+	{
+	Russian=Кузница;
+	}
+
+[Stern Wheeler]
+	{
+	Russian=Колёсный пароход;
+	}
+
+[Submersible]
+	{
+	Russian=Субмарина;
+	}
+
+[Marine Mortar]
+	{
+	Russian=Морская мортира;
+	}
+
+[Tortoise]
+	{
+	Russian=Черепаха;
+	}
+
+[Claws]
+	{
+	Russian=Когти;
+	}
+
+[Tusks]
+	{
+	Russian=Клыки;
+	}
+
+[Arms]
+	{
+	Russian=Руки;
+	}
+
+[Sea Serpent]
+	{
+	Russian=Морской змей;
+	}
+
+[Mummy]
+	{
+	Russian=Мумия;
+	}
+
+[Fist]
+	{
+	Russian=Кулак;
+	}
+
+[Teeth]
+	{
+	Russian=Зубы;
+	}
+
+[Staff]
+	{
+	Russian=Посох;
+	}
+
+[Dagger]
+	{
+	Russian=Кинжал;
+	}
+
+[Hoe]
+	{
+	Russian=Мотыга;
+	}
+
+[Chains]
+	{
+	Russian=Цепи;
+	}
+
+[Gibberish]
+	{
+	Russian=Тарабарщина;
+	}
+
+[Axe]
+	{
+	Russian=Топор;
+	}
+
+[Fallen Angel]
+	{
+	Russian=Падший ангел;
+	}
+
+[Death Sword]
+	{
+	Russian=Меч смерти;
+	}
+
+[Wrath]
+	{
+	Russian=Гнев;
+	}
+
+[Flame Arrow]
+	{
+	Russian=Горящая стрела;
+	}
+
+[Egg Bomb]
+	{
+	Russian=Яйцо-бомба;
+	}
+
+[fireball]
+	{
+	Russian=Огненный шар;
+	}
+
+[Fireball]
+	{
+	Russian=Огненный шар;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Russian=Судно культа;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Russian=Огненный шар мрака;
+	}
+
+[Claws of Belial]
+	{
+	Russian=Когти Белиала;
+	}
+
+[Fire Vortex]
+	{
+	Russian=Огненная воронка;
+	}
+
+[Swinging Melee]
+	{
+	Russian=Удар с размаху;
+	}
+
+[Heligrin]
+	{
+	Russian=Хелигрин;
+	}
+
+[Kamikaze Rat]
+	{
+	Russian=Крыса-камикадзе;
+	}
+
+[Bite]
+	{
+	Russian=Укус;
+	}
+
+[fire_breath]
+	{
+	Russian=Огненное дыхание;
+	}
+
+[Death Aura]
+	{
+	Russian=Аура смерти;
+	}
+
+[lightning]
+	{
+	Russian=Молния;
+	}
+
+[Ghost Cannon]
+	{
+	Russian=Призрачная пушка;
+	}
+
+[Mean Swordy]
+	{
+	Russian=Злой мечик;
+	}
+
+[Knuckle Samwich]
+	{
+	Russian=Кулачный бутерброд;
+	}
+
+[Bolt]
+	{
+	Russian=Болт;
+	}
+
+[dropped cannonball of love]
+	{
+	Russian=Ядро с любовью;
+	}
+
+[Axe/Sword]
+	{
+	Russian=Топор и меч;
+	}
+
+[harpoon]
+	{
+	Russian=Гарпун;
+	}
+
+[Trident of the Angel]
+	{
+	Russian=Трезубец ангела;
+	}
+
+[Water Vortex]
+	{
+	Russian=Водоворот;
+	}
+
+[Spear]
+	{
+	Russian=Копьё;
+	}
+
+[Trident]
+	{
+	Russian=Трезубец;
+	}
+
+[Musket]
+	{
+	Russian=Мушкет;
+	}
+
+[Rocky in the Sky]
+	{
+	Russian=Камушек с неба;
+	}
+
+[arrow]
+	{
+	Russian=Стрела;
+	}
+
+[trebuchet]
+	{
+	Russian=Требушет;
+	}
+
+[Individual Turn To Stone]
+	{
+	Russian=Обращение в камень;
+	}
+
+[Flying Stones]
+	{
+	Russian=Летящие камни;
+	}
+
+[Dead Guy Bone]
+	{
+	Russian=Кость покойника;
+	}
+
+[Hurricane]
+	{
+	Russian=Ураган;
+	}
+
+[Throwing spear]
+	{
+	Russian=Метательное копьё;
+	}
+
+[Whip]
+	{
+	Russian=Кнут;
+	}
+
+[bolo]
+	{
+	Russian=Болас;
+	}
+
+[South Paw Sally]
+	{
+	Russian=Левша Салли;
+	}
+
+[spear]
+	{
+	Russian=Копьё;
+	}
+
+[Axe Thingy]
+	{
+	Russian=Вроде топора;
+	}
+
+[Blade]
+	{
+	Russian=Клинок;
+	}
+
+[Aramon]
+	{
+	Russian=Арамон;
+	}
+
+[Taros]
+	{
+	Russian=Тарос;
+	}
+
+[Veruna]
+	{
+	Russian=Веруна;
+	}
+
+[Zhon]
+	{
+	Russian=Жон;
+	}
+
+[Creon]
+	{
+	Russian=Креон;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Russian=Брошенная повозка;
+	}
+
+[Ancient Temple]
+	{
+	Russian=Древний храм;
+	}
+
+[Bonfire]
+	{
+	Russian=Костёр;
+	}
+
+[Building]
+	{
+	Russian=Здание;
+	}
+
+[Cart]
+	{
+	Russian=Повозка;
+	}
+
+[Cheese Factory]
+	{
+	Russian=Сыроварня;
+	}
+
+[Corn Stalks]
+	{
+	Russian=Стебли кукурузы;
+	}
+
+[Damaged Building]
+	{
+	Russian=Повреждённое здание;
+	}
+
+[Damaged Factory]
+	{
+	Russian=Повреждённая мастерская;
+	}
+
+[Damaged Impaler]
+	{
+	Russian=Повреждённый кол;
+	}
+
+[Damaged Prison]
+	{
+	Russian=Повреждённая темница;
+	}
+
+[Damaged Temple]
+	{
+	Russian=Повреждённый храм;
+	}
+
+[Damaged Tent]
+	{
+	Russian=Повреждённый шатёр;
+	}
+
+[Damaged Tower]
+	{
+	Russian=Повреждённая башня;
+	}
+
+[Damaged Wall]
+	{
+	Russian=Повреждённая стена;
+	}
+
+[Dead Fern]
+	{
+	Russian=Засохший папоротник;
+	}
+
+[Dead Groundcover]
+	{
+	Russian=Засохшая поросль;
+	}
+
+[Dead Ivy]
+	{
+	Russian=Засохший плющ;
+	}
+
+[Dead Lettuce]
+	{
+	Russian=Засохший салат;
+	}
+
+[Dead Plant]
+	{
+	Russian=Засохшее растение;
+	}
+
+[Dead Tree]
+	{
+	Russian=Засохшее дерево;
+	}
+
+[Debris]
+	{
+	Russian=Обломки;
+	}
+
+[Desert Fern]
+	{
+	Russian=Пустынный папоротник;
+	}
+
+[Destroyed Building]
+	{
+	Russian=Разрушенное здание;
+	}
+
+[Destroyed Cart]
+	{
+	Russian=Разбитая повозка;
+	}
+
+[Destroyed Crops]
+	{
+	Russian=Погубленный урожай;
+	}
+
+[Destroyed Gibbet]
+	{
+	Russian=Разрушенная виселица;
+	}
+
+[Destroyed Hovel]
+	{
+	Russian=Разрушенная лачуга;
+	}
+
+[Destroyed Hut]
+	{
+	Russian=Разрушенная хижина;
+	}
+
+[Destroyed Impaler]
+	{
+	Russian=Сломанный кол;
+	}
+
+[Destroyed Lamp]
+	{
+	Russian=Разбитый фонарь;
+	}
+
+[Destroyed Plant]
+	{
+	Russian=Погубленное растение;
+	}
+
+[Destroyed Shed]
+	{
+	Russian=Разрушенный сарай;
+	}
+
+[Destroyed Stocks]
+	{
+	Russian=Сломанные колодки;
+	}
+
+[Destroyed Tent]
+	{
+	Russian=Порванный шатёр;
+	}
+
+[Destroyed Tomb]
+	{
+	Russian=Разрушенная гробница;
+	}
+
+[Dock]
+	{
+	Russian=Причал;
+	}
+
+[Fence]
+	{
+	Russian=Забор;
+	}
+
+[Fir Tree]
+	{
+	Russian=Ель;
+	}
+
+[Fire Ring]
+	{
+	Russian=Кострище;
+	}
+
+[Fountain]
+	{
+	Russian=Фонтан;
+	}
+
+[Gibbet]
+	{
+	Russian=Виселица;
+	}
+
+[Granary]
+	{
+	Russian=Амбар;
+	}
+
+[Grass]
+	{
+	Russian=Трава;
+	}
+
+[Groundcover]
+	{
+	Russian=Поросль;
+	}
+
+[Guillotine]
+	{
+	Russian=Гильотина;
+	}
+
+[Haystack]
+	{
+	Russian=Стог сена;
+	}
+
+[House]
+	{
+	Russian=Дом;
+	}
+
+[Hovel]
+	{
+	Russian=Лачуга;
+	}
+
+[Hut]
+	{
+	Russian=Хижина;
+	}
+
+[Impaler]
+	{
+	Russian=Кол;
+	}
+
+[Ivy]
+	{
+	Russian=Плющ;
+	}
+
+[Kandran Ruins]
+	{
+	Russian=Кандранские руины;
+	}
+
+[Kandran Tomb]
+	{
+	Russian=Кандранская гробница;
+	}
+
+[Lamp]
+	{
+	Russian=Фонарь;
+	}
+
+[Lettuce]
+	{
+	Russian=Салат;
+	}
+
+[Pillaged House]
+	{
+	Russian=Разграбленный дом;
+	}
+
+[Plant]
+	{
+	Russian=Растение;
+	}
+
+[Plundered Building]
+	{
+	Russian=Разграбленное здание;
+	}
+
+[Plundered Factory]
+	{
+	Russian=Разграбленная мастерская;
+	}
+
+[Prison]
+	{
+	Russian=Темница;
+	}
+
+[Pumpkin Patch]
+	{
+	Russian=Тыквенная грядка;
+	}
+
+[Pumpkins]
+	{
+	Russian=Тыквы;
+	}
+
+[Ransacked Building]
+	{
+	Russian=Обобранное здание;
+	}
+
+[Rock]
+	{
+	Russian=Скала;
+	}
+
+[Rubble]
+	{
+	Russian=Щебень;
+	}
+
+[Ruined Building]
+	{
+	Russian=Здание в руинах;
+	}
+
+[Ruined Fence]
+	{
+	Russian=Сломанный забор;
+	}
+
+[Ruined Fountain]
+	{
+	Russian=Разбитый фонтан;
+	}
+
+[Ruined Granary]
+	{
+	Russian=Амбар в руинах;
+	}
+
+[Ruined Guillotine]
+	{
+	Russian=Сломанная гильотина;
+	}
+
+[Ruined Haystack]
+	{
+	Russian=Разворошённый стог;
+	}
+
+[Ruined House]
+	{
+	Russian=Дом в руинах;
+	}
+
+[Ruined Hovel]
+	{
+	Russian=Лачуга в руинах;
+	}
+
+[Ruined Temple]
+	{
+	Russian=Храм в руинах;
+	}
+
+[Ruined Well]
+	{
+	Russian=Обвалившийся колодец;
+	}
+
+[Sacked Dock]
+	{
+	Russian=Разграбленный причал;
+	}
+
+[Sacked Granary]
+	{
+	Russian=Разграбленный амбар;
+	}
+
+[Sacked House]
+	{
+	Russian=Разорённый дом;
+	}
+
+[Sacred Stone]
+	{
+	Russian=Камень святилища;
+	}
+
+[Sand]
+	{
+	Russian=Песок;
+	}
+
+[Shed]
+	{
+	Russian=Сарай;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Russian=Раздавленные тыквы;
+	}
+
+[Spire]
+	{
+	Russian=Шпиль;
+	}
+
+[Standing Stones]
+	{
+	Russian=Стоячие камни;
+	}
+
+[Stocks]
+	{
+	Russian=Колодки;
+	}
+
+[Temple of Anu]
+	{
+	Russian=Храм Ану;
+	}
+
+[Temple of Belial]
+	{
+	Russian=Храм Белиала;
+	}
+
+[Tent]
+	{
+	Russian=Шатёр;
+	}
+
+[Termite Mound]
+	{
+	Russian=Термитник;
+	}
+
+[Tower]
+	{
+	Russian=Башня;
+	}
+
+[Tree]
+	{
+	Russian=Дерево;
+	}
+
+[Wall]
+	{
+	Russian=Стена;
+	}
+
+[Waves]
+	{
+	Russian=Волны;
+	}
+
+[Well]
+	{
+	Russian=Колодец;
+	}
+
+[Wretched Hovel]
+	{
+	Russian=Убогая лачуга;
+	}
+
+[Frozen Archer]
+	{
+	Russian=Замёрзший лучник;
+	}
+
+[Frozen Mage Archer]
+	{
+	Russian=Замёрзший маг-лучник;
+	}
+
+[Frozen Barbarian]
+	{
+	Russian=Замёрзший варвар;
+	}
+
+[Frozen Builder]
+	{
+	Russian=Замёрзший строитель;
+	}
+
+[Frozen Grenadier]
+	{
+	Russian=Замёрзший гренадер;
+	}
+
+[Frozen Acolyte]
+	{
+	Russian=Замёрзший послушник;
+	}
+
+[Frozen Catapult]
+	{
+	Russian=Замёрзшая катапульта;
+	}
+
+[Frozen Titan]
+	{
+	Russian=Замёрзший титан;
+	}
+
+[Frozen Assassin]
+	{
+	Russian=Замёрзший ассасин;
+	}
+
+[Frozen Beast Rider]
+	{
+	Russian=Замёрзший наездник;
+	}
+
+[Stone Beast Rider]
+	{
+	Russian=Окаменевший наездник;
+	}
+
+[Frozen Engineer]
+	{
+	Russian=Замёрзший инженер;
+	}
+
+[Stone Chief Engineer]
+	{
+	Russian=Окаменевший главный инженер;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Russian=Замёрзший огненный фургон;
+	}
+
+[Stone Fire Wagon]
+	{
+	Russian=Окаменевший огненный фургон;
+	}
+
+[Frozen Mechanic]
+	{
+	Russian=Замёрзший механик;
+	}
+
+[Stone Mechanic]
+	{
+	Russian=Окаменевший механик;
+	}
+
+[Frozen Trooper]
+	{
+	Russian=Замёрзший штурмовик;
+	}
+
+[Stone Shock Trooper]
+	{
+	Russian=Окаменевший штурмовик;
+	}
+
+[Frozen Cow]
+	{
+	Russian=Замёрзшая корова;
+	}
+
+[Frozen Deer]
+	{
+	Russian=Замёрзший олень;
+	}
+
+[Frozen Tiger]
+	{
+	Russian=Замёрзший тигр;
+	}
+
+[Frozen Wolf]
+	{
+	Russian=Замёрзший волк;
+	}
+
+[Frozen Boar]
+	{
+	Russian=Замёрзший вепрь;
+	}
+
+[Frozen Devourer]
+	{
+	Russian=Замёрзший пожиратель;
+	}
+
+[Frozen Ghoul]
+	{
+	Russian=Замёрзший упырь;
+	}
+
+[Frozen Mummy]
+	{
+	Russian=Замёрзшая мумия;
+	}
+
+[Stone Mummy]
+	{
+	Russian=Окаменевшая мумия;
+	}
+
+[Frozen Alchemist]
+	{
+	Russian=Замёрзший алхимик;
+	}
+
+[Frozen Ayla]
+	{
+	Russian=Замёрзшая Айла;
+	}
+
+[Frozen Beggar]
+	{
+	Russian=Замёрзший нищий;
+	}
+
+[Frozen Farmer]
+	{
+	Russian=Замёрзший фермер;
+	}
+
+[Frozen Heket]
+	{
+	Russian=Замёрзшая Хекет;
+	}
+
+[Frozen Hunter]
+	{
+	Russian=Замёрзший охотник;
+	}
+
+[Frozen Leim]
+	{
+	Russian=Замёрзший Леймар;
+	}
+
+[Frozen Peasant]
+	{
+	Russian=Замёрзший крестьянин;
+	}
+
+[Frozen Prisoner]
+	{
+	Russian=Замёрзший пленник;
+	}
+
+[Frozen Refugee]
+	{
+	Russian=Замёрзший беженец;
+	}
+
+[Frozen Sailor]
+	{
+	Russian=Замёрзший матрос;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Russian=Замёрзший лавочник;
+	}
+
+[Frozen Tribesman]
+	{
+	Russian=Замёрзший туземец;
+	}
+
+[Frozen Skeleton]
+	{
+	Russian=Замёрзший скелет;
+	}
+
+[Frozen Rictus]
+	{
+	Russian=Замёрзший риктус;
+	}
+
+[Frozen Blade Demon]
+	{
+	Russian=Замёрзший демон клинков;
+	}
+
+[Frozen Fire Demon]
+	{
+	Russian=Замёрзший огненный демон;
+	}
+
+[Stone Dark Hand]
+	{
+	Russian=Окаменевшая тёмная рука;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Russian=Замёрзшая крыса-камикадзе;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Russian=Окаменевшая крыса-камикадзе;
+	}
+
+[Frozen Lich]
+	{
+	Russian=Замёрзший лич;
+	}
+
+[Frozen Fire Mage]
+	{
+	Russian=Замёрзший маг огня;
+	}
+
+[Frozen Mind Mage]
+	{
+	Russian=Замёрзший маг разума;
+	}
+
+[Frozen Fire Spout]
+	{
+	Russian=Замёрзший огненный смерч;
+	}
+
+[Frozen Dark Mason]
+	{
+	Russian=Замёрзший тёмный каменщик;
+	}
+
+[Frozen Witch]
+	{
+	Russian=Замёрзшая ведьма;
+	}
+
+[Frozen Zombie]
+	{
+	Russian=Замёрзший зомби;
+	}
+
+[Frozen Crossbowman]
+	{
+	Russian=Замёрзший арбалетчик;
+	}
+
+[Frozen Ballista]
+	{
+	Russian=Замёрзшая баллиста;
+	}
+
+[Frozen Berserker]
+	{
+	Russian=Замёрзший берсерк;
+	}
+
+[Frozen Centaur]
+	{
+	Russian=Замёрзший кентавр;
+	}
+
+[Frozen Priestess]
+	{
+	Russian=Замёрзшая жрица;
+	}
+
+[Frozen Priest]
+	{
+	Russian=Замёрзший жрец;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Russian=Замёрзший морской воин;
+	}
+
+[Frozen Musketeer]
+	{
+	Russian=Замёрзший мушкетёр;
+	}
+
+[Frozen Orm]
+	{
+	Russian=Замёрзший орм;
+	}
+
+[Frozen Basilisk]
+	{
+	Russian=Замёрзший василиск;
+	}
+
+[Frozen Goblin]
+	{
+	Russian=Замёрзший гоблин;
+	}
+
+[Frozen Handler]
+	{
+	Russian=Замёрзший зверовод;
+	}
+
+[Frozen Beast Lord]
+	{
+	Russian=Замёрзший владыка зверей;
+	}
+
+[Frozen Orc]
+	{
+	Russian=Замёрзший орк;
+	}
+
+[Frozen Shaman]
+	{
+	Russian=Замёрзший шаман;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Russian=Замёрзшая болотная тварь;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Russian=Замёрзший укротитель;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Russian=Замёрзший волк-призрак;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Russian=Окаменевший волк-призрак;
+	}
+
+[Jungle Sound]
+	{
+	Russian=Звуки джунглей;
+	}
+
+[Seatown Sound]
+	{
+	Russian=Звуки порта;
+	}
+
+[Spooky Sound]
+	{
+	Russian=Жуткие звуки;
+	}
+
+[Town Sound]
+	{
+	Russian=Звуки города;
+	}
+
+[Waves Sound]
+	{
+	Russian=Шум волн;
+	}
+
+[Wind Sound]
+	{
+	Russian=Шум ветра;
+	}
+
+[Woodland Sound]
+	{
+	Russian=Звуки леса;
+	}
+
+[Stalagmite]
+	{
+	Russian=Сталагмит;
+	}
+
+[Chest of Gold]
+	{
+	Russian=Сундук с золотом;
+	}
+
+[Automaton Corpse]
+	{
+	Russian=Труп автоматона;
+	}
+
+[Beast Rider Corpse]
+	{
+	Russian=Труп наездника;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Russian=Труп главного инженера;
+	}
+
+[Mechanic Corpse]
+	{
+	Russian=Труп механика;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Russian=Туша морского змея;
+	}
+
+[Mummy Corpse]
+	{
+	Russian=Труп мумии;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Russian=Обломки «Тени моря»;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Russian=Мёртвое Сердце Теша;
+	}
+
+[Helagrin Corpse]
+	{
+	Russian=Труп Хелигрин;
+	}
+
+[Centaur Corpse]
+	{
+	Russian=Туша кентавра;
+	}
+
+[Palace]
+	{
+	Russian=Дворец;
+	}
+
+[Damaged Palace]
+	{
+	Russian=Повреждённый дворец;
+	}
+
+[Destroyed Palace]
+	{
+	Russian=Разрушенный дворец;
+	}
+
+[Great Hall]
+	{
+	Russian=Большой зал;
+	}
+
+[Damaged Great Hall]
+	{
+	Russian=Повреждённый большой зал;
+	}
+
+[Destroyed Great Hall]
+	{
+	Russian=Разрушенный большой зал;
+	}
+
+[Senate]
+	{
+	Russian=Сенат;
+	}
+
+[Damaged Senate]
+	{
+	Russian=Повреждённый сенат;
+	}
+
+[Destroyed Senate]
+	{
+	Russian=Разрушенный сенат;
+	}
+
+[Institute]
+	{
+	Russian=Институт;
+	}
+
+[Damaged Institute]
+	{
+	Russian=Повреждённый институт;
+	}
+
+[Destroyed Institute]
+	{
+	Russian=Разрушенный институт;
+	}
+
+[Coliseum]
+	{
+	Russian=Колизей;
+	}
+
+[Damaged Coliseum]
+	{
+	Russian=Повреждённый колизей;
+	}
+
+[Destroyed Coliseum]
+	{
+	Russian=Разрушенный колизей;
+	}
+
+[Observatory]
+	{
+	Russian=Обсерватория;
+	}
+
+[Hurt Observatory]
+	{
+	Russian=Повреждённая обсерватория;
+	}
+
+[Ruined Observatory]
+	{
+	Russian=Обсерватория в руинах;
+	}
+
+[Embassy]
+	{
+	Russian=Посольство;
+	}
+
+[Damaged Embassy]
+	{
+	Russian=Повреждённое посольство;
+	}
+
+[Destroyed Embassy]
+	{
+	Russian=Разрушенное посольство;
+	}
+
+[Stable]
+	{
+	Russian=Конюшня;
+	}
+
+[Ruined Stable]
+	{
+	Russian=Конюшня в руинах;
+	}
+
+[Manor]
+	{
+	Russian=Усадьба;
+	}
+
+[Ruined Manor]
+	{
+	Russian=Усадьба в руинах;
+	}
+
+[Villa]
+	{
+	Russian=Вилла;
+	}
+
+[Destroyed Villa]
+	{
+	Russian=Разрушенная вилла;
+	}
+
+[Destroyed House]
+	{
+	Russian=Разрушенный дом;
+	}
+
+[Distillery]
+	{
+	Russian=Винокурня;
+	}
+
+[Ruined Distillery]
+	{
+	Russian=Винокурня в руинах;
+	}
+
+[Extractor]
+	{
+	Russian=Экстрактор;
+	}
+
+[Destroyed Extractor]
+	{
+	Russian=Разрушенный экстрактор;
+	}
+
+[Refinery]
+	{
+	Russian=Очистительная;
+	}
+
+[Destroyed Refinery]
+	{
+	Russian=Разрушенная очистительная;
+	}
+
+[Argus Generator]
+	{
+	Russian=Генератор «Аргус»;
+	}
+
+[Destroyed Generator]
+	{
+	Russian=Разрушенный генератор;
+	}
+
+[Ruined Cart]
+	{
+	Russian=Сломанная повозка;
+	}
+
+[Destroyed Fence]
+	{
+	Russian=Поваленный забор;
+	}
+
+[Ruined Shed]
+	{
+	Russian=Сарай в руинах;
+	}
+
+[Tomb of Garacaius]
+	{
+	Russian=Гробница Гаракая;
+	}
+
+[waves]
+	{
+	Russian=Волны;
+	}
+
+[Kandran Altar]
+	{
+	Russian=Кандранский алтарь;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Russian=Название игры;
+	}
+
+[BYName]
+	{
+	Russian=Имя;
+	}
+
+[BYGame Continues]
+	{
+	Russian=Игра идёт;
+	}
+
+[BYGame Ends]
+	{
+	Russian=Конец игры;
+	}
+
+[BYPassword]
+	{
+	Russian=Пароль;
+	}
+
+[BYKills]
+	{
+	Russian=Убито;
+	}
+
+[BYLosses]
+	{
+	Russian=Потери;
+	}
+
+[BYPlayer]
+	{
+	Russian=Игрок;
+	}
+
+[BYGame]
+	{
+	Russian=Игра;
+	}
+
+[BYStatus]
+	{
+	Russian=Статус;
+	}
+
+[BYHouse]
+	{
+	Russian=Дом;
+	}
+
+[BYPlayer Name]
+	{
+	Russian=Имя игрока;
+	}
+
+[BYHost a Game]
+	{
+	Russian=Создать игру;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Russian=Бесплатная игра по интернету на Mplayer.com;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Russian=Проверка обновления не удалась.  Ошибка: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Russian=Не удалось начать проверку.;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Russian=Нужно %3.1f МБ на диске %c:;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Russian=Есть обновление (%3.1f МБ);
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Russian=Не удалось начать обновление.  Ошибка: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Russian=Не удалось начать полное обновление;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Russian=Сбой ResetLocalVerifies.  Ошибка: %d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Russian=Внутренняя ошибка.;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Russian=Нужно полное обновление;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Russian=Автоматический перезапуск ещё идёт.;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Russian=Серьёзные неполадки обновления.  Возможно, игру придётся установить заново.  См. www.cavedog.com/boneyards/support.;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Russian=«СБОЙ ЗАГРУЗКИ DLL»;
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Russian=интерфейс версии %d новее, чем %s (версия %d);
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Russian=Не удалось обновить программу обновления (версия).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Russian=Не удалось обновить программу обновления (имя пакета).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Russian=Не удалось обновить программу обновления (версия пакета).;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Russian=Нет DLL: %s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Russian=Не удалось загрузить DLL: %s (код ошибки = %xh);
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Russian=Ошибка пакета %ld: %s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Russian=Ошибка перемещения %d: %s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Russian=Ошибка передачи %d: %s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Russian=Ошибка открытия %d: %s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Russian=Ошибка проверки %d: %s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Russian=Не удалось открыть источник: %s;
+	}
+
+[READING_METAMAP...]
+	{
+	Russian=Чтение карты Крестовых походов...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Russian=Идёт передача (размер неизвестен);
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Russian=Передача (%ld байт);
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Russian=%s (%ld байт);
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Russian=обработка %ld байт (%s);
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Russian=готово %ld%% (%s);
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Russian=Не хватает места на диске %c.;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Russian=Не хватает места на диске;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Russian=ошибка обработки %d: %s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Russian=ВНИМАНИЕ (код %d): %s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Russian=Подключение к %s:%ld;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Russian=Подключение к %s;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Russian=Похоже, вы не подключены к интернету.  Если вы уверены, что подключены, нажмите «Да».;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Russian=Истекло время ожидания хоста.;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Russian=Недопустимое имя игрока (слишком длинное): %s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Russian=Вызов отправлен. Игрок: %s.;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Russian=Вызов отправлен (сокращён). Игрок: %s.;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Russian=Вызывать игроков можно, только если игра запущена из Boneyards.;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Russian=Команда вызова: +page <игрок> <текст>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Russian=Истекло время ожидания подключения к лобби DirectPlay!;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Russian=Не удалось начать отправку результатов.  Ошибка %d.;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Russian=Выход из-за неудачного скачивания;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Russian=Direct Play не удалось добавить нового игрока.  Вернитесь на предыдущий экран и войдите в игру снова.;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Russian=Direct Play не удалось добавить нового игрока.  Вернитесь на предыдущий экран и создайте игру заново.;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Russian=Ожидание хоста.\n\nНажмите «OK», чтобы не ждать.;
+	}
+
+[Accept All]
+	{
+	Russian=Принять всех;
+	}
+
+[Reject All]
+	{
+	Russian=Отказать всем;
+	}
+
+[Game Type]
+	{
+	Russian=Тип игры;
+	}
+
+[Players Connected]
+	{
+	Russian=Подключились;
+	}
+
+[Number of Players]
+	{
+	Russian=Число игроков;
+	}
+
+[On Monarch Death]
+	{
+	Russian=При гибели монарха;
+	}
+
+[Novice]
+	{
+	Russian=Новичок;
+	}
+
+[Seasoned]
+	{
+	Russian=Бывалый;
+	}
+
+[Expert]
+	{
+	Russian=Знаток;
+	}
+
+[Password (optional)]
+	{
+	Russian=Пароль (необязательно);
+	}
+
+[Player Skill]
+	{
+	Russian=Мастерство игроков;
+	}
+
+[On Monarch Death:]
+	{
+	Russian=При гибели монарха:;
+	}
+
+[Public Chat]
+	{
+	Russian=Общий чат;
+	}
+
+[In Gathering]
+	{
+	Russian=Собрание;
+	}
+
+[Order of Honor]
+	{
+	Russian=Орден Чести;
+	}
+
+[Council of Terror]
+	{
+	Russian=Совет Ужаса;
+	}
+
+[Login Password]
+	{
+	Russian=Пароль для входа;
+	}
+
+[Email Address]
+	{
+	Russian=Эл. почта;
+	}
+
+[Unfiltered]
+	{
+	Russian=Без фильтра;
+	}
+
+[Houses of]
+	{
+	Russian=Дома стороны;
+	}
+
+[Less than]
+	{
+	Russian=Меньше;
+	}
+
+[Greater than]
+	{
+	Russian=Больше;
+	}
+
+[Members]
+	{
+	Russian=Члены;
+	}
+
+[Win %]
+	{
+	Russian=Побед, %;
+	}
+
+[Stability]
+	{
+	Russian=Стойкость;
+	}
+
+[Wins]
+	{
+	Russian=Победы;
+	}
+
+[Terror]
+	{
+	Russian=Ужас;
+	}
+
+[Honor]
+	{
+	Russian=Честь;
+	}
+
+[Gathering Name]
+	{
+	Russian=Название собрания;
+	}
+
+[Description of Gathering]
+	{
+	Russian=Описание собрания;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Russian=Собрание живёт, пока в нём есть хотя бы один игрок. Опустевшее придётся созвать заново.;
+	}
+
+[House Creed]
+	{
+	Russian=Кредо дома;
+	}
+
+[Orders of the Day]
+	{
+	Russian=Приказы дня;
+	}
+
+[Creed]
+	{
+	Russian=Кредо;
+	}
+
+[Optional]
+	{
+	Russian=Необязательно;
+	}
+
+[House Description]
+	{
+	Russian=Описание дома;
+	}
+
+[Contact Information]
+	{
+	Russian=Как связаться;
+	}
+
+[Find Closest Match]
+	{
+	Russian=Найти похожий;
+	}
+
+[Previous]
+	{
+	Russian=Назад;
+	}
+
+[Next]
+	{
+	Russian=Далее;
+	}
+
+[Icon]
+	{
+	Russian=Символ;
+	}
+
+[Icon Color]
+	{
+	Russian=Цвет символа;
+	}
+
+[Secondary Color]
+	{
+	Russian=Второй цвет;
+	}
+
+[Primary Color]
+	{
+	Russian=Главный цвет;
+	}
+
+[Shield]
+	{
+	Russian=Щит;
+	}
+
+[House Name]
+	{
+	Russian=Название дома;
+	}
+
+[Exit Boneyards]
+	{
+	Russian=Выйти из Boneyards;
+	}
+
+[Darien Crusades]
+	{
+	Russian=Крестовые походы Дариена;
+	}
+
+[War Room]
+	{
+	Russian=Военный зал;
+	}
+
+[News and Information]
+	{
+	Russian=Новости и сведения;
+	}
+
+[Quickplay]
+	{
+	Russian=Быстрая игра;
+	}
+
+[Boneyards Help]
+	{
+	Russian=Справка по Boneyards;
+	}
+
+[Search]
+	{
+	Russian=Искать;
+	}
+
+[Help]
+	{
+	Russian=Справка;
+	}
+
+[Crusades War Room]
+	{
+	Russian=Военный зал Крестовых походов;
+	}
+
+[Member List]
+	{
+	Russian=Список членов;
+	}
+
+[House Overview]
+	{
+	Russian=О доме;
+	}
+
+[Members Online]
+	{
+	Russian=Члены в сети;
+	}
+
+[Members Pending]
+	{
+	Russian=Ждут приёма;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Russian=Вы не состоите ни в одном доме. Чтобы открыть раздел домов, вступите в существующий дом или создайте свой.;
+	}
+
+[Take me to:]
+	{
+	Russian=Перейти:;
+	}
+
+[Recruitment]
+	{
+	Russian=Набор в дома;
+	}
+
+[Lists of Houses]
+	{
+	Russian=Списки домов;
+	}
+
+[Help on Houses]
+	{
+	Russian=Справка о домах;
+	}
+
+[Create a House]
+	{
+	Russian=Создать дом;
+	}
+
+[Search String]
+	{
+	Russian=Строка поиска;
+	}
+
+[Server]
+	{
+	Russian=Сервер;
+	}
+
+[Register]
+	{
+	Russian=Регистрация;
+	}
+
+[Guest Login]
+	{
+	Russian=Вход для гостя;
+	}
+
+[Allow Persistant Units]
+	{
+	Russian=Постоянные юниты;
+	}
+
+[Public War Room]
+	{
+	Russian=Общий военный зал;
+	}
+
+[House Information]
+	{
+	Russian=Сведения о доме;
+	}
+
+[Territory Details]
+	{
+	Russian=О территории;
+	}
+
+[Crusades Room]
+	{
+	Russian=Зал Крестовых походов;
+	}
+
+[Crusades Overview]
+	{
+	Russian=Обзор Крестовых походов;
+	}
+
+[Checking Crusade Status...]
+	{
+	Russian=Проверка хода Крестовых походов...;
+	}
+
+[Territory Name]
+	{
+	Russian=Территория;
+	}
+
+[Players in Chat:]
+	{
+	Russian=Игроки в чате:;
+	}
+
+[Games Forming:]
+	{
+	Russian=Игры в сборе:;
+	}
+
+[Games in Progress:]
+	{
+	Russian=Идут игры:;
+	}
+
+[Map Type:]
+	{
+	Russian=Карта:;
+	}
+
+[Darien History]
+	{
+	Russian=История Дариена;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Russian=Покинуть Крестовые походы Дариена?;
+	}
+
+[Don't show me this again.]
+	{
+	Russian=Больше не показывать;
+	}
+
+[Done]
+	{
+	Russian=Готово;
+	}
+
+[People]
+	{
+	Russian=Люди;
+	}
+
+[Gatherings]
+	{
+	Russian=Собрания;
+	}
+
+[Battles]
+	{
+	Russian=Битвы;
+	}
+
+[Locator]
+	{
+	Russian=Поиск игроков;
+	}
+
+[Find Player/Game]
+	{
+	Russian=Найти игрока или игру;
+	}
+
+[Create a Gathering]
+	{
+	Russian=Созвать собрание;
+	}
+
+[Page a Player]
+	{
+	Russian=Вызвать игрока;
+	}
+
+[Play]
+	{
+	Russian=Пуск;
+	}
+
+[Pause]
+	{
+	Russian=Пауза;
+	}
+
+[News Article]
+	{
+	Russian=Новость;
+	}
+
+[Ladders]
+	{
+	Russian=Рейтинги;
+	}
+
+[News]
+	{
+	Russian=Новости;
+	}
+
+[Profile]
+	{
+	Russian=Профиль;
+	}
+
+[Reply to Page]
+	{
+	Russian=Ответить на вызов;
+	}
+
+[Contact Info]
+	{
+	Russian=Как связаться;
+	}
+
+[Biography]
+	{
+	Russian=О себе;
+	}
+
+[Edit Registration]
+	{
+	Russian=Изменить регистрацию;
+	}
+
+[In Game Pages Ok]
+	{
+	Russian=Вызовы в игре;
+	}
+
+[Obscenity Filter On]
+	{
+	Russian=Фильтр брани;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Russian=Собранные здесь сведения нужны только для внутреннего пользования. Cavedog не продаёт и не передаёт сведения, которые вы сообщаете.;
+	}
+
+[CD Key]
+	{
+	Russian=Ключ диска;
+	}
+
+[Boneyardian Update]
+	{
+	Russian=Обновление Boneyards;
+	}
+
+[Cancel Update]
+	{
+	Russian=Отменить обновление;
+	}
+
+[Quick Play]
+	{
+	Russian=Быстрая игра;
+	}
+
+[Recipient]
+	{
+	Russian=Получатель;
+	}
+
+[Message]
+	{
+	Russian=Сообщение;
+	}
+
+[Recipient of Message]
+	{
+	Russian=Получатель сообщения;
+	}
+
+[Message to Send]
+	{
+	Russian=Текст сообщения;
+	}
+
+[Page all House Members]
+	{
+	Russian=Вызвать всех членов дома;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Russian=Терраса Абнара;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Russian=9 x 7, игроков: 4, 32 МБ;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Russian=9 x 7, игроков: 2-4, 32 МБ;
+	}
+
+[adamantine gate]
+	{
+	Russian=Адамантовые врата;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Russian=6 x 6, игроков: 2-4, 32 МБ;
+	}
+
+[aibel's seaport]
+	{
+	Russian=Порт Эйбела;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Russian=9 x 9, игроков: 2-4, 32 МБ;
+	}
+
+[alchemist glen]
+	{
+	Russian=Долина алхимика;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Russian=5 x 5, игроков: 2, 32 МБ;
+	}
+
+[arches of zhon]
+	{
+	Russian=Арки Жона;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Russian=12 x 10, игроков: 2-6, 32 МБ;
+	}
+
+[barb coast]
+	{
+	Russian=Колючий берег;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Russian=8 x 8, игроков: 2, 32 МБ;
+	}
+
+[bay of mist]
+	{
+	Russian=Залив Туманов;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Russian=14 x 14, игроков: 2-4, 32 МБ;
+	}
+
+[bell toll]
+	{
+	Russian=Колокольная застава;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Russian=10 x 8, игроков: 2-4, 32 МБ;
+	}
+
+[black forest]
+	{
+	Russian=Чёрный лес;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Russian=8 x 8, игроков: 2-4, 32 МБ;
+	}
+
+[blood feud]
+	{
+	Russian=Кровная вражда;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Russian=12 x 12, игроков: 2-5, 32 МБ;
+	}
+
+[brandon's woods]
+	{
+	Russian=Леса Брэндона;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Russian=7 x 7, игроков: 2-4, 32 МБ;
+	}
+
+[burial mound]
+	{
+	Russian=Могильный курган;
+	}
+
+[caer conlin]
+	{
+	Russian=Каэр-Конлин;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Russian=11 x 11, игроков: 2-4, 32 МБ;
+	}
+
+[canal crossing]
+	{
+	Russian=Перекрёсток каналов;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Russian=10 x 10, игроков: 2-4, 32 МБ;
+	}
+
+[canal walls]
+	{
+	Russian=Стены у канала;
+	}
+
+[cauldron waters]
+	{
+	Russian=Воды Котла;
+	}
+
+[clan village]
+	{
+	Russian=Деревня клана;
+	}
+
+[crab cove]
+	{
+	Russian=Крабья бухта;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Russian=11 x 7, игроков: 2-4, 32 МБ;
+	}
+
+[crash barrens]
+	{
+	Russian=Пустошь Крушений;
+	}
+
+[crossings]
+	{
+	Russian=Переправы;
+	}
+
+[cursed temple]
+	{
+	Russian=Проклятый храм;
+	}
+
+[dancing river]
+	{
+	Russian=Танцующая река;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Russian=9 x 7, игроков: 2, 32 МБ;
+	}
+
+[dan'gel ravine]
+	{
+	Russian=Ущелье Дан'гел;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Russian=6 x 8, игроков: 2-4, 32 МБ;
+	}
+
+[drake point]
+	{
+	Russian=Мыс Дрейка;
+	}
+
+[dreadrock canal]
+	{
+	Russian=Канал Жуткой Скалы;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Russian=6 x 4, игроков: 2, 32 МБ;
+	}
+
+[drialia's cliffs]
+	{
+	Russian=Утёсы Дриалии;
+	}
+
+[dry ring]
+	{
+	Russian=Сухое кольцо;
+	}
+
+[east kaluen]
+	{
+	Russian=Восточный Калуэн;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Russian=12 x 12, игроков: 2-4, 64 МБ;
+	}
+
+[edmont's field]
+	{
+	Russian=Поле Эдмонта;
+	}
+
+[endocott isle]
+	{
+	Russian=Остров Эндокотт;
+	}
+
+[ensign's lament]
+	{
+	Russian=Плач мичмана;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Russian=12 x 10, игроков: 2-4, 32 МБ;
+	}
+
+[evergreen ridge]
+	{
+	Russian=Вечнозелёный кряж;
+	}
+
+[extinct volcano]
+	{
+	Russian=Потухший вулкан;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Russian=9 x 8, игроков: 2-4, 32 МБ;
+	}
+
+[fallow fields]
+	{
+	Russian=Поля под паром;
+	}
+
+[fel doom]
+	{
+	Russian=Гибель Фела;
+	}
+
+[fey citadel]
+	{
+	Russian=Цитадель фей;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Russian=16 x 8, 2 игрока или 2 команды, 64 МБ;
+	}
+
+[field of dasanko]
+	{
+	Russian=Поле Дасанко;
+	}
+
+[fire ant field]
+	{
+	Russian=Поле огненных муравьёв;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Russian=9 x 9, игроков: 2-8, 32 МБ;
+	}
+
+[fossil cleft]
+	{
+	Russian=Расселина окаменелостей;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Russian=11 x 11, игроков: 2-8, 32 МБ;
+	}
+
+[fountainhead]
+	{
+	Russian=Источник;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Russian=14 x 14, игроков: 2-4, 64 МБ;
+	}
+
+[four barracks]
+	{
+	Russian=Четыре казармы;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Russian=15 x 16, игроков: 2-4, 32 МБ;
+	}
+
+[gaerion wood]
+	{
+	Russian=Лес Гаэрион;
+	}
+
+[ghost shipping]
+	{
+	Russian=Путь кораблей-призраков;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Russian=6 x 20, игроков: 2-4, 32 МБ;
+	}
+
+[green island]
+	{
+	Russian=Зелёный остров;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Russian=6 x 6, игроков: 2, 32 МБ;
+	}
+
+[greenstone point]
+	{
+	Russian=Мыс Зелёного Камня;
+	}
+
+[greenwater]
+	{
+	Russian=Зелёная Вода;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Russian=5 x 4, игроков: 2-4, 32 МБ;
+	}
+
+[grimm farms]
+	{
+	Russian=Фермы Гримма;
+	}
+
+[hall of heroes]
+	{
+	Russian=Чертог героев;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Russian=10 x 11, игроков: 2-4, 32 МБ;
+	}
+
+[hallowed river]
+	{
+	Russian=Святая река;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Russian=6 x 16, игроков: 2, 32 МБ;
+	}
+
+[hanging gardens]
+	{
+	Russian=Висячие сады;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Russian=8 x 12, игроков: 2-4, 32 МБ;
+	}
+
+[harsh dunes]
+	{
+	Russian=Суровые дюны;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Russian=8 x 10, игроков: 2-4, 32 МБ;
+	}
+
+[highland village]
+	{
+	Russian=Горная деревня;
+	}
+
+[hedgemaze]
+	{
+	Russian=Зелёный лабиринт;
+	}
+
+[hillspire vista]
+	{
+	Russian=Вид с Острого Холма;
+	}
+
+[human menagerie]
+	{
+	Russian=Людской зверинец;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Russian=7 x 9, игроков: 2-4, 32 МБ;
+	}
+
+[Icy Peaks]
+	{
+	Russian=Ледяные пики;
+	}
+
+[ihom coast]
+	{
+	Russian=Берег Ихом;
+	}
+
+[ill fens]
+	{
+	Russian=Гиблые топи;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Russian=12 x 10, игроков: 2, 32 МБ;
+	}
+
+[inclined forest]
+	{
+	Russian=Лес на склоне;
+	}
+
+[into the woods]
+	{
+	Russian=В чаще;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Russian=10 x 10, игроков: 2-8, 32 МБ;
+	}
+
+[invasion bluffs]
+	{
+	Russian=Утёсы вторжения;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Russian=9 x 12, игроков: 2, 32 МБ;
+	}
+
+[inwaari temple]
+	{
+	Russian=Храм Инваари;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Russian=14 x 14, игроков: 2-7, 64 МБ;
+	}
+
+[inzacata]
+	{
+	Russian=Инзаката;
+	}
+
+[iobar's theatre]
+	{
+	Russian=Театр Иобара;
+	}
+
+[irontaste lake]
+	{
+	Russian=Озеро Вкус Железа;
+	}
+
+[isle of sand]
+	{
+	Russian=Песчаный остров;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Russian=9 x 6, игроков: 2-3, 32 МБ;
+	}
+
+[ivy mountains]
+	{
+	Russian=Горы Плюща;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Russian=13 x 13, игроков: 2-4, 32 МБ;
+	}
+
+[jungle adventure]
+	{
+	Russian=Приключение в джунглях;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Russian=15 x 15, игроков: 2-4, 64 МБ;
+	}
+
+[jungle hunt]
+	{
+	Russian=Охота в джунглях;
+	}
+
+[jungle island]
+	{
+	Russian=Остров джунглей;
+	}
+
+[kandran moat]
+	{
+	Russian=Кандранский ров;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Russian=12 x 12, игроков: 2-4, 32 МБ;
+	}
+
+[kraken temple]
+	{
+	Russian=Храм Кракена;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Russian=7 x 6, игроков: 2-4, 32 МБ;
+	}
+
+[lantern district]
+	{
+	Russian=Квартал Фонарей;
+	}
+
+[lieber's project]
+	{
+	Russian=Замысел Либера;
+	}
+
+[living wastes]
+	{
+	Russian=Живая пустошь;
+	}
+
+[lobster manor]
+	{
+	Russian=Усадьба «Омар»;
+	}
+
+[loch brynn]
+	{
+	Russian=Лох-Бринн;
+	}
+
+[long canal]
+	{
+	Russian=Длинный канал;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Russian=7 x 18, игроков: 2-6, 32 МБ;
+	}
+
+[lost river valley]
+	{
+	Russian=Долина Потерянной реки;
+	}
+
+[mana quarry]
+	{
+	Russian=Каменоломня маны;
+	}
+
+[manorhome]
+	{
+	Russian=Родовая усадьба;
+	}
+
+[marina largo]
+	{
+	Russian=Марина-Ларго;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Russian=16 x 9, игроков: 2-4, 32 МБ;
+	}
+
+[marlok bay]
+	{
+	Russian=Залив Марлок;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Russian=15 x 15, игроков: 2-4, 32 МБ;
+	}
+
+[mateo grasslands]
+	{
+	Russian=Луга Матео;
+	}
+
+[m'hari outskirts]
+	{
+	Russian=Предместья М'хари;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Russian=10 x 12, игроков: 2-4, 64 МБ;
+	}
+
+[mithril run]
+	{
+	Russian=Мифриловая жила;
+	}
+
+[mogrium mound]
+	{
+	Russian=Могриевый холм;
+	}
+
+[mountain madness]
+	{
+	Russian=Горное безумие;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Russian=14 x 14, игроков: 2-6, 32 МБ;
+	}
+
+[mountain temple]
+	{
+	Russian=Горный храм;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Russian=8 x 8, игроков: 2-8, 32 МБ;
+	}
+
+[mud fern lakes]
+	{
+	Russian=Озёра Грязных Папоротников;
+	}
+
+[mukiltrom valley]
+	{
+	Russian=Долина Мукилтром;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Russian=6 x 10, игроков: 2-4, 32 МБ;
+	}
+
+[narmer harbor]
+	{
+	Russian=Гавань Нармера;
+	}
+
+[navigator island]
+	{
+	Russian=Остров Мореплавателя;
+	}
+
+[neegam's pass]
+	{
+	Russian=Перевал Нигам;
+	}
+
+[new hindigal]
+	{
+	Russian=Новый Хиндигал;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Russian=12 x 13, игроков: 2-4, 32 МБ;
+	}
+
+[oggin landing]
+	{
+	Russian=Причал Оггин;
+	}
+
+[oldhenge]
+	{
+	Russian=Олдхендж;
+	}
+
+[oracle at pentus]
+	{
+	Russian=Оракул Пентуса;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Russian=11 x 11, игроков: 2-5, 32 МБ;
+	}
+
+[orc rocks]
+	{
+	Russian=Скалы орков;
+	}
+
+[overseer island]
+	{
+	Russian=Остров надсмотрщика;
+	}
+
+[overseer plateau]
+	{
+	Russian=Плато надсмотрщика;
+	}
+
+[parched sea]
+	{
+	Russian=Иссохшее море;
+	}
+
+[path of pardu]
+	{
+	Russian=Путь Парду;
+	}
+
+[peasant grove]
+	{
+	Russian=Крестьянская роща;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Russian=10 x 10, игроков: 2-4, 64 МБ;
+	}
+
+[peninsular vina]
+	{
+	Russian=Полуостров Вина;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Russian=10 x 14, игроков: 2-6, 32 МБ;
+	}
+
+[peream land]
+	{
+	Russian=Земля Переам;
+	}
+
+[phantom crest]
+	{
+	Russian=Гребень призраков;
+	}
+
+[plateau aerinarr]
+	{
+	Russian=Плато Аэринарр;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Russian=10 x 8, игроков: 2-3, 32 МБ;
+	}
+
+[precipices]
+	{
+	Russian=Обрывы;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Russian=8 x 6, игроков: 2-4, 32 МБ;
+	}
+
+[qinzi plazas]
+	{
+	Russian=Площади Кинзи;
+	}
+
+[quartz springs]
+	{
+	Russian=Кварцевые ключи;
+	}
+
+[red rivers]
+	{
+	Russian=Красные реки;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Russian=12 x 12, игроков: 2-6, 32 МБ;
+	}
+
+[riverfork wood]
+	{
+	Russian=Лес у развилки реки;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Russian=7 x 7, игроков: 2, 32 МБ;
+	}
+
+[riverlook]
+	{
+	Russian=Вид на реку;
+	}
+
+[robber road]
+	{
+	Russian=Разбойничья дорога;
+	}
+
+[rump's roost]
+	{
+	Russian=Гнездо Рампа;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Russian=11 x 8, игроков: 2-6, 32 МБ;
+	}
+
+[rynn's valley]
+	{
+	Russian=Долина Ринна;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Russian=15 x 6, игроков: 2, 32 МБ;
+	}
+
+[salt pillars]
+	{
+	Russian=Соляные столпы;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Russian=10 x 6, игроков: 2, 32 МБ;
+	}
+
+[sandy shore]
+	{
+	Russian=Песчаный берег;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Russian=8 x 5, игроков: 2, 32 МБ;
+	}
+
+[sardonic isles]
+	{
+	Russian=Сардонические острова;
+	}
+
+[savage isle]
+	{
+	Russian=Дикий остров;
+	}
+
+[scribe's slough]
+	{
+	Russian=Топь писца;
+	}
+
+[sea castle]
+	{
+	Russian=Морской замок;
+	}
+
+[sea snake]
+	{
+	Russian=Морская змея;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Russian=15 x 15, игроков: 2-6, 32 МБ;
+	}
+
+[seas of flame]
+	{
+	Russian=Моря пламени;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Russian=9 x 10, игроков: 2-4, 32 МБ;
+	}
+
+[seygon canal]
+	{
+	Russian=Канал Сейгон;
+	}
+
+[shiaugh lakes]
+	{
+	Russian=Озёра Шио;
+	}
+
+[shifting sands]
+	{
+	Russian=Зыбучие пески;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Russian=5 x 7, игроков: 2, 32 МБ;
+	}
+
+[sinibad's cove]
+	{
+	Russian=Бухта Синибада;
+	}
+
+[siren rocks]
+	{
+	Russian=Скалы сирен;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Russian=14 x 12, игроков: 2-5, 32 МБ;
+	}
+
+[slaver den]
+	{
+	Russian=Логово работорговцев;
+	}
+
+[soulspit]
+	{
+	Russian=Плевок Души;
+	}
+
+[sparkly bay]
+	{
+	Russian=Искристый залив;
+	}
+
+[spectre keep]
+	{
+	Russian=Замок призрака;
+	}
+
+[still lake]
+	{
+	Russian=Тихое озеро;
+	}
+
+[stone baths]
+	{
+	Russian=Каменные купальни;
+	}
+
+[streets of pain]
+	{
+	Russian=Улицы боли;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Russian=4 x 7, игроков: 2, 32 МБ;
+	}
+
+[syphon channels]
+	{
+	Russian=Протоки Сифона;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Russian=16 x 16, игроков: 2-6, 64 МБ;
+	}
+
+[talgath's toll]
+	{
+	Russian=Дань Талгата;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Russian=9 x 8, игроков: 2-6, 32 МБ;
+	}
+
+[tartaglia narrows]
+	{
+	Russian=Теснина Тарталья;
+	}
+
+[tarza's river]
+	{
+	Russian=Река Тарзы;
+	}
+
+[temple of blood]
+	{
+	Russian=Храм крови;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Russian=Только сетевая игра по сценарию;
+	}
+
+[tenfinger road]
+	{
+	Russian=Дорога Десяти Пальцев;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Russian=12 x 9, игроков: 2-4, 32 МБ;
+	}
+
+[terror hamlet]
+	{
+	Russian=Деревушка ужаса;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Russian=7 x 7, игроков: 2-4, 64 МБ;
+	}
+
+[terror town]
+	{
+	Russian=Город ужаса;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Russian=9 x 9, игроков: 2-4, 96 МБ;
+	}
+
+[the glavnos]
+	{
+	Russian=Главнос;
+	}
+
+[the lochs]
+	{
+	Russian=Горные озёра;
+	}
+
+[the magic knot]
+	{
+	Russian=Волшебный узел;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Russian=5 x 5, игроков: 2-4, 32 МБ;
+	}
+
+[the muldoons]
+	{
+	Russian=Малдуны;
+	}
+
+[the quandary]
+	{
+	Russian=Дилемма;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Russian=14 x 10, игроков: 2-3, 32 МБ;
+	}
+
+[the sea wood]
+	{
+	Russian=Приморский лес;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Russian=10 x 8, игроков: 2-5, 32 МБ;
+	}
+
+[the vault]
+	{
+	Russian=Хранилище;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Russian=7 x 10, игроков: 2, 32 МБ;
+	}
+
+[theatre of cruelty]
+	{
+	Russian=Театр жестокости;
+	}
+
+[thorn boscage]
+	{
+	Russian=Терновая чаща;
+	}
+
+[three jewels]
+	{
+	Russian=Три жемчужины;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Russian=20 x 20, игроков: 2-4, 32 МБ;
+	}
+
+[toad river]
+	{
+	Russian=Жабья река;
+	}
+
+[treehenge]
+	{
+	Russian=Древохендж;
+	}
+
+[tribal shores]
+	{
+	Russian=Берега племён;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Russian=10 x 12, игроков: 2-4, 32 МБ;
+	}
+
+[tribelands]
+	{
+	Russian=Земли племени;
+	}
+
+[troubled waters]
+	{
+	Russian=Беспокойные воды;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Russian=5 x 4, игроков: 2, 32 МБ;
+	}
+
+[twisted grove]
+	{
+	Russian=Искривлённая роща;
+	}
+
+[twitching rock]
+	{
+	Russian=Дрожащая скала;
+	}
+
+[two sins]
+	{
+	Russian=Два греха;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Russian=9 x 13, игроков: 2, 32 МБ;
+	}
+
+[ulasem]
+	{
+	Russian=Уласем;
+	}
+
+[unholy purpose]
+	{
+	Russian=Нечестивая цель;
+	}
+
+[urban riverside]
+	{
+	Russian=Город у реки;
+	}
+
+[valysia city]
+	{
+	Russian=Город Валисия;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Russian=15 x 15, игроков: 2-8, 96 МБ;
+	}
+
+[verdun cliffs]
+	{
+	Russian=Утёсы Вердун;
+	}
+
+[volcanic isles]
+	{
+	Russian=Вулканические острова;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Russian=16 x 16, игроков: 2, 32 МБ;
+	}
+
+[volcanic stone]
+	{
+	Russian=Вулканический камень;
+	}
+
+[voyager isles]
+	{
+	Russian=Острова странника;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Russian=15 x 15, игроков: 2, 32 МБ;
+	}
+
+[walls of carin vel]
+	{
+	Russian=Стены Карин-Вел;
+	}
+
+[walls of elam]
+	{
+	Russian=Стены Элама;
+	}
+
+[waterworks]
+	{
+	Russian=Водные сооружения;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Russian=18 x 4, игроков: 2, 32 МБ;
+	}
+
+[whispering wood]
+	{
+	Russian=Шепчущий лес;
+	}
+
+[windswept isle]
+	{
+	Russian=Остров ветров;
+	}
+
+[worm wood]
+	{
+	Russian=Червивый лес;
+	}
+
+[yew wood]
+	{
+	Russian=Тисовый лес;
+	}
+
+[zhon highlands]
+	{
+	Russian=Нагорье Жона;
+	}
+
+[zhorl valley]
+	{
+	Russian=Долина Жорл;
+	}
+
+[zirra channel]
+	{
+	Russian=Пролив Зирра;
+	}
+
+[living dead]
+	{
+	Russian=Живые мертвецы;
+	}
+
+[trick or treat]
+	{
+	Russian=Сласти или страсти;
+	}
+
+[home cookin']
+	{
+	Russian=Домашняя стряпня;
+	}
+
+[pilgrims' passage]
+	{
+	Russian=Путь паломников;
+	}
+
+[black heart jungle]
+	{
+	Russian=Джунгли Чёрного Сердца;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 8, 32 МБ;
+	}
+
+[blood and roses]
+	{
+	Russian=Кровь и розы;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Russian=16 x 17, игроков: 4, 32 МБ;
+	}
+
+[crusader's keep]
+	{
+	Russian=Замок крестоносца;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Russian=15 x 13, игроков: 6, 32 МБ;
+	}
+
+[eye of belial]
+	{
+	Russian=Око Белиала;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Russian=11 x 11, игроков: 4, 32 МБ;
+	}
+
+[gemini run]
+	{
+	Russian=Бег Близнецов;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 4, 32 МБ;
+	}
+
+[haunted waterworks]
+	{
+	Russian=Проклятые водные сооружения;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Russian=12 x 12, игроков: 6, 32 МБ;
+	}
+
+[islands of the mer warrior]
+	{
+	Russian=Острова морского воина;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Russian=13 x 13, игроков: 5, 64 МБ;
+	}
+
+[isle of palms]
+	{
+	Russian=Остров пальм;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 2, 32 МБ;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Russian=Озеро Чумониванакилья;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Russian=15 x 15, игроков: 5, 64 МБ;
+	}
+
+[lost lake]
+	{
+	Russian=Затерянное озеро;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 3, 32 МБ;
+	}
+
+[no zhonian is an island]
+	{
+	Russian=Жонец не остров;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Russian=12 x 12, игроков: 4, 64 МБ;
+	}
+
+[nobia's temple]
+	{
+	Russian=Храм Нобии;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Russian=12 x 12, игроков: 4, 32 МБ;
+	}
+
+[rival hill]
+	{
+	Russian=Холм соперников;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Russian=8 x 8, игроков: 2, 32 МБ;
+	}
+
+[sand river plain]
+	{
+	Russian=Равнина Песчаной реки;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Russian=14 x 14, игроков: 8, 16 МБ;
+	}
+
+[the gardens of atys]
+	{
+	Russian=Сады Атиса;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Russian=11 x 11, игроков: 6, 16 МБ;
+	}
+
+[ulasem arena]
+	{
+	Russian=Арена Уласема;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Russian=20 x 20, игроков: 8, 32 МБ;
+	}
+
+[whisper hills pass]
+	{
+	Russian=Перевал Шепчущих холмов;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Russian=10 x 7, игроков: 4, 16 МБ;
+	}
+
+[theion's island]
+	{
+	Russian=Остров Тейона;
+	}
+
+[yaviza]
+	{
+	Russian=Явиза;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Russian=11 x 11, игроков: 3, 32 МБ;
+	}
+
+[moka's fingers]
+	{
+	Russian=Пальцы Моки;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Russian=14 x 14, игроков: 5, 32 МБ;
+	}
+
+[alkhest quadrille]
+	{
+	Russian=Кадриль Алкеста;
+	}
+
+[dinfrost pass]
+	{
+	Russian=Перевал Динфрост;
+	}
+
+[the drafis bridge]
+	{
+	Russian=Мост Драфис;
+	}
+
+[kaf's pit]
+	{
+	Russian=Яма Кафа;
+	}
+
+[rift of grief]
+	{
+	Russian=Разлом скорби;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Russian=15 x 15, игроков: 4, 32 МБ;
+	}
+
+[angvir's maze]
+	{
+	Russian=Лабиринт Ангвира;
+	}
+
+[athri cay]
+	{
+	Russian=Риф Атри;
+	}
+
+[cairbray coast landing]
+	{
+	Russian=Высадка на берегу Кэрбрей;
+	}
+
+[castle]
+	{
+	Russian=Замок;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Russian=17 x 17, игроков: 8, 128 МБ;
+	}
+
+[fortresses of laingen]
+	{
+	Russian=Крепости Лайнгена;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Russian=12 x 12, игроков: 3, 64 МБ;
+	}
+
+[frey river plain]
+	{
+	Russian=Равнина реки Фрей;
+	}
+
+[ground war]
+	{
+	Russian=Наземная война;
+	}
+
+[iapur narrows]
+	{
+	Russian=Теснина Япур;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Russian=16 x 4, игроков: 3, 32 МБ;
+	}
+
+[increasing strength]
+	{
+	Russian=Растущая сила;
+	}
+
+[inner circle]
+	{
+	Russian=Внутренний круг;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Russian=6 x 6, игроков: 4, 32 МБ;
+	}
+
+[king of the hill]
+	{
+	Russian=Царь горы;
+	}
+
+[Multiplayer scripted map]
+	{
+	Russian=Только сетевая игра по сценарию;
+	}
+
+[lake ferrix_jm]
+	{
+	Russian=Озеро Феррикс;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Russian=15 x 12, игроков: 8, 64 МБ;
+	}
+
+[lake lokken]
+	{
+	Russian=Озеро Локкена;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Russian=15 x 15, игроков: 4, 64 МБ;
+	}
+
+[ladron's tarn]
+	{
+	Russian=Озерцо Ладрона;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Russian=14 x 10, игроков: 8, 64 МБ;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Russian=Озёра Лернского леса;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Russian=12 x 8, игроков: 6, 32 МБ;
+	}
+
+[meredoc keys_jm]
+	{
+	Russian=Острова Мередок;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Russian=6 x 13, игроков: 5, 32 МБ;
+	}
+
+[muntil's ford guard]
+	{
+	Russian=Стража Мунтилова брода;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Russian=11 x 7, игроков: 6, 32 МБ;
+	}
+
+[per mare per terras]
+	{
+	Russian=Per Mare Per Terras;
+	}
+
+[riparian conflict]
+	{
+	Russian=Битва у реки;
+	}
+
+[savannah hunt]
+	{
+	Russian=Охота в саванне;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Russian=Только сетевая игра по сценарию;
+	}
+
+[sea dragon spine]
+	{
+	Russian=Хребет морского дракона;
+	}
+
+[sewers of elam]
+	{
+	Russian=Стоки Элама;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Russian=8 x 8, игроков: 8, 32 МБ;
+	}
+
+[tarosian plain]
+	{
+	Russian=Таросская равнина;
+	}
+
+[the old riverbed]
+	{
+	Russian=Старое русло;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Russian=6 x 6, игроков: 3, 32 МБ;
+	}
+
+[threesacharm]
+	{
+	Russian=Бог любит троицу;
+	}
+
+[two castles]
+	{
+	Russian=Два замка;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Russian=12 x 12, игроков: 2, 32 МБ;
+	}
+
+[ulin's folly]
+	{
+	Russian=Безумие Улина;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Russian=12 x 10, игроков: 3, 64 МБ;
+	}
+
+[varro passage]
+	{
+	Russian=Проход Варро;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Russian=Только сетевая игра по сценарию;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 4, 32 МБ;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Russian=10 x 10, игроков: 4, 32 МБ;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 8, 32 МБ;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Russian=16 x 17, игроков: 4, 32 МБ;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Russian=15 x 13, игроков: 6, 32 МБ;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Russian=11 x 11, игроков: 4, 32 МБ;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 2-4, 32 МБ;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Russian=12 x 12, игроков: 2-6, 32 МБ;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Russian=13 x 13, игроков: 4, 64 МБ;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Russian=10 x 10, игроков: 2, 32 МБ;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Russian=15 x 15, игроков: 4, 32 МБ;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Russian=10 x 10, игроков: 3, 32 МБ;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Russian=12 x 12, игроков: 2-4, 64 МБ;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Russian=12 x 12, игроков: 4, 32 МБ;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Russian=15 x 15, игроков: 4, 32 МБ;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Russian=8 x 8, игроков: 2, 32 МБ;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Russian=14 x 14, игроков: 2-8, 16 МБ;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Russian=11 x 11, игроков: 6, 16 МБ;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Russian=20 x 20, игроков: 8, 128 МБ;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Russian=10 x 7, игроков: 2-4, 16 МБ;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Russian=8 x 9, игроков: 2-4, 32 МБ;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Russian=14 x 14, игроков: 2-8, 64 МБ;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Russian=12 x 16, игроков: 2-7, 32 МБ;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Russian=14 x 14, игроков: 2-8, 32 МБ;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Russian=12 x 14, игроков: 2-4, 32 МБ;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Russian=14 x 12, игроков: 2-5, 32 МБ;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Russian=6 x 10, игроков: 2, 32 МБ;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Russian=18 x 4, игроков: 2, 32 МБ;
+	}
