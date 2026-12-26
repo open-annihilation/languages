@@ -237,7 +237,7 @@
 	}
 [Undo Changes]
 	{
-	Chinese=撤銷更改;
+	Chinese=復原更改;
 	}
 [Restore Defaults]
 	{
@@ -527,7 +527,7 @@
 	}
 [Screen Scroll]
 	{
-	Chinese=螢幕滾動;
+	Chinese=螢幕捲動;
 	}
 [Screen Text Delay]
 	{
@@ -629,7 +629,7 @@
 	}
 [TALK TO:]
 	{
-	Chinese=發送給：;
+	Chinese=傳送給：;
 	}
 [Unit Sounds]
 	{
@@ -877,7 +877,7 @@
 	}
 [Reset List]
 	{
-	Chinese=重置列表;
+	Chinese=重設列表;
 	}
 [Delete Game]
 	{
@@ -944,11 +944,11 @@
 	}
 [is not responding]
 	{
-	Chinese=沒有響應;
+	Chinese=沒有回應;
 	}
 [Timed out while connecting to DirectPlay lobby!]
 	{
-	Chinese=連接DirectPlay大廳超時！;
+	Chinese=連接DirectPlay大廳逾時！;
 	}
 [Please insert the Installation CD (Disc 1) and select%s"%s" again.]
 	{
@@ -980,7 +980,7 @@
 	}
 [Unable to invoke DLL: %s]
 	{
-	Chinese=無法調用DLL：%s;
+	Chinese=無法呼叫DLL：%s;
 	}
 [Unable to execute command: %s]
 	{
@@ -988,7 +988,7 @@
 	}
 [Could not match weapon type "%s" for synchronization!]
 	{
-	Chinese=無法匹配用於同步的武器類型“%s”！;
+	Chinese=無法配對用於同步的武器類型“%s”！;
 	}
 [Updating...]
 	{
@@ -1016,7 +1016,7 @@
 	}
 [Internet Access]
 	{
-	Chinese=網際網路接入;
+	Chinese=網際網路連線;
 	}
 [There are no multiplayer games to choose from]
 	{
@@ -1079,7 +1079,7 @@
 	}
 [Create New Game]
 	{
-	Chinese=創建新遊戲;
+	Chinese=建立新遊戲;
 	}
 [Password To Join]
 	{
@@ -1230,11 +1230,11 @@
 	}
 [Cheat Codes]
 	{
-	Chinese=作弊碼;
+	Chinese=密技;
 	}
 [Cheat Codes:]
 	{
-	Chinese=作弊碼：;
+	Chinese=密技：;
 	}
 [Disallowed]
 	{
@@ -1852,7 +1852,7 @@
 	}
 [Nanolathe Complete]
 	{
-	Chinese=納米建造完成;
+	Chinese=奈米建造完成;
 	}
 [Cloaked]
 	{
@@ -1943,7 +1943,7 @@
 	}
 [Nanolathing]
 	{
-	Chinese=納米建造中;
+	Chinese=奈米建造中;
 	}
 [Paralyzed]
 	{
@@ -2162,15 +2162,15 @@
 	}
 [Communications Uplink]
 	{
-	Chinese=通信上行站;
+	Chinese=通訊上行站;
 	}
 [Comm Uplink]
 	{
-	Chinese=通信上行站;
+	Chinese=通訊上行站;
 	}
 [Communication Tower]
 	{
-	Chinese=通信塔;
+	Chinese=通訊塔;
 	}
 [Regulator Complex]
 	{
@@ -2197,11 +2197,11 @@
 
 [Invalid TCP/IP Address]
 	{
-	Chinese=無效的TCP/IP地址;
+	Chinese=無效的TCP/IP位址;
 	}
 [Enter TCP address (leave blank to search)]
 	{
-	Chinese=輸入TCP地址（留空則搜尋）;
+	Chinese=輸入TCP位址（留空則搜尋）;
 	}
 [Phone Numbers]
 	{
@@ -2566,11 +2566,11 @@
 	}
 [Applies a map bookmark at cursor location]
 	{
-	Chinese=在光標位置設定地圖書簽;
+	Chinese=在游標位置設定地圖書籤;
 	}
 [Centers the screen on a map bookmark]
 	{
-	Chinese=將畫面移到地圖書簽處;
+	Chinese=將畫面移到地圖書籤處;
 	}
 [Give an attack order]
 	{
@@ -2618,7 +2618,7 @@
 	}
 [Track the selected unit]
 	{
-	Chinese=跟蹤選中的單位;
+	Chinese=追蹤選中的單位;
 	}
 [Reduce the game speed]
 	{
@@ -2634,7 +2634,7 @@
 	}
 [ENTER]
 	{
-	Chinese=回車鍵;
+	Chinese=Enter鍵;
 	}
 [Activate the message bar]
 	{
@@ -3108,7 +3108,7 @@
 	}
 [19 X 19  Find a park or reclaim large structures for metal.]
 	{
-	Chinese=19 X 19  尋找公園，或回收大型建築獲取金屬;
+	Chinese=19 X 19  尋找公園，或回收大型建築取得金屬;
 	}
 [14 X 14, Battle for the Evad River Delta]
 	{
@@ -3569,7 +3569,7 @@
 	}
 [parse error reading AI profile %s\n%s\nlast string =]
 	{
-	Chinese=讀取AI配置檔案%s時解析出錯\n%s\n最後的字符串 =;
+	Chinese=讀取AI配置檔案%s時解析出錯\n%s\n最後的字串 =;
 	}
 [None]
 	{
@@ -3701,7 +3701,7 @@
 	}
 [dropping a player due to TIMEOUT_SECS]
 	{
-	Chinese=因超時（TIMEOUT_SECS）移除一名玩家;
+	Chinese=因逾時（TIMEOUT_SECS）移除一名玩家;
 	}
 [%s is joining the game...]
 	{
@@ -3817,7 +3817,7 @@
 	}
 [Demo Version]
 	{
-	Chinese=演示版;
+	Chinese=試玩版;
 	}
 [Settings]
 	{
@@ -3828,15 +3828,15 @@
 
 [Can't add another player when game is closed.]
 	{
-	Chinese=遊戲已關閉，無法再添加玩家;
+	Chinese=遊戲已關閉，無法再加入玩家;
 	}
 [Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
 	{
-	Chinese=Direct Play添加新玩家失敗。\n\n建議返回上一介面並重新創建遊戲。\n;
+	Chinese=Direct Play加入新玩家失敗。\n\n建議返回上一介面並重新建立遊戲。\n;
 	}
 [Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
 	{
-	Chinese=Direct Play添加新玩家失敗。\n\n建議返回上一介面並重新加入遊戲。\n;
+	Chinese=Direct Play加入新玩家失敗。\n\n建議返回上一介面並重新加入遊戲。\n;
 	}
 [Square]
 	{
@@ -3896,7 +3896,7 @@
 	}
 [Debug:  You must be in full-screen mode to play a movie.]
 	{
-	Chinese=調試：必須在全屏模式下才能播放影片;
+	Chinese=偵錯：必須在全螢幕模式下才能播放影片;
 	}
 [Old TED format no longer supported!]
 	{
@@ -3971,7 +3971,7 @@
 	}
 [Cheese Factory]
 	{
-	Chinese=奶酪工廠;
+	Chinese=起司工廠;
 	}
 [Public Hygiene Pod]
 	{
@@ -4017,7 +4017,7 @@
 	}
 [has not responded for %d seconds]
 	{
-	Chinese=已有 %d 秒沒有響應;
+	Chinese=已有 %d 秒沒有回應;
 	}
 [Have a nice day]
 	{

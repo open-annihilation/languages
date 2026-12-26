@@ -56,7 +56,7 @@
 
 [Scroll]
 	{
-	zh-Hant=滾動;
+	zh-Hant=捲動;
 	}
 
 [Stay on]
@@ -121,7 +121,7 @@
 
 [Pointer]
 	{
-	zh-Hant=指針;
+	zh-Hant=指標;
 	}
 
 [Nothing]
@@ -181,7 +181,7 @@
 
 [For this run only. The setting is kept.]
 	{
-	zh-Hant=僅限本次運行。設定保持不變。;
+	zh-Hant=僅限本次執行。設定保持不變。;
 	}
 
 [Not in use: the environment names a driver.]
@@ -201,7 +201,7 @@
 
 [Not in use: an error stopped it for this run.]
 	{
-	zh-Hant=未啟用：本次運行中因錯誤而停止。;
+	zh-Hant=未啟用：本次執行中因錯誤而停止。;
 	}
 
 [Not in use: the graphics driver failed.]
@@ -251,22 +251,22 @@
 
 [Smoothed at every zoom; 2x2 samples a pixel.]
 	{
-	zh-Hant=各縮放級別均做平滑；每像素2x2個採樣。;
+	zh-Hant=各縮放級別均做平滑；每像素2x2個取樣。;
 	}
 
 [Smoothed at every zoom; 4x4 samples a pixel.]
 	{
-	zh-Hant=各縮放級別均做平滑；每像素4x4個採樣。;
+	zh-Hant=各縮放級別均做平滑；每像素4x4個取樣。;
 	}
 
 [Smoothed at every zoom; 8x8 samples a pixel.]
 	{
-	zh-Hant=各縮放級別均做平滑；每像素8x8個採樣。;
+	zh-Hant=各縮放級別均做平滑；每像素8x8個取樣。;
 	}
 
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
-	zh-Hant=各縮放級別均做平滑；每像素16x16個採樣。;
+	zh-Hant=各縮放級別均做平滑；每像素16x16個取樣。;
 	}
 
 [It scales the menus and the interface evenly.]
@@ -326,7 +326,7 @@
 
 [Controller]
 	{
-	zh-Hant=手柄;
+	zh-Hant=控制器;
 	}
 
 [Developer]
@@ -386,7 +386,7 @@
 
 [CONTROLLER]
 	{
-	zh-Hant=手柄;
+	zh-Hant=控制器;
 	}
 
 [DEVELOPER]
@@ -426,7 +426,7 @@
 
 [Pathfinding cycles]
 	{
-	zh-Hant=尋路周期;
+	zh-Hant=尋路週期;
 	}
 
 [Mouse wheel zoom]
@@ -491,12 +491,12 @@
 
 [Show performance statistics]
 	{
-	zh-Hant=顯示性能統計;
+	zh-Hant=顯示效能統計;
 	}
 
 [Hardware acceleration]
 	{
-	zh-Hant=硬件加速;
+	zh-Hant=硬體加速;
 	}
 
 [Vertical sync]
@@ -566,7 +566,7 @@
 
 [One-finger drag]
 	{
-	zh-Hant=單指拖動;
+	zh-Hant=單指拖曳;
 	}
 
 [Hold delay]
@@ -581,17 +581,17 @@
 
 [Haptics]
 	{
-	zh-Hant=觸感反饋;
+	zh-Hant=觸感回饋;
 	}
 
 [Left-handed layout]
 	{
-	zh-Hant=左手布局;
+	zh-Hant=左手配置;
 	}
 
 [Control size]
 	{
-	zh-Hant=控件大小;
+	zh-Hant=控制項大小;
 	}
 
 [Scheme]
@@ -606,12 +606,12 @@
 
 [Pointer speed]
 	{
-	zh-Hant=指針速度;
+	zh-Hant=指標速度;
 	}
 
 [Pointer acceleration]
 	{
-	zh-Hant=指針加速;
+	zh-Hant=指標加速;
 	}
 
 [Trackpad glide]
@@ -626,12 +626,12 @@
 
 [Magnetism (stick pointer)]
 	{
-	zh-Hant=磁吸（搖桿指針）;
+	zh-Hant=磁吸（搖桿指標）;
 	}
 
 [Gyro pointer]
 	{
-	zh-Hant=陀螺儀指針;
+	zh-Hant=陀螺儀指標;
 	}
 
 [Gyro speed]
@@ -721,7 +721,7 @@
 
 [Include in device backups]
 	{
-	zh-Hant=包含在設備備份中;
+	zh-Hant=包含在裝置備份中;
 	}
 
 [Where the files are]
@@ -736,12 +736,12 @@
 
 [More cycles find routes faster but use more CPU.]
 	{
-	zh-Hant=周期越多尋路越快，但占用更多CPU。;
+	zh-Hant=週期越多尋路越快，但占用更多CPU。;
 	}
 
 [Scroll to zoom the battlefield in and out.]
 	{
-	zh-Hant=滾動滾輪縮放戰場。;
+	zh-Hant=捲動滾輪縮放戰場。;
 	}
 
 [A number key selects its group on its own.]
@@ -831,22 +831,22 @@
 
 [The pointer moves as the thumb slides.]
 	{
-	zh-Hant=指針隨拇指滑動而移動。;
+	zh-Hant=指標隨拇指滑動而移動。;
 	}
 
 [How far the pointer moves for a slide.]
 	{
-	zh-Hant=每次滑動指針移動的距離。;
+	zh-Hant=每次滑動指標移動的距離。;
 	}
 
 [A quick slide moves the pointer further.]
 	{
-	zh-Hant=快速滑動時指針移動更遠。;
+	zh-Hant=快速滑動時指標移動更遠。;
 	}
 
 [The pointer keeps moving after a quick flick.]
 	{
-	zh-Hant=快速輕掃後指針繼續移動。;
+	zh-Hant=快速輕掃後指標繼續移動。;
 	}
 
 [The right stick does nothing.]
@@ -856,27 +856,27 @@
 
 [The stick pointer settles on a lone unit near it.]
 	{
-	zh-Hant=搖桿指針會停在附近的單個單位上。;
+	zh-Hant=搖桿指標會停在附近的單個單位上。;
 	}
 
 [Turning the controller fine-tunes the pointer.]
 	{
-	zh-Hant=轉動手柄可微調指針。;
+	zh-Hant=轉動控制器可微調指標。;
 	}
 
 [How far the pointer moves as the controller turns.]
 	{
-	zh-Hant=轉動手柄時指針移動的距離。;
+	zh-Hant=轉動控制器時指標移動的距離。;
 	}
 
 [Small ticks and bumps felt through the controller.]
 	{
-	zh-Hant=通過手柄感受到的細微震動。;
+	zh-Hant=透過控制器感受到的細微震動。;
 	}
 
 [The button pictures the controls and rings show.]
 	{
-	zh-Hant=控件和環形選單顯示的按鍵圖示。;
+	zh-Hant=控制項和環形選單顯示的按鍵圖示。;
 	}
 
 [Held, a click is not snapped.]
@@ -991,7 +991,7 @@
 
 [device]
 	{
-	zh-Hant=設備;
+	zh-Hant=裝置;
 	}
 
 [Locked during a game]
@@ -1006,7 +1006,7 @@
 
 [Set on the command line]
 	{
-	zh-Hant=由命令行設定;
+	zh-Hant=由命令列設定;
 	}
 
 [Not available here]
@@ -1041,7 +1041,7 @@
 
 [Off: it plays as 3.1c.]
 	{
-	zh-Hant=關閉：按3.1c原樣運行。;
+	zh-Hant=關閉：按3.1c原樣執行。;
 	}
 
 [Not implemented by this engine.]
@@ -1056,7 +1056,7 @@
 
 [Steam Input is on: the trackpads and back grips reach the game as Steam's mouse and keys. Turn Steam Input off for Open Annihilation in Steam's controller settings to use them here.]
 	{
-	zh-Hant=Steam Input已開啟：觸控板和背鍵以Steam的滑鼠和按鍵形式傳給遊戲。要在此使用它們，請在Steam的手柄設定中為Open Annihilation關閉Steam Input。;
+	zh-Hant=Steam Input已開啟：觸控板和背鍵以Steam的滑鼠和按鍵形式傳給遊戲。要在此使用它們，請在Steam的控制器設定中為Open Annihilation關閉Steam Input。;
 	}
 
 [Steam Deck: starts at the screen's {rate} fps.]
@@ -1121,7 +1121,7 @@
 
 [The command line chose this run's mod.]
 	{
-	zh-Hant=本次運行的模組由命令行指定。;
+	zh-Hant=本次執行的模組由命令列指定。;
 	}
 
 [Shared game - still running]
@@ -1221,7 +1221,7 @@
 
 [Unpacking {title} {version}...]
 	{
-	zh-Hant=正在解壓{title} {version}……;
+	zh-Hant=正在解壓縮{title} {version}……;
 	}
 
 [{done} of {total}]
@@ -1261,7 +1261,7 @@
 
 [Files added to its folder, or changed, since it was installed are replaced or removed.]
 	{
-	zh-Hant=安裝後在其資料夾中添加或更改的檔案將被替換或刪除。;
+	zh-Hant=安裝後在其資料夾中新增或更改的檔案將被替換或刪除。;
 	}
 
 [The version kept, {backup}, stays.]
@@ -1321,7 +1321,7 @@
 
 [It is damaged: {name} does not unpack as recorded.]
 	{
-	zh-Hant=檔案已損壞：{name}解壓結果與記錄不符。;
+	zh-Hant=檔案已損壞：{name}解壓縮結果與記錄不符。;
 	}
 
 [It holds no oamod.yaml at its top, or in a single folder at its top.]
@@ -1341,7 +1341,7 @@
 
 [It holds a file it cannot unpack safely: {name}.]
 	{
-	zh-Hant=其中有無法安全解壓的檔案：{name}。;
+	zh-Hant=其中有無法安全解壓縮的檔案：{name}。;
 	}
 
 [It holds two names that differ only in case: {name}.]
@@ -1361,17 +1361,17 @@
 
 [It holds a file packed in a way it cannot unpack: {name}. Pack it again with standard (deflate) compression.]
 	{
-	zh-Hant=其中有以無法解壓的方式打包的檔案：{name}。請用標準（deflate）壓縮重新打包。;
+	zh-Hant=其中有以無法解壓縮的方式打包的檔案：{name}。請用標準（deflate）壓縮重新打包。;
 	}
 
 [It unpacks to {size}, more than the {limit} a mod may take.]
 	{
-	zh-Hant=解壓後為{size}，超過了模組可占用的{limit}。;
+	zh-Hant=解壓縮後為{size}，超過了模組可占用的{limit}。;
 	}
 
 [It unpacks to {size} from {packed}, far more than a mod's files take.]
 	{
-	zh-Hant=從{packed}解壓後為{size}，遠超模組檔案應有的大小。;
+	zh-Hant=從{packed}解壓縮後為{size}，遠超模組檔案應有的大小。;
 	}
 
 [It holds more than {limit} folders, more than a mod may take.]
@@ -1476,7 +1476,7 @@
 
 [The demo's unpacked data]
 	{
-	zh-Hant=試玩版解壓後的資料;
+	zh-Hant=試玩版解壓縮後的資料;
 	}
 
 [Not found]
@@ -1521,7 +1521,7 @@
 
 [installer recognised by its size; checked when it is unpacked]
 	{
-	zh-Hant=已按大小識別安裝程式；解壓時檢查;
+	zh-Hant=已按大小識別安裝程式；解壓縮時檢查;
 	}
 
 [no longer used now that the full game is here]
@@ -1726,7 +1726,7 @@
 
 [The game plays without it.]
 	{
-	zh-Hant=沒有它遊戲也能運行。;
+	zh-Hant=沒有它遊戲也能執行。;
 	}
 
 [Saved games that use its units cannot be loaded without it, and shared games need the same files on every machine.]
@@ -1746,12 +1746,12 @@
 
 [Add files]
 	{
-	zh-Hant=添加檔案;
+	zh-Hant=新增檔案;
 	}
 
 [Expansions, extra maps and mods are added beside what is there; nothing already there is replaced.]
 	{
-	zh-Hant=資料片、額外地圖和模組會添加到現有檔案旁；不會替換已有的任何內容。;
+	zh-Hant=資料片、額外地圖和模組會加到現有檔案旁；不會替換已有的任何內容。;
 	}
 
 [From the next start]
@@ -1766,27 +1766,27 @@
 
 [The new game files are used from the next start of Open Annihilation. Adding or removing files waits until then.]
 	{
-	zh-Hant=新遊戲檔案將從Open Annihilation下次啟動起使用。在此之前無法添加或刪除檔案。;
+	zh-Hant=新遊戲檔案將從Open Annihilation下次啟動起使用。在此之前無法新增或刪除檔案。;
 	}
 
 [Copying stopped. Nothing was added.]
 	{
-	zh-Hant=複製已停止。未添加任何內容。;
+	zh-Hant=複製已停止。未新增任何內容。;
 	}
 
 [Copying went on while Open Annihilation was away]
 	{
-	zh-Hant=Open Annihilation不在前臺時複製仍在繼續;
+	zh-Hant=Open Annihilation在背景時複製仍在繼續;
 	}
 
 [Copying paused while Open Annihilation was away and has started again]
 	{
-	zh-Hant=Open Annihilation不在前臺時複製曾暫停，現已重新開始;
+	zh-Hant=Open Annihilation在背景時複製曾暫停，現已重新開始;
 	}
 
 [1 file was added]
 	{
-	zh-Hant=已添加1個檔案;
+	zh-Hant=已新增1個檔案;
 	}
 
 [Mod: {name}]
@@ -1831,7 +1831,7 @@
 
 [{file} is not the release of the Total Annihilation demo (1997) that Open Annihilation recognises. Installers of the full game are Windows programs, which Open Annihilation never runs: install the game on a computer, then copy its folder.]
 	{
-	zh-Hant={file}不是Open Annihilation能識別的橫掃千軍試玩版（1997）。完整遊戲的安裝程式是Windows程式，Open Annihilation從不運行它們：請在電腦上安裝遊戲，然後複製其資料夾。;
+	zh-Hant={file}不是Open Annihilation能識別的橫掃千軍試玩版（1997）。完整遊戲的安裝程式是Windows程式，Open Annihilation從不執行它們：請在電腦上安裝遊戲，然後複製其資料夾。;
 	}
 
 [Not enough space on this {device}]
@@ -1931,7 +1931,7 @@
 
 [The demo's unpacked data ({size}) is no longer used.]
 	{
-	zh-Hant=試玩版解壓後的資料（{size}）已不再使用。;
+	zh-Hant=試玩版解壓縮後的資料（{size}）已不再使用。;
 	}
 
 [Remove {name} ({size})?]
@@ -1941,7 +1941,7 @@
 
 [Remove every game file from this {device} ({size})? Saved games and settings stay. The game cannot start until you add the files again.]
 	{
-	zh-Hant=刪除此{device}上的所有遊戲檔案（{size}）？存檔和設定保持不變。重新添加檔案之前，遊戲無法啟動。;
+	zh-Hant=刪除此{device}上的所有遊戲檔案（{size}）？存檔和設定保持不變。重新加入檔案之前，遊戲無法啟動。;
 	}
 
 [Copying from {location} stopped at {done} of {total}. Choose the same folder to continue; what was copied is kept.]
@@ -1966,17 +1966,17 @@
 
 [{n} files were added]
 	{
-	zh-Hant=已添加{n}個檔案;
+	zh-Hant=已新增{n}個檔案;
 	}
 
 [1 file was added from {source}]
 	{
-	zh-Hant=已從{source}添加1個檔案;
+	zh-Hant=已從{source}新增1個檔案;
 	}
 
 [{n} files were added from {source}]
 	{
-	zh-Hant=已從{source}添加{n}個檔案;
+	zh-Hant=已從{source}新增{n}個檔案;
 	}
 
 [{added}; {name} is there already and was kept.]
@@ -2056,7 +2056,7 @@
 
 [Add your Total Annihilation files]
 	{
-	zh-Hant=添加你的橫掃千軍檔案;
+	zh-Hant=新增你的橫掃千軍檔案;
 	}
 
 [You need the folder of an installed copy of Total Annihilation, the one that holds totala1.hpi: about 1.1 GB with both expansions and the music. Installers of the full game are Windows programs and cannot be used here; install the game on a computer and bring its folder.]
@@ -2071,7 +2071,7 @@
 
 [OA settings › Game files adds an expansion or removes the files later.]
 	{
-	zh-Hant=以後可在OA設定 › 遊戲檔案中添加資料片或刪除檔案。;
+	zh-Hant=以後可在OA設定 › 遊戲檔案中新增資料片或刪除檔案。;
 	}
 
 [Looking at the file]
@@ -2201,7 +2201,7 @@
 
 [Add files…]
 	{
-	zh-Hant=添加檔案……;
+	zh-Hant=新增檔案……;
 	}
 
 [Replace the game files…]
@@ -2236,12 +2236,12 @@
 
 [Choose the installer of the Total Annihilation demo (1997). The game recognises it, never runs it, and unpacks its {size} of game data.]
 	{
-	zh-Hant=選擇橫掃千軍試玩版（1997）的安裝程式。遊戲會識別它但不會運行它，並解壓其中{size}的遊戲資料。;
+	zh-Hant=選擇橫掃千軍試玩版（1997）的安裝程式。遊戲會識別它但不會執行它，並解壓縮其中{size}的遊戲資料。;
 	}
 
 [The demo's installer: recognised, never run, {size} unpacked.]
 	{
-	zh-Hant=試玩版安裝程式：只識別、不運行，解壓{size}。;
+	zh-Hant=試玩版安裝程式：只識別、不執行，解壓縮{size}。;
 	}
 
 [Copied onto this {device} once from your own copy. Nothing is downloaded.]
@@ -2251,7 +2251,7 @@
 
 [Open Annihilation plays the game from your own copy, as it does on a computer. It comes with no game data and downloads nothing: the files are copied onto this {device} once and stay here.]
 	{
-	zh-Hant=Open Annihilation使用你自己的遊戲副本運行遊戲，與在電腦上一樣。它不附帶任何遊戲資料，也不下載任何內容：檔案一次性複製到此{device}並儲存在這裡。;
+	zh-Hant=Open Annihilation使用你自己的遊戲副本執行遊戲，與在電腦上一樣。它不附帶任何遊戲資料，也不下載任何內容：檔案一次性複製到此{device}並儲存在這裡。;
 	}
 
 [{size} free on this {device}.]
@@ -2316,7 +2316,7 @@
 
 [Unpacking the demo's game data ({size})…]
 	{
-	zh-Hant=正在解壓試玩版的遊戲資料（{size}）……;
+	zh-Hant=正在解壓縮試玩版的遊戲資料（{size}）……;
 	}
 
 [Uses {size} on this {device} · {free} free.]
@@ -2336,7 +2336,7 @@
 
 [{file} could not be opened, so the game plays without it: it may be damaged. Copy it again from the original.]
 	{
-	zh-Hant=無法打開{file}，因此遊戲將在沒有它的情況下運行：它可能已損壞。請從原始副本重新複製。;
+	zh-Hant=無法打開{file}，因此遊戲將在沒有它的情況下執行：它可能已損壞。請從原始副本重新複製。;
 	}
 
 [The folder that was there before is kept as Total Annihilation (old), {size}.]
@@ -2416,12 +2416,12 @@
 
 [{n} byte]
 	{
-	zh-Hant={n}字節;
+	zh-Hant={n}位元組;
 	}
 
 [{n} bytes]
 	{
-	zh-Hant={n}字節;
+	zh-Hant={n}位元組;
 	}
 
 [about {n} minutes left]
@@ -2456,7 +2456,7 @@
 
 [Add the missing files]
 	{
-	zh-Hant=添加缺失的檔案;
+	zh-Hant=新增缺少的檔案;
 	}
 
 [BACK]
@@ -2556,17 +2556,17 @@
 
 [on this device or anywhere the system's file picker reaches]
 	{
-	zh-Hant=此設備上或系統檔案選擇器能訪問的任何位置;
+	zh-Hant=此裝置上或系統檔案選擇器能存取的任何位置;
 	}
 
 [anywhere the file picker reaches]
 	{
-	zh-Hant=檔案選擇器能訪問的任何位置;
+	zh-Hant=檔案選擇器能存取的任何位置;
 	}
 
 [Free up space on this device]
 	{
-	zh-Hant=釋放此設備上的空間;
+	zh-Hant=釋放此裝置上的空間;
 	}
 
 [In your file manager: Open Annihilation's own folder › Total Annihilation]
@@ -2661,7 +2661,7 @@
 
 [MOD FILES MISSING]
 	{
-	zh-Hant=模組檔案缺失;
+	zh-Hant=缺少模組檔案;
 	}
 
 [OPEN MOD FOLDER]
@@ -2691,12 +2691,12 @@
 
 [Its games can't start until the mod's files are added to its folder:]
 	{
-	zh-Hant=在將模組檔案添加到其資料夾之前，無法開始其遊戲：;
+	zh-Hant=在將模組檔案加入其資料夾之前，無法開始其遊戲：;
 	}
 
 [Its games still start. Add the missing files to its folder to show them:]
 	{
-	zh-Hant=其遊戲仍可開始。將缺失的檔案添加到其資料夾即可顯示它們：;
+	zh-Hant=其遊戲仍可開始。將缺少的檔案加入其資料夾即可顯示它們：;
 	}
 
 [Income Multipliers]
@@ -2716,7 +2716,7 @@
 
 [Factory Tick Filter]
 	{
-	zh-Hant=工廠周期過濾;
+	zh-Hant=工廠週期過濾;
 	}
 
 [Commander Builder Limit]
@@ -2771,7 +2771,7 @@
 
 [Reclaim Cursor on Any Unit]
 	{
-	zh-Hant=任意單位顯示回收光標;
+	zh-Hant=任意單位顯示回收游標;
 	}
 
 [Resurrectors Reclaim Wrecks]
@@ -2871,7 +2871,7 @@
 
 [Several Local AI Players]
 	{
-	zh-Hant=多個本地電腦玩家;
+	zh-Hant=多個本機電腦玩家;
 	}
 
 [AI Player Names]
@@ -2961,7 +2961,7 @@
 
 [AI and Control Cheats]
 	{
-	zh-Hant=電腦與控製作弊;
+	zh-Hant=電腦與控制作弊;
 	}
 
 [LOS Type Cheat]
@@ -2986,7 +2986,7 @@
 
 [Chat Extension Channel]
 	{
-	zh-Hant=聊天擴展頻道;
+	zh-Hant=聊天擴充頻道;
 	}
 
 [Version Check]
@@ -3011,7 +3011,7 @@
 
 [Keep Remote Player Colours]
 	{
-	zh-Hant=保留遠程玩家顏色;
+	zh-Hant=保留遠端玩家顏色;
 	}
 
 [Clear Session Description]
@@ -3101,7 +3101,7 @@
 
 [Veterancy Label]
 	{
-	zh-Hant=老兵標簽;
+	zh-Hant=老兵標籤;
 	}
 
 [Map Features Always Drawn]
@@ -3136,7 +3136,7 @@
 
 [Audio]
 	{
-	zh-Hant=音頻;
+	zh-Hant=音訊;
 	}
 
 [Display Modes]
@@ -3146,7 +3146,7 @@
 
 [External Exports]
 	{
-	zh-Hant=外部導出;
+	zh-Hant=外部匯出;
 	}
 
 [AI]
@@ -3616,7 +3616,7 @@
 
 [STORE: stores the selection as the lowest free group.]
 	{
-	zh-Hant=存儲：將選中單位存為編號最小的空閒編隊。;
+	zh-Hant=存入：將選中單位存為編號最小的空閒編隊。;
 	}
 
 [Group: tap to select it, tap again to centre on it, hold to store the selection in it.]
@@ -3636,7 +3636,7 @@
 
 [CHAT: writes a message to the other players.]
 	{
-	zh-Hant=聊天：給其他玩家發送訊息。;
+	zh-Hant=聊天：給其他玩家傳送訊息。;
 	}
 
 [CENTRE: centres the view on the selected unit.]
@@ -3781,7 +3781,7 @@
 
 [STORE]
 	{
-	zh-Hant=存儲;
+	zh-Hant=存入;
 	}
 
 [PAUSE]
@@ -3816,7 +3816,7 @@
 
 [DRAG TO MOVE · DOUBLE-TAP OR HOLD TO PLACE]
 	{
-	zh-Hant=拖動以移動 · 雙擊或長按以放置;
+	zh-Hant=拖曳以移動 · 雙擊或長按以放置;
 	}
 
 [RELEASE]
@@ -4002,7 +4002,7 @@
 	}
 [Timeout: reject {player} ({yes} yes/{no} no/{voters}, {seconds}s)]
 	{
-	zh-Hant=超時：拒絕{player}（{yes}贊成/{no}反對/{voters}，{seconds}秒）;
+	zh-Hant=逾時：拒絕{player}（{yes}贊成/{no}反對/{voters}，{seconds}秒）;
 	}
 [{player} rejected]
 	{
@@ -4113,12 +4113,12 @@
 
 [Search mods, authors, tags]
 	{
-	zh-Hant=搜尋模組、作者、標簽;
+	zh-Hant=搜尋模組、作者、標籤;
 	}
 
 [Search maps, authors, tags]
 	{
-	zh-Hant=搜尋地圖、作者、標簽;
+	zh-Hant=搜尋地圖、作者、標籤;
 	}
 
 [Search languages]
@@ -4138,7 +4138,7 @@
 
 [Tag: {tag} ({count})]
 	{
-	zh-Hant=標簽：{tag}（{count}）;
+	zh-Hant=標籤：{tag}（{count}）;
 	}
 
 [{tag} ({count})]
@@ -4148,7 +4148,7 @@
 
 [TAGS]
 	{
-	zh-Hant=標簽;
+	zh-Hant=標籤;
 	}
 
 [{count} update]
@@ -4173,7 +4173,7 @@
 
 [Nothing matches "{query}".]
 	{
-	zh-Hant=沒有與“{query}”匹配的內容。;
+	zh-Hant=沒有與“{query}”相符的內容。;
 	}
 
 [No updates.]
@@ -4318,7 +4318,7 @@
 
 [Verifying]
 	{
-	zh-Hant=正在校驗;
+	zh-Hant=正在驗證;
 	}
 
 [Installing]
@@ -4548,7 +4548,7 @@
 
 [Verifying {name}]
 	{
-	zh-Hant=正在校驗{name};
+	zh-Hant=正在驗證{name};
 	}
 
 [Checking {name}]
@@ -4588,7 +4588,7 @@
 
 [verifying]
 	{
-	zh-Hant=正在校驗;
+	zh-Hant=正在驗證;
 	}
 
 [checking]
@@ -4790,7 +4790,7 @@
 
 [The folder cannot be made.]
 	{
-	zh-Hant=無法創建該資料夾。;
+	zh-Hant=無法建立該資料夾。;
 	}
 
 [AVAILABLE TO DOWNLOAD]
@@ -4940,7 +4940,7 @@
 
 [Built in]
 	{
-	zh-Hant=內置;
+	zh-Hant=內建;
 	}
 
 [{n} package]
@@ -5000,7 +5000,7 @@
 
 [UNDO]
 	{
-	zh-Hant=撤銷;
+	zh-Hant=復原;
 	}
 
 [Removed when you press OK]
@@ -5202,7 +5202,7 @@
 
 [GET MAP]
 	{
-	zh-Hant=獲取地圖;
+	zh-Hant=取得地圖;
 	}
 
 [{pack} {version} · {size} from {registry}]
@@ -5212,7 +5212,7 @@
 
 [Add {registry} to get {pack}]
 	{
-	zh-Hant=添加{registry}以獲取{pack};
+	zh-Hant=新增{registry}以取得{pack};
 	}
 
 [You have release {mine} of {pack}; the host plays release {theirs}.]
@@ -5237,7 +5237,7 @@
 
 [Couldn't get {pack}: {reason}]
 	{
-	zh-Hant=無法獲取{pack}：{reason};
+	zh-Hant=無法取得{pack}：{reason};
 	}
 
 [NOT INSTALLED]
@@ -5362,12 +5362,12 @@
 
 [It unpacks to {size}, more than the {limit} a map pack may take.]
 	{
-	zh-Hant=解壓後為{size}，超過了地圖包可占用的{limit}。;
+	zh-Hant=解壓縮後為{size}，超過了地圖包可占用的{limit}。;
 	}
 
 [It unpacks to {size} from {packed}, far more than a map pack's files take.]
 	{
-	zh-Hant=從{packed}解壓後為{size}，遠超地圖包檔案應有的大小。;
+	zh-Hant=從{packed}解壓縮後為{size}，遠超地圖包檔案應有的大小。;
 	}
 
 [It holds more than {limit} folders, more than a map pack may take.]
@@ -5522,7 +5522,7 @@
 
 [Its warm-up text cannot be read.]
 	{
-	zh-Hant=無法讀取其預熱文本。;
+	zh-Hant=無法讀取其預熱文字。;
 	}
 
 [A table in the pack does not parse.]
@@ -5617,7 +5617,7 @@
 
 [Checked against the keys you trust for {name}]
 	{
-	zh-Hant=已用你信任的{name}密鑰核對;
+	zh-Hant=已用你信任的{name}金鑰核對;
 	}
 
 [Checking {address}…]
@@ -5685,7 +5685,7 @@
 
 [Get]
 	{
-	zh-Hant=獲取;
+	zh-Hant=取得;
 	}
 
 [Cancel download]
@@ -5760,7 +5760,7 @@
 
 [Get language packs, mods and map packs from Core Prime.]
 	{
-	zh-Hant=從Core Prime獲取語言包、模組和地圖包。;
+	zh-Hant=從Core Prime取得語言包、模組和地圖包。;
 	}
 
 [Lists of what is new are checked as the game starts and when the Library opens.]
@@ -5770,7 +5770,7 @@
 
 [A random install ID, one per registry, is sent only when downloading from that registry.]
 	{
-	zh-Hant=每個內容源各有一個隨機安裝ID，僅在從該內容源下載時才會發送。;
+	zh-Hant=每個內容源各有一個隨機安裝ID，僅在從該內容源下載時才會傳送。;
 	}
 
 [Your install ID]
@@ -5780,7 +5780,7 @@
 
 [A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
 	{
-	zh-Hant=一個128位的隨機數，在你首次從某個內容源下載時生成，而不是在遊戲啟動時。每個要求它的內容源各有一個。Core Prime會要求一個。只在向該內容源請求下載時發送。關閉後即忘記它，來自該內容源的下載也會停止。內置語言和你打開的檔案仍可使用。;
+	zh-Hant=一個128位的隨機數，在你首次從某個內容源下載時生成，而不是在遊戲啟動時。每個要求它的內容源各有一個。Core Prime會要求一個。只在向該內容源請求下載時傳送。關閉後即忘記它，來自該內容源的下載也會停止。內建語言和你打開的檔案仍可使用。;
 	}
 
 [Turn on online features]
@@ -5825,7 +5825,7 @@
 
 [Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
 	{
-	zh-Hant=獲取、更新並切換模組、地圖包和語言。數字統計你添加的每個內容包：模組、地圖包、語言包和資料片。;
+	zh-Hant=取得、更新並切換模組、地圖包和語言。數字統計你新增的每個內容包：模組、地圖包、語言包和資料片。;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5835,7 +5835,7 @@
 
 [The Library is where you get mods, map packs and languages. Settings is where you change how Open Annihilation looks and plays. Everything else on this menu is the game's own.]
 	{
-	zh-Hant=資源庫用來獲取模組、地圖包和語言。設定用來改變Open Annihilation的外觀與玩法。此選單上的其餘項都屬於遊戲本身。;
+	zh-Hant=資源庫用來取得模組、地圖包和語言。設定用來改變Open Annihilation的外觀與玩法。此選單上的其餘項都屬於遊戲本身。;
 	}
 
 [Engine Limits]
@@ -5920,7 +5920,7 @@
 
 [The system takes these file types from the app.]
 	{
-	zh-Hant=這些檔案類型由系統從應用讀取。;
+	zh-Hant=這些檔案類型由系統從應用程式讀取。;
 	}
 
 [and]
@@ -5940,7 +5940,7 @@
 
 [This system reads HTTPS registries over HTTP.]
 	{
-	zh-Hant=此系統通過HTTP讀取HTTPS內容源。;
+	zh-Hant=此系統透過HTTP讀取HTTPS內容源。;
 	}
 
 [Registries are in the Library.]
@@ -5960,7 +5960,7 @@
 
 [{language} · built in]
 	{
-	zh-Hant={language} · 內置;
+	zh-Hant={language} · 內建;
 	}
 
 [Coverage {percent}%]
@@ -6080,27 +6080,27 @@
 
 [Signing key]
 	{
-	zh-Hant=簽名密鑰;
+	zh-Hant=簽名金鑰;
 	}
 
 [Signing keys]
 	{
-	zh-Hant=簽名密鑰;
+	zh-Hant=簽名金鑰;
 	}
 
 [built in]
 	{
-	zh-Hant=內置;
+	zh-Hant=內建;
 	}
 
 [added by you]
 	{
-	zh-Hant=由你添加;
+	zh-Hant=由你新增;
 	}
 
 [No signing key]
 	{
-	zh-Hant=沒有簽名密鑰;
+	zh-Hant=沒有簽名金鑰;
 	}
 
 [Map packs can't be uninstalled during a game.]
@@ -6120,7 +6120,7 @@
 
 [No registry lists it, so the Library cannot get it again.]
 	{
-	zh-Hant=沒有內容源列出它，因此資源庫無法再次獲取。;
+	zh-Hant=沒有內容源列出它，因此資源庫無法再次取得。;
 	}
 
 [The game is shown in {name}. Choose another language in Settings › Language first, then uninstall it.]
@@ -6155,12 +6155,12 @@
 
 [It is still copied, so it can be fixed in your file manager; the Library's Mods tab plays only mods that work.]
 	{
-	zh-Hant=它仍會被複製，以便在檔案管理器中修復；資源庫的“模組”頁只能運行可用的模組。;
+	zh-Hant=它仍會被複製，以便在檔案管理器中修復；資源庫的“模組”頁只能執行可用的模組。;
 	}
 
 [Built into the game]
 	{
-	zh-Hant=內置於遊戲;
+	zh-Hant=內建於遊戲;
 	}
 
 [Close]
@@ -6175,7 +6175,7 @@
 
 [No installed map matches.]
 	{
-	zh-Hant=沒有已安裝的地圖與之匹配。;
+	zh-Hant=沒有已安裝的地圖與之相符。;
 	}
 
 [{shown} of {all}]
@@ -6223,17 +6223,17 @@
 
 [A drag draws a selection box; two fingers scroll the map.]
 	{
-	zh-Hant=拖動繪製選擇框；雙指滾動地圖。;
+	zh-Hant=拖曳繪製選擇框；雙指捲動地圖。;
 	}
 
 [A drag scrolls the map; hold, then drag, for a selection box.]
 	{
-	zh-Hant=拖動滾動地圖；長按後拖動繪製選擇框。;
+	zh-Hant=拖曳捲動地圖；長按後拖曳繪製選擇框。;
 	}
 
 [A middle click pans the view towards the pointer until you click or press a key.]
 	{
-	zh-Hant=中鍵單擊會把視野移向指針，直到你點擊或按下按鍵。;
+	zh-Hant=中鍵單擊會把視野移向指標，直到你點擊或按下按鍵。;
 	}
 
 [A tapped QUEUE, ADD or x5 stays on until it is tapped again.]
@@ -6258,7 +6258,7 @@
 
 [After restoring this {device} from a backup, add the game files again.]
 	{
-	zh-Hant=從備份恢復此{device}後，請重新添加遊戲檔案。;
+	zh-Hant=從備份恢復此{device}後，請重新加入遊戲檔案。;
 	}
 
 [All files match]
@@ -6278,7 +6278,7 @@
 
 [Automatic: a selection box on a tablet, scrolling on a phone.]
 	{
-	zh-Hant=自動：平板上為框選，手機上為滾動。;
+	zh-Hant=自動：平板上為框選，手機上為捲動。;
 	}
 
 [B]
@@ -6418,7 +6418,7 @@
 
 [Documents]
 	{
-	zh-Hant=文檔;
+	zh-Hant=文件;
 	}
 
 [Dots farther out than 1/12 of normal size. Closer in, units are drawn as models.]
@@ -6543,7 +6543,7 @@
 
 [Full screen at this size, or a window of it. Applies when you press OK.]
 	{
-	zh-Hant=以此尺寸全屏顯示，或使用同尺寸視窗。按“確定”後生效。;
+	zh-Hant=以此尺寸全螢幕顯示，或使用同尺寸視窗。按“確定”後生效。;
 	}
 
 [GAME CONTENT]
@@ -6633,7 +6633,7 @@
 
 [How large the mouse cursor is drawn. 100% is the original game's size.]
 	{
-	zh-Hant=滑鼠指針繪製的大小。100%為原版遊戲的大小。;
+	zh-Hant=滑鼠指標繪製的大小。100%為原版遊戲的大小。;
 	}
 
 [INSTALLING EXPANSION]
@@ -6648,17 +6648,17 @@
 
 [In to 2x normal size at most. The wheel, a pinch and a controller stop there.]
 	{
-	zh-Hant=最多放大到正常大小的2倍。滾輪、雙指縮放和手柄都止於此。;
+	zh-Hant=最多放大到正常大小的2倍。滾輪、雙指縮放和控制器都止於此。;
 	}
 
 [In to 3x normal size at most. The wheel, a pinch and a controller stop there.]
 	{
-	zh-Hant=最多放大到正常大小的3倍。滾輪、雙指縮放和手柄都止於此。;
+	zh-Hant=最多放大到正常大小的3倍。滾輪、雙指縮放和控制器都止於此。;
 	}
 
 [In to 4x normal size at most. The wheel, a pinch and a controller stop there.]
 	{
-	zh-Hant=最多放大到正常大小的4倍。滾輪、雙指縮放和手柄都止於此。;
+	zh-Hant=最多放大到正常大小的4倍。滾輪、雙指縮放和控制器都止於此。;
 	}
 
 [Install the expansion {name}?]
@@ -6703,7 +6703,7 @@
 
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
-	zh-Hant=左右功能互換：左觸控板控制指針，右觸控板移動地圖，扳機鍵和背鍵互換。;
+	zh-Hant=左右功能互換：左觸控板控制指標，右觸控板移動地圖，扳機鍵和背鍵互換。;
 	}
 
 [Modern fonts for in-game text, including internationalization.]
@@ -6743,12 +6743,12 @@
 
 [Never closer than normal size. The wheel, a pinch and a controller stop there.]
 	{
-	zh-Hant=放大不超過正常大小。滾輪、雙指縮放和手柄都止於此。;
+	zh-Hant=放大不超過正常大小。滾輪、雙指縮放和控制器都止於此。;
 	}
 
 [Not added]
 	{
-	zh-Hant=未添加;
+	zh-Hant=未新增;
 	}
 
 [Nothing is installed and your files are not changed.]
@@ -6763,7 +6763,7 @@
 
 [OA plays from its own copy in Documents › Open Annihilation. The installation is not used or changed.]
 	{
-	zh-Hant=OA從Documents › Open Annihilation中的副本運行，不會使用或更改原有安裝。;
+	zh-Hant=OA從Documents › Open Annihilation中的副本執行，不會使用或更改原有安裝。;
 	}
 
 [Open]
@@ -6933,7 +6933,7 @@
 
 [The game OA plays. Mods, maps and languages say which base games they work with.]
 	{
-	zh-Hant=OA所運行的遊戲。模組、地圖和語言會寫明它們適用於哪些基礎遊戲。;
+	zh-Hant=OA所執行的遊戲。模組、地圖和語言會寫明它們適用於哪些基礎遊戲。;
 	}
 
 [The game cannot start until the content matches.]
@@ -6958,7 +6958,7 @@
 
 [The game still plays with these files, but network games with other players may not start, and recordings may not replay the same. Copy the content again from another source to fix it.]
 	{
-	zh-Hant=遊戲仍能用這些檔案運行，但與其他玩家的網路遊戲可能無法開始，錄影回放也可能不一致。請從其他來源重新複製這些內容來修復。;
+	zh-Hant=遊戲仍能用這些檔案執行，但與其他玩家的網路遊戲可能無法開始，錄影回放也可能不一致。請從其他來源重新複製這些內容來修復。;
 	}
 
 [The game's own text and unit names, where its data has them in the language.]
@@ -6988,7 +6988,7 @@
 
 [The minimap and the thumb controls on the right, the orders on the left.]
 	{
-	zh-Hant=小地圖和拇指控件在右側，命令在左側。;
+	zh-Hant=小地圖和拇指控制項在右側，命令在左側。;
 	}
 
 [The mod was unloaded because an expansion it needs is off. The game plays with No Mod.]
@@ -6998,27 +6998,27 @@
 
 [The pointer leaves a window's edge, as before.]
 	{
-	zh-Hant=指針會離開視窗邊緣，與以往一樣。;
+	zh-Hant=指標會離開視窗邊緣，與以往一樣。;
 	}
 
 [The pointer rests on the edge so the view scrolls.]
 	{
-	zh-Hant=指針停在邊緣上，視野隨之滾動。;
+	zh-Hant=指標停在邊緣上，視野隨之捲動。;
 	}
 
 [The right stick moves the pointer and the left stick the map.]
 	{
-	zh-Hant=右搖桿移動指針，左搖桿移動地圖。;
+	zh-Hant=右搖桿移動指標，左搖桿移動地圖。;
 	}
 
 [The right stick moves the pointer, as in the Sticks scheme.]
 	{
-	zh-Hant=右搖桿移動指針，與搖桿方案相同。;
+	zh-Hant=右搖桿移動指標，與搖桿方案相同。;
 	}
 
 [The right trackpad points and the left one moves the map; a pad without trackpads plays Sticks.]
 	{
-	zh-Hant=右觸控板控制指針，左觸控板移動地圖；沒有觸控板的手柄使用搖桿方案。;
+	zh-Hant=右觸控板控制指標，左觸控板移動地圖；沒有觸控板的控制器使用搖桿方案。;
 	}
 
 [The side panel and bars grow with the window, up to twice the original game's size.]
@@ -7043,7 +7043,7 @@
 
 [The size of the touch controls; the game's own screens keep theirs.]
 	{
-	zh-Hant=觸控控件的大小；遊戲自身的介面保持原有大小。;
+	zh-Hant=觸控控制項的大小；遊戲自身的介面保持原有大小。;
 	}
 
 [The view stays on the map, as the game kept it. With more than the map in view, it is centred.]
@@ -7078,7 +7078,7 @@
 
 [This run names its content, so it cannot switch.]
 	{
-	zh-Hant=本次運行指定了內容，因此無法切換。;
+	zh-Hant=本次執行指定了內容，因此無法切換。;
 	}
 
 [This save needs other content]
@@ -7168,7 +7168,7 @@
 
 [Up and down zoom about the pointer; a flick left or right turns the build page while building.]
 	{
-	zh-Hant=上下推動以指針為中心縮放；左右輕掃則在建造時翻動建造頁。;
+	zh-Hant=上下推動以指標為中心縮放；左右輕掃則在建造時翻動建造頁。;
 	}
 
 [Up to a quarter of the battlefield past the map's edges, however the view moves.]
@@ -7178,7 +7178,7 @@
 
 [Up to half the battlefield past the map's edges; a zoom keeps the ground under the pointer.]
 	{
-	zh-Hant=最多一半的戰場可顯示在地圖邊緣之外；縮放時指針下的地面保持不動。;
+	zh-Hant=最多一半的戰場可顯示在地圖邊緣之外；縮放時指標下的地面保持不動。;
 	}
 
 [Use the system picker…]
@@ -7233,12 +7233,12 @@
 
 [At 0.0 the edge never holds.]
 	{
-	zh-Hant=設為0.0時，邊緣從不留住指針。;
+	zh-Hant=設為0.0時，邊緣從不留住指標。;
 	}
 
 [How firmly Sticky holds the pointer at the edge.]
 	{
-	zh-Hant=貼邊模式在邊緣留住指針的力度。;
+	zh-Hant=貼邊模式在邊緣留住指標的力度。;
 	}
 
 [Needs Sticky]
@@ -7248,7 +7248,7 @@
 
 [The pointer stays in the window while you play.]
 	{
-	zh-Hant=遊戲時指針不會離開視窗。;
+	zh-Hant=遊戲時指標不會離開視窗。;
 	}
 
 [X]
@@ -7298,7 +7298,7 @@
 
 [macOS asks once before an app reads Desktop, Documents or Downloads.]
 	{
-	zh-Hant=macOS會在應用讀取桌面、文檔或“下載”前詢問一次。;
+	zh-Hant=macOS會在應用程式讀取桌面、文件或“下載”前詢問一次。;
 	}
 
 [microSD card]
@@ -7313,7 +7313,7 @@
 
 [not added]
 	{
-	zh-Hant=未添加;
+	zh-Hant=未新增;
 	}
 
 [{count} file differs]
@@ -7438,7 +7438,7 @@
 
 [Applying your changes]
 	{
-	zh-Hant=正在應用你的更改;
+	zh-Hant=正在套用你的更改;
 	}
 
 [Checking your copy of Total Annihilation]
@@ -7483,7 +7483,7 @@
 
 [No names match.]
 	{
-	zh-Hant=沒有匹配的名稱。;
+	zh-Hant=沒有相符的名稱。;
 	}
 
 [Skirmish players]
@@ -7537,7 +7537,7 @@
 
 [The command line chose this run's mod, which needs {names}.]
 	{
-	zh-Hant=本次運行的模組由命令行指定，該模組需要{names}。;
+	zh-Hant=本次執行的模組由命令列指定，該模組需要{names}。;
 	}
 
 [This launch plays other content than the game plays now. Quit Open Annihilation, then open the file again.]
@@ -7578,7 +7578,7 @@
 
 [{file}, from {bundle}, is {size} bytes. It should be {expected}.]
 	{
-	zh-Hant={file}（{bundle}）為{size}字節，應為{expected}字節。;
+	zh-Hant={file}（{bundle}）為{size}位元組，應為{expected}位元組。;
 	}
 
 [Open Annihilation needs a fresh Total Annihilation install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
@@ -7593,7 +7593,7 @@
 
 [{file} left out: {size} bytes, not {expected}]
 	{
-	zh-Hant={file}已排除：{size}字節，而非{expected}字節;
+	zh-Hant={file}已排除：{size}位元組，而非{expected}位元組;
 	}
 
 [{count} files left out for their size: {files}]
@@ -7627,12 +7627,12 @@
 
 [Get mutators]
 	{
-	zh-Hant=獲取變異器;
+	zh-Hant=取得變異器;
 	}
 
 [No mutators here yet. The Library on the main menu gets them.]
 	{
-	zh-Hant=這裡還沒有變異器。主選單的資源庫可以獲取它們。;
+	zh-Hant=這裡還沒有變異器。主選單的資源庫可以取得它們。;
 	}
 
 [Search mutators]
@@ -7642,7 +7642,7 @@
 
 [Search mutators, authors, tags]
 	{
-	zh-Hant=搜尋變異器、作者、標簽;
+	zh-Hant=搜尋變異器、作者、標籤;
 	}
 
 [No mutator matches these filters]
@@ -7872,7 +7872,7 @@
 
 [Disable]
 	{
-	zh-Hant=禁用;
+	zh-Hant=停用;
 	}
 
 [Gameplay]
@@ -8139,12 +8139,12 @@
 
 [Get {name}?]
 	{
-	zh-Hant=獲取{name}？;
+	zh-Hant=取得{name}？;
 	}
 
 [Getting {name} · {percent}%]
 	{
-	zh-Hant=正在獲取{name} · {percent}%;
+	zh-Hant=正在取得{name} · {percent}%;
 	}
 
 [Downloading {name} · {index} of {total}]
@@ -8343,12 +8343,12 @@
 
 [It unpacks to {size}, more than the {limit} a mutator may take.]
 	{
-	zh-Hant=解壓後為{size}，超過了變異器可占用的{limit}。;
+	zh-Hant=解壓縮後為{size}，超過了變異器可占用的{limit}。;
 	}
 
 [It unpacks to {size} from {packed}, far more than a mutator's files take.]
 	{
-	zh-Hant=解壓後為{size}（壓縮前為{packed}），遠超變異器檔案應有的大小。;
+	zh-Hant=解壓縮後為{size}（壓縮前為{packed}），遠超變異器檔案應有的大小。;
 	}
 
 [It needs {size} free, and the disk holding your Mutators folder has {free}.]
@@ -8378,14 +8378,14 @@
 
 [{name} is precompiled Lua. A mutator holds Lua source only.]
 	{
-	zh-Hant={name}是預編譯的Lua。變異器只能包含Lua源碼。;
+	zh-Hant={name}是預編譯的Lua。變異器只能包含Lua原始碼。;
 	}
 
 // The battle room's mutators.
 
 [GET MUTATORS]
 	{
-	zh-Hant=獲取變異器;
+	zh-Hant=取得變異器;
 	}
 
 [VIEW…]
@@ -8440,7 +8440,7 @@
 
 [*** You do not have {name}. GET MUTATORS downloads it from {registry}.]
 	{
-	zh-Hant=*** 缺少{name}。點“獲取變異器”從{registry}下載。;
+	zh-Hant=*** 缺少{name}。點“取得變異器”從{registry}下載。;
 	}
 
 [*** You do not have {names}.]
@@ -8450,7 +8450,7 @@
 
 [*** You do not have {names}. GET MUTATORS downloads them from {registry}.]
 	{
-	zh-Hant=*** 缺少{names}。點“獲取變異器”從{registry}下載它們。;
+	zh-Hant=*** 缺少{names}。點“取得變異器”從{registry}下載它們。;
 	}
 
 [Different from the host: another release of {name}.]
@@ -8470,7 +8470,7 @@
 
 [The game cannot start until {player} gets it, or the host turns it off.]
 	{
-	zh-Hant=要等{player}獲取它，或主持者將其關閉，遊戲才能開始。;
+	zh-Hant=要等{player}取得它，或主持者將其關閉，遊戲才能開始。;
 	}
 
 [Waiting for {player}: {name}]
@@ -8507,7 +8507,7 @@
 
 [Search brains, authors, tags]
 	{
-	zh-Hant=搜尋大腦、作者、標簽;
+	zh-Hant=搜尋大腦、作者、標籤;
 	}
 
 [Levels]
@@ -8577,7 +8577,7 @@
 
 [Built in · Default]
 	{
-	zh-Hant=內置 · 預設;
+	zh-Hant=內建 · 預設;
 	}
 
 [Default]
@@ -8587,7 +8587,7 @@
 
 [Built-in computer player]
 	{
-	zh-Hant=內置電腦玩家;
+	zh-Hant=內建電腦玩家;
 	}
 
 [Open Annihilation's own computer player. It plays as Total Annihilation's does.]
@@ -8602,7 +8602,7 @@
 
 [It is your default computer player: new computer seats go back to the built-in player.]
 	{
-	zh-Hant=它是你的預設電腦玩家：新的電腦席位會回到內置玩家。;
+	zh-Hant=它是你的預設電腦玩家：新的電腦席位會回到內建玩家。;
 	}
 
 [· {reason}]
@@ -8624,12 +8624,12 @@
 
 [Built-in]
 	{
-	zh-Hant=內置;
+	zh-Hant=內建;
 	}
 
 [Built into Open Annihilation]
 	{
-	zh-Hant=內置於Open Annihilation;
+	zh-Hant=內建於Open Annihilation;
 	}
 
 [{brain} · {level}]
@@ -8669,12 +8669,12 @@
 
 [{name} cannot play this seat now, so it starts on the built-in player.]
 	{
-	zh-Hant={name}目前無法執掌此席位，因此改由內置玩家開始。;
+	zh-Hant={name}目前無法執掌此席位，因此改由內建玩家開始。;
 	}
 
 [No brains here yet. The Library on the main menu gets them.]
 	{
-	zh-Hant=這裡還沒有大腦。主選單的資源庫可以獲取它們。;
+	zh-Hant=這裡還沒有大腦。主選單的資源庫可以取得它們。;
 	}
 
 [Seat {n}]
@@ -8788,12 +8788,12 @@
 
 [It unpacks to {size}, more than the {limit} a brain may take.]
 	{
-	zh-Hant=解壓後為{size}，超過了大腦可占用的{limit}。;
+	zh-Hant=解壓縮後為{size}，超過了大腦可占用的{limit}。;
 	}
 
 [It unpacks to {size} from {packed}, far more than a brain's files take.]
 	{
-	zh-Hant=解壓後為{size}（壓縮前為{packed}），遠超大腦檔案應有的大小。;
+	zh-Hant=解壓縮後為{size}（壓縮前為{packed}），遠超大腦檔案應有的大小。;
 	}
 
 [It needs {size} free, and the disk holding your Brains folder has {free}.]
@@ -8828,7 +8828,7 @@
 
 [{name} is precompiled Lua. A brain holds Lua source only.]
 	{
-	zh-Hant={name}是預編譯的Lua。大腦只能包含Lua源碼。;
+	zh-Hant={name}是預編譯的Lua。大腦只能包含Lua原始碼。;
 	}
 
 [{name} is installed. Choose it for a computer player when you set up a game.]
@@ -8865,7 +8865,7 @@
 
 [Load with the built-in player?]
 	{
-	zh-Hant=改用內置玩家讀取？;
+	zh-Hant=改用內建玩家讀取？;
 	}
 
 [This saved game needs {name} {version}, which is not installed.]
@@ -8875,7 +8875,7 @@
 
 [Getting {name}: {percent}%]
 	{
-	zh-Hant=正在獲取{name}：{percent}%;
+	zh-Hant=正在取得{name}：{percent}%;
 	}
 
 [cannot check]
@@ -8975,7 +8975,7 @@
 
 [{player}'s GET MUTATORS button fetches release {release}.]
 	{
-	zh-Hant={player}的“獲取變異器”按鈕會下載版本{release}。;
+	zh-Hant={player}的“取得變異器”按鈕會下載版本{release}。;
 	}
 
 [{player}'s mutators gave a different result from yours, so the game would play differently on each machine.]
@@ -9002,7 +9002,7 @@
 
 [This was made with mutators, and this run plays none.]
 	{
-	zh-Hant=此內容製作時使用了變異器，而本次運行不使用任何變異器。;
+	zh-Hant=此內容製作時使用了變異器，而本次執行不使用任何變異器。;
 	}
 
 // Open Annihilation 0.8.5: the Mutators button and its lines.
@@ -9075,7 +9075,7 @@
 
 [Nanolathe glow]
 	{
-	zh-Hant=納米車床輝光;
+	zh-Hant=奈米車床輝光;
 	}
 
 [Wreck glow]
@@ -9173,7 +9173,7 @@
 
 [Build tab]
 	{
-	zh-Hant=建造標簽;
+	zh-Hant=建造標籤;
 	}
 
 [Cancel order]
@@ -9218,7 +9218,7 @@
 
 [Orders tab]
 	{
-	zh-Hant=命令標簽;
+	zh-Hant=命令標籤;
 	}
 
 [Starts or stops the countdown]
@@ -9243,12 +9243,12 @@
 
 [The BUILD tab]
 	{
-	zh-Hant=建造標簽;
+	zh-Hant=建造標籤;
 	}
 
 [The ORDERS tab]
 	{
-	zh-Hant=命令標簽;
+	zh-Hant=命令標籤;
 	}
 
 // Key bindings: Pointer.
@@ -9295,7 +9295,7 @@
 
 [Drags the view]
 	{
-	zh-Hant=拖動視角。;
+	zh-Hant=拖曳視角。;
 	}
 
 [Held with the queue modifier: a build button adds or takes 100]
@@ -9335,7 +9335,7 @@
 
 [Minimap scroll]
 	{
-	zh-Hant=小地圖滾動;
+	zh-Hant=小地圖捲動;
 	}
 
 [Mouse look]
@@ -9345,42 +9345,42 @@
 
 [Moves the pointer down and left, faster the longer the key is held]
 	{
-	zh-Hant=將指針向左下方移動，按住越久越快。;
+	zh-Hant=將指標向左下方移動，按住越久越快。;
 	}
 
 [Moves the pointer down and right, faster the longer the key is held]
 	{
-	zh-Hant=將指針向右下方移動，按住越久越快。;
+	zh-Hant=將指標向右下方移動，按住越久越快。;
 	}
 
 [Moves the pointer down, faster the longer the key is held]
 	{
-	zh-Hant=將指針向下移動，按住越久越快。;
+	zh-Hant=將指標向下移動，按住越久越快。;
 	}
 
 [Moves the pointer left, faster the longer the key is held]
 	{
-	zh-Hant=將指針向左移動，按住越久越快。;
+	zh-Hant=將指標向左移動，按住越久越快。;
 	}
 
 [Moves the pointer right, faster the longer the key is held]
 	{
-	zh-Hant=將指針向右移動，按住越久越快。;
+	zh-Hant=將指標向右移動，按住越久越快。;
 	}
 
 [Moves the pointer up and left, faster the longer the key is held]
 	{
-	zh-Hant=將指針向左上方移動，按住越久越快。;
+	zh-Hant=將指標向左上方移動，按住越久越快。;
 	}
 
 [Moves the pointer up and right, faster the longer the key is held]
 	{
-	zh-Hant=將指針向右上方移動，按住越久越快。;
+	zh-Hant=將指標向右上方移動，按住越久越快。;
 	}
 
 [Moves the pointer up, faster the longer the key is held]
 	{
-	zh-Hant=將指針向上移動，按住越久越快。;
+	zh-Hant=將指標向上移動，按住越久越快。;
 	}
 
 [Orbit camera]
@@ -9410,32 +9410,32 @@
 
 [Pans towards the pointer]
 	{
-	zh-Hant=朝指針平移;
+	zh-Hant=朝指標平移;
 	}
 
 [Pointer click left]
 	{
-	zh-Hant=指針左鍵點擊;
+	zh-Hant=指標左鍵點擊;
 	}
 
 [Pointer click right]
 	{
-	zh-Hant=指針右鍵點擊;
+	zh-Hant=指標右鍵點擊;
 	}
 
 [Pointer down]
 	{
-	zh-Hant=指針向下;
+	zh-Hant=指標向下;
 	}
 
 [Pointer down left]
 	{
-	zh-Hant=指針向左下;
+	zh-Hant=指標向左下;
 	}
 
 [Pointer down right]
 	{
-	zh-Hant=指針向右下;
+	zh-Hant=指標向右下;
 	}
 
 [Pointer hold left]
@@ -9445,32 +9445,32 @@
 
 [Pointer left]
 	{
-	zh-Hant=指針向左;
+	zh-Hant=指標向左;
 	}
 
 [Pointer let go]
 	{
-	zh-Hant=鬆開指針;
+	zh-Hant=鬆開指標;
 	}
 
 [Pointer right]
 	{
-	zh-Hant=指針向右;
+	zh-Hant=指標向右;
 	}
 
 [Pointer up]
 	{
-	zh-Hant=指針向上;
+	zh-Hant=指標向上;
 	}
 
 [Pointer up left]
 	{
-	zh-Hant=指針向左上;
+	zh-Hant=指標向左上;
 	}
 
 [Pointer up right]
 	{
-	zh-Hant=指針向右上;
+	zh-Hant=指標向右上;
 	}
 
 [Queue five]
@@ -9485,7 +9485,7 @@
 
 [Scrolls the view while held on the minimap]
 	{
-	zh-Hant=在小地圖上按住時滾動視圖;
+	zh-Hant=在小地圖上按住時捲動視圖;
 	}
 
 [Select type]
@@ -9500,12 +9500,12 @@
 
 [Selects the unit under the pointer, or starts a box]
 	{
-	zh-Hant=選擇指針下的單位，或開始框選;
+	zh-Hant=選擇指標下的單位，或開始框選;
 	}
 
 [The order the pointer shows]
 	{
-	zh-Hant=指針所示的命令;
+	zh-Hant=指標所示的命令;
 	}
 
 [Zoom in]
@@ -9520,19 +9520,19 @@
 
 [Zooms in about the pointer]
 	{
-	zh-Hant=以指針放大;
+	zh-Hant=以指標放大;
 	}
 
 [Zooms out about the pointer]
 	{
-	zh-Hant=以指針縮小;
+	zh-Hant=以指標縮小;
 	}
 
 // Key bindings: Selection.
 
 [Add commander]
 	{
-	zh-Hant=添加指揮官;
+	zh-Hant=新增指揮官;
 	}
 
 [Adds the commander]
@@ -10091,7 +10091,7 @@
 
 [Edge scroll]
 	{
-	zh-Hant=邊緣滾動;
+	zh-Hant=邊緣捲動;
 	}
 
 [Follow previous]
@@ -10111,22 +10111,22 @@
 
 [Go to bookmark 1]
 	{
-	zh-Hant=轉到書簽1;
+	zh-Hant=轉到書籤1;
 	}
 
 [Go to bookmark 2]
 	{
-	zh-Hant=轉到書簽2;
+	zh-Hant=轉到書籤2;
 	}
 
 [Go to bookmark 3]
 	{
-	zh-Hant=轉到書簽3;
+	zh-Hant=轉到書籤3;
 	}
 
 [Go to bookmark 4]
 	{
-	zh-Hant=轉到書簽4;
+	zh-Hant=轉到書籤4;
 	}
 
 [Pan down]
@@ -10156,92 +10156,92 @@
 
 [Reset zoom]
 	{
-	zh-Hant=重置縮放;
+	zh-Hant=重設縮放;
 	}
 
 [Returns to bookmark 1]
 	{
-	zh-Hant=返回書簽1;
+	zh-Hant=返回書籤1;
 	}
 
 [Returns to bookmark 2]
 	{
-	zh-Hant=返回書簽2;
+	zh-Hant=返回書籤2;
 	}
 
 [Returns to bookmark 3]
 	{
-	zh-Hant=返回書簽3;
+	zh-Hant=返回書籤3;
 	}
 
 [Returns to bookmark 4]
 	{
-	zh-Hant=返回書簽4;
+	zh-Hant=返回書籤4;
 	}
 
 [Scrolls at the window's edge]
 	{
-	zh-Hant=在視窗邊緣滾動;
+	zh-Hant=在視窗邊緣捲動;
 	}
 
 [Scrolls the view down]
 	{
-	zh-Hant=向下滾動視圖;
+	zh-Hant=向下捲動視圖;
 	}
 
 [Scrolls the view left]
 	{
-	zh-Hant=向左滾動視圖;
+	zh-Hant=向左捲動視圖;
 	}
 
 [Scrolls the view right]
 	{
-	zh-Hant=向右滾動視圖;
+	zh-Hant=向右捲動視圖;
 	}
 
 [Scrolls the view up]
 	{
-	zh-Hant=向上滾動視圖;
+	zh-Hant=向上捲動視圖;
 	}
 
 [Set bookmark 1]
 	{
-	zh-Hant=設定書簽1;
+	zh-Hant=設定書籤1;
 	}
 
 [Set bookmark 2]
 	{
-	zh-Hant=設定書簽2;
+	zh-Hant=設定書籤2;
 	}
 
 [Set bookmark 3]
 	{
-	zh-Hant=設定書簽3;
+	zh-Hant=設定書籤3;
 	}
 
 [Set bookmark 4]
 	{
-	zh-Hant=設定書簽4;
+	zh-Hant=設定書籤4;
 	}
 
 [Stores the view as bookmark 1]
 	{
-	zh-Hant=把視圖存為書簽1;
+	zh-Hant=把視圖存為書籤1;
 	}
 
 [Stores the view as bookmark 2]
 	{
-	zh-Hant=把視圖存為書簽2;
+	zh-Hant=把視圖存為書籤2;
 	}
 
 [Stores the view as bookmark 3]
 	{
-	zh-Hant=把視圖存為書簽3;
+	zh-Hant=把視圖存為書籤3;
 	}
 
 [Stores the view as bookmark 4]
 	{
-	zh-Hant=把視圖存為書簽4;
+	zh-Hant=把視圖存為書籤4;
 	}
 
 [The game's own scale]
@@ -10343,17 +10343,17 @@
 
 [Drags a queued build site]
 	{
-	zh-Hant=拖動已排隊的建造地點。;
+	zh-Hant=拖曳已排隊的建造地點。;
 	}
 
 [Held while placing: drag lays a line, a click rings a unit]
 	{
-	zh-Hant=放置時按住：拖動會排成一行，點擊會環繞一個單位;
+	zh-Hant=放置時按住：拖曳會排成一行，點擊會環繞一個單位;
 	}
 
 [Held: no mex or wreck snap, and drag queued orders]
 	{
-	zh-Hant=按住：不吸附金屬點或殘骸，並可拖動已排隊的命令;
+	zh-Hant=按住：不吸附金屬點或殘骸，並可拖曳已排隊的命令;
 	}
 
 [Line build]
@@ -10495,7 +10495,7 @@
 
 [Chat macro]
 	{
-	zh-Hant=聊天宏;
+	zh-Hant=聊天巨集;
 	}
 
 [Clear messages]
@@ -10615,7 +10615,7 @@
 
 [Pins the unit under the pointer]
 	{
-	zh-Hant=釘住指針下的單位;
+	zh-Hant=釘住指標下的單位;
 	}
 
 [Repeat command]
@@ -10640,7 +10640,7 @@
 
 [Sends the mod's chat macro]
 	{
-	zh-Hant=發送模組的聊天宏;
+	zh-Hant=傳送模組的聊天巨集;
 	}
 
 [Share panel]
@@ -10717,12 +10717,12 @@
 
 [Send chat]
 	{
-	zh-Hant=發送聊天;
+	zh-Hant=傳送聊天;
 	}
 
 [Sends the line]
 	{
-	zh-Hant=發送這一行;
+	zh-Hant=傳送這一行;
 	}
 
 // Key bindings: Watching.
@@ -10751,7 +10751,7 @@
 
 [Accepts the screen, or presses the focused control]
 	{
-	zh-Hant=接受這個畫面，或按下焦點所在的控件。;
+	zh-Hant=接受這個畫面，或按下焦點所在的控制項。;
 	}
 
 [Answers no]
@@ -10791,12 +10791,12 @@
 
 [Full screen]
 	{
-	zh-Hant=全屏;
+	zh-Hant=全螢幕;
 	}
 
 [Full screen on or off]
 	{
-	zh-Hant=全屏開或關;
+	zh-Hant=全螢幕開或關;
 	}
 
 [Go to end]
@@ -10826,7 +10826,7 @@
 
 [Lets a captured pointer go]
 	{
-	zh-Hant=放開被捕獲的指針。;
+	zh-Hant=放開被捕獲的指標。;
 	}
 
 [Moves the focus down]
@@ -10836,22 +10836,22 @@
 
 [Moves the focus left, or steps a control]
 	{
-	zh-Hant=將焦點向左移動，或切換控件。;
+	zh-Hant=將焦點向左移動，或切換控制項。;
 	}
 
 [Moves the focus right, or steps a control]
 	{
-	zh-Hant=將焦點向右移動，或切換控件。;
+	zh-Hant=將焦點向右移動，或切換控制項。;
 	}
 
 [Moves the focus to the next control]
 	{
-	zh-Hant=把焦點移到下一個控件。;
+	zh-Hant=把焦點移到下一個控制項。;
 	}
 
 [Moves the focus to the previous control]
 	{
-	zh-Hant=把焦點移到上一個控件。;
+	zh-Hant=把焦點移到上一個控制項。;
 	}
 
 [Moves the focus up]
@@ -10861,12 +10861,12 @@
 
 [Next control]
 	{
-	zh-Hant=下一個控件;
+	zh-Hant=下一個控制項;
 	}
 
 [Next tab]
 	{
-	zh-Hant=下一個標簽;
+	zh-Hant=下一個標籤;
 	}
 
 [No]
@@ -10896,7 +10896,7 @@
 
 [Pastes the clipboard into the focused text field]
 	{
-	zh-Hant=把剪貼簿貼上到焦點所在的文本框;
+	zh-Hant=把剪貼簿貼上到焦點所在的文字方塊;
 	}
 
 [Press]
@@ -10906,17 +10906,17 @@
 
 [Presses the focused control]
 	{
-	zh-Hant=按下焦點所在的控件;
+	zh-Hant=按下焦點所在的控制項;
 	}
 
 [Previous control]
 	{
-	zh-Hant=上一個控件;
+	zh-Hant=上一個控制項;
 	}
 
 [Previous tab]
 	{
-	zh-Hant=上一個標簽;
+	zh-Hant=上一個標籤;
 	}
 
 [Quits]
@@ -10931,7 +10931,7 @@
 
 [Release pointer]
 	{
-	zh-Hant=釋放指針;
+	zh-Hant=釋放指標;
 	}
 
 [Right]
@@ -10941,22 +10941,22 @@
 
 [Scrolls down]
 	{
-	zh-Hant=向下滾動;
+	zh-Hant=向下捲動;
 	}
 
 [Scrolls to the end, or moves to the end of a text field]
 	{
-	zh-Hant=滾到末尾，或移到文本框末尾;
+	zh-Hant=捲到末尾，或移到文字方塊末尾;
 	}
 
 [Scrolls to the top, or moves to the start of a text field]
 	{
-	zh-Hant=滾到頂端，或移到文本框開頭;
+	zh-Hant=捲到頂端，或移到文字方塊開頭;
 	}
 
 [Scrolls up]
 	{
-	zh-Hant=向上滾動;
+	zh-Hant=向上捲動;
 	}
 
 [Shows more about what the focus is on]
@@ -10966,12 +10966,12 @@
 
 [Shows the next tab]
 	{
-	zh-Hant=顯示下一個標簽;
+	zh-Hant=顯示下一個標籤;
 	}
 
 [Shows the previous tab]
 	{
-	zh-Hant=顯示上一個標簽;
+	zh-Hant=顯示上一個標籤;
 	}
 
 [The keys overlay for the screen shown]
@@ -11105,12 +11105,12 @@
 
 [Debug keys]
 	{
-	zh-Hant=調試按鍵;
+	zh-Hant=偵錯按鍵;
 	}
 
 [Debug keys on or off]
 	{
-	zh-Hant=調試按鍵開或關;
+	zh-Hant=偵錯按鍵開或關;
 	}
 
 [Developer info]
@@ -11120,12 +11120,12 @@
 
 [Kill under pointer]
 	{
-	zh-Hant=消滅指針下的單位;
+	zh-Hant=消滅指標下的單位;
 	}
 
 [Kills the unit under the pointer]
 	{
-	zh-Hant=消滅指針下的那個單位。;
+	zh-Hant=消滅指標下的那個單位。;
 	}
 
 [Movie capture]
@@ -11266,7 +11266,7 @@
 
 [+ Add a key]
 	{
-	zh-Hant=+添加按鍵;
+	zh-Hant=+新增按鍵;
 	}
 
 [1 unsaved edit]
@@ -11276,7 +11276,7 @@
 
 [Add a key · {context}]
 	{
-	zh-Hant=添加按鍵 · {context};
+	zh-Hant=新增按鍵 · {context};
 	}
 
 [All actions]
@@ -11375,32 +11375,32 @@
 
 [Copy as Text]
 	{
-	zh-Hant=複製為文本;
+	zh-Hant=複製為文字;
 	}
 
 [Import 1 key]
 	{
-	zh-Hant=導入按鍵1個;
+	zh-Hant=匯入按鍵1個;
 	}
 
 [Import keys from an older setup]
 	{
-	zh-Hant=從較舊的配置導入按鍵;
+	zh-Hant=從較舊的配置匯入按鍵;
 	}
 
 [Import {n} keys]
 	{
-	zh-Hant=導入按鍵{n}個;
+	zh-Hant=匯入按鍵{n}個;
 	}
 
 [Imported from {file}]
 	{
-	zh-Hant=從{file}導入;
+	zh-Hant=從{file}匯入;
 	}
 
 [Importing gives the key to this action and leaves {action} without it.]
 	{
-	zh-Hant=導入會把這個按鍵交給此動作，並讓{action}失去它。;
+	zh-Hant=匯入會把這個按鍵交給此動作，並讓{action}失去它。;
 	}
 
 [It holds no oakeys.yaml at its top, or in a single folder at its top.]
@@ -11420,17 +11420,17 @@
 
 [Key layout packages (.oakeys)]
 	{
-	zh-Hant=按鍵布局包（.oakeys）;
+	zh-Hant=按鍵配置包（.oakeys）;
 	}
 
 [Numbers are Windows key codes, read as key places. The changes go on top of your layout as "Imported from {file}". Nothing else changes.]
 	{
-	zh-Hant=數字是Windows按鍵碼，依照按鍵位置讀取。這些更改會以「從{file}導入」疊在你的按鍵布局之上。其他都不改變。;
+	zh-Hant=數字是Windows按鍵碼，依照按鍵位置讀取。這些更改會以「從{file}匯入」疊在你的按鍵配置之上。其他都不改變。;
 	}
 
 [This text is not a key layout.]
 	{
-	zh-Hant=這段文字不是按鍵布局。;
+	zh-Hant=這段文字不是按鍵配置。;
 	}
 
 // The overlay and badges.
@@ -11472,7 +11472,7 @@
 
 [Latch Chips]
 	{
-	zh-Hant=鎖定標簽;
+	zh-Hant=鎖定標籤;
 	}
 
 [Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
@@ -11509,92 +11509,92 @@
 
 [Drag threshold]
 	{
-	zh-Hant=拖動閾值;
+	zh-Hant=拖曳閾值;
 	}
 
 [Edge scrolling]
 	{
-	zh-Hant=邊緣滾動;
+	zh-Hant=邊緣捲動;
 	}
 
 [Edge scrolling off]
 	{
-	zh-Hant=邊緣滾動關;
+	zh-Hant=邊緣捲動關;
 	}
 
 [Full screen, screenshot and pointer keys]
 	{
-	zh-Hant=全屏、截圖和指針按鍵;
+	zh-Hant=全螢幕、截圖和指標按鍵;
 	}
 
 [Holding a mouse button opens the order wheel at the pointer.]
 	{
-	zh-Hant=按住滑鼠鍵會在指針處打開命令輪盤。;
+	zh-Hant=按住滑鼠鍵會在指標處打開命令輪盤。;
 	}
 
 [INSTALL KEY LAYOUT]
 	{
-	zh-Hant=安裝按鍵布局;
+	zh-Hant=安裝按鍵配置;
 	}
 
 [INSTALLING KEY LAYOUT]
 	{
-	zh-Hant=正在安裝按鍵布局;
+	zh-Hant=正在安裝按鍵配置;
 	}
 
 [Install the key layout {name} {version}?]
 	{
-	zh-Hant=要安裝按鍵布局{name} {version}嗎？;
+	zh-Hant=要安裝按鍵配置{name} {version}嗎？;
 	}
 
 [It holds more than {limit} folders, more than a key layout may take.]
 	{
-	zh-Hant=其中的資料夾超過{limit}個，超過了按鍵布局允許的數量。;
+	zh-Hant=其中的資料夾超過{limit}個，超過了按鍵配置允許的數量。;
 	}
 
 [It unpacks to {size} from {packed}, far more than a key layout's files take.]
 	{
-	zh-Hant=它從{packed}解壓後為{size}，遠超按鍵布局檔案應有的大小。;
+	zh-Hant=它從{packed}解壓縮後為{size}，遠超按鍵配置檔案應有的大小。;
 	}
 
 [It unpacks to {size}, more than the {limit} a key layout may take.]
 	{
-	zh-Hant=它解壓後為{size}，超過了按鍵布局可占用的{limit}。;
+	zh-Hant=它解壓縮後為{size}，超過了按鍵配置可占用的{limit}。;
 	}
 
 [KEY LAYOUT INSTALLED]
 	{
-	zh-Hant=按鍵布局已安裝;
+	zh-Hant=按鍵配置已安裝;
 	}
 
 [KEY LAYOUT NOT INSTALLED]
 	{
-	zh-Hant=按鍵布局未安裝;
+	zh-Hant=按鍵配置未安裝;
 	}
 
 [KEY LAYOUT UPDATED]
 	{
-	zh-Hant=按鍵布局已更新;
+	zh-Hant=按鍵配置已更新;
 	}
 
 [Key layout]
 	{
-	zh-Hant=按鍵布局;
+	zh-Hant=按鍵配置;
 	}
 
 [Key layout with {mod}]
 	{
-	zh-Hant=配合{mod}的按鍵布局;
+	zh-Hant=配合{mod}的按鍵配置;
 	}
 
 [Key layouts]
 	{
-	zh-Hant=按鍵布局;
+	zh-Hant=按鍵配置;
 	}
 
 [Mods, maps and key layouts]
 	{
-	zh-Hant=模組、地圖和按鍵布局;
+	zh-Hant=模組、地圖和按鍵配置;
 	}
 
 [Order wheel]
@@ -11614,22 +11614,22 @@
 
 [Pointer keys]
 	{
-	zh-Hant=指針鍵;
+	zh-Hant=指標鍵;
 	}
 
 [REINSTALL KEY LAYOUT]
 	{
-	zh-Hant=重新安裝按鍵布局;
+	zh-Hant=重新安裝按鍵配置;
 	}
 
 [REPLACE KEY LAYOUT]
 	{
-	zh-Hant=替換按鍵布局;
+	zh-Hant=替換按鍵配置;
 	}
 
 [Search key layouts]
 	{
-	zh-Hant=搜尋按鍵布局;
+	zh-Hant=搜尋按鍵配置;
 	}
 
 [Sticky modifiers]
@@ -11639,12 +11639,12 @@
 
 [The folder {name} does not hold this key layout. It is left as it is.]
 	{
-	zh-Hant=資料夾{name}不含此按鍵布局。它會保持原樣。;
+	zh-Hant=資料夾{name}不含此按鍵配置。它會保持原樣。;
 	}
 
 [The package holds {name}, outside the files a key layout may hold.]
 	{
-	zh-Hant=軟體包中有{name}，不在按鍵布局可以包含的檔案之中。;
+	zh-Hant=軟體包中有{name}，不在按鍵配置可以包含的檔案之中。;
 	}
 
 [Two presses this close are a double press, and two clicks a double click.]
@@ -11654,22 +11654,22 @@
 
 [UPDATE KEY LAYOUT]
 	{
-	zh-Hant=更新按鍵布局;
+	zh-Hant=更新按鍵配置;
 	}
 
 [Used while {mod} is played. Same as the game uses Key layout.]
 	{
-	zh-Hant=遊玩{mod}時使用。「與遊戲相同」會採用按鍵布局。;
+	zh-Hant=遊玩{mod}時使用。「與遊戲相同」會採用按鍵配置。;
 	}
 
 [Your Keys folder changed while this key layout was being installed; nothing was changed. Open the file again.]
 	{
-	zh-Hant=安裝此按鍵布局時，你的Keys資料夾發生了變化，未做任何更改。請重新打開該檔案。;
+	zh-Hant=安裝此按鍵配置時，你的Keys資料夾發生了變化，未做任何更改。請重新打開該檔案。;
 	}
 
 [key layouts]
 	{
-	zh-Hant=按鍵布局;
+	zh-Hant=按鍵配置;
 	}
 
 // Settings › Accessibility.
@@ -11835,7 +11835,7 @@
 
 [Browser favorites]
 	{
-	zh-Hant=瀏覽器收藏;
+	zh-Hant=瀏覽器我的最愛;
 	}
 
 [Browser forward]
@@ -11845,7 +11845,7 @@
 
 [Browser home]
 	{
-	zh-Hant=瀏覽器主頁;
+	zh-Hant=瀏覽器首頁;
 	}
 
 [Browser refresh]
@@ -12364,7 +12364,7 @@
 
 [OA restarts on {version}, with the settings it had. {current} won't be offered again until you choose it.]
 	{
-	zh-Hant=OA會以{version}重啟，並使用它當時的設定。在你選擇它之前，不會再提供{current}。;
+	zh-Hant=OA會以{version}重新啟動，並使用它當時的設定。在你選擇它之前，不會再提供{current}。;
 	}
 
 [Off: OA asks before downloading.]
@@ -12534,7 +12534,7 @@
 
 [macOS runs this copy from a protected place, so it can't update itself. Drag Open Annihilation to Applications and start it from there.]
 	{
-	zh-Hant=macOS從受保護的位置運行此副本，因此無法自行更新。請把Open Annihilation拖到應用程式，並從那裡啟動。;
+	zh-Hant=macOS從受保護的位置執行此副本，因此無法自行更新。請把Open Annihilation拖到應用程式，並從那裡啟動。;
 	}
 
 [{new} won't be offered again until a newer release, or choose it in Settings › Updates.]
@@ -12671,7 +12671,7 @@
 
 [{name} is installed. Choose Use in the Library's Keys tab to play with it.]
 	{
-	zh-Hant={name}已安裝。請在資源庫的按鍵標簽中選擇使用，即可用它遊玩。;
+	zh-Hant={name}已安裝。請在資源庫的按鍵標籤中選擇使用，即可用它遊玩。;
 	}
 
 // The rest of the interface.
@@ -12763,12 +12763,12 @@
 
 [Add mirror…]
 	{
-	zh-Hant=添加鏡像……;
+	zh-Hant=新增鏡像……;
 	}
 
 [Add registry…]
 	{
-	zh-Hant=添加內容源……;
+	zh-Hant=新增內容源……;
 	}
 
 [Alt]
@@ -12778,7 +12778,7 @@
 
 [Applied in this order.]
 	{
-	zh-Hant=按此順序應用。;
+	zh-Hant=按此順序套用。;
 	}
 
 [Applies to every game.]
@@ -12793,12 +12793,12 @@
 
 [Apply 1 Change]
 	{
-	zh-Hant=應用更改1項;
+	zh-Hant=套用更改1項;
 	}
 
 [Apply {n} Changes]
 	{
-	zh-Hant=應用更改{n}項;
+	zh-Hant=套用更改{n}項;
 	}
 
 [Armed]
@@ -12898,7 +12898,7 @@
 
 [Change layout…]
 	{
-	zh-Hant=更換按鍵布局…;
+	zh-Hant=更換按鍵配置…;
 	}
 
 [Changed]
@@ -13093,7 +13093,7 @@
 
 [Cursor size]
 	{
-	zh-Hant=指針大小;
+	zh-Hant=指標大小;
 	}
 
 [D]
@@ -13268,37 +13268,37 @@
 
 [Get all]
 	{
-	zh-Hant=全部獲取;
+	zh-Hant=全部取得;
 	}
 
 [Get both]
 	{
-	zh-Hant=兩者都獲取;
+	zh-Hant=兩者都取得;
 	}
 
 [Get installs it again.]
 	{
-	zh-Hant=“獲取”會再次安裝它。;
+	zh-Hant=“取得”會再次安裝它。;
 	}
 
 [Get more brains...]
 	{
-	zh-Hant=獲取更多大腦...;
+	zh-Hant=取得更多大腦...;
 	}
 
 [Get with {count} more]
 	{
-	zh-Hant=連同另外{count}個獲取;
+	zh-Hant=連同另外{count}個取得;
 	}
 
 [Get with {name}]
 	{
-	zh-Hant=連同{name}獲取;
+	zh-Hant=連同{name}取得;
 	}
 
 [Get · {size}]
 	{
-	zh-Hant=獲取 · {size};
+	zh-Hant=取得 · {size};
 	}
 
 [Grid]
@@ -13383,7 +13383,7 @@
 
 [Homepage]
 	{
-	zh-Hant=主頁;
+	zh-Hant=首頁;
 	}
 
 [How far a press may move and still be a click.]
@@ -13443,7 +13443,7 @@
 
 [Install and restart]
 	{
-	zh-Hant=安裝並重啟;
+	zh-Hant=安裝並重新啟動;
 	}
 
 [Install when I quit]
@@ -13458,7 +13458,7 @@
 
 [It installs when you quit, or now if you restart. Restarting takes a few seconds and brings you back to the main menu.]
 	{
-	zh-Hant=它會在你離開時安裝，如果現在重啟則會馬上安裝。重啟只需幾秒，然後把你帶回主選單。;
+	zh-Hant=它會在你離開時安裝，如果現在重新啟動則會馬上安裝。重新啟動只需幾秒，然後把你帶回主選單。;
 	}
 
 [It is in the download queue: Cancel it before you uninstall it.]
@@ -13603,7 +13603,7 @@
 
 [Layout]
 	{
-	zh-Hant=按鍵布局;
+	zh-Hant=按鍵配置;
 	}
 
 [Left and right {modifier} are one key in Open Annihilation]
@@ -13638,7 +13638,7 @@
 
 [Load with the built-in player]
 	{
-	zh-Hant=用內置玩家讀取;
+	zh-Hant=用內建玩家讀取;
 	}
 
 [Long press]
@@ -13653,7 +13653,7 @@
 
 [Macro]
 	{
-	zh-Hant=宏;
+	zh-Hant=巨集;
 	}
 
 [Made for the {layout} interface; yours is {yours}.]
@@ -13678,7 +13678,7 @@
 
 [Mayhem, Twilight and older patches]
 	{
-	zh-Hant=Mayhem、Twilight和更早的補丁;
+	zh-Hant=Mayhem、Twilight和更早的修補程式;
 	}
 
 [Menu buttons]
@@ -13828,7 +13828,7 @@
 
 [Nothing changes until you apply it.]
 	{
-	zh-Hant=在你應用之前，什麼都不會改變。;
+	zh-Hant=在你套用之前，什麼都不會改變。;
 	}
 
 [Nothing is scheduled.]
@@ -13868,7 +13868,7 @@
 
 [Off stops the view scrolling while the pointer rests at the window's edge.]
 	{
-	zh-Hant=關閉後，指針停在視窗邊緣時，視圖不再滾動。;
+	zh-Hant=關閉後，指標停在視窗邊緣時，視圖不再捲動。;
 	}
 
 [On Open Annihilation's screens]
@@ -13943,7 +13943,7 @@
 
 [Open your software centre, or run:]
 	{
-	zh-Hant=請打開軟體中心，或運行：;
+	zh-Hant=請打開軟體中心，或執行：;
 	}
 
 [Open {page} in a browser on another computer, or in Desktop Mode.]
@@ -14078,7 +14078,7 @@
 
 [Ran the installer]
 	{
-	zh-Hant=已運行安裝程式;
+	zh-Hant=已執行安裝程式;
 	}
 
 [Reclaim]
@@ -14118,17 +14118,17 @@
 
 [Reset]
 	{
-	zh-Hant=重置;
+	zh-Hant=重設;
 	}
 
 [Reset to {layout}]
 	{
-	zh-Hant=重置為{layout};
+	zh-Hant=重設為{layout};
 	}
 
 [Reset window positions]
 	{
-	zh-Hant=重置視窗位置;
+	zh-Hant=重設視窗位置;
 	}
 
 [Resource panel]
@@ -14428,7 +14428,7 @@
 
 [Store]
 	{
-	zh-Hant=存儲;
+	zh-Hant=存入;
 	}
 
 [Swap them]
@@ -14458,7 +14458,7 @@
 
 [Tags]
 	{
-	zh-Hant=標簽;
+	zh-Hant=標籤;
 	}
 
 [Tap Shift, then press A.]
@@ -14473,7 +14473,7 @@
 
 [The built-in player takes those seats from the units as they stand. Get the brain in the Library to load the game as it was saved.]
 	{
-	zh-Hant=內置玩家按單位當前的狀態接管這些席位。在資源庫中獲取該大腦，才能按存檔時的樣子讀取本局。;
+	zh-Hant=內建玩家按單位當前的狀態接管這些席位。在資源庫中取得該大腦，才能按存檔時的樣子讀取本局。;
 	}
 
 [The folder kept for Roll back ({backup}) is removed.]
@@ -14528,12 +14528,12 @@
 
 [The keys, mouse buttons and wheel turns the game answers. {primary}+/ in a match shows them.]
 	{
-	zh-Hant=這些是遊戲會響應的按鍵、滑鼠按鈕和滾輪轉動。對局中按{primary}+/即可顯示它們。;
+	zh-Hant=這些是遊戲會回應的按鍵、滑鼠按鈕和滾輪轉動。對局中按{primary}+/即可顯示它們。;
 	}
 
 [The layout was not saved: {reason}]
 	{
-	zh-Hant=按鍵布局未能儲存：{reason};
+	zh-Hant=按鍵配置未能儲存：{reason};
 	}
 
 [The letter {key}, wherever your keyboard has it]
@@ -14553,17 +14553,17 @@
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
 	{
-	zh-Hant=小鍵盤移動指針：5為點擊，0為右鍵點擊。;
+	zh-Hant=小鍵盤移動指標：5為點擊，0為右鍵點擊。;
 	}
 
 [The package could not be checked: {detail}]
 	{
-	zh-Hant=無法校驗軟體包：{detail};
+	zh-Hant=無法驗證軟體包：{detail};
 	}
 
 [The package could not be unpacked: {detail}]
 	{
-	zh-Hant=無法解壓軟體包：{detail};
+	zh-Hant=無法解壓縮軟體包：{detail};
 	}
 
 [The version installed is kept, and Roll back in the Library brings it back.]
@@ -14578,7 +14578,7 @@
 
 [This copy cannot replace itself. Get the new release from its page.]
 	{
-	zh-Hant=此副本無法替換自己。請從其頁面獲取新版本。;
+	zh-Hant=此副本無法替換自己。請從其頁面取得新版本。;
 	}
 
 [This copy is installed for the whole system, so it cannot replace itself. Install the new release the way this copy was installed.]
@@ -14588,7 +14588,7 @@
 
 [This layout has problems:]
 	{
-	zh-Hant=此按鍵布局有問題：;
+	zh-Hant=此按鍵配置有問題：;
 	}
 
 [This mod]
@@ -14598,7 +14598,7 @@
 
 [This mod needs every player on Open Annihilation. The host plays Total Annihilation 3.1c.]
 	{
-	zh-Hant=此模組要求每位玩家都使用Open Annihilation。房主運行的是Total Annihilation 3.1c。;
+	zh-Hant=此模組要求每位玩家都使用Open Annihilation。房主執行的是Total Annihilation 3.1c。;
 	}
 
 [To put the game right]
@@ -14668,7 +14668,7 @@
 
 [Undo]
 	{
-	zh-Hant=撤銷;
+	zh-Hant=復原;
 	}
 
 [Uninstall]
@@ -14698,7 +14698,7 @@
 
 [Unpacked the package]
 	{
-	zh-Hant=已解壓軟體包;
+	zh-Hant=已解壓縮軟體包;
 	}
 
 [Up to date]
@@ -15348,7 +15348,7 @@
 
 [{name} · Add from…]
 	{
-	zh-Hant={name} · 從……添加;
+	zh-Hant={name} · 從……新增;
 	}
 
 [{name} · made for {mod}]
@@ -15450,7 +15450,7 @@
 
 [The keys overlay, the chat line and the latch chips show where you put them.]
 	{
-	zh-Hant=按鍵疊加層、聊天行和鎖定標簽顯示在你放置的位置。;
+	zh-Hant=按鍵疊加層、聊天行和鎖定標籤顯示在你放置的位置。;
 	}
 
 [Off, they show where the game puts them.]
@@ -15480,7 +15480,7 @@
 
 [Drag them on a picture of the match. Each window size keeps its own places.]
 	{
-	zh-Hant=請在對局的畫面上拖動它們。每種視窗大小會記住自己的位置。;
+	zh-Hant=請在對局的畫面上拖曳它們。每種視窗大小會記住自己的位置。;
 	}
 
 // Arrange overlays: the picture of the match, and its sample chat.
@@ -15548,7 +15548,7 @@
 
 [Clone {layout}]
 	{
-	zh-Hant=克隆{layout};
+	zh-Hant=複製{layout};
 	}
 
 [Rename and Describe {layout}]
@@ -15573,7 +15573,7 @@
 
 [Another key layout is called {name}.]
 	{
-	zh-Hant=另一個按鍵布局名為{name}。;
+	zh-Hant=另一個按鍵配置名為{name}。;
 	}
 
 [This name is too long.]
@@ -15583,7 +15583,7 @@
 
 [Clone]
 	{
-	zh-Hant=克隆;
+	zh-Hant=複製;
 	}
 
 // The in-game menu's OA Settings button.
@@ -15623,17 +15623,17 @@
 
 [Layouts]
 	{
-	zh-Hant=按鍵布局;
+	zh-Hant=按鍵配置;
 	}
 
 [Import New Layout…]
 	{
-	zh-Hant=導入新的按鍵布局…;
+	zh-Hant=匯入新的按鍵配置…;
 	}
 
 [Clone as New Layout…]
 	{
-	zh-Hant=克隆為新的按鍵布局…;
+	zh-Hant=複製為新的按鍵配置…;
 	}
 
 [Share My Custom Keys…]
@@ -15643,12 +15643,12 @@
 
 [Paste Someone's Layout…]
 	{
-	zh-Hant=貼上他人的按鍵布局…;
+	zh-Hant=貼上他人的按鍵配置…;
 	}
 
 [A key layout of your own, from {layout} and your changes. It opens here. Save changes keeps it, and Share My Custom Keys… saves it as a file.]
 	{
-	zh-Hant=一份你自己的按鍵布局，來自{layout}和你的更改。它會在這裡打開。儲存更改會保留它，分享我的按鍵…會把它存成檔案。;
+	zh-Hant=一份你自己的按鍵配置，來自{layout}和你的更改。它會在這裡打開。儲存更改會保留它，分享我的按鍵…會把它存成檔案。;
 	}
 
 // The key editor's Share My Custom Keys.
@@ -15690,7 +15690,7 @@
 
 [An .oakeys file anyone can open in Open Annihilation to install your layout.]
 	{
-	zh-Hant=一個.oakeys檔案，誰都能在Open Annihilation中打開，以安裝你的按鍵布局。;
+	zh-Hant=一個.oakeys檔案，誰都能在Open Annihilation中打開，以安裝你的按鍵配置。;
 	}
 
 [Open Folder]
@@ -15700,19 +15700,19 @@
 
 [As text]
 	{
-	zh-Hant=作為文本;
+	zh-Hant=作為文字;
 	}
 
 [Your changed keys as text, for a forum or a chat.]
 	{
-	zh-Hant=以文本寫出你改過的按鍵，供論壇或聊天使用。;
+	zh-Hant=以文字寫出你改過的按鍵，供論壇或聊天使用。;
 	}
 
 // The key editor's Paste Someone's Layout.
 
 [Paste Someone's Layout]
 	{
-	zh-Hant=貼上他人的按鍵布局;
+	zh-Hant=貼上他人的按鍵配置;
 	}
 
 [The text you copied changes {n} keys of {layout}.]
@@ -15737,17 +15737,17 @@
 
 [{key} already belongs to {action}. Apply keeps yours and lists the clash.]
 	{
-	zh-Hant={key}已屬於{action}。應用會保留你的鍵，並列出該衝突。;
+	zh-Hant={key}已屬於{action}。套用會保留你的鍵，並列出該衝突。;
 	}
 
 [Kept in your layout for a version that has it.]
 	{
-	zh-Hant=留在你的按鍵布局裡，供有它的版本使用。;
+	zh-Hant=留在你的按鍵配置裡，供有它的版本使用。;
 	}
 
 [Copy someone's shared key text first (it starts with # oakeys), then choose Paste Someone's Layout again.]
 	{
-	zh-Hant=請先複製別人分享的按鍵文本（它以# oakeys開頭），然後再選一次貼上他人的按鍵布局。;
+	zh-Hant=請先複製別人分享的按鍵文字（它以# oakeys開頭），然後再選一次貼上他人的按鍵配置。;
 	}
 
 // Settings › Graphics: New unit shadows, and its hint while on and while off.
@@ -15766,7 +15766,7 @@
 
 [OA looks for a newer Open Annihilation at every start and every hour while it runs. It never installs one until you say so.]
 	{
-	zh-Hant=OA每次啟動時，以及運行期間每小時，都會查找較新的Open Annihilation。在你同意之前，它不會安裝。;
+	zh-Hant=OA每次啟動時，以及執行期間每小時，都會查找較新的Open Annihilation。在你同意之前，它不會安裝。;
 	}
 
 // Game files: the Play button.
@@ -15806,7 +15806,7 @@
 
 [Whether a single-player game pauses while away.]
 	{
-	zh-Hant=視窗不在前臺時，單人遊戲是否暫停。;
+	zh-Hant=視窗在背景時，單人遊戲是否暫停。;
 	}
 
 [Pause single player]
@@ -15854,7 +15854,7 @@
 
 [Pan drags move the 3D view the other way.]
 	{
-	zh-Hant=平移拖動會反向移動3D視圖。;
+	zh-Hant=平移拖曳會反向移動3D視圖。;
 	}
 
 [Invert 3D camera rotation]
@@ -15864,7 +15864,7 @@
 
 [Orbit drags turn and tilt the view the other way.]
 	{
-	zh-Hant=環繞拖動會反向旋轉和傾斜視圖。;
+	zh-Hant=環繞拖曳會反向旋轉和傾斜視圖。;
 	}
 
 [Invert mouse zoom]
@@ -15874,12 +15874,12 @@
 
 [Scrolling zooms the battlefield the other way.]
 	{
-	zh-Hant=滾動滾輪會反向縮放戰場。;
+	zh-Hant=捲動滾輪會反向縮放戰場。;
 	}
 
 [Update channel]
 	{
-	zh-Hant=更新通道;
+	zh-Hant=更新頻道;
 	}
 
 [Stable]
@@ -15899,7 +15899,7 @@
 
 [Installed {version} · Testing channel]
 	{
-	zh-Hant=已安裝{version} · 測試通道;
+	zh-Hant=已安裝{version} · 測試頻道;
 	}
 
 [You have {current}. This version is installed by hand.]
@@ -16048,12 +16048,12 @@
 
 [Chat lines and whispers, pages only, or neither.]
 	{
-	zh-Hant=聊天行和密語、僅呼叫，或都不朗讀。;
+	zh-Hant=聊天行和密語、僅傳呼，或都不朗讀。;
 	}
 
 [Pages only]
 	{
-	zh-Hant=僅呼叫;
+	zh-Hant=僅傳呼;
 	}
 
 [Speak lobby changes]
@@ -16497,7 +16497,7 @@
 
 [Screen scroll]
 	{
-	zh-Hant=螢幕滾動;
+	zh-Hant=螢幕捲動;
 	}
 
 [Text delay]
@@ -16577,7 +16577,7 @@
 
 [Cheat Codes]
 	{
-	zh-Hant=作弊碼;
+	zh-Hant=密技;
 	}
 
 [Game Status]
@@ -16617,7 +16617,7 @@
 
 [Drag to reorder]
 	{
-	zh-Hant=拖動以重新排序;
+	zh-Hant=拖曳以重新排序;
 	}
 
 // Screen reader speech about replays: jumping back, and the older Windows' voice.
@@ -16656,7 +16656,7 @@
 
 [Imported]
 	{
-	zh-Hant=已導入;
+	zh-Hant=已匯入;
 	}
 
 [All kinds]
@@ -16898,7 +16898,7 @@
 
 [Imported replays are kept]
 	{
-	zh-Hant=導入的回放會保留;
+	zh-Hant=匯入的回放會保留;
 	}
 
 [Downloaded replays are kept]
@@ -16908,7 +16908,7 @@
 
 [Exported replays are kept]
 	{
-	zh-Hant=導出的回放會保留;
+	zh-Hant=匯出的回放會保留;
 	}
 
 [{mod} (rev {revision})]
@@ -16968,7 +16968,7 @@
 
 [Added {title} to Replays]
 	{
-	zh-Hant=已將{title}添加到回放;
+	zh-Hant=已將{title}加入回放;
 	}
 
 // The Library's Replays section: how long games are kept, the question about old replays, and the empty lists.
@@ -17050,7 +17050,7 @@
 
 [No replays imported.]
 	{
-	zh-Hant=沒有導入的回放。;
+	zh-Hant=沒有匯入的回放。;
 	}
 
 [No replays of this kind.]
@@ -17167,22 +17167,22 @@
 
 [Getting {name}… {percent}%]
 	{
-	zh-Hant=正在獲取{name}…{percent}%;
+	zh-Hant=正在取得{name}…{percent}%;
 	}
 
 [Get {name} {version} and watch]
 	{
-	zh-Hant=獲取{name} {version}並觀看;
+	zh-Hant=取得{name} {version}並觀看;
 	}
 
 [Get it and watch]
 	{
-	zh-Hant=獲取並觀看;
+	zh-Hant=取得並觀看;
 	}
 
 [Get them and watch]
 	{
-	zh-Hant=全部獲取並觀看;
+	zh-Hant=全部取得並觀看;
 	}
 
 [Turn on and watch]
@@ -17207,12 +17207,12 @@
 
 [Get {name} {version} when you're back online.]
 	{
-	zh-Hant=重新上線後再獲取{name} {version}。;
+	zh-Hant=重新上線後再取得{name} {version}。;
 	}
 
 [Get {name} when you're back online.]
 	{
-	zh-Hant=重新上線後再獲取{name}。;
+	zh-Hant=重新上線後再取得{name}。;
 	}
 
 // The Library's Replays on Core Prime.
@@ -17289,7 +17289,7 @@
 
 [Getting the replay…]
 	{
-	zh-Hant=正在獲取回放…;
+	zh-Hant=正在取得回放…;
 	}
 
 [The file does not match the replay.]
@@ -17458,22 +17458,22 @@
 
 [Export…]
 	{
-	zh-Hant=導出…;
+	zh-Hant=匯出…;
 	}
 
 [Export]
 	{
-	zh-Hant=導出;
+	zh-Hant=匯出;
 	}
 
 [Export {name}]
 	{
-	zh-Hant=導出{name};
+	zh-Hant=匯出{name};
 	}
 
 [Export {count} replays]
 	{
-	zh-Hant=導出{count}個回放;
+	zh-Hant=匯出{count}個回放;
 	}
 
 [Open Annihilation replay (.oademo)]
@@ -17538,7 +17538,7 @@
 
 [Exporting {done} of {total}]
 	{
-	zh-Hant=正在導出{done}/{total};
+	zh-Hant=正在匯出{done}/{total};
 	}
 
 [Compressing the recording]
@@ -17568,12 +17568,12 @@
 
 [Nothing is selected. Choose a replay, then export it.]
 	{
-	zh-Hant=尚未選擇任何項目。請先選擇一個回放，再導出。;
+	zh-Hant=尚未選擇任何項目。請先選擇一個回放，再匯出。;
 	}
 
 [The export could not be written.]
 	{
-	zh-Hant=無法寫入導出的檔案。;
+	zh-Hant=無法寫入匯出的檔案。;
 	}
 
 [There is no room in {folder}.]
@@ -17593,7 +17593,7 @@
 
 [This replay cannot be read, so it cannot be exported.]
 	{
-	zh-Hant=無法讀取此回放，因此無法導出。;
+	zh-Hant=無法讀取此回放，因此無法匯出。;
 	}
 
 [More folders]
@@ -17618,7 +17618,7 @@
 
 [Only a replay in the Library can be exported]
 	{
-	zh-Hant=只有資源庫中的回放才能導出;
+	zh-Hant=只有資源庫中的回放才能匯出;
 	}
 
 // Opening a replay file, and why one cannot be read.
@@ -18201,7 +18201,7 @@
 
 [Closes the megamap and zooms in at the pointer]
 	{
-	zh-Hant=關閉全景地圖，並以指針為中心放大。;
+	zh-Hant=關閉全景地圖，並以指標為中心放大。;
 	}
 
 [Keys in photo mode]
@@ -18268,7 +18268,7 @@
 
 [Run]
 	{
-	zh-Hant=運行;
+	zh-Hant=執行;
 	}
 
 [Slow]
@@ -18378,7 +18378,7 @@
 
 [Show health bars]
 	{
-	zh-Hant=顯示傷害條;
+	zh-Hant=顯示血條;
 	}
 
 [Guides]
@@ -18717,7 +18717,7 @@
 
 [Start Open Annihilation without the mod on its command line to enter the Boneyards.]
 	{
-	zh-Hant=要進入Boneyards，請在命令行不指定模組的情況下啟動Open Annihilation。;
+	zh-Hant=要進入Boneyards，請在命令列不指定模組的情況下啟動Open Annihilation。;
 	}
 
 [Switch off and enter]
@@ -18972,7 +18972,7 @@
 
 [Performance graph]
 	{
-	zh-Hant=性能圖;
+	zh-Hant=效能圖;
 	}
 
 [How many seconds of frames the graph shows.]
@@ -19162,7 +19162,7 @@
 
 [Alt and a drag turn and tilt the view.]
 	{
-	zh-Hant=按住Alt拖動可旋轉和傾斜視角。;
+	zh-Hant=按住Alt拖曳可旋轉和傾斜視角。;
 	}
 
 [Needs 3D camera]
@@ -19259,7 +19259,7 @@
 
 [Hardware 2D in use: 3D stopped for this run.]
 	{
-	zh-Hant=正在使用硬體2D：3D在本次運行中已停止。;
+	zh-Hant=正在使用硬體2D：3D在本次執行中已停止。;
 	}
 
 [Hardware 2D in use: 3D failed on this driver.]
@@ -19311,42 +19311,42 @@
 
 [In 3D the card draws 2x2 samples a pixel and scales them down for smoother edges.]
 	{
-	zh-Hant=3D下顯卡每像素繪製2x2個採樣，再縮小以使邊緣更平滑。;
+	zh-Hant=3D下顯卡每像素繪製2x2個取樣，再縮小以使邊緣更平滑。;
 	}
 
 [In 3D the card draws 2x2 samples a pixel the most this window allows, scaled down.]
 	{
-	zh-Hant=3D下顯卡每像素繪製2x2個採樣，即此視窗允許的上限，再縮小。;
+	zh-Hant=3D下顯卡每像素繪製2x2個取樣，即此視窗允許的上限，再縮小。;
 	}
 
 [In 3D the card draws 4x4 samples a pixel and scales them down for smoother edges.]
 	{
-	zh-Hant=3D下顯卡每像素繪製4x4個採樣，再縮小以使邊緣更平滑。;
+	zh-Hant=3D下顯卡每像素繪製4x4個取樣，再縮小以使邊緣更平滑。;
 	}
 
 [In 3D the card draws 4x4 samples a pixel the most this window allows, scaled down.]
 	{
-	zh-Hant=3D下顯卡每像素繪製4x4個採樣，即此視窗允許的上限，再縮小。;
+	zh-Hant=3D下顯卡每像素繪製4x4個取樣，即此視窗允許的上限，再縮小。;
 	}
 
 [In 3D the card draws 8x8 samples a pixel and scales them down for smoother edges.]
 	{
-	zh-Hant=3D下顯卡每像素繪製8x8個採樣，再縮小以使邊緣更平滑。;
+	zh-Hant=3D下顯卡每像素繪製8x8個取樣，再縮小以使邊緣更平滑。;
 	}
 
 [In 3D the card draws 8x8 samples a pixel the most this window allows, scaled down.]
 	{
-	zh-Hant=3D下顯卡每像素繪製8x8個採樣，即此視窗允許的上限，再縮小。;
+	zh-Hant=3D下顯卡每像素繪製8x8個取樣，即此視窗允許的上限，再縮小。;
 	}
 
 [In 3D the card draws 16x16 samples a pixel and scales them down for smoother edges.]
 	{
-	zh-Hant=3D下顯卡每像素繪製16x16個採樣，再縮小以使邊緣更平滑。;
+	zh-Hant=3D下顯卡每像素繪製16x16個取樣，再縮小以使邊緣更平滑。;
 	}
 
 [In 3D the card draws 16x16 samples a pixel the most this window allows, scaled down.]
 	{
-	zh-Hant=3D下顯卡每像素繪製16x16個採樣，即此視窗允許的上限，再縮小。;
+	zh-Hant=3D下顯卡每像素繪製16x16個取樣，即此視窗允許的上限，再縮小。;
 	}
 
 [As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
@@ -19645,7 +19645,7 @@
 
 [Run to tick]
 	{
-	zh-Hant=運行至邏輯幀;
+	zh-Hant=執行至邏輯幀;
 	}
 
 [Go]
@@ -19665,7 +19665,7 @@
 
 [Running to tick {tick}]
 	{
-	zh-Hant=正在運行至邏輯幀{tick};
+	zh-Hant=正在執行至邏輯幀{tick};
 	}
 
 [Replaying to tick {tick}]
@@ -19720,12 +19720,12 @@
 
 [Drag to move]
 	{
-	zh-Hant=拖動以移動;
+	zh-Hant=拖曳以移動;
 	}
 
 [Drag to resize]
 	{
-	zh-Hant=拖動以調整大小;
+	zh-Hant=拖曳以調整大小;
 	}
 
 // The unit inspector: its parts, its rows and a unit's flags.
@@ -19827,7 +19827,7 @@
 
 [Running]
 	{
-	zh-Hant=運行中;
+	zh-Hant=執行中;
 	}
 
 [Sleeping until tick {tick}]
@@ -20071,7 +20071,7 @@
 
 [Pauses the Brain Lab match or lets it run on]
 	{
-	zh-Hant=暫停大腦實驗室對戰或讓其繼續運行;
+	zh-Hant=暫停大腦實驗室對戰或讓其繼續執行;
 	}
 
 [Step one tick]
@@ -20081,12 +20081,12 @@
 
 [Pauses the Brain Lab match and plays one tick]
 	{
-	zh-Hant=暫停大腦實驗室對戰並運行一個邏輯幀;
+	zh-Hant=暫停大腦實驗室對戰並執行一個邏輯幀;
 	}
 
 [Types a tick for the Brain Lab match to play on to]
 	{
-	zh-Hant=輸入大腦實驗室對戰要運行到的邏輯幀;
+	zh-Hant=輸入大腦實驗室對戰要執行到的邏輯幀;
 	}
 
 [Brain Lab panels]
@@ -20231,7 +20231,7 @@
 
 [Chat Layout]
 	{
-	zh-Hant=聊天布局;
+	zh-Hant=聊天版面;
 	}
 
 [Circular Interceptor Coverage]
@@ -20261,7 +20261,7 @@
 
 [Five-Colour Health Bars]
 	{
-	zh-Hant=五色傷害條;
+	zh-Hant=五色血條;
 	}
 
 [Give Resource Commands]
@@ -20346,7 +20346,7 @@
 
 [Team-Coloured Nanolathe]
 	{
-	zh-Hant=隊伍顏色納米車床;
+	zh-Hant=隊伍顏色奈米車床;
 	}
 
 [Unit Counters]
@@ -20359,4 +20359,2393 @@
 [will be rejected in %d seconds]
 	{
 	zh-Hant=將在 %d 秒後被拒絕;
+	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	zh-Hant=恢復預設設定;
+	}
+
+[More maps…]
+	{
+	zh-Hant=更多地圖……;
+	}
+
+[Sound]
+	{
+	zh-Hant=聲音;
+	}
+
+[Left-click orders]
+	{
+	zh-Hant=左鍵下達命令;
+	}
+
+[Open Annihilation settings]
+	{
+	zh-Hant=Open Annihilation設定;
+	}
+
+// Choosing the games, their files and folders, and copying them.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	zh-Hant=完整複製約需1 GB。影片可以不複製。;
+	}
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	zh-Hant=一個隨機數，在你首次下載內容時產生。每個下載來源各有一個，且只在你從該處下載時才會得到。在設定中關閉後，OA會忘記它，來自該處的下載也會停止。;
+	}
+
+[Add another…]
+	{
+	zh-Hant=再新增一個……;
+	}
+
+[Add your TA: Kingdoms files]
+	{
+	zh-Hant=新增你的TA: Kingdoms檔案;
+	}
+
+[Answer Later]
+	{
+	zh-Hant=稍後答覆;
+	}
+
+[Application]
+	{
+	zh-Hant=應用程式;
+	}
+
+[Atlas of Darien]
+	{
+	zh-Hant=達里恩圖誌;
+	}
+
+[Cannot use this folder]
+	{
+	zh-Hant=無法使用此資料夾;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	zh-Hant=檢查完畢。OA複製的每個檔案都正確。;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	zh-Hant=檢查完畢。有些檔案不一致；請重新複製它們。;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	zh-Hant=正在檢查Kingdoms的檔案……;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	zh-Hant=正在檢查是否有較新的Open Annihilation……;
+	}
+
+[Checking the files… {percent}%]
+	{
+	zh-Hant=正在檢查檔案……{percent}%;
+	}
+
+[Choose Your Games]
+	{
+	zh-Hant=選擇你的遊戲;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	zh-Hant=請選擇GOG的Mac磁碟映像檔或應用程式，或試玩版的安裝程式。;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	zh-Hant=請選擇data.hpi可以讀取的Kingdoms安裝。;
+	}
+
+[Choose a game]
+	{
+	zh-Hant=選擇一款遊戲;
+	}
+
+[Choose a game folder]
+	{
+	zh-Hant=選擇遊戲資料夾;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	zh-Hant=請選擇可以執行的橫掃千軍安裝。;
+	}
+
+[Choose an installer]
+	{
+	zh-Hant=選擇安裝程式;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	zh-Hant=請選擇GOG的Kingdoms應用程式或磁碟映像檔。;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	zh-Hant=選擇Kingdoms資料夾;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	zh-Hant=請選擇含有data.hpi的Kingdoms資料夾：{places}。;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	zh-Hant=請選擇含有data.hpi的Kingdoms資料夾。;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	zh-Hant=選擇橫掃千軍資料夾;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	zh-Hant=選擇從哪張光碟、哪個安裝程式或資料夾複製。;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	zh-Hant=選擇Kingdoms的資料夾或安裝程式;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	zh-Hant=選擇橫掃千軍的資料夾或安裝程式;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	zh-Hant=選擇含有Kingdoms或其安裝程式的資料夾;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	zh-Hant=選擇含有橫掃千軍或其安裝程式的資料夾;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	zh-Hant=請選擇遊戲所安裝的資料夾。;
+	}
+
+[Choose where to copy from…]
+	{
+	zh-Hant=選擇複製來源……;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	zh-Hant=副本放在Documents › Open Annihilation · 共{size};
+	}
+
+[Copy from a disc or installer]
+	{
+	zh-Hant=從光碟或安裝程式複製;
+	}
+
+[Copy the games]
+	{
+	zh-Hant=複製遊戲;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	zh-Hant=將你的遊戲資料夾複製到Open Annihilation的資料夾中，並命名為Kingdoms。請等待複製完成。;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	zh-Hant=正在複製Total Annihilation: Kingdoms;
+	}
+
+[Copying {name}]
+	{
+	zh-Hant=正在複製{name};
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	zh-Hant=正在複製{size}。複製結束前請不要關閉Open Annihilation。;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	zh-Hant=無法連接Core Prime。請選擇資料夾或安裝程式，或稍後再試。;
+	}
+
+[Could not save {name}]
+	{
+	zh-Hant=無法儲存{name};
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	zh-Hant=建立自己的家族後，此邀請即告失效。;
+	}
+
+[Decline]
+	{
+	zh-Hant=婉拒;
+	}
+
+[Demo downloads are off.]
+	{
+	zh-Hant=試玩版下載已關閉。;
+	}
+
+[Demo installer]
+	{
+	zh-Hant=試玩版安裝程式;
+	}
+
+[Demo only]
+	{
+	zh-Hant=僅試玩版;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	zh-Hant=開發者模式會改變這場戰鬥的規則。請在設定 › 開發者中關閉開發者模式。;
+	}
+
+[Disk image]
+	{
+	zh-Hant=磁碟映像檔;
+	}
+
+[Download demo]
+	{
+	zh-Hant=下載試玩版;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	zh-Hant=從Core Prime下載{demo}（{size}）。;
+	}
+
+[Downloading the demo]
+	{
+	zh-Hant=正在下載試玩版;
+	}
+
+[Downloading {file}...]
+	{
+	zh-Hant=正在下載{file}……;
+	}
+
+[Downloads and updates]
+	{
+	zh-Hant=下載與更新;
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	zh-Hant=啟用Unicode多人聊天;
+	}
+
+[Enable developer mode]
+	{
+	zh-Hant=啟用開發者模式;
+	}
+
+[Enter this code on the verification page.]
+	{
+	zh-Hant=在驗證頁面上輸入此代碼。;
+	}
+
+[Every file was checked.]
+	{
+	zh-Hant=每個檔案都已檢查。;
+	}
+
+[Extra maps]
+	{
+	zh-Hant=額外地圖;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	zh-Hant=正在取得Boneyards……{percent}%;
+	}
+
+[File type registration]
+	{
+	zh-Hant=檔案類型關聯;
+	}
+
+[Folder]
+	{
+	zh-Hant=資料夾;
+	}
+
+[Found]
+	{
+	zh-Hant=已找到;
+	}
+
+[Found at {folder}]
+	{
+	zh-Hant=已在{folder}找到;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hant=完整3D無法在此顯卡上放置模型，因此轉動視角時改由處理器放置它們。你可以在OA設定的“圖形”中再次嘗試。;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hant=完整3D無法用此顯卡繪製轉動後的視角，因此視角不能轉動。你可以在OA設定的“圖形”中再次嘗試。;
+	}
+
+[GOG installer]
+	{
+	zh-Hant=GOG安裝程式;
+	}
+
+[Game folder found]
+	{
+	zh-Hant=已找到遊戲資料夾;
+	}
+
+[Game {n} of {count}]
+	{
+	zh-Hant=第{n}款遊戲，共{count}款;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	zh-Hant=HTTP錯誤：請稍後再試;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	zh-Hant=安裝地圖包{pack}即可遊玩{map}。;
+	}
+
+[Installed · not checked]
+	{
+	zh-Hant=已安裝 · 未檢查;
+	}
+
+[Installer]
+	{
+	zh-Hant=安裝程式;
+	}
+
+[Iron Plague]
+	{
+	zh-Hant=鐵疫;
+	}
+
+[Its champion becomes its leader.]
+	{
+	zh-Hant=家族的勇士將成為族長。;
+	}
+
+[Join the House]
+	{
+	zh-Hant=加入家族;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	zh-Hant=尚無法打開Kingdoms的安裝程式。請改為選擇已安裝的遊戲資料夾。;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	zh-Hant=Kingdoms需要可以讀取的data.hpi。;
+	}
+
+[Leave the house {house}?]
+	{
+	zh-Hant=離開家族{house}？;
+	}
+
+[Library › Games can set it up later.]
+	{
+	zh-Hant=以後可在資源庫 › 遊戲中設定。;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	zh-Hant=尋找Total Annihilation: Kingdoms遊戲檔案;
+	}
+
+[Locate…]
+	{
+	zh-Hant=尋找……;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	zh-Hant=讓{player}成為你家族的族長？你仍會以成員身分留在家族中。;
+	}
+
+[No replay is available for this war.]
+	{
+	zh-Hant=這場戰爭沒有回放。;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	zh-Hant=OA會自動檢查更新，你也可以從Core Prime下載。;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	zh-Hant=OA會在啟動時和打開資源庫時檢查更新。;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	zh-Hant=OA不會檢查更新，來自Core Prime的下載也已關閉。你可以在設定中開啟它們。;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	zh-Hant=OA沒有自己的副本可供檢查。遊戲從原有資料夾執行。;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	zh-Hant=Open Annihilation需要一份全新安裝、未裝模組的Kingdoms來建立自己的副本。尚未複製任何內容。請選擇其他位置進行複製。;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	zh-Hant=Open Annihilation直接使用你已安裝的資料夾，不進行複製。;
+	}
+
+[Opening {place}…]
+	{
+	zh-Hant=正在打開{place}……;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	zh-Hant=其他語言從Core Prime下載。;
+	}
+
+[Play the Demo]
+	{
+	zh-Hant=遊玩試玩版;
+	}
+
+[Play the demo]
+	{
+	zh-Hant=遊玩試玩版;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	zh-Hant=回放將會停止。錄影會保留。;
+	}
+
+[Plays from {folder}]
+	{
+	zh-Hant=從{folder}執行;
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	zh-Hant=指定已安裝的遊戲資料夾，或遊玩試玩版。;
+	}
+
+[Press Locate… to find {game}.]
+	{
+	zh-Hant=按“尋找……”來找到{game}。;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	zh-Hant=按“遊玩試玩版”取得{game}的試玩版。;
+	}
+
+[Press {button} to find {game}.]
+	{
+	zh-Hant=按“{button}”來找到{game}。;
+	}
+
+[Quit Open Annihilation?]
+	{
+	zh-Hant=結束Open Annihilation？;
+	}
+
+[Reading the list of languages…]
+	{
+	zh-Hant=正在讀取語言列表……;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	zh-Hant=拒絕所有等待加入你家族的人？;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	zh-Hant=請重新啟動遊戲以完成修復。;
+	}
+
+[Set up…]
+	{
+	zh-Hant=設定……;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	zh-Hant=其中部分檔案的大小與Kingdoms 4.0和《鐵疫》中的不同。可能是模組或其他程式改動了它們。;
+	}
+
+[Starting {game}…]
+	{
+	zh-Hant=正在啟動{game}……;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	zh-Hant=可隨時在資源庫的“遊戲”下切換遊戲。;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	zh-Hant=在此切換遊戲。取得、更新並切換模組、地圖包和語言。數字表示你新增了多少個內容包，不含隨遊戲複製的資料片。;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	zh-Hant=請停用你的模組。作戰室只會在Kingdoms和《鐵疫》上啟動並回報戰鬥。;
+	}
+
+[TA: Kingdoms]
+	{
+	zh-Hant=TA: Kingdoms;
+	}
+
+[THE GAMES]
+	{
+	zh-Hant=遊戲;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	zh-Hant=Boneyards與達里恩遠征;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	zh-Hant=Boneyards遊玩的是不帶模組的Kingdoms。要停用{mod}並進入Boneyards嗎？;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	zh-Hant=Kingdoms資料夾中已有一份遊戲。;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	zh-Hant=作戰室無法檢查遊戲檔案和規則。;
+	}
+
+[The copy could not be read]
+	{
+	zh-Hant=無法讀取副本;
+	}
+
+[The copy could not be stored]
+	{
+	zh-Hant=無法存放副本;
+	}
+
+[The copy could not be written]
+	{
+	zh-Hant=無法寫入副本;
+	}
+
+[The copy is starting.]
+	{
+	zh-Hant=正在開始複製。;
+	}
+
+[The demo download could not start.]
+	{
+	zh-Hant=無法開始下載試玩版。;
+	}
+
+[The demo is ready to play.]
+	{
+	zh-Hant=試玩版可以開始玩了。;
+	}
+
+[The disk filled while the game was copied]
+	{
+	zh-Hant=複製遊戲時磁碟已滿;
+	}
+
+[The disk image could not be read]
+	{
+	zh-Hant=無法讀取磁碟映像檔;
+	}
+
+[The file could not be found]
+	{
+	zh-Hant=找不到檔案;
+	}
+
+[The file could not be read]
+	{
+	zh-Hant=無法讀取檔案;
+	}
+
+[The file could not be read.]
+	{
+	zh-Hant=無法讀取檔案。;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	zh-Hant=首次下載會產生一個隨機安裝ID，後面的步驟會說明。;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	zh-Hant=含有data.hpi的資料夾：{places}。;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	zh-Hant=無法從此位置複製遊戲：;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	zh-Hant=無法將遊戲複製到Open Annihilation中。;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	zh-Hant=無法將遊戲複製到Open Annihilation中：{problem}。;
+	}
+
+[The game files are checked at every start.]
+	{
+	zh-Hant=每次啟動時都會檢查遊戲檔案。;
+	}
+
+[The game module could not be read.]
+	{
+	zh-Hant=無法讀取遊戲模組檔。;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	zh-Hant=遊戲的資料夾或光碟，或GOG的Kingdoms應用程式、磁碟映像檔或安裝程式。;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	zh-Hant=遊戲的資料夾或光碟，或Commander Pack的安裝程式。;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	zh-Hant=無法清空接收中的遊戲資料夾。;
+	}
+
+[The incoming game folder is a link.]
+	{
+	zh-Hant=接收中的遊戲資料夾是一個連結。;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	zh-Hant=最早加入的成員將成為族長。;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	zh-Hant=另一名玩家使用的是原版遊戲，無法使用地圖包。請選擇其他地圖。;
+	}
+
+[The package could not be installed.]
+	{
+	zh-Hant=無法安裝軟體包。;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	zh-Hant=可用空間不足，無法將遊戲複製到Open Annihilation中。請釋放一些空間，然後重新啟動遊戲。;
+	}
+
+[This disk image does not contain the game files]
+	{
+	zh-Hant=此磁碟映像檔中沒有遊戲檔案;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	zh-Hant=此檔案不是適用於較舊Mac的磁碟映像檔;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	zh-Hant=此資料夾中沒有已安裝的Kingdoms。;
+	}
+
+[This installer could not be read.]
+	{
+	zh-Hant=無法讀取此安裝程式。;
+	}
+
+[This installer is not recognised.]
+	{
+	zh-Hant=無法辨識此安裝程式。;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	zh-Hant=這不是可辨識的GOG版Kingdoms。;
+	}
+
+[Tick a game to go on.]
+	{
+	zh-Hant=請勾選一款遊戲以繼續。;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	zh-Hant=勾選要設定的遊戲。未勾選的以後仍可新增。;
+	}
+
+[Tilesets from the developer]
+	{
+	zh-Hant=開發商製作的地形;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	zh-Hant=到Documents › Open Annihilation › Kingdoms;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	zh-Hant=到Documents › Open Annihilation中的Games and Expansions;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	zh-Hant=橫掃千軍與TA: Kingdoms;
+	}
+
+[Total Annihilation is ready]
+	{
+	zh-Hant=橫掃千軍已準備就緒;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	zh-Hant=Total Annihilation: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	zh-Hant=Total Annihilation: Kingdoms已準備就緒;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	zh-Hant=請關閉增強模式，才能在作戰室中遊玩。;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	zh-Hant=轉動視角需要這臺電腦所沒有的圖形支援。;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	zh-Hant=目前無法婉拒此邀請。它可能已失效。;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	zh-Hant=目前無法加入此家族。邀請可能已失效。;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	zh-Hant=目前無法離開家族。請稍後再試。;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	zh-Hant=目前無法指定族長。請稍後再試。;
+	}
+
+[Unavailable]
+	{
+	zh-Hant=無法使用;
+	}
+
+[Units from the developer]
+	{
+	zh-Hant=開發商製作的單位;
+	}
+
+[Unpacking the demo…]
+	{
+	zh-Hant=正在解壓縮試玩版……;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	zh-Hant=使用設定 > 遊戲內容 > 從……重新複製來複製額外地圖。;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	zh-Hant=目前請使用已安裝的Kingdoms資料夾。;
+	}
+
+[Wait for the check of the copy.]
+	{
+	zh-Hant=請等待副本檢查完成。;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	zh-Hant=請等待{game}的試玩版下載完成。;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	zh-Hant=請等待語言下載完成，或取消下載。;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	zh-Hant=你是唯一的成員，因此家族將解散。;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	zh-Hant=你已受邀加入家族{house}。;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	zh-Hant=你將離開網路戰鬥，並失去對軍隊的控制。;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	zh-Hant=你將失去這次任務中未儲存的進度。;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	zh-Hant=你將失去這場遭遇戰中未儲存的進度。;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	zh-Hant=你的Kingdoms已被改動;
+	}
+
+[Your answer:]
+	{
+	zh-Hant=你的答覆：;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	zh-Hant=你的遊戲檔案與Kingdoms的不同，因此這場戰鬥無法開始。請離開戰鬥，並在設定中修復。;
+	}
+
+[a bundle could not be found]
+	{
+	zh-Hant=找不到某個內容包;
+	}
+
+[a copied file could not be stored]
+	{
+	zh-Hant=無法存放某個已複製的檔案;
+	}
+
+[a file could not be copied]
+	{
+	zh-Hant=無法複製某個檔案;
+	}
+
+[a file name cannot be stored]
+	{
+	zh-Hant=某個檔案名稱無法儲存;
+	}
+
+[extra maps]
+	{
+	zh-Hant=額外地圖;
+	}
+
+[the Atlas of Darien]
+	{
+	zh-Hant=達里恩圖誌;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	zh-Hant=Boneyards與達里恩遠征;
+	}
+
+[the copied file could not be read]
+	{
+	zh-Hant=無法讀取已複製的檔案;
+	}
+
+[the copied file's time could not be set]
+	{
+	zh-Hant=無法設定已複製檔案的時間;
+	}
+
+[the copy could not be read]
+	{
+	zh-Hant=無法讀取副本;
+	}
+
+[the copy could not be stored]
+	{
+	zh-Hant=無法存放副本;
+	}
+
+[the copy could not be written]
+	{
+	zh-Hant=無法寫入副本;
+	}
+
+[the disk filled while the game was copied]
+	{
+	zh-Hant=複製遊戲時磁碟已滿;
+	}
+
+[the file could not be found]
+	{
+	zh-Hant=找不到檔案;
+	}
+
+[the file could not be read]
+	{
+	zh-Hant=無法讀取檔案;
+	}
+
+[the file is not a known installer]
+	{
+	zh-Hant=此檔案不是已知的安裝程式;
+	}
+
+[the folder could not be created]
+	{
+	zh-Hant=無法建立資料夾;
+	}
+
+[the folder could not be read]
+	{
+	zh-Hant=無法讀取資料夾;
+	}
+
+[the folder holds a link]
+	{
+	zh-Hant=資料夾中含有連結;
+	}
+
+[the folder holds more files than an installation]
+	{
+	zh-Hant=資料夾中的檔案多於一份安裝應有的數量;
+	}
+
+[the folder is far larger than an installation]
+	{
+	zh-Hant=資料夾遠大於一份安裝應有的大小;
+	}
+
+[the installer could not be read]
+	{
+	zh-Hant=無法讀取安裝程式;
+	}
+
+[the record could not be read]
+	{
+	zh-Hant=無法讀取記錄;
+	}
+
+[the record could not be updated]
+	{
+	zh-Hant=無法更新記錄;
+	}
+
+[the record could not be written]
+	{
+	zh-Hant=無法寫入記錄;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	zh-Hant=此檔案不是可辨識的macOS安裝程式;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	zh-Hant={folder}中的{file}與Kingdoms的不符，因此無法進入Boneyards。請從你自己安裝的遊戲或光碟重新複製遊戲，再進入。;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	zh-Hant={folder}中的{file}與Kingdoms的不符。Boneyards只使用Open Annihilation自己的遊戲副本：請從你自己安裝的遊戲或光碟複製，再進入。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	zh-Hant={folder}中的{file}不是Kingdoms的檔案，因此無法進入Boneyards。請刪除它再進入。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	zh-Hant={folder}中的{file}不是Kingdoms的檔案。Boneyards只使用Open Annihilation自己的遊戲副本：請從你自己安裝的遊戲或光碟複製，再進入。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	zh-Hant={folder}中的{file}不是Kingdoms原版的檔案。請離開作戰室，並在設定 › 遊戲內容中修復。;
+	}
+
+[{game} is next.]
+	{
+	zh-Hant=接下來是{game}。;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	zh-Hant={player}的遊戲檔案與Kingdoms的不同，必須先修復，這場戰鬥才能開始。;
+	}
+
+[{size} copied]
+	{
+	zh-Hant=已複製{size};
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	zh-Hant={steps}，命名為Kingdoms。;
+	}
+
+// The settings of both games.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	zh-Hant=鎖定鍵像開關一樣運作：按一次開啟，再按一次關閉。戰鬥中會有標籤顯示哪些已開啟。;
+	}
+
+[A zoomed-out view looks smooth.]
+	{
+	zh-Hant=縮小後的視圖看起來平滑。;
+	}
+
+[Add mirror]
+	{
+	zh-Hant=新增鏡像;
+	}
+
+[Add registry]
+	{
+	zh-Hant=新增內容源;
+	}
+
+[Address]
+	{
+	zh-Hant=位址;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	zh-Hant=飛機投下更柔和的陰影，且不會遮住單位或樹木。需要完整3D。;
+	}
+
+[Atlas]
+	{
+	zh-Hant=圖誌;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	zh-Hant=繼續下載之前，{registry}需要確認這不是自動程式。請在另一臺裝置上打開{address}並輸入：;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	zh-Hant=繼續下載之前，{registry}需要確認這不是自動程式。請在這臺電腦上打開驗證頁面，或在任何裝置上打開{address}並輸入：;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	zh-Hant=縮小超過設定值後，單位顯示為所屬玩家顏色的小點。;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	zh-Hant=兩款遊戲，以及你為它們新增的模組、地圖和其他附加內容。;
+	}
+
+[Check]
+	{
+	zh-Hant=檢查;
+	}
+
+[Check that you're a person]
+	{
+	zh-Hant=確認你是真人;
+	}
+
+[Check the files]
+	{
+	zh-Hant=檢查檔案;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	zh-Hant=選擇橫掃千軍所在的資料夾，即可遊玩兩款遊戲。;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	zh-Hant=讓遊戲文字更清晰，並能顯示所有語言。;
+	}
+
+[Copy the files]
+	{
+	zh-Hant=複製檔案;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	zh-Hant=克里昂、《鐵疫》戰役及其地圖可以使用。;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	zh-Hant=縮小到正常大小以外時顯示為小點。更近時單位以模型繪製。;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	zh-Hant=縮小到正常大小的2倍以外時顯示為小點。更近時單位以模型繪製。;
+	}
+
+[Every player in a game has the same.]
+	{
+	zh-Hant=同一局中每位玩家都相同。;
+	}
+
+[Exit to the system]
+	{
+	zh-Hant=離開並返回系統;
+	}
+
+[Fog of war]
+	{
+	zh-Hant=戰爭迷霧;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	zh-Hant=正在使用完整3D：由處理器放置模型。;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	zh-Hant=正在使用完整3D：視角在此處不能轉動。;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	zh-Hant=完整3D：由顯卡繪製戰場。;
+	}
+
+[GRAPHICS PACKS]
+	{
+	zh-Hant=圖形包;
+	}
+
+[Game folder]
+	{
+	zh-Hant=遊戲資料夾;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	zh-Hant=正在使用硬體2D。縮小後畫面較粗糙。;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	zh-Hant=硬體2D在大視窗中看起來更均勻。;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	zh-Hant=硬體2D：由顯卡縮放畫面。;
+	}
+
+[Hardware cursor]
+	{
+	zh-Hant=硬體指標;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	zh-Hant=新殘骸發光的亮度。100%為正常，200%為最強。;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	zh-Hant=奈米車床建造時噴霧發光的亮度。100%為正常，200%為最強。;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	zh-Hant=艦船在水中倒影的清晰程度。100%為正常，200%為最強。;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	zh-Hant=熱空氣使畫面晃動的幅度。100%為正常，200%為最強。;
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	zh-Hant=按住視角鍵、速度鍵或翻頁鍵時重複的快慢。;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	zh-Hant=按住視角鍵、速度鍵或翻頁鍵多久後開始重複。;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	zh-Hant=湧向岸邊的浪沫的強度。100%為正常，200%為最強。;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	zh-Hant=炮火以自身顏色照亮地面的強度。100%為正常，200%為最強。;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	zh-Hant=湧浪和波紋使水面起伏的強度。100%為正常，200%為最強。;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	zh-Hant=水對其下方物體的染色和照亮強度。100%為正常，200%為最強。;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	zh-Hant=尚無法選擇圖示。;
+	}
+
+[KB]
+	{
+	zh-Hant=KB;
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	zh-Hant=Kingdoms會關閉，橫掃千軍會從主選單啟動。兩款遊戲各自保留設定、存檔和錄影。;
+	}
+
+[Kingdoms folder]
+	{
+	zh-Hant=Kingdoms資料夾;
+	}
+
+[Kingdoms key bindings]
+	{
+	zh-Hant=Kingdoms按鍵綁定;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	zh-Hant=Kingdoms自帶的按鍵表，決定其命令和選單使用哪些按鍵。;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	zh-Hant=舊版3D現已併入完整3D，後者能繪製舊版3D所繪的一切。你可以在OA設定的“圖形”中選擇其他渲染器。;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	zh-Hant=遊戲中鎖定。請在主選單中切換遊戲。;
+	}
+
+[MODS]
+	{
+	zh-Hant=模組;
+	}
+
+[Made at your first download.]
+	{
+	zh-Hant=在你首次下載時產生。;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	zh-Hant=選單和面板在任何視窗大小下都顯得均勻。;
+	}
+
+[Mods folder]
+	{
+	zh-Hant=模組資料夾;
+	}
+
+[More languages]
+	{
+	zh-Hant=更多語言;
+	}
+
+[Needs Full 3D]
+	{
+	zh-Hant=需要完整3D;
+	}
+
+[Needs Move overlays]
+	{
+	zh-Hant=需要移動疊加層;
+	}
+
+[Needs update checks]
+	{
+	zh-Hant=需要開啟更新檢查;
+	}
+
+[Not installed]
+	{
+	zh-Hant=未安裝;
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	zh-Hant=未經OA團隊審核。請只新增你信任的內容源。OA會檢查它下載的每個內容包。;
+	}
+
+[Not set up]
+	{
+	zh-Hant=尚未設定;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	zh-Hant=OA不會尋找較新的Open Annihilation。;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	zh-Hant=只有按下“立即檢查”時，OA才會尋找較新的Open Annihilation。;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	zh-Hant=OA直接使用原處的檔案，不會更改它們。;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	zh-Hant=OA的介面使用清晰的現代字體。;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	zh-Hant=OA的介面使用遊戲自帶的點陣字體。它們缺少此語言的文字，這些文字仍用現代字體。;
+	}
+
+[Off or Basic]
+	{
+	zh-Hant=關閉或基礎;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	zh-Hant=在這臺電腦上，它與“軟體”看起來相同。;
+	}
+
+[Open the Library…]
+	{
+	zh-Hant=打開資源庫……;
+	}
+
+[Open the check]
+	{
+	zh-Hant=打開驗證頁面;
+	}
+
+[Packages]
+	{
+	zh-Hant=內容包;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	zh-Hant=面板和放大後的視圖顯得均勻。;
+	}
+
+[Play Total Annihilation]
+	{
+	zh-Hant=遊玩橫掃千軍;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	zh-Hant=遊玩Total Annihilation: Kingdoms;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	zh-Hant=使用另一份橫掃千軍。;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	zh-Hant=使用另一份遊戲。Kingdoms會從你選擇的資料夾重新啟動。;
+	}
+
+[Play music]
+	{
+	zh-Hant=播放音樂;
+	}
+
+[Play this game]
+	{
+	zh-Hant=玩這款遊戲;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	zh-Hant=朗讀螢幕上捲動而過的新聞行。它會反覆播放相同的內容。;
+	}
+
+[Record network games]
+	{
+	zh-Hant=錄製網路遊戲;
+	}
+
+[Recordings]
+	{
+	zh-Hant=錄影;
+	}
+
+[SET BY THE GAME]
+	{
+	zh-Hant=由遊戲設定;
+	}
+
+[SET BY THE MOD]
+	{
+	zh-Hant=由模組設定;
+	}
+
+[SOUND]
+	{
+	zh-Hant=聲音;
+	}
+
+[Select Commander at Start]
+	{
+	zh-Hant=開局時選中指揮官;
+	}
+
+[Self-Destruct Countdown]
+	{
+	zh-Hant=自毀倒數計時;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	zh-Hant=僅顯示已開啟（{active}/{total}）;
+	}
+
+[Show the files]
+	{
+	zh-Hant=顯示檔案;
+	}
+
+[Sides at most]
+	{
+	zh-Hant=陣營上限;
+	}
+
+[Sound effects]
+	{
+	zh-Hant=音效;
+	}
+
+[Speech]
+	{
+	zh-Hant=語音;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	zh-Hant=切換到Total Annihilation: Kingdoms？;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	zh-Hant=切換到橫掃千軍？;
+	}
+
+[Takes effect when you press OK.]
+	{
+	zh-Hant=按“確定”後生效。;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	zh-Hant=此TA: Kingdoms資料夾中未安裝《鐵疫》。克里昂、《鐵疫》戰役及其地圖無法使用，也不能加入允許克里昂的遊戲。;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	zh-Hant=此資料夾中的Kingdoms模組就是“規則”的選項。;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	zh-Hant=遊戲自帶的資料頁，介紹達里恩及其王國和各地。;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	zh-Hant=遊戲自身的規則，與4.0BB的玩法一致。;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	zh-Hant=遊戲自身的文字和單位名稱，在其資料含有該語言時顯示。圖片中的文字大多仍為英文。;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	zh-Hant=按鍵列表、聊天行和鎖定鍵的標籤顯示在你放置的位置。;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	zh-Hant=你這份遊戲的語音所用的語言。;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	zh-Hant=你這份遊戲的語音所用的語言。缺少的部分為英語。;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	zh-Hant=畫面均勻，縮小後也平滑。;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	zh-Hant=由系統把遊戲的指標繪製成它自己的指標，保持原有大小。關閉後由遊戲繪製。;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	zh-Hant=這是OA自己的副本。不會使用或更改原有安裝。;
+	}
+
+[This lasts until you close the game.]
+	{
+	zh-Hant=此設定持續到你關閉遊戲為止。;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	zh-Hant=這次啟動時已指定從哪個資料夾執行。要選擇其他資料夾，請從Open Annihilation自己的圖示啟動它。;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	zh-Hant=要設定它，請前往主選單，在設定中選擇該遊戲的資料夾。;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	zh-Hant=要設定它，請從Open Annihilation自己的圖示啟動，然後在此選擇該遊戲的資料夾。;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	zh-Hant=橫掃千軍會關閉，Total Annihilation: Kingdoms會從主選單啟動。兩款遊戲各自保留設定、存檔和錄影。;
+	}
+
+[Total Annihilation folder]
+	{
+	zh-Hant=橫掃千軍資料夾;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	zh-Hant=內容源和鏡像在橫掃千軍的資源庫中新增。兩款遊戲共用它們。;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	zh-Hant=讓視角的轉動和傾斜超出遊戲影像原本繪製的角度。;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	zh-Hant=關閉後用右鍵下達命令。;
+	}
+
+[Unit Set]
+	{
+	zh-Hant=單位集;
+	}
+
+[Unit speech]
+	{
+	zh-Hant=單位語音;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	zh-Hant=遠處的單位完整繪製。開啟後會繪製得更簡單，使大型增強模式戰鬥執行更快。;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	zh-Hant=遠處的單位繪製得更簡單，使大型增強模式戰鬥執行更快。它們看起來會略有不同。;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	zh-Hant=未簽名 · 僅在開發者模式中接受;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	zh-Hant=每位玩家最多10,000個單位，戰鬥規模也超出原版所允許的範圍，適用於你開始或主持的遊戲。從下一局遊戲起生效。;
+	}
+
+[Version {version}]
+	{
+	zh-Hant=版本{version};
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	zh-Hant=正在等待驗證。此處會自動更新。;
+	}
+
+[Weapon types at most]
+	{
+	zh-Hant=武器類型上限;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	zh-Hant=在3D下有效：顯卡將畫面繪製得更精細，使邊緣更平滑。;
+	}
+
+[You already have this version or a later one.]
+	{
+	zh-Hant=你已有此版本或更新的版本。;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	zh-Hant=你正在使用{name}。請先點擊“停用”關閉它，然後再更新。;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	zh-Hant=你已有一份來自別處的副本。請先解除安裝，然後再試。;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	zh-Hant=你的網路遊戲的錄影，供你日後重溫。;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	zh-Hant=開啟時，你自己對模組的更改生效。;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	zh-Hant=使用3D渲染器時可縮小到正常大小的1/6，否則可縮小到1/2。;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	zh-Hant=v4.0BB · GOG 30BB，參考版本;
+	}
+
+// Installing graphics packs and shaders, and updates.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	zh-Hant=另一個Open Annihilation正在更改你的Graphics資料夾。請在其完成後再試。;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	zh-Hant=另一個Open Annihilation正在更改你的Shaders資料夾。;
+	}
+
+[Check oashader.yaml.]
+	{
+	zh-Hant=請檢查oashader.yaml。;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	zh-Hant=圖形包已安裝;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	zh-Hant=圖形包未安裝;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	zh-Hant=圖形包已更新;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	zh-Hant=安裝圖形包;
+	}
+
+[INSTALL SHADER]
+	{
+	zh-Hant=安裝著色器;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	zh-Hant=正在安裝圖形包;
+	}
+
+[INSTALLING SHADER]
+	{
+	zh-Hant=正在安裝著色器;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	zh-Hant=要安裝圖形包{name} {version}嗎？;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	zh-Hant=要安裝著色器{name} {version}嗎？;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	zh-Hant=其中的資料夾超過{limit}個，超過了圖形包允許的數量。;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	zh-Hant=其頂層或頂層唯一的資料夾中沒有oagfx.yaml。;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	zh-Hant=需要{size}可用空間，而你的Graphics資料夾所在磁碟只有{free}。;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	zh-Hant=從{packed}解壓縮後為{size}，遠超圖形包檔案應有的大小。;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	zh-Hant=解壓縮後為{size}，超過了圖形包可占用的{limit}。;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	zh-Hant=其oagfx.yaml有錯誤：;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	zh-Hant=其oagfx.yaml大於8 MiB。;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	zh-Hant=軟體包中只應有oashader.yaml及其原始檔。請移除{file}。;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	zh-Hant=重新安裝圖形包;
+	}
+
+[REINSTALL SHADER]
+	{
+	zh-Hant=重新安裝著色器;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	zh-Hant=替換圖形包;
+	}
+
+[REPLACE SHADER]
+	{
+	zh-Hant=替換著色器;
+	}
+
+[SHADER INSTALLED]
+	{
+	zh-Hant=著色器已安裝;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	zh-Hant=著色器未安裝;
+	}
+
+[SHADER UPDATED]
+	{
+	zh-Hant=著色器已更新;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	zh-Hant=資料夾{name}中不是此圖形包。該資料夾保持不變。;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	zh-Hant=資料夾{name}中不是此著色器。該資料夾保持不變。;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	zh-Hant=該包列出了{name}，但其中並沒有此檔案。;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	zh-Hant=此包含有{name}，它不在圖形包允許的檔案中。;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	zh-Hant=軟體包的頂層或頂層唯一的資料夾中需要有oashader.yaml。;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	zh-Hant=安裝期間著色器發生了變化。請重新打開該檔案。;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	zh-Hant=著色器清單大於64 KiB。;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	zh-Hant=著色器軟體包太大，無法解壓縮。;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	zh-Hant=你的Shaders資料夾所在磁碟空間不足。;
+	}
+
+[This pack has problems:]
+	{
+	zh-Hant=此包有問題：;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	zh-Hant=此著色器需要資料片{name}。;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	zh-Hant=更新圖形包;
+	}
+
+[UPDATE SHADER]
+	{
+	zh-Hant=更新著色器;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	zh-Hant=安裝此圖形包時你的Graphics資料夾發生了變化；未做任何更改。請重新打開該檔案。;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	zh-Hant=你的Graphics資料夾中沒有可供它使用的資料夾名。;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	zh-Hant=你的Shaders資料夾中沒有可供它使用的資料夾名。;
+	}
+
+[{name} is installed.]
+	{
+	zh-Hant={name}已安裝。;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	zh-Hant={name}已安裝。它會改變單位的繪製方式，不會改變遊戲本身。;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	zh-Hant={title} {version}已安裝。要從{file}重新安裝其檔案嗎？;
+	}
+
+// The key editor, with Kingdoms' keys.
+
+[Double-click: {role}]
+	{
+	zh-Hant=雙擊：{role};
+	}
+
+[Hold: {role}]
+	{
+	zh-Hant=按住：{role};
+	}
+
+[Megamap and whiteboard]
+	{
+	zh-Hant=全景地圖與白板;
+	}
+
+[On the megamap]
+	{
+	zh-Hant=在全景地圖上;
+	}
+
+[Select attackers]
+	{
+	zh-Hant=選擇攻擊單位;
+	}
+
+[Select ballistic units]
+	{
+	zh-Hant=選擇投射單位;
+	}
+
+[Select boats]
+	{
+	zh-Hant=選擇船隻;
+	}
+
+[Select builder units]
+	{
+	zh-Hant=選擇建造單位;
+	}
+
+[Select factory units]
+	{
+	zh-Hant=選擇生產單位;
+	}
+
+[Select flying units]
+	{
+	zh-Hant=選擇飛行單位;
+	}
+
+[Select magic units]
+	{
+	zh-Hant=選擇魔法單位;
+	}
+
+[Select melee units]
+	{
+	zh-Hant=選擇近戰單位;
+	}
+
+[Select monarch]
+	{
+	zh-Hant=選擇君主;
+	}
+
+[Select naval units]
+	{
+	zh-Hant=選擇海軍單位;
+	}
+
+[Select troops]
+	{
+	zh-Hant=選擇部隊;
+	}
+
+[Special weapon]
+	{
+	zh-Hant=特殊武器;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	zh-Hant=選中的單位改用其特殊武器;
+	}
+
+[select all of that type]
+	{
+	zh-Hant=選擇同類型的所有單位;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	zh-Hant=遊戲自帶按鍵表中的{name}會失去{chord}。;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	zh-Hant={name}只能使用滑鼠按鍵。;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	zh-Hant={name}只能使用滾輪轉動。;
+	}
+
+// The touch controls.
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	zh-Hant=編隊：點按選擇，長按將當前選擇存入。;
+	}
+
+[HEAL]
+	{
+	zh-Hant=治療;
+	}
+
+[MONARCH]
+	{
+	zh-Hant=君主;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	zh-Hant=君主：選擇你的君主。;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	zh-Hant=更多：打開命令環。;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	zh-Hant=命令：點按啟用，然後點按目標位置。;
+	}
+
+[SPECIAL]
+	{
+	zh-Hant=特殊;
+	}
+
+// The Library, downloads, replays and saved games.
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	zh-Hant=Core Prime尚未提供Kingdoms的回放。;
+	}
+
+[Core Prime is unavailable.]
+	{
+	zh-Hant=Core Prime目前無法使用。;
+	}
+
+[Could not read the side definitions.]
+	{
+	zh-Hant=無法讀取陣營定義。;
+	}
+
+[Could not save the demo.]
+	{
+	zh-Hant=無法儲存試玩版。;
+	}
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	zh-Hant=無法為席位{n}啟動{name} {version}。;
+	}
+
+[Couldn't reach]
+	{
+	zh-Hant=無法連接;
+	}
+
+[Demo download failed. Try again.]
+	{
+	zh-Hant=試玩版下載失敗。請重試。;
+	}
+
+[Demo file failed verification.]
+	{
+	zh-Hant=試玩版檔案未通過驗證。;
+	}
+
+[Download cancelled.]
+	{
+	zh-Hant=下載已取消。;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	zh-Hant=任何人都能觀看和下載你分享的內容。聊天會保留在錄影中，僅傳給盟友的也不例外。房間裡的每個人都會列出名字，包括觀戰者和戰鬥前離開的人。Core Prime會刪除私人連線訊息、網路位址、房間密碼和你按過的鍵。;
+	}
+
+[Everything is up to date.]
+	{
+	zh-Hant=全部都是最新版本。;
+	}
+
+[F]
+	{
+	zh-Hant=F;
+	}
+
+[Files not found]
+	{
+	zh-Hant=未找到檔案;
+	}
+
+[Installed with the game, and always on.]
+	{
+	zh-Hant=隨遊戲安裝，始終開啟。;
+	}
+
+[Keep both]
+	{
+	zh-Hant=兩者都保留;
+	}
+
+[Menus and game text.]
+	{
+	zh-Hant=選單和遊戲文字。;
+	}
+
+[Needs {names} · not installed]
+	{
+	zh-Hant=需要{names} · 未安裝;
+	}
+
+[Never refreshed]
+	{
+	zh-Hant=從未刷新;
+	}
+
+[No expansion is installed.]
+	{
+	zh-Hant=未安裝任何資料片。;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	zh-Hant=此遊戲沒有已安裝或可供下載的圖形包。;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	zh-Hant=此遊戲沒有已安裝或可供下載的變異器。;
+	}
+
+[Not enough space for the demo.]
+	{
+	zh-Hant=空間不足，無法存放試玩版。;
+	}
+
+[Not installed · version {version}]
+	{
+	zh-Hant=未安裝 · 版本{version};
+	}
+
+[OA couldn't reach the registries.]
+	{
+	zh-Hant=OA無法連接內容源。;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	zh-Hant=OA無法連接{names}。;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	zh-Hant=Open Annihilation自帶的電腦玩家。其打法與原版遊戲相同。;
+	}
+
+[Refreshed {age}]
+	{
+	zh-Hant={age}刷新過;
+	}
+
+[Rolling back]
+	{
+	zh-Hant=正在回滾;
+	}
+
+[Search]
+	{
+	zh-Hant=搜尋;
+	}
+
+[Search graphics packs]
+	{
+	zh-Hant=搜尋圖形包;
+	}
+
+[Sharing cancelled.]
+	{
+	zh-Hant=分享已取消。;
+	}
+
+[Sign-in cancelled.]
+	{
+	zh-Hant=登入已取消。;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	zh-Hant=已以{handle}登入Core Prime。;
+	}
+
+[Signed out of Core Prime.]
+	{
+	zh-Hant=已登出Core Prime。;
+	}
+
+[Switch games from the main menu.]
+	{
+	zh-Hant=請在主選單中切換遊戲。;
+	}
+
+[The command line chose this run's game.]
+	{
+	zh-Hant=本次執行的遊戲由命令列指定。;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	zh-Hant=目前的遊戲將會關閉，並啟動{demo}。;
+	}
+
+[The demo is unavailable.]
+	{
+	zh-Hant=試玩版目前無法使用。;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	zh-Hant=無法讀取變異器或其前置內容。;
+	}
+
+[The recording is incomplete.]
+	{
+	zh-Hant=錄影不完整。;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	zh-Hant=此錄影尚無法分享。Core Prime不認得它的版本。;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	zh-Hant=此存檔用於{saved}，而目前的遊戲是{now}，因此無法讀取。;
+	}
+
+[Total Annihilation Demo]
+	{
+	zh-Hant=Total Annihilation試玩版;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	zh-Hant=Total Annihilation: Kingdoms試玩版;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	zh-Hant=Total Annihilation: Kingdoms試玩版;
+	}
+
+[Uninstalling]
+	{
+	zh-Hant=正在解除安裝;
+	}
+
+[Units already in the game]
+	{
+	zh-Hant=遊戲中已有的單位;
+	}
+
+[Verification expired. Try again.]
+	{
+	zh-Hant=驗證已過期。請重試。;
+	}
+
+[by the developer]
+	{
+	zh-Hant=由開發商製作;
+	}
+
+[the developer]
+	{
+	zh-Hant=開發商;
+	}
+
+[{count} graphics pack]
+	{
+	zh-Hant={count}個圖形包;
+	}
+
+[{count} graphics packs]
+	{
+	zh-Hant={count}個圖形包;
 	}

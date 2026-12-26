@@ -15,7 +15,7 @@
 [ARMAAS]
 	{
 	name=弓箭手級防空艦;
-	description=配備對空高射炮和對空、對地導彈，不具備反潛能力;
+	description=配備對空高射炮和對空、對地飛彈，不具備反潛能力;
 	name-from=Archer;
 	description-from=Anti-Air Ship;
 	}
@@ -50,7 +50,7 @@
 [ARMAH]
 	{
 	name=擊蠅拍防空氣墊;
-	description=配備對空、對地導彈;
+	description=配備對空、對地飛彈;
 	name-from=Swatter;
 	description-from=Anti-Air Hovercraft;
 	}
@@ -70,15 +70,15 @@
 	}
 [ARMAMD]
 	{
-	name=保護者反導系統;
-	description=生產反彈道導彈，自動攔截目標指向自身一定範圍的敵方彈道導彈;
+	name=保護者反飛彈系統;
+	description=生產反彈道飛彈，自動攔截目標指向自身一定範圍的敵方彈道飛彈;
 	name-from=Protector;
 	description-from=Anti Missile Defense System;
 	}
 [ARMAMPH]
 	{
 	name=塘鵝兩棲機甲;
-	description=兩棲作戰主力，配備對空、對地導彈和小型雷射;
+	description=兩棲作戰主力，配備對空、對地飛彈和小型雷射;
 	name-from=Pelican;
 	description-from=Amphibious Kbot;
 	}
@@ -141,7 +141,7 @@
 [ARMATL]
 	{
 	name=高級魚雷發射器;
-	description=高級魚雷發射器，自動跟蹤目標，戰列艦的噩夢;
+	description=高級魚雷發射器，自動追蹤目標，戰艦的噩夢;
 	name-from=Advanced Torpedo Launcher;
 	description-from=Advanced Torpedo Launcher;
 	}
@@ -168,7 +168,7 @@
 	}
 [ARMBATS]
 	{
-	name=千禧級戰列艦;
+	name=千禧級戰艦;
 	description=配備兩個遠程火炮組，無防空火力和反潛能力;
 	name-from=Millenium;
 	description-from=Battleship;
@@ -189,8 +189,8 @@
 	}
 [ARMBRTHA]
 	{
-	name=大貝莎等離子體加農炮;
-	description=長程等離子體炮，遠距攻擊利器，每一次射擊需消耗相當多的能量;
+	name=大貝莎電漿加農炮;
+	description=長程電漿炮，遠距攻擊利器，每一次射擊需消耗相當多的能量;
 	name-from=Big Bertha;
 	description-from=Long Range Plasma Cannon;
 	}
@@ -231,7 +231,7 @@
 	}
 [ARMCKFUS]
 	{
-	name=隱形聚變反應堆;
+	name=隱形核融合反應爐;
 	description=具備隱形能力，隱形時消耗能量;
 	name-from=Cloakable Fusion Reactor;
 	description-from=Produces Energy;
@@ -301,15 +301,15 @@
 	}
 [ARMEMP]
 	{
-	name=電子脈衝導彈臺;
-	description=生產電子脈衝導彈，受到攻擊的單位會在短時間內失去作用;
+	name=電子脈衝飛彈臺;
+	description=生產電子脈衝飛彈，受到攻擊的單位會在短時間內失去作用;
 	name-from=Stunner;
 	description-from=EMP Missile Launcher;
 	}
 [ARMESTOR]
 	{
-	name=能量存儲器;
-	description=存儲過剩的能量，增大能量的最大存儲量;
+	name=能量儲存器;
+	description=儲存過剩的能量，增大能量的最大儲存量;
 	name-from=Energy Storage;
 	description-from=Increases Energy Storage;
 	}
@@ -358,7 +358,7 @@
 [ARMFIG]
 	{
 	name=自由鬥士戰鬥機;
-	description=配備空地、空空導彈，初級戰鬥機;
+	description=配備空地、空空飛彈，初級戰鬥機;
 	name-from=Freedom Fighter;
 	description-from=Fighter;
 	}
@@ -399,15 +399,15 @@
 	}
 [ARMFRT]
 	{
-	name=防衛者海防導彈塔;
-	description=漂浮在水面的導彈塔;
+	name=防衛者海防飛彈塔;
+	description=漂浮在水面的飛彈塔;
 	name-from=Defender - NS;
 	description-from=Missile Tower - Naval Series;
 	}
 [ARMFUS]
 	{
-	name=聚變反應堆;
-	description=利用原子核聚變反應提供大量能量;
+	name=核融合反應爐;
+	description=利用核融合反應提供大量能量;
 	name-from=Fusion Reactor;
 	description-from=Produces Energy;
 	}
@@ -427,8 +427,8 @@
 	}
 [ARMGUARD]
 	{
-	name=守衛者等離子體炮;
-	description=中長射程的對地等離子體炮;
+	name=守衛者電漿炮;
+	description=中長射程的對地電漿炮;
 	name-from=Guardian;
 	description-from=Plasma Battery;
 	}
@@ -442,7 +442,7 @@
 [ARMHAWK]
 	{
 	name=戰隼式隱形戰鬥機;
-	description=隱形戰鬥機，配備空空、空地導彈;
+	description=隱形戰鬥機，配備空空、空地飛彈;
 	name-from=Hawk;
 	description-from=Stealth Fighter;
 	}
@@ -470,7 +470,7 @@
 [ARMJETH]
 	{
 	name=傑斯羅防空機甲;
-	description=配備地空、地地導彈，初級防空機甲;
+	description=配備地空、地地飛彈，初級防空機甲;
 	name-from=Jethro;
 	description-from=Anti-Air Kbot;
 	}
@@ -491,7 +491,7 @@
 [ARMLATNK]
 	{
 	name=黑豹閃電坦克;
-	description=輕型坦克，配備地空導彈，並可用閃電攻擊地面目標;
+	description=輕型坦克，配備地空飛彈，並可用閃電攻擊地面目標;
 	name-from=Panther;
 	description-from=Lightning Tank;
 	}
@@ -603,7 +603,7 @@
 [ARMMLV]
 	{
 	name=小矮豬布雷車;
-	description=布雷車，可生產和儲備布雷導彈;
+	description=布雷車，可生產和儲備布雷飛彈;
 	name-from=Podger;
 	description-from=Mine Layer Vehicle;
 	}
@@ -623,15 +623,15 @@
 	}
 [ARMMSHIP]
 	{
-	name=遊騎兵導彈艦;
-	description=配備重型火箭發射器和海空導彈，防空能力弱;
+	name=遊騎兵飛彈艦;
+	description=配備重型火箭發射器和海空飛彈，防空能力弱;
 	name-from=Ranger;
 	description-from=Missile Ship;
 	}
 [ARMMSTOR]
 	{
-	name=金屬存儲器;
-	description=用於存儲過剩的金屬，增大金屬存儲極限;
+	name=金屬儲存器;
+	description=用於儲存過剩的金屬，增大金屬儲存極限;
 	name-from=Metal Storage;
 	description-from=Increases Metal Storage;
 	}
@@ -659,7 +659,7 @@
 [ARMPT]
 	{
 	name=水翼偵察艇;
-	description=配備小型雷射和海空、海地導彈，機動能力強，適合初期騷擾;
+	description=配備小型雷射和海空、海地飛彈，機動能力強，適合初期騷擾;
 	name-from=Skeeter;
 	description-from=Scout Ship;
 	}
@@ -679,7 +679,7 @@
 	}
 [ARMRL]
 	{
-	name=防衛者導彈塔;
+	name=防衛者飛彈塔;
 	description=具有對空、對地能力;
 	name-from=Defender;
 	description-from=Missile Tower;
@@ -701,14 +701,14 @@
 [ARMSAM]
 	{
 	name=大力士火箭車;
-	description=配備對空、對地導彈，初期戰場的主力;
+	description=配備對空、對地飛彈，初期戰場的主力;
 	name-from=Samson;
 	description-from=Mobile Missile Launcher;
 	}
 [ARMSCAB]
 	{
-	name=聖甲蟲機動反導系統;
-	description=機動反導系統，可生產反彈道導彈攔截目標在一定範圍內的敵方導彈;
+	name=聖甲蟲機動反飛彈系統;
+	description=機動反飛彈系統，可生產反彈道飛彈攔截目標在一定範圍內的敵方飛彈;
 	name-from=Scarab;
 	description-from=Mobile Missile Defense;
 	}
@@ -729,7 +729,7 @@
 [ARMSEAP]
 	{
 	name=信天翁魚雷戰鬥機;
-	description=配備制導魚雷和空地、空空導彈;
+	description=配備導引魚雷和空地、空空飛彈;
 	name-from=Albatross;
 	description-from=Torpedo Seaplane;
 	}
@@ -750,7 +750,7 @@
 [ARMSFIG]
 	{
 	name=旋風式水上戰鬥機;
-	description=配備空地、空空導彈;
+	description=配備空地、空空飛彈;
 	name-from=Tornado;
 	description-from=Seaplane Fighter;
 	}
@@ -764,7 +764,7 @@
 [ARMSILO]
 	{
 	name=報復者核彈井;
-	description=建造和儲備核子導彈，隨時給敵人致命一擊;
+	description=建造和儲備核子飛彈，隨時給敵人致命一擊;
 	name-from=Retaliator;
 	description-from=Nuclear Missile Launcher;
 	}
@@ -889,15 +889,15 @@
 	}
 [ARMUWES]
 	{
-	name=水下能量存儲器;
-	description=存儲過剩的能量，增大能量存儲上限;
+	name=水下能量儲存器;
+	description=儲存過剩的能量，增大能量儲存上限;
 	name-from=Underwater Energy Storage;
 	description-from=Increases Energy Storage;
 	}
 [ARMUWFUS]
 	{
-	name=水下聚變發電站;
-	description=水下核反應堆，生產大量能量;
+	name=水下核融合發電站;
+	description=水下核反應爐，生產大量能量;
 	name-from=Underwater Fusion Plant;
 	description-from=Produces Energy;
 	}
@@ -910,8 +910,8 @@
 	}
 [ARMUWMS]
 	{
-	name=水下金屬存儲器;
-	description=存儲過剩的金屬，增大金屬存儲上限;
+	name=水下金屬儲存器;
+	description=儲存過剩的金屬，增大金屬儲存上限;
 	name-from=Underwater Metal Storage;
 	description-from=Increases Metal Storage;
 	}
@@ -931,7 +931,7 @@
 	}
 [ARMVULC]
 	{
-	name=火山速射長程等離子體炮;
+	name=火山速射長程電漿炮;
 	description=大貝莎的升級火炮，裝填速度極快，地面部隊的噩夢;
 	name-from=Vulcan;
 	description-from=Rapid Fire Plasma Cannon;
@@ -1037,7 +1037,7 @@
 [CORAPE]
 	{
 	name=雙刃劍直升機;
-	description=裝備空地導彈，無空戰能力;
+	description=裝備空地飛彈，無空戰能力;
 	name-from=Rapier;
 	description-from=Gunship;
 	}
@@ -1051,7 +1051,7 @@
 [CORARCH]
 	{
 	name=裂空者級防空艦;
-	description=裝備高射炮和對空、對地導彈，海面防空的中堅力量;
+	description=裝備高射炮和對空、對地飛彈，海面防空的中堅力量;
 	name-from=Shredder;
 	description-from=Anti-Air Ship;
 	}
@@ -1079,7 +1079,7 @@
 [CORATL]
 	{
 	name=高級魚雷發射器;
-	description=發射制導魚雷，戰列艦的噩夢;
+	description=發射導引魚雷，戰艦的噩夢;
 	name-from=Advanced Torpedo Launcher;
 	description-from=Advanced Torpedo Launcher;
 	}
@@ -1099,7 +1099,7 @@
 	}
 [CORBATS]
 	{
-	name=霸王級戰列艦;
+	name=霸王級戰艦;
 	description=裝備中遠程火炮和重型雷射，無反潛能力，防空能力弱;
 	name-from=Warlord;
 	description-from=Battleship;
@@ -1120,7 +1120,7 @@
 	}
 [CORBUZZ]
 	{
-	name=鏈鋸速射長程等離子體炮;
+	name=鏈鋸速射長程電漿炮;
 	description=脅迫者的升級火炮，裝填速度極快，地面部隊的噩夢;
 	name-from=Buzzsaw;
 	description-from=Rapid Fire Plasma Cannon;
@@ -1162,7 +1162,7 @@
 	}
 [CORCKFUS]
 	{
-	name=隱形聚變反應堆;
+	name=隱形核融合反應爐;
 	description=具備隱形能力，隱形時消耗能量;
 	name-from=Cloakable Fusion Reactor;
 	description-from=Produces Energy;
@@ -1176,8 +1176,8 @@
 	}
 [CORCRASH]
 	{
-	name=撞擊者導彈機甲;
-	description=裝備對空、對地導彈;
+	name=撞擊者飛彈機甲;
+	description=裝備對空、對地飛彈;
 	name-from=Crasher;
 	description-from=Missile Kbot;
 	}
@@ -1239,8 +1239,8 @@
 	}
 [CORESTOR]
 	{
-	name=能量存儲器;
-	description=存儲過剩的能量，增大能量存儲極限;
+	name=能量儲存器;
+	description=儲存過剩的能量，增大能量儲存極限;
 	name-from=Energy Storage;
 	description-from=Increases Energy Storage;
 	}
@@ -1295,8 +1295,8 @@
 	}
 [CORFMD]
 	{
-	name=堅毅反導系統;
-	description=生產和儲備反彈道導彈，攔截一定範圍內的敵方導彈;
+	name=堅毅反飛彈系統;
+	description=生產和儲備反彈道飛彈，攔截一定範圍內的敵方飛彈;
 	name-from=Fortitude Missile Defense;
 	description-from=Anti Missile Defense System;
 	}
@@ -1316,15 +1316,15 @@
 	}
 [CORFRT]
 	{
-	name=毒刺導彈塔;
-	description=裝備對地、對空導彈;
+	name=毒刺飛彈塔;
+	description=裝備對地、對空飛彈;
 	name-from=Stinger;
 	description-from=Missile Tower - Naval Series;
 	}
 [CORFUS]
 	{
-	name=聚變發電站;
-	description=利用原子核聚變反應提供大量能量;
+	name=核融合發電站;
+	description=利用核融合反應提供大量能量;
 	name-from=Fusion Power Plant;
 	description-from=Produces Energy;
 	}
@@ -1400,8 +1400,8 @@
 	}
 [CORINT]
 	{
-	name=脅迫者等離子體加農炮;
-	description=長程等離子體炮，每一次射擊需要消耗大量的能量;
+	name=脅迫者電漿加農炮;
+	description=長程電漿炮，每一次射擊需要消耗大量的能量;
 	name-from=Intimidator;
 	description-from=Long Range Plasma Cannon;
 	}
@@ -1435,8 +1435,8 @@
 	}
 [CORMABM]
 	{
-	name=刺蝟移動反導系統;
-	description=生產和儲備反導導彈，在一定範圍內攔截敵方導彈;
+	name=刺蝟移動反飛彈系統;
+	description=生產和儲備反彈道飛彈，在一定範圍內攔截敵方飛彈;
 	name-from=Hedgehog;
 	description-from=Mobile Missile Defense;
 	}
@@ -1512,15 +1512,15 @@
 	}
 [CORMIST]
 	{
-	name=砍伐者導彈車;
-	description=導彈發射車;
+	name=砍伐者飛彈車;
+	description=飛彈發射車;
 	name-from=Slasher;
 	description-from=Missile Launcher;
 	}
 [CORMLV]
 	{
 	name=洗劫者布雷車;
-	description=布雷車，可生產和儲備布雷導彈;
+	description=布雷車，可生產和儲備布雷飛彈;
 	name-from=Spoiler;
 	description-from=Mine Layer Vehicle;
 	}
@@ -1547,15 +1547,15 @@
 	}
 [CORMSHIP]
 	{
-	name=導彈護衛艦;
-	description=裝備重型火箭炮，高空垂直攻擊，另裝備輕型導彈，有限防空;
+	name=飛彈護衛艦;
+	description=裝備重型火箭炮，高空垂直攻擊，另裝備輕型飛彈，有限防空;
 	name-from=Missile Frigate;
 	description-from=Missile Ship;
 	}
 [CORMSTOR]
 	{
-	name=金屬存儲器;
-	description=存儲過剩金屬，增大金屬存儲極限;
+	name=金屬儲存器;
+	description=儲存過剩金屬，增大金屬儲存極限;
 	name-from=Metal Storage;
 	description-from=Increases Metal Storage;
 	}
@@ -1568,8 +1568,8 @@
 	}
 [CORPLAS]
 	{
-	name=屠夫等離子體塔;
-	description=初級等離子體炮，阻擋快速攻擊部隊;
+	name=屠夫電漿塔;
+	description=初級電漿炮，阻擋快速攻擊部隊;
 	name-from=Immolator;
 	description-from=Plasma Tower;
 	}
@@ -1583,14 +1583,14 @@
 [CORPT]
 	{
 	name=搜尋者偵察艇;
-	description=裝備小型雷射和對空、對地導彈;
+	description=裝備小型雷射和對空、對地飛彈;
 	name-from=Searcher;
 	description-from=Scout Ship;
 	}
 [CORPUN]
 	{
-	name=懲罰者等離子體炮;
-	description=中長射距的等離子體炮，防禦陣地的主力;
+	name=懲罰者電漿炮;
+	description=中長射距的電漿炮，防禦陣地的主力;
 	name-from=Punisher;
 	description-from=Plasma Battery;
 	}
@@ -1624,7 +1624,7 @@
 	}
 [CORRL]
 	{
-	name=粉碎者導彈塔;
+	name=粉碎者飛彈塔;
 	description=具備對地和防空能力;
 	name-from=Pulverizer;
 	description-from=Missile Tower;
@@ -1660,7 +1660,7 @@
 [CORSEAP]
 	{
 	name=颱風式魚雷戰鬥機;
-	description=裝備制導魚雷和空空、空地導彈;
+	description=裝備導引魚雷和空空、空地飛彈;
 	name-from=Typhoon;
 	description-from=Torpedo Seaplane;
 	}
@@ -1674,7 +1674,7 @@
 [CORSFIG]
 	{
 	name=巫師水上戰鬥機;
-	description=水上戰鬥機，裝備對空、對地導彈;
+	description=水上戰鬥機，裝備對空、對地飛彈;
 	name-from=Voodoo;
 	description-from=Seaplane Fighter;
 	}
@@ -1702,7 +1702,7 @@
 [CORSILO]
 	{
 	name=沉默者核彈井;
-	description=生產和儲備核子導彈，攻擊地面和水面目標，導彈可被攔截;
+	description=生產和儲備核子飛彈，攻擊地面和水面目標，飛彈可被攔截;
 	name-from=Silencer;
 	description-from=Nuclear Missile Launcher;
 	}
@@ -1758,7 +1758,7 @@
 [CORSSUB]
 	{
 	name=巨鯨級潛艇;
-	description=高級反艦潛艇，發射制導魚雷;
+	description=高級反艦潛艇，發射導引魚雷;
 	name-from=Leviathan;
 	description-from=Battle Sub;
 	}
@@ -1821,7 +1821,7 @@
 [CORTITAN]
 	{
 	name=泰坦魚雷轟炸機;
-	description=裝備制導魚雷，無對空能力;
+	description=裝備導引魚雷，無對空能力;
 	name-from=Titan;
 	description-from=Torpedo Bomber;
 	}
@@ -1841,8 +1841,8 @@
 	}
 [CORTRON]
 	{
-	name=中子導彈發射井;
-	description=生產和儲備中子導彈，對建築物無傷害;
+	name=中子飛彈發射井;
+	description=生產和儲備中子飛彈，對建築物無傷害;
 	name-from=Neutron;
 	description-from=Neutron Missile Launcher;
 	}
@@ -1862,15 +1862,15 @@
 	}
 [CORUWES]
 	{
-	name=水下能量存儲器;
-	description=存儲過剩的能量，增大能量存儲極限;
+	name=水下能量儲存器;
+	description=儲存過剩的能量，增大能量儲存極限;
 	name-from=Underwater Energy Storage;
 	description-from=Increases Energy Storage;
 	}
 [CORUWFUS]
 	{
-	name=水下聚變發電站;
-	description=藏匿於水下的核反應堆，生產大量能量;
+	name=水下核融合發電站;
+	description=藏匿於水下的核反應爐，生產大量能量;
 	name-from=Underwater Fusion Plant;
 	description-from=Produces Energy;
 	}
@@ -1883,8 +1883,8 @@
 	}
 [CORUWMS]
 	{
-	name=水下金屬存儲器;
-	description=存儲過剩的金屬，增大金屬存儲極限;
+	name=水下金屬儲存器;
+	description=儲存過剩的金屬，增大金屬儲存極限;
 	name-from=Underwater Metal Storage;
 	description-from=Increases Metal Storage;
 	}
@@ -1898,14 +1898,14 @@
 [CORVAMP]
 	{
 	name=魅惑式隱形戰鬥機;
-	description=隱形戰鬥機，裝備空地、空空導彈;
+	description=隱形戰鬥機，裝備空地、空空飛彈;
 	name-from=Vamp;
 	description-from=Stealth Fighter;
 	}
 [CORVENG]
 	{
 	name=復仇者戰鬥機;
-	description=初級戰鬥機，裝備空地、空空導彈;
+	description=初級戰鬥機，裝備空地、空空飛彈;
 	name-from=Avenger;
 	description-from=Fighter;
 	}

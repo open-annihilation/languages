@@ -155,7 +155,7 @@
 	}
 [Com Pattern Five.ota]
 	{
-	missionname=通信模式五;
+	missionname=通訊模式五;
 	}
 [Steel Stronghold.ota]
 	{
@@ -327,7 +327,7 @@
 	}
 [Destroy the FMD.ota]
 	{
-	missionname=摧毀堅毅反導系統;
+	missionname=摧毀堅毅反飛彈系統;
 	}
 [Kaki Island Assault.ota]
 	{
@@ -415,7 +415,7 @@
 	}
 [Sink the Battleship.ota]
 	{
-	missionname=擊沉戰列艦;
+	missionname=擊沉戰艦;
 	}
 [Coordinated Assault.ota]
 	{

@@ -111,6 +111,67 @@ regional form is Taiwan's.
 | laser | 激光 | 雷射 |
 | quality | 质量 | 品質 |
 | video (a setting) | 视频 | 視訊 |
+| audio | 音频 | 音訊 |
+| hardware | 硬件 | 硬體 |
+| the mouse pointer | 鼠标指针 | 滑鼠指標 |
+| a cursor the game draws, a caret | 光标 | 游標 |
+| full screen | 全屏 | 全螢幕 |
+| debug | 调试 | 偵錯 |
+| a string | 字符串 | 字串 |
+| a character of a text | 字符 | 字元 |
+| text | 文本 | 文字 |
+| a text field | 文本框 | 文字方塊 |
+| a control on a screen | 控件 | 控制項 |
+| a game controller | 手柄 | 控制器 |
+| a key layout | 按键布局 | 按鍵配置 |
+| respond | 响应 | 回應 |
+| time out | 超时 | 逾時 |
+| create | 创建 | 建立 (創建者, the creator, stays) |
+| add | 添加 | 新增; 加入 for joining or putting in a place |
+| get (the button) | 获取 | 取得 |
+| send | 发送 | 傳送 (發送傳呼 stays) |
+| run | 运行 | 執行 |
+| apply | 应用 | 套用 |
+| undo | 撤销 | 復原 |
+| reset | 重置 | 重設 |
+| restart | 重启 | 重新啟動 |
+| scroll | 滚动 | 捲動 |
+| drag | 拖动 | 拖曳 |
+| clone | 克隆 | 複製 |
+| disable | 禁用 | 停用 |
+| import / export | 导入 / 导出 | 匯入 / 匯出 |
+| built in | 内置 | 內建 |
+| store, a storage | 存储 | 儲存 |
+| store as a group (the button) | 存储 | 存入 |
+| access | 访问 | 存取 |
+| device | 设备 | 裝置 |
+| command line | 命令行 | 命令列 |
+| macro | 宏 | 巨集 |
+| byte | 字节 | 位元組 |
+| address (of a network) | 地址 | 位址 |
+| verify a file | 校验 | 驗證 |
+| signing key | 签名密钥 | 簽名金鑰 |
+| source code | 源码 | 原始碼 |
+| patch | 补丁 | 修補程式 |
+| unpack | 解压 | 解壓縮 |
+| disk image | 磁盘映像 | 磁碟映像檔 |
+| Documents | 文档 | 文件 |
+| home page | 主页 | 首頁 |
+| update channel | 更新通道 | 更新頻道 |
+| performance | 性能 | 效能 |
+| sample (a pixel's) | 采样 | 取樣 |
+| communication | 通信 | 通訊 |
+| through, by means of | 通过 | 透過 |
+| tag, tab, bookmark | 标签, 书签 | 標籤, 書籤 (籤, never 簽) |
+| track (a target) | 跟踪 | 追蹤 |
+| missile | 导弹 | 飛彈 |
+| guided torpedo | 制导鱼雷 | 導引魚雷 |
+| plasma | 等离子体 | 電漿 |
+| fusion, a reactor | 聚变, 反应堆 | 核融合, 反應爐 |
+| nanolathe | 纳米车床 | 奈米車床 |
+| battleship | 战列舰 | 戰艦 (戰列艦 for Kingdoms' Man of War) |
+| cheat code | 作弊码 | 密技 |
+| cheese | 奶酪 | 起司 |
 
 Click stays the simplified pack's verbs, in traditional characters:
 點按, 單擊, 點擊, 雙擊. Do not rewrite them as 按一下. The order-button
@@ -146,7 +207,7 @@ that change.
 ## 5. Unit names
 
 Unit names are the simplified pack's names in the forms above. Ranger
-(游骑兵导弹舰) is 遊騎兵導彈艦. A jammer stays 干擾 (橡皮擦雷達干擾機甲,
+(游骑兵导弹舰) is 遊騎兵飛彈艦. A jammer stays 干擾 (橡皮擦雷達干擾機甲,
 干擾者雷達干擾車), never 幹擾. A laser tower is 雷射塔 (刺鰩重型雷射塔,
 輕型雷射塔).
 
@@ -164,7 +225,7 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
 - Lighter far units: 更輕的遠處單位. Simpler bodies far away. Off:
   遠處單位保持完整畫面。
 - Unit size: 單位大小.
-- Performance graph: 性能圖.
+- Performance graph: 效能圖.
 - Play Any Game, the Single Player screen that starts any mission of a
   campaign: 任意任務選擇, after 3.1c's Select Any Mission (選擇任意任務). The menu is
   單人遊戲. DRDEATH stays as written.
@@ -174,7 +235,7 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
 
 - Renderer: 渲染器. Its four choices, also in sentences: 軟體, 硬體2D, 舊版3D
   (the turned view as 0.9.3 drew it) and 完整3D. Taiwan's 軟體 and 硬體,
-  though the pack's older Hardware acceleration still says 硬件加速. "a 3D
+  in Hardware acceleration too: 硬體加速. "a 3D
   renderer": 3D渲染器. "In 3D": 3D下.
 - Graphics card: 顯卡. Its choices: 自動, 省電, 高效能, as Windows in Taiwan
   names them.
@@ -185,26 +246,26 @@ and `zh-MO`. A bare `zh` stays with the Simplified pack.
 
 ## 0.9.5
 
-- Cursor size: 指針大小. The mouse cursor is the pack's word for
-  Pointer: 滑鼠指針. 100% stays as the row's choices show it.
+- Cursor size: 指標大小. The mouse cursor is the pack's word for
+  Pointer: 滑鼠指標. 100% stays as the row's choices show it.
 - The window drawn on another graphics card: 顯卡, as on the
   Graphics card row.
 
 ## Brain Lab's panels and editor
 
 - A tick is the pack's 邏輯幀, in full: `邏輯幀{tick}` on the clock, Run to
-  tick 運行至邏輯幀. Step one tick is 前進一個邏輯幀, as the photo keys'
+  tick 執行至邏輯幀. Step one tick is 前進一個邏輯幀, as the photo keys'
   Advances one tick; Step a tick keeps 單步前進.
 - The panels: the seat bar 席位欄, the console 控制臺 and the timeline
-  時間軸, Taiwan's word. Collapse 收合, Expand 展開; Drag to move 拖動以移動,
-  Drag to resize 拖動以調整大小.
+  時間軸, Taiwan's word. Collapse 收合, Expand 展開; Drag to move 拖曳以移動,
+  Drag to resize 拖曳以調整大小.
 - The seat bar's columns: 軍隊, 被拒, 指令 (a Lua instruction, never 命令,
   the unit order), 儲備 (the bank), Lua記憶體.
 - The console's filters: 輸出, 呼叫, 命令, 被拒, 區段 (brain.section),
   隨機數, 停止, 偵錯; 所有席位. The pause rows name the 偵錯 filter in “”.
   Taiwan's 呼叫 for a call and 偵錯 for debug, where the simplified pack
   says 调用 and 调试.
-- Run to tick's button Go: 前往, not 運行, the pack's Run. Paused 已暫停;
+- Run to tick's button Go: 前往, not 執行, the pack's Run. Paused 已暫停;
   Replaying to tick 正在重播至邏輯幀, as the match is played again, not a
   回放 from the Replays section.
 - A brain's reload is 重新載入: Reload brain 重新載入大腦. A weapon's reload
@@ -279,7 +340,8 @@ status do not.
   野獸騎手; Roc 巨鵬, Drake 飛龍, Dragon 龍, Wisp 鬼火, Basilisk 蛇怪, Kraken
   海怪, Orm 蠕蟲, Trapdoor Spider 伏地蜘蛛, Spirit Wolf 幽靈狼.
 - **Crusader**, the unit, is 聖戰士; 遠征 is the Crusades alone.
-- **Unit names** are at most ten characters (31 bytes).
+- **Unit names** are drawn whole however long they are; ten characters are
+  enough all the same.
 - **What a unit leaves:** Corpse 屍體, Carcass 屍骸, a thing's or a wisp's
   殘骸; Stone 石化, Frozen 冰凍, straight before the name (石化弓箭手). The
   Stone Giant is 石巨人 and the Stone Wall 石牆: they are made of stone.
@@ -294,3 +356,25 @@ status do not.
   使用者名稱 (用户名), timed out 逾時 (超时), remote 遠端 (远程), optional
   選填 (可选), undo 復原 (撤销), byte 位元組 (字节), drive 磁碟機 (驱动器),
   profile 個人檔案 (个人资料), Gatling 格林機弩 (加特林弩). An animal is 牠.
+- **Health bars** 血條, the game's own words for the bar over a unit. 傷害條
+  is Damage bars alone, Total Annihilation's key actions.
+
+## Kingdoms' War Room, network messages and the two games
+
+- **Whisper** 密語, Whisper Lock 鎖定密語. A frequency is a gathering, 集會; the
+  planet of the War Room's messages is its area, 區域. Mute and Muzzle 封鎖,
+  Un-Mute 解除封鎖.
+- **Rank** 軍階. **Affiliation**, Honor or Terror, is 歸屬; 陣營 is the side.
+  A player of the Crusades is a 遠征者, not a 聖戰士.
+- **House:** leader 族長, champion 勇士, crest 紋章, pledge fealty 宣誓效忠,
+  boot 踢出, decline 婉拒.
+- **Contested** 爭奪中. The Atlas of Darien 達里恩圖誌. Battle kinds: Duel
+  決鬥, Winner Takes All 贏家通吃, Clash of Nations 列國爭鋒, For Fun 休閒.
+- **A joining player** in a network message is 加入者, the host 主持者. A launch
+  from the Boneyards is 此啟動.
+- **The games:** 橫掃千軍 for Total Annihilation in a sentence and on a button;
+  Total Annihilation: Kingdoms, TA: Kingdoms and Kingdoms stay as written. The
+  Iron Plague is 《鐵疫》 in a sentence, 鐵疫 alone on its row. "The
+  developer" of units and tilesets is 開發商; 開發者 is Developer Mode.
+- **Graphics pack** 圖形包, shader 著色器, renderer 渲染器. "The demo" 試玩版.
+- `MESG_BOX_NO` is the N key, not a word.
