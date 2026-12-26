@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Ukrainian, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Ukrainian=Гравець %s поліг у бою.;
+	}
+
+[DEATH2]
+	{
+	Ukrainian=Гравця %s повержено.;
+	}
+
+[DEATH3]
+	{
+	Ukrainian=Гравця %s більше немає.;
+	}
+
+[DEATH4]
+	{
+	Ukrainian=Гравця %s розбито.;
+	}
+
+[Activate]
+	{
+	Ukrainian=Увімкнути;
+	}
+
+[Attack]
+	{
+	Ukrainian=Атака;
+	}
+
+[Clear]
+	{
+	Ukrainian=Розчистити;
+	}
+
+[Cloak]
+	{
+	Ukrainian=Маскування;
+	}
+
+[Closed]
+	{
+	Ukrainian=Зачинено;
+	}
+
+[Deactivate]
+	{
+	Ukrainian=Вимкнути;
+	}
+
+[Defensive]
+	{
+	Ukrainian=Оборона;
+	}
+
+[Game Speed Normal]
+	{
+	Ukrainian=Звичайна швидкість гри;
+	}
+
+[Game Time]
+	{
+	Ukrainian=Час гри;
+	}
+
+[Guard]
+	{
+	Ukrainian=Охорона;
+	}
+
+[Heal]
+	{
+	Ukrainian=Зцілення;
+	}
+
+[Load]
+	{
+	Ukrainian=Завантажити;
+	}
+
+[Move]
+	{
+	Ukrainian=Рух;
+	}
+
+[Offensive]
+	{
+	Ukrainian=Наступ;
+	}
+
+[Open]
+	{
+	Ukrainian=Відчинено;
+	}
+
+[Passive]
+	{
+	Ukrainian=Не атакувати;
+	}
+
+[Patrol]
+	{
+	Ukrainian=Патруль;
+	}
+
+[Stop]
+	{
+	Ukrainian=Стоп;
+	}
+
+[UnCloak]
+	{
+	Ukrainian=Зняти маскування;
+	}
+
+[Unload]
+	{
+	Ukrainian=Вивантажити;
+	}
+
+[Adjust maximum number of units]
+	{
+	Ukrainian=Змінити найбільшу кількість підрозділів;
+	}
+
+[Allow non-playing observers]
+	{
+	Ukrainian=Пускати глядачів;
+	}
+
+[Blocked]
+	{
+	Ukrainian=Закрито;
+	}
+
+[Click to create teams]
+	{
+	Ukrainian=Натисніть, щоб скласти команди;
+	}
+
+[Click to select color]
+	{
+	Ukrainian=Натисніть, щоб вибрати колір;
+	}
+
+[Click to select side]
+	{
+	Ukrainian=Натисніть, щоб вибрати сторону;
+	}
+
+[Click when ready to play]
+	{
+	Ukrainian=Натисніть, коли будете готові;
+	}
+
+[Color]
+	{
+	Ukrainian=Колір;
+	}
+
+[_MPColor_]
+	{
+	Ukrainian=Колір;
+	}
+
+[Empty]
+	{
+	Ukrainian=Порожньо;
+	}
+
+[Fog of War]
+	{
+	Ukrainian=Туман війни;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Ukrainian=Гра триває після загибелі монарха;
+	}
+
+[Game Information]
+	{
+	Ukrainian=Відомості про гру;
+	}
+
+[Go]
+	{
+	Ukrainian=Гот.;
+	}
+
+[_MPGo_]
+	{
+	Ukrainian=Гот.;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Ukrainian=Свій ШІ;
+	}
+
+[Line of Sight]
+	{
+	Ukrainian=Поле зору;
+	}
+
+[Map Revealed]
+	{
+	Ukrainian=Мапу відкрито;
+	}
+
+[Maximum number of units]
+	{
+	Ukrainian=Найбільша кількість підрозділів;
+	}
+
+[Monarch Expendable]
+	{
+	Ukrainian=Гра без монарха;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Ukrainian=Монархи починають у випадкових місцях мапи;
+	}
+
+[Name]
+	{
+	Ukrainian=Імʼя;
+	}
+
+[_MPName_]
+	{
+	Ukrainian=Імʼя;
+	}
+
+[Network latency]
+	{
+	Ukrainian=Затримка мережі;
+	}
+
+[Options]
+	{
+	Ukrainian=Параметри;
+	}
+
+[Permanent alliances]
+	{
+	Ukrainian=Постійні союзи;
+	}
+
+[Ping]
+	{
+	Ukrainian=Пінг;
+	}
+
+[_MPPing_]
+	{
+	Ukrainian=Пінг;
+	}
+
+[Play custom scenario]
+	{
+	Ukrainian=Грати за сценарієм мапи;
+	}
+
+[Player]
+	{
+	Ukrainian=Гравець;
+	}
+
+[Previous Screen]
+	{
+	Ukrainian=Назад;
+	}
+
+[Random Start Locations]
+	{
+	Ukrainian=Випадкові позиції;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Ukrainian=Чужий ШІ;
+	}
+
+[Select Map]
+	{
+	Ukrainian=Обрати мапу;
+	}
+
+[Select map]
+	{
+	Ukrainian=Обрати мапу;
+	}
+
+[Selected map]
+	{
+	Ukrainian=Обрана мапа;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Ukrainian=Оберіть гравця або ШІ;
+	}
+
+[Select player or AI]
+	{
+	Ukrainian=Оберіть гравця або ШІ;
+	}
+
+[Side]
+	{
+	Ukrainian=Сторона;
+	}
+
+[_MPSide_]
+	{
+	Ukrainian=Сторона;
+	}
+
+[Start Game]
+	{
+	Ukrainian=Почати гру;
+	}
+
+[Team]
+	{
+	Ukrainian=Команда;
+	}
+
+[Team 1]
+	{
+	Ukrainian=Ком. 1;
+	}
+
+[Team 2]
+	{
+	Ukrainian=Ком. 2;
+	}
+
+[Team 3]
+	{
+	Ukrainian=Ком. 3;
+	}
+
+[Team 4]
+	{
+	Ukrainian=Ком. 4;
+	}
+
+[_MPTeam_]
+	{
+	Ukrainian=Команда;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Ukrainian=Місцевість видно від початку гри;
+	}
+
+[Unbreakable Teams]
+	{
+	Ukrainian=Непорушні союзи;
+	}
+
+[Unit los reveals map]
+	{
+	Ukrainian=Огляд підрозділів відкриває мапу;
+	}
+
+[Units]
+	{
+	Ukrainian=Підр.;
+	}
+
+[_MPUnits_]
+	{
+	Ukrainian=Підр.;
+	}
+
+[Use Map Script]
+	{
+	Ukrainian=Сценарій мапи;
+	}
+
+[View Map]
+	{
+	Ukrainian=Огляд мапи;
+	}
+
+[Watching]
+	{
+	Ukrainian=Глядач;
+	}
+
+[_SPColor_]
+	{
+	Ukrainian=Колір;
+	}
+
+[Map description]
+	{
+	Ukrainian=Опис мапи;
+	}
+
+[Map Name]
+	{
+	Ukrainian=Назва мапи;
+	}
+
+[Map view]
+	{
+	Ukrainian=Вигляд мапи;
+	}
+
+[_SPName_]
+	{
+	Ukrainian=Імʼя;
+	}
+
+[Power Codes]
+	{
+	Ukrainian=Чит-коди;
+	}
+
+[Power codes are allowed]
+	{
+	Ukrainian=Чит-коди дозволено;
+	}
+
+[_SPSide_]
+	{
+	Ukrainian=Сторона;
+	}
+
+[_SPTeam_]
+	{
+	Ukrainian=Команда;
+	}
+
+[Book of]
+	{
+	Ukrainian=Книга;
+	}
+
+[C]
+	{
+	Ukrainian=Р;
+	}
+
+[HAPTER]
+	{
+	Ukrainian=ОЗДІЛ;
+	}
+
+[Change User Name]
+	{
+	Ukrainian=Змінити гравця;
+	}
+
+[Load Game]
+	{
+	Ukrainian=Завантажити гру;
+	}
+
+[Next Chapter]
+	{
+	Ukrainian=Наступний розділ;
+	}
+
+[Player Name]
+	{
+	Ukrainian=Імʼя гравця;
+	}
+
+[Previous Chapter]
+	{
+	Ukrainian=Попередній розділ;
+	}
+
+[Map]
+	{
+	Ukrainian=Мапа;
+	}
+
+[Kills]
+	{
+	Ukrainian=Убито;
+	}
+
+[Losses]
+	{
+	Ukrainian=Втрати;
+	}
+
+[Main Menu]
+	{
+	Ukrainian=Головне меню;
+	}
+
+[Score]
+	{
+	Ukrainian=Рахунок;
+	}
+
+[Time]
+	{
+	Ukrainian=Час;
+	}
+
+[Defeat]
+	{
+	Ukrainian=Поразка;
+	}
+
+[Paused]
+	{
+	Ukrainian=Пауза;
+	}
+
+[Reject]
+	{
+	Ukrainian=Вигнати;
+	}
+
+[Victory]
+	{
+	Ukrainian=Перемога;
+	}
+
+[Chat]
+	{
+	Ukrainian=Чат;
+	}
+
+[Mana]
+	{
+	Ukrainian=Мана;
+	}
+
+[None]
+	{
+	Ukrainian=Немає;
+	}
+
+[Share]
+	{
+	Ukrainian=Поділитися;
+	}
+
+[Team Victory]
+	{
+	Ukrainian=Перемога команди;
+	}
+
+[_DIPUnits_]
+	{
+	Ukrainian=Підр.;
+	}
+
+[Vision]
+	{
+	Ukrainian=Огляд;
+	}
+
+[Cancel]
+	{
+	Ukrainian=Скасувати;
+	}
+
+[Enter Password]
+	{
+	Ukrainian=Введіть пароль;
+	}
+
+[OK]
+	{
+	Ukrainian=OK;
+	}
+
+[Enter IP Address]
+	{
+	Ukrainian=Введіть IP-адресу;
+	}
+
+[Leave blank to search subnet]
+	{
+	Ukrainian=Порожньо — пошук у своїй мережі;
+	}
+
+[Control]
+	{
+	Ukrainian=Керування;
+	}
+
+[Diplomacy]
+	{
+	Ukrainian=Дипломатія;
+	}
+
+[Quit Game]
+	{
+	Ukrainian=Вийти з гри;
+	}
+
+[Resume Game]
+	{
+	Ukrainian=Продовжити гру;
+	}
+
+[Exit]
+	{
+	Ukrainian=Вихід;
+	}
+
+[Exit/Restart Game]
+	{
+	Ukrainian=Вийти / почати заново;
+	}
+
+[Save Game]
+	{
+	Ukrainian=Зберегти гру;
+	}
+
+[Briefing]
+	{
+	Ukrainian=Брифінг;
+	}
+
+[Fixed]
+	{
+	Ukrainian=Задані;
+	}
+
+[Game Attribute]
+	{
+	Ukrainian=Властивість гри;
+	}
+
+[Game Settings]
+	{
+	Ukrainian=Налаштування гри;
+	}
+
+[Line of Sight:]
+	{
+	Ukrainian=Поле зору:;
+	}
+
+[Map Revealed:]
+	{
+	Ukrainian=Мапу відкрито:;
+	}
+
+[Max Units:]
+	{
+	Ukrainian=Макс. підрозділів:;
+	}
+
+[Monarch Expendable:]
+	{
+	Ukrainian=Гра без монарха:;
+	}
+
+[Random]
+	{
+	Ukrainian=Випадкові;
+	}
+
+[Setting]
+	{
+	Ukrainian=Значення;
+	}
+
+[Start Locations:]
+	{
+	Ukrainian=Позиції:;
+	}
+
+[Game Name]
+	{
+	Ukrainian=Назва гри;
+	}
+
+[Password]
+	{
+	Ukrainian=Пароль;
+	}
+
+[Default Settings]
+	{
+	Ukrainian=За замовчуванням;
+	}
+
+[Game Speed]
+	{
+	Ukrainian=Швидкість гри;
+	}
+
+[Right-Click Interface]
+	{
+	Ukrainian=Накази правою кнопкою;
+	}
+
+[Scroll Speed]
+	{
+	Ukrainian=Прокрутка;
+	}
+
+[Text Delay]
+	{
+	Ukrainian=Час тексту;
+	}
+
+[Text Lines]
+	{
+	Ukrainian=Рядки тексту;
+	}
+
+[Unit Chat On]
+	{
+	Ukrainian=Репліки військ;
+	}
+
+[Delete selected game]
+	{
+	Ukrainian=Видалити обрану гру;
+	}
+
+[Game Time:]
+	{
+	Ukrainian=Час гри:;
+	}
+
+[Map:]
+	{
+	Ukrainian=Мапа:;
+	}
+
+[Side:]
+	{
+	Ukrainian=Сторона:;
+	}
+
+[Exit to Windows]
+	{
+	Ukrainian=Вийти до системи;
+	}
+
+[Play an Opponent]
+	{
+	Ukrainian=Зійтися із суперником;
+	}
+
+[Play the Adventure]
+	{
+	Ukrainian=Почати пригоду;
+	}
+
+[Play the Machine]
+	{
+	Ukrainian=Зійтися з компʼютером;
+	}
+
+[v]
+	{
+	Ukrainian=v;
+	}
+
+[Allow Watching]
+	{
+	Ukrainian=Пускати глядачів;
+	}
+
+[Boot]
+	{
+	Ukrainian=Вигнати;
+	}
+
+[Exit Battle]
+	{
+	Ukrainian=Вийти з бою;
+	}
+
+[Exit Program]
+	{
+	Ukrainian=Вийти з програми;
+	}
+
+[Music On]
+	{
+	Ukrainian=Музика увімк.;
+	}
+
+[Music Volume]
+	{
+	Ukrainian=Гучн. музики;
+	}
+
+[Interface]
+	{
+	Ukrainian=Інтерфейс;
+	}
+
+[Music]
+	{
+	Ukrainian=Музика;
+	}
+
+[Sound]
+	{
+	Ukrainian=Звук;
+	}
+
+[Visual]
+	{
+	Ukrainian=Графіка;
+	}
+
+[Chapter]
+	{
+	Ukrainian=Розділ;
+	}
+
+[Delete user name]
+	{
+	Ukrainian=Видалити гравця;
+	}
+
+[Enter Your Name]
+	{
+	Ukrainian=Введіть своє імʼя;
+	}
+
+[List of user names]
+	{
+	Ukrainian=Список гравців;
+	}
+
+[Game Name:]
+	{
+	Ukrainian=Назва гри:;
+	}
+
+[Connect to Boneyards]
+	{
+	Ukrainian=Безкоштовна гра через інтернет від Cavedog;
+	}
+
+[Death:]
+	{
+	Ukrainian=Смерть:;
+	}
+
+[Find Game Using IP Address]
+	{
+	Ukrainian=Знайти гру за IP-адресою;
+	}
+
+[Game:]
+	{
+	Ukrainian=Гра:;
+	}
+
+[Game Continues]
+	{
+	Ukrainian=Гра триває;
+	}
+
+[Game Ends]
+	{
+	Ukrainian=Кінець гри;
+	}
+
+[Host]
+	{
+	Ukrainian=Хост;
+	}
+
+[Host:]
+	{
+	Ukrainian=Хост:;
+	}
+
+[Host a Game]
+	{
+	Ukrainian=Створити гру;
+	}
+
+[Join Selected Game]
+	{
+	Ukrainian=Приєднатися до обраної гри;
+	}
+
+[LoS:]
+	{
+	Ukrainian=Огляд:;
+	}
+
+[Mapping:]
+	{
+	Ukrainian=Рельєф:;
+	}
+
+[Mplayer.com]
+	{
+	Ukrainian=Безкоштовна гра через інтернет на Mplayer.com;
+	}
+
+[Off]
+	{
+	Ukrainian=Вимк.;
+	}
+
+[On]
+	{
+	Ukrainian=Увімк.;
+	}
+
+[Players:]
+	{
+	Ukrainian=Гравці:;
+	}
+
+[Scripted:]
+	{
+	Ukrainian=Сценарій:;
+	}
+
+[Status:]
+	{
+	Ukrainian=Стан:;
+	}
+
+[Update List]
+	{
+	Ukrainian=Оновити список;
+	}
+
+[Restart]
+	{
+	Ukrainian=Заново;
+	}
+
+[Sound On]
+	{
+	Ukrainian=Звук увімк.;
+	}
+
+[Master Volume]
+	{
+	Ukrainian=Гучність;
+	}
+
+[Unit Sounds]
+	{
+	Ukrainian=Звуки військ;
+	}
+
+[Anti-Aliasing]
+	{
+	Ukrainian=Згладжування;
+	}
+
+[Hardware Cursor]
+	{
+	Ukrainian=Апарат. курсор;
+	}
+
+[Health Bars]
+	{
+	Ukrainian=Смуги здоровʼя;
+	}
+
+[Screen Size]
+	{
+	Ukrainian=Розмір екрана;
+	}
+
+[Shading]
+	{
+	Ukrainian=Затінення;
+	}
+
+[Shadows]
+	{
+	Ukrainian=Тіні;
+	}
+
+[Show Blood]
+	{
+	Ukrainian=Кров;
+	}
+
+[No]
+	{
+	Ukrainian=Ні;
+	}
+
+[Yes]
+	{
+	Ukrainian=Так;
+	}
+
+[Campaign]
+	{
+	Ukrainian=Кампанія;
+	}
+
+[List of campaign names]
+	{
+	Ukrainian=Список кампаній;
+	}
+
+[List of campaigns]
+	{
+	Ukrainian=Список кампаній;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Ukrainian=Змінити гравця або кампанію;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Ukrainian=Вставте компакт-диск «Залізна чума» і спробуйте ще раз.;
+	}
+
+[book of darien.tdf]
+	{
+	Ukrainian=Книга Дарієну;
+	}
+
+[the iron plague.tdf]
+	{
+	Ukrainian=Залізна чума;
+	}
+
+[Creon:]
+	{
+	Ukrainian=Креон:;
+	}
+
+[Allow Creon]
+	{
+	Ukrainian=З Креоном;
+	}
+
+[Allowed]
+	{
+	Ukrainian=Дозволено;
+	}
+
+[Not Allowed]
+	{
+	Ukrainian=Заборонено;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Ukrainian=Щоб приєднатися до гри з Креоном, потрібно встановити доповнення «Залізна чума».;
+	}
+
+[Crusades Balance]
+	{
+	Ukrainian=Баланс походів;
+	}
+
+[Use Crusades Units]
+	{
+	Ukrainian=Підрозділи з балансом Хрестових походів;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Ukrainian=Імʼя;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Ukrainian=Рахунок;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Ukrainian=Убито;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Ukrainian=Втрати;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Ukrainian=Підрозділи;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Ukrainian=виходить у лідери;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Ukrainian=Отримання списку підрозділів;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Ukrainian=Завантаження мапи;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Ukrainian=Текстури;
+	}
+
+[LOAD_POCKY]
+	{
+	Ukrainian=Дані гри;
+	}
+
+[LOAD_MAP]
+	{
+	Ukrainian=Мапа;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Ukrainian=Рельєф;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Ukrainian=Дані мапи;
+	}
+
+[LOAD_UNITS]
+	{
+	Ukrainian=Підрозділи;
+	}
+
+[LOAD_FEATURES]
+	{
+	Ukrainian=Обʼєкти;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Ukrainian=Дані руху;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Ukrainian=Очікування гравця;
+	}
+
+[SLOWING DOWN]
+	{
+	Ukrainian=Гру сповільнено, очікування гравця;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Ukrainian=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Ukrainian=Невідомий хост;
+	}
+
+[MESG_BOX_YES]
+	{
+	Ukrainian=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Ukrainian=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Ukrainian=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Ukrainian=Для гри в Kingdoms потрібна інша версія DirectX.  Установіть DX 6.1;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Ukrainian=Помилка встановлення;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Ukrainian=Компакт-диск TA: Kingdoms не знайдено.  Вставте його в дисковод.;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Ukrainian=Бракує даних гри;
+	}
+
+[Slow Game]
+	{
+	Ukrainian=Сповільнює гру;
+	}
+
+[Degrade Performance]
+	{
+	Ukrainian=Знижує швидкодію;
+	}
+
+[Map Description]
+	{
+	Ukrainian=Опис мапи;
+	}
+
+[Unit LOS reveals map]
+	{
+	Ukrainian=Огляд підрозділів відкриває мапу;
+	}
+
+[Select Map to Play]
+	{
+	Ukrainian=Оберіть мапу для гри;
+	}
+
+[Game]
+	{
+	Ukrainian=Гра;
+	}
+
+[Searching for games...]
+	{
+	Ukrainian=Пошук ігор...;
+	}
+
+[Host Name]
+	{
+	Ukrainian=Імʼя хоста;
+	}
+
+[Max Velocity]
+	{
+	Ukrainian=Макс. швидкість;
+	}
+
+[Acceleration]
+	{
+	Ukrainian=Прискорення;
+	}
+
+[Turn Rate]
+	{
+	Ukrainian=Поворот;
+	}
+
+[Unit Info]
+	{
+	Ukrainian=Про підрозділ;
+	}
+
+[Bilinear Filter]
+	{
+	Ukrainian=Білін. фільтр;
+	}
+
+[Bilinear Filtering]
+	{
+	Ukrainian=Білінійна фільтрація;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Ukrainian=Гравця %s буде вигнано через %d с;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Ukrainian=Гравці мають різні версії цієї мапи;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Ukrainian=Хост вигнав вас із гри.;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Ukrainian=Найбільша кількість гравців для цієї мапи: %d.;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Ukrainian=У кімнаті бою немає жодного гравця-людини.;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Ukrainian=У кімнаті бою немає жодного суперника.;
+	}
+
+[INSERT_CD]
+	{
+	Ukrainian=Вставте компакт-диск TA: Kingdoms і спробуйте ще раз.;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Ukrainian=Вимк.;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Ukrainian=Неприпустима назва файлу.;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Ukrainian=Увімкнено апаратний курсор.  Якщо курсора не видно або він рухається ривками, натисніть ESC, щоб скасувати зміну.  Якщо все гаразд, натисніть OK.;
+	}
+
+[AI_NAME]
+	{
+	Ukrainian=ШІ %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Ukrainian=У файлі налаштувань указано невідому мапу.  Обрано мапу за замовчуванням.;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Ukrainian=Видалити гравця «%s»?;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Ukrainian=Усі гравці в одній команді, гра не почнеться.;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Ukrainian=Вибір мережевої гри;
+	}
+
+[GAME_LAUNCH]
+	{
+	Ukrainian=Запуск гри;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Ukrainian=Кімната бою для сутички;
+	}
+
+[REPLAY_MISSION]
+	{
+	Ukrainian=Зіграти місію знову;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Ukrainian=Наступна місія;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Ukrainian=Переможний ролик;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Ukrainian=Меню «Керування» скинуто, бо змінилася кількість гравців.;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Ukrainian=Меню «Дипломатія» скинуто, бо змінилася кількість гравців.;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Ukrainian=Немає відповідних мап.;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Ukrainian=Пошук ігор...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Ukrainian=Пошук ігор за адресою TCP/IP %s...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Ukrainian=Ви програли!  Залишитися й спостерігати за грою?;
+	}
+
+[WATCH_MODE]
+	{
+	Ukrainian=Вас переведено в режим спостереження, бо ви є хостом компʼютерних гравців, які ще в грі.  Якщо ви вийдете, їх буде вимкнено.;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Ukrainian=Здатися в цьому бою й вийти до головного меню?;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Ukrainian=Вийти з бою?;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Ukrainian=Здатися в цьому бою й вийти до системи?;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Ukrainian=Старий формат TED більше не підтримується!;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Ukrainian=Збережених ігор немає.;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Ukrainian=Файл збереженої гри пошкоджено.;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Ukrainian=Перед грою потрібно завести нову книгу.;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Ukrainian=Немає мап на вибір.;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Ukrainian=Немає кампаній на вибір.;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Ukrainian=Місії %s не існує.;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Ukrainian=Не вдалося відкрити файл Quickstart.tdf.  На жаль!;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Ukrainian=Справді вигнати цього гравця?;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Ukrainian=Потрібно ввести назву гри.;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Ukrainian=Потрібно ввести імʼя.;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Ukrainian=Потрібно ввести своє імʼя.;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Ukrainian=Не вдалося приєднатися до гри.;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Ukrainian=У вас немає сумісної версії цієї гри.\nВаша версія = %s (%i).\nВерсія хоста = %s (%i).;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Ukrainian=Мапи %s не існує.;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Ukrainian=У вас немає мапи %s.;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Ukrainian=Гравець %d не має цієї мапи.;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Ukrainian=Запитаного файлу кампанії %s не існує.;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Ukrainian=Запитаного файлу місії %s не існує.;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Ukrainian=Немає опису місії %s.;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Ukrainian=Файл місії %s пошкоджено (не знайдено заголовка).;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Ukrainian=Це вигаданий рядок Інгрід для перевірки великих і довгих повідомлень іншими мовами.;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Ukrainian=Хост покинув гру.  Повернення до вибору гри.;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Ukrainian=Минув час очікування хоста.  Повернення до вибору гри.;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Ukrainian=Очікування відповіді хоста.;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Ukrainian=Адресу TCP/IP записано неправильно.;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Ukrainian=Схоже, цю адресу TCP/IP зарезервовано.;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Ukrainian=Адреса TCP/IP правильна.;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Ukrainian=Гру закрито або вона вже триває.;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Ukrainian=Неправильний пароль.;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Ukrainian=ціна;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Ukrainian=Перевозить;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Ukrainian=Мана;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Ukrainian=Не вдалося запустити звукову систему, звук буде вимкнено. Закрийте всі інші програми й запустіть гру знову. Код помилки:;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Ukrainian=Помилка TA: Kingdoms;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Ukrainian=Витрата %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Ukrainian=Віддача %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Ukrainian=Справді вигнати гравця %s?  Скасувати це не можна.;
+	}
+
+[ZON]
+	{
+	Ukrainian=Жон;
+	}
+
+[Zon]
+	{
+	Ukrainian=Жон;
+	}
+
+[No Narration]
+	{
+	Ukrainian=Без голосу;
+	}
+
+[Narration]
+	{
+	Ukrainian=Озвучення;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Ukrainian=буде вигнано через %d с;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Ukrainian=У вас немає сумісної версії цієї гри.;
+	}
+
+[is not responding]
+	{
+	Ukrainian=не відповідає;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Ukrainian=Минув час очікування підключення до лобі DirectPlay!;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Ukrainian=Помилка під час виконання дії кнопки.;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Ukrainian=Служба «%s» дала збій або%sвідповідала надто довго. Докладніше читайте%sу файлі readme.;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Ukrainian=Не вдалося підключитися до лобі DirectPlay.;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Ukrainian=Не вдалося відкрити адресу: %s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Ukrainian=Не вдалося викликати DLL: %s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Ukrainian=Не вдалося виконати команду: %s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Ukrainian=Не вдалося зіставити тип зброї «%s» для синхронізації!;
+	}
+
+[Updating...]
+	{
+	Ukrainian=Оновлення...;
+	}
+
+[You must enter a game name]
+	{
+	Ukrainian=Потрібно ввести назву гри;
+	}
+
+[You must enter your name]
+	{
+	Ukrainian=Потрібно ввести своє імʼя;
+	}
+
+[You were rejected from the game]
+	{
+	Ukrainian=Вас вигнали з гри;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Ukrainian=Служба %s дала збій або%sвідповідала надто довго. Докладніше читайте%sу файлі readme.;
+	}
+
+[Direct Connections]
+	{
+	Ukrainian=Прямі зʼєднання;
+	}
+
+[Internet Access]
+	{
+	Ukrainian=Доступ до інтернету;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Ukrainian=Немає мережевих ігор для вибору;
+	}
+
+[Player has left the game]
+	{
+	Ukrainian=Гравець покинув гру;
+	}
+
+[Player is joining the game]
+	{
+	Ukrainian=Гравець приєднується до гри;
+	}
+
+[Player has disconnected]
+	{
+	Ukrainian=Гравець відʼєднався;
+	}
+
+[Player %s has disconnected]
+	{
+	Ukrainian=Гравець %s відʼєднався;
+	}
+
+[You did not have the correct password]
+	{
+	Ukrainian=Ви ввели неправильний пароль;
+	}
+
+[Waiting for other players]
+	{
+	Ukrainian=Очікування інших гравців;
+	}
+
+[10 seconds]
+	{
+	Ukrainian=10 секунд;
+	}
+
+[Please Select Provider]
+	{
+	Ukrainian=Тип зʼєднання;
+	}
+
+[Select Provider]
+	{
+	Ukrainian=Обрати;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Ukrainian=Увага!\n\nНе вдалося зареєструвати %1 для DirectPlay.;
+	}
+
+[Unidentified object]
+	{
+	Ukrainian=Неопізнаний обʼєкт;
+	}
+
+[Error]
+	{
+	Ukrainian=Помилка;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Ukrainian=Для цієї мапи увімкнено забагато гравців;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Ukrainian=Має бути щонайменше один гравець-людина й один компʼютерний суперник;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Ukrainian=Має бути щонайменше один гравець і один компʼютерний суперник;
+	}
+
+[You have lost connection with the game]
+	{
+	Ukrainian=Ви втратили звʼязок із грою;
+	}
+
+[Lost connection with game]
+	{
+	Ukrainian=Звʼязок із грою втрачено;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Ukrainian=Для цієї гри потрібен підрозділ, якого у вас немає;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Ukrainian=Щоб приєднатися, потрібна новіша версія гри;
+	}
+
+[No watching is allowed for this game]
+	{
+	Ukrainian=Спостерігати за цією грою не дозволено;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Ukrainian=Бракує памʼяті! Можливо, жорсткий диск заповнено.;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Ukrainian=Запитаного файлу кампанії %s не існує.;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Ukrainian=Помилка — місія без назви;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Ukrainian=Запитаного файлу місії %s не існує.;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Ukrainian=У файлі місії немає блоку GlobalHeader!;
+	}
+
+[No description available]
+	{
+	Ukrainian=Опису немає;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Ukrainian=У файлі місії немає відповідного типу схеми!;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Ukrainian=Дуже погані новини!  Немає MSG!;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Ukrainian=Агов, телепню!  Типові дані метеоритного дощу хибні!;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Ukrainian=Не вдалося відкрити файл відео. Перевірте назву файлу в INI.;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Ukrainian=Не вдалося налаштувати Direct Draw для відтворення відео.;
+	}
+
+[Unsupported pixel format.]
+	{
+	Ukrainian=Непідтримуваний формат пікселів.;
+	}
+
+[Smacker Error]
+	{
+	Ukrainian=Помилка Smacker;
+	}
+
+[Summary]
+	{
+	Ukrainian=Підсумки;
+	}
+
+[getbuilt]
+	{
+	Ukrainian=будується;
+	}
+
+[TransportDrop]
+	{
+	Ukrainian=Висадка з транспорту;
+	}
+
+[QueryTransport]
+	{
+	Ukrainian=Запит транспорту;
+	}
+
+[EndTransport]
+	{
+	Ukrainian=Кінець перевезення;
+	}
+
+[QueryLandingPad]
+	{
+	Ukrainian=Запит посадкового майданчика;
+	}
+
+[Landing aborted]
+	{
+	Ukrainian=Посадку перервано;
+	}
+
+[Invalid logo setting]
+	{
+	Ukrainian=Недійсне налаштування логотипа;
+	}
+
+[Unable to start the thread!]
+	{
+	Ukrainian=Не вдалося запустити потік!;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Ukrainian=У файлах обʼєктів немає запису «%s»;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Ukrainian=Під час спроби скористатися цією службою сталася помилка;
+	}
+
+[expecting int]
+	{
+	Ukrainian=очікується ціле число;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Ukrainian=помилка розбору профілю ШІ %s\n%s\nостанній рядок =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Ukrainian=Знайдено несумісні підрозділи.  Їх буде проігноровано.  Завантажте найновішу версію гри.;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Ukrainian=Не вдалося завантажити MOVEINFO.TDF;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Ukrainian=Не вдалося завантажити GAMEDATA.TDF;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Ukrainian=Зʼєднання  (ESC — перервати);
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Ukrainian=Для гри бракує ігрових компакт-дисків;
+	}
+
+[You must select a map before starting]
+	{
+	Ukrainian=Перед початком оберіть мапу;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Ukrainian=\nПеред початком оберіть мапу\n\n;
+	}
+
+[n/a]
+	{
+	Ukrainian=н/д;
+	}
+
+[N/A]
+	{
+	Ukrainian=Н/Д;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Ukrainian=Не вдалося знайти мапу для мережевої гри!!;
+	}
+
+[does not have this map]
+	{
+	Ukrainian=не має цієї мапи;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Ukrainian=Немає збережених списків для вибору;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Ukrainian=відʼєднання гравця через TIMEOUT_SECS;
+	}
+
+[%s is joining the game...]
+	{
+	Ukrainian=%s приєднується до гри...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Ukrainian=гравця відʼєднано через DPSYS_;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Ukrainian=гравцеві «%s» призначено стартову позицію %d\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Ukrainian=Ви вибули!  Дивитися далі?;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Ukrainian=Немає мап для сутички;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Ukrainian=Немає мап для мережевої гри;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Ukrainian=Рельєфу обраної мапи не існує.;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Ukrainian=Не можна обʼєднувати всіх гравців в одну союзну групу.;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Ukrainian=Помилка:  не вдалося ініціалізувати звукову систему.;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Ukrainian=%s виходить у лідери. Убито: %d;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Ukrainian=виходить у лідери. Убито: %d;
+	}
+
+[has taken the lead with]
+	{
+	Ukrainian=виходить у лідери з рахунком;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Ukrainian=Номер гравця %d недійсний для підрозділу %s;
+	}
+
+[deg/s]
+	{
+	Ukrainian=град/с;
+	}
+
+[Invalid savegame file]
+	{
+	Ukrainian=Недійсний файл збереження;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Ukrainian=Не вдалося запустити потік завантаження!;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Ukrainian=Не вдалося зареєструвати DirectPlay.;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Ukrainian=Увага!  Версія вашого файлу Revision.GPF не підходить до цієї програми.  Якщо продовжити гру, можливі негаразди.  Завантажте найновіше оновлення TA з www.cavedog.com і встановіть його заново.;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Ukrainian=Не можна додати ще одного гравця, коли гру закрито.;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Ukrainian=Direct Play не вдалося додати нового гравця.\n\nРадимо повернутися на попередній екран і створити ігровий сеанс заново.\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Ukrainian=Direct Play не вдалося додати нового гравця.\n\nРадимо повернутися на попередній екран і знову приєднатися до ігрового сеансу.\n;
+	}
+
+[has joined the]
+	{
+	Ukrainian=приєднується до групи;
+	}
+
+[has left the]
+	{
+	Ukrainian=покидає групу;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Ukrainian=Вас переведено в режим спостереження, бо ви є хостом компʼютерних гравців, які ще в грі.  Якщо ви вийдете, їх буде вимкнено.;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Ukrainian=Не вдалося ініціалізувати надсилання результатів.;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Ukrainian=Немає доступного звукового драйвера.\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Ukrainian=Налагодження:  для відтворення відео потрібен повноекранний режим.;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Ukrainian=Старий формат TED більше не підтримується!;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Ukrainian=Не можна почати гру, коли всі гравці в одній команді.;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Ukrainian=Ремонт перервано;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Ukrainian=Ремонт не вдався;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Ukrainian=Ремонтне завдання провалено;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Ukrainian=Будівництво зупинено;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Ukrainian=Будівництво припинено;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Ukrainian=Досягнуто межі, нових підрозділів не створити;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Ukrainian=Не можу дістатися до місця будівництва;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Ukrainian=Очікування звільнення цільової ділянки;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Ukrainian=Цільова ділянка зайнята;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Ukrainian=Не можу туди дістатися;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Ukrainian=Розчистити не вдалося;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Ukrainian=Воскресити не вдалося;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Ukrainian=Транспортне завдання провалено;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Ukrainian=Цього перевезти не можна;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Ukrainian=Напоготові;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Ukrainian=Блукає;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Ukrainian=Рух у строю;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Ukrainian=Рух;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Ukrainian=Пошук транспорту;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Ukrainian=Охорона;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Ukrainian=Вогонь на придушення;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Ukrainian=Атака;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Ukrainian=Стоянка;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Ukrainian=Патрулювання;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Ukrainian=Завантаження;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Ukrainian=Вивантаження;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Ukrainian=Сотворіння;
+	}
+
+[Being Conjured]
+	{
+	Ukrainian=Сотворюється;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Ukrainian=Ремонт;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Ukrainian=Воскресіння мертвих;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Ukrainian=Розчищення;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Ukrainian=Розчищення місцевості;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Ukrainian=Розворот;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Ukrainian=Зупинка;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Ukrainian=Увімкнути;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Ukrainian=Вимкнути;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Ukrainian=Маскування;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Ukrainian=Зняття маскування;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Ukrainian=Слухаюся;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Ukrainian=Полишає вас;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Ukrainian=Полишає вас;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Ukrainian=Паралізований;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Ukrainian=Безтілесна маса;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Ukrainian=Перевозиться;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Ukrainian=Підрозділ доступний;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Ukrainian=Очікування;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Ukrainian=Очікування атаки;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Ukrainian=Готовий;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Ukrainian=Готовий до наказів;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Ukrainian=Удар із повітря;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Ukrainian=Атака цілі;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Ukrainian=Ухилення;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Ukrainian=Вихід на атаку;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Ukrainian=Вихід на охорону;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Ukrainian=Пошук місця посадки;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Ukrainian=Розминається в повітрі;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Ukrainian=Розділ;
+	}
+
+[takx01_dh]
+	{
+	Ukrainian=Кров і золото;
+	}
+
+[takx02_ph]
+	{
+	Ukrainian=Темні кораблі;
+	}
+
+[takx03_ph]
+	{
+	Ukrainian=Приєднуйтеся до нас;
+	}
+
+[takx04_ph]
+	{
+	Ukrainian=Гріхи держави;
+	}
+
+[takx05_ph]
+	{
+	Ukrainian=Бляшані боги;
+	}
+
+[takx06_dh]
+	{
+	Ukrainian=Ворожі руки;
+	}
+
+[takx07_ph]
+	{
+	Ukrainian=Зімкнути лави;
+	}
+
+[takx08_ph]
+	{
+	Ukrainian=Чорна буря;
+	}
+
+[takx09_mt]
+	{
+	Ukrainian=Випробування;
+	}
+
+[takx10_mt]
+	{
+	Ukrainian=Іграшки війни;
+	}
+
+[takx11_mt]
+	{
+	Ukrainian=Пагорби королівських курганів;
+	}
+
+[takx12_mt]
+	{
+	Ukrainian=Таємниці розкрито;
+	}
+
+[takx13_mt]
+	{
+	Ukrainian=Сміливий і ризикований задум;
+	}
+
+[takx14_mt]
+	{
+	Ukrainian=Жовті мундири;
+	}
+
+[takx15_dh]
+	{
+	Ukrainian=Союз;
+	}
+
+[takx16_mt]
+	{
+	Ukrainian=Нічні жахіття;
+	}
+
+[takx17_ph]
+	{
+	Ukrainian=Наука понад магію;
+	}
+
+[takx18_ph]
+	{
+	Ukrainian=Промінь надії;
+	}
+
+[takx19_dh]
+	{
+	Ukrainian=Підступні вітри;
+	}
+
+[takx20_dh]
+	{
+	Ukrainian=Жахлива наруга;
+	}
+
+[takx21_dh]
+	{
+	Ukrainian=Повернення некроманта;
+	}
+
+[takx22_mt]
+	{
+	Ukrainian=Син Гаракая;
+	}
+
+[takx23_ph]
+	{
+	Ukrainian=Марш на світанку;
+	}
+
+[takx24_mt]
+	{
+	Ukrainian=Непохитний Мудрець;
+	}
+
+[takx25_dh]
+	{
+	Ukrainian=Хитка рівновага;
+	}
+
+[takx26_dh]
+	{
+	Ukrainian=День батька;
+	}
+
+[takmission01_mt]
+	{
+	Ukrainian=Пекло вирвалося на волю;
+	}
+
+[takmission02_mt]
+	{
+	Ukrainian=Жертви, а не переможці;
+	}
+
+[takmission03_mt]
+	{
+	Ukrainian=Повалений лад;
+	}
+
+[takmission04_ph]
+	{
+	Ukrainian=Клин;
+	}
+
+[takmission05_dh]
+	{
+	Ukrainian=Чорний мир;
+	}
+
+[takmission06_ph]
+	{
+	Ukrainian=Крики джунглів;
+	}
+
+[takmission07_ph]
+	{
+	Ukrainian=Очищення;
+	}
+
+[takmission08_dh]
+	{
+	Ukrainian=Без пощади;
+	}
+
+[takmission09_dh]
+	{
+	Ukrainian=Незримі руки;
+	}
+
+[takmission10_dh]
+	{
+	Ukrainian=Легіони жахіть;
+	}
+
+[takmission11_dh]
+	{
+	Ukrainian=Нечестивий похід;
+	}
+
+[takmission12_mt]
+	{
+	Ukrainian=Лють ефіру;
+	}
+
+[takmission13_ph]
+	{
+	Ukrainian=Безум і мор;
+	}
+
+[takmission14_ph]
+	{
+	Ukrainian=Непрохані гості;
+	}
+
+[takmission15_ph]
+	{
+	Ukrainian=Вируючі океани;
+	}
+
+[takmission16_mt]
+	{
+	Ukrainian=Новий флот;
+	}
+
+[takmission17_mt]
+	{
+	Ukrainian=Ходячі вежі;
+	}
+
+[takmission18_ph]
+	{
+	Ukrainian=Війна;
+	}
+
+[takmission19_ph]
+	{
+	Ukrainian=Один меч;
+	}
+
+[takmission20_ph]
+	{
+	Ukrainian=Висадка;
+	}
+
+[takmission21_ph]
+	{
+	Ukrainian=Кораблі погибелі;
+	}
+
+[takmission22_ph]
+	{
+	Ukrainian=Навчальна стрільба;
+	}
+
+[takmission23_ph]
+	{
+	Ukrainian=Різник із Закума;
+	}
+
+[takmission24_mt]
+	{
+	Ukrainian=Страшна знахідка;
+	}
+
+[takmission25_dh]
+	{
+	Ukrainian=Зрада;
+	}
+
+[takmission26_dh]
+	{
+	Ukrainian=Майбутнє — це ми;
+	}
+
+[takmission27_mt]
+	{
+	Ukrainian=Земля не для людей;
+	}
+
+[takmission28_dh]
+	{
+	Ukrainian=Поховайте мертвих;
+	}
+
+[takmission29_dh]
+	{
+	Ukrainian=Порожні вулиці;
+	}
+
+[takmission30_dh]
+	{
+	Ukrainian=Загони смерті;
+	}
+
+[takmission31_dh]
+	{
+	Ukrainian=Різанина в Шекелеші;
+	}
+
+[takmission32_mt]
+	{
+	Ukrainian=Принада;
+	}
+
+[takmission33_mt]
+	{
+	Ukrainian=Один тихий чоловік;
+	}
+
+[takmission34_mt]
+	{
+	Ukrainian=Помста;
+	}
+
+[takmission35_mt]
+	{
+	Ukrainian=Послання Емена;
+	}
+
+[takmission36_mt]
+	{
+	Ukrainian=Простий люд;
+	}
+
+[takmission37_mt]
+	{
+	Ukrainian=Серце Теша;
+	}
+
+[takmission38_mt]
+	{
+	Ukrainian=Сплетіння сил;
+	}
+
+[takmission39a_mt]
+	{
+	Ukrainian=Вогненний слід в історії;
+	}
+
+[takmission39_mt]
+	{
+	Ukrainian=Величні крила;
+	}
+
+[takmission40_dh]
+	{
+	Ukrainian=Крах;
+	}
+
+[takmission41_dh]
+	{
+	Ukrainian=Втеча;
+	}
+
+[takmission42_dh]
+	{
+	Ukrainian=Коштовний вантаж;
+	}
+
+[takmission43_ph]
+	{
+	Ukrainian=Петля затягується;
+	}
+
+[takmission44_dh]
+	{
+	Ukrainian=У кільці небезпек;
+	}
+
+[takmission45_ph]
+	{
+	Ukrainian=Серце Елама;
+	}
+
+[takmission46_dh]
+	{
+	Ukrainian=«Морська тінь»;
+	}
+
+[takmission47_ph]
+	{
+	Ukrainian=Небеса здригнуться;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Ukrainian=Крилатий зодчий;
+	}
+
+[Builder Corpse]
+	{
+	Ukrainian=Труп будівника;
+	}
+
+[Stone Builder]
+	{
+	Ukrainian=Скамʼянілий будівник;
+	}
+
+[Grenadier]
+	{
+	Ukrainian=Гренадер;
+	}
+
+[Grenadier Corpse]
+	{
+	Ukrainian=Труп гренадера;
+	}
+
+[Stone Grenadier]
+	{
+	Ukrainian=Скамʼянілий гренадер;
+	}
+
+[Explosive]
+	{
+	Ukrainian=Розривна граната;
+	}
+
+[Incendiary]
+	{
+	Ukrainian=Запальна граната;
+	}
+
+[Stun]
+	{
+	Ukrainian=Оглушлива граната;
+	}
+
+[Rolling Tower]
+	{
+	Ukrainian=Облогова вежа;
+	}
+
+[Ark]
+	{
+	Ukrainian=Ковчег;
+	}
+
+[Alchemist]
+	{
+	Ukrainian=Алхімік;
+	}
+
+[Alchemist Corpse]
+	{
+	Ukrainian=Труп алхіміка;
+	}
+
+[Stone Alchemist]
+	{
+	Ukrainian=Скамʼянілий алхімік;
+	}
+
+[Ayla]
+	{
+	Ukrainian=Айла;
+	}
+
+[Ayla Corpse]
+	{
+	Ukrainian=Труп Айли;
+	}
+
+[Stone Ayla]
+	{
+	Ukrainian=Скамʼяніла Айла;
+	}
+
+[Basic Demon]
+	{
+	Ukrainian=Демон;
+	}
+
+[Demon Carcass]
+	{
+	Ukrainian=Труп демона;
+	}
+
+[Stone Demon]
+	{
+	Ukrainian=Скамʼянілий демон;
+	}
+
+[Beggar]
+	{
+	Ukrainian=Жебрак;
+	}
+
+[Beggar Corpse]
+	{
+	Ukrainian=Труп жебрака;
+	}
+
+[Stone Beggar]
+	{
+	Ukrainian=Скамʼянілий жебрак;
+	}
+
+[Bird]
+	{
+	Ukrainian=Птах;
+	}
+
+[Bird Carcass]
+	{
+	Ukrainian=Туша птаха;
+	}
+
+[Stone Bird]
+	{
+	Ukrainian=Скамʼянілий птах;
+	}
+
+[Bottle Wagon]
+	{
+	Ukrainian=Віз із бутлем;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Ukrainian=Скамʼянілий віз із бутлем;
+	}
+
+[Buck]
+	{
+	Ukrainian=Олень-самець;
+	}
+
+[Buck Carcass]
+	{
+	Ukrainian=Туша оленя-самця;
+	}
+
+[Stone Buck]
+	{
+	Ukrainian=Скамʼянілий олень-самець;
+	}
+
+[Cow]
+	{
+	Ukrainian=Корова;
+	}
+
+[Cow Carcass]
+	{
+	Ukrainian=Туша корови;
+	}
+
+[Stone Cow]
+	{
+	Ukrainian=Скамʼяніла корова;
+	}
+
+[Crow]
+	{
+	Ukrainian=Ворона;
+	}
+
+[Crow Carcass]
+	{
+	Ukrainian=Туша ворони;
+	}
+
+[Stone Crow]
+	{
+	Ukrainian=Скамʼяніла ворона;
+	}
+
+[Deer]
+	{
+	Ukrainian=Олень;
+	}
+
+[Deer Carcass]
+	{
+	Ukrainian=Туша оленя;
+	}
+
+[Stone Deer]
+	{
+	Ukrainian=Скамʼянілий олень;
+	}
+
+[Devourer]
+	{
+	Ukrainian=Пожирач;
+	}
+
+[Devourer Carcass]
+	{
+	Ukrainian=Туша пожирача;
+	}
+
+[Stone Devourer]
+	{
+	Ukrainian=Скамʼянілий пожирач;
+	}
+
+[Duma Goh]
+	{
+	Ukrainian=Дума Го;
+	}
+
+[Duma Goh Corpse]
+	{
+	Ukrainian=Труп Думи Го;
+	}
+
+[Stone Duma Goh]
+	{
+	Ukrainian=Скамʼянілий Дума Го;
+	}
+
+[Emen the Messenger]
+	{
+	Ukrainian=Гонець Емен;
+	}
+
+[Emen Corpse]
+	{
+	Ukrainian=Труп Емена;
+	}
+
+[Stone Emen]
+	{
+	Ukrainian=Скамʼянілий Емен;
+	}
+
+[Farmer]
+	{
+	Ukrainian=Фермер;
+	}
+
+[Farmer Corpse]
+	{
+	Ukrainian=Труп фермера;
+	}
+
+[Stone Farmer]
+	{
+	Ukrainian=Скамʼянілий фермер;
+	}
+
+[Feral Kandran]
+	{
+	Ukrainian=Дикий кандран;
+	}
+
+[Kandran Carcass]
+	{
+	Ukrainian=Труп кандрана;
+	}
+
+[Stone Kandran]
+	{
+	Ukrainian=Скамʼянілий кандран;
+	}
+
+[Field Hand]
+	{
+	Ukrainian=Наймит;
+	}
+
+[Field Hand Corpse]
+	{
+	Ukrainian=Труп наймита;
+	}
+
+[Stone Field Hand]
+	{
+	Ukrainian=Скамʼянілий наймит;
+	}
+
+[Flag]
+	{
+	Ukrainian=Прапор;
+	}
+
+[Flag Corpse]
+	{
+	Ukrainian=Уламки прапора;
+	}
+
+[Ghoul]
+	{
+	Ukrainian=Упир;
+	}
+
+[Ghoul Carcass]
+	{
+	Ukrainian=Труп упиря;
+	}
+
+[Stone Ghoul]
+	{
+	Ukrainian=Скамʼянілий упир;
+	}
+
+[Giant Boar]
+	{
+	Ukrainian=Гігантський вепр;
+	}
+
+[Boar Carcass]
+	{
+	Ukrainian=Туша вепра;
+	}
+
+[Stone Boar]
+	{
+	Ukrainian=Скамʼянілий вепр;
+	}
+
+[Gryphon]
+	{
+	Ukrainian=Грифон;
+	}
+
+[Gryphon Carcass]
+	{
+	Ukrainian=Туша грифона;
+	}
+
+[Stone Gryphon]
+	{
+	Ukrainian=Скамʼянілий грифон;
+	}
+
+[Heart of Thesh]
+	{
+	Ukrainian=Серце Теша;
+	}
+
+[Joreth of Heldain]
+	{
+	Ukrainian=Джорет;
+	}
+
+[Joreth]
+	{
+	Ukrainian=Джорет;
+	}
+
+[Joreth Corpse]
+	{
+	Ukrainian=Труп Джорета;
+	}
+
+[Stone Joreth]
+	{
+	Ukrainian=Скамʼянілий Джорет;
+	}
+
+[Baron Leimar]
+	{
+	Ukrainian=Барон Леймар;
+	}
+
+[Leim Corpse]
+	{
+	Ukrainian=Труп Леймара;
+	}
+
+[Stone Leim]
+	{
+	Ukrainian=Скамʼянілий Леймар;
+	}
+
+[Lord Buriash]
+	{
+	Ukrainian=Лорд Буріаш;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Ukrainian=Труп лорда Буріаша;
+	}
+
+[Stone Buriash]
+	{
+	Ukrainian=Скамʼянілий Буріаш;
+	}
+
+[Lordling Dernhest]
+	{
+	Ukrainian=Лорд Дернгест;
+	}
+
+[Dernhest Corpse]
+	{
+	Ukrainian=Труп Дернгеста;
+	}
+
+[Stone Dernhest]
+	{
+	Ukrainian=Скамʼянілий Дернгест;
+	}
+
+[Merchant]
+	{
+	Ukrainian=Купець;
+	}
+
+[Merchant Corpse]
+	{
+	Ukrainian=Труп купця;
+	}
+
+[Stone Merchant]
+	{
+	Ukrainian=Скамʼянілий купець;
+	}
+
+[Mirazi Heket]
+	{
+	Ukrainian=Міразі Гекет;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Ukrainian=Труп Міразі Гекет;
+	}
+
+[Stone Heket]
+	{
+	Ukrainian=Скамʼяніла Гекет;
+	}
+
+[Non-human Farmer]
+	{
+	Ukrainian=Фермер-нелюд;
+	}
+
+[Non-human Corpse]
+	{
+	Ukrainian=Труп нелюда;
+	}
+
+[Nyrian Hunter]
+	{
+	Ukrainian=Мисливець Нірії;
+	}
+
+[Nyrian Corpse]
+	{
+	Ukrainian=Труп нірійця;
+	}
+
+[Stone Hunter]
+	{
+	Ukrainian=Скамʼянілий мисливець;
+	}
+
+[Peasant]
+	{
+	Ukrainian=Селянин;
+	}
+
+[Peasant Corpse]
+	{
+	Ukrainian=Труп селянина;
+	}
+
+[Stone Peasant]
+	{
+	Ukrainian=Скамʼянілий селянин;
+	}
+
+[Piranha]
+	{
+	Ukrainian=Піранья;
+	}
+
+[Piranha Carcass]
+	{
+	Ukrainian=Туша піраньї;
+	}
+
+[Stone Piranha]
+	{
+	Ukrainian=Скамʼяніла піранья;
+	}
+
+[Prisoner I]
+	{
+	Ukrainian=Бранець I;
+	}
+
+[Prisoner Corpse]
+	{
+	Ukrainian=Труп бранця;
+	}
+
+[Stone Prisoner]
+	{
+	Ukrainian=Скамʼянілий бранець;
+	}
+
+[Prisoner]
+	{
+	Ukrainian=Бранець;
+	}
+
+[Refugee]
+	{
+	Ukrainian=Біженець;
+	}
+
+[Refugee Corpse]
+	{
+	Ukrainian=Труп біженця;
+	}
+
+[Stone Refugee]
+	{
+	Ukrainian=Скамʼянілий біженець;
+	}
+
+[Restless Spirit]
+	{
+	Ukrainian=Неупокоєний дух;
+	}
+
+[Dead Spirit]
+	{
+	Ukrainian=Згаслий дух;
+	}
+
+[Stone Spirit]
+	{
+	Ukrainian=Скамʼянілий дух;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Ukrainian=Шаблезубий тигр;
+	}
+
+[Tiger Carcass]
+	{
+	Ukrainian=Туша тигра;
+	}
+
+[Stone Tiger]
+	{
+	Ukrainian=Скамʼянілий тигр;
+	}
+
+[Sailor]
+	{
+	Ukrainian=Моряк;
+	}
+
+[Sailor Corpse]
+	{
+	Ukrainian=Труп моряка;
+	}
+
+[Stone Sailor]
+	{
+	Ukrainian=Скамʼянілий моряк;
+	}
+
+[Satyr]
+	{
+	Ukrainian=Сатир;
+	}
+
+[Satyr Carcass]
+	{
+	Ukrainian=Туша сатира;
+	}
+
+[Stone Satyr]
+	{
+	Ukrainian=Скамʼянілий сатир;
+	}
+
+[Seagull]
+	{
+	Ukrainian=Чайка;
+	}
+
+[Seagull Carcass]
+	{
+	Ukrainian=Туша чайки;
+	}
+
+[Stone Seagull]
+	{
+	Ukrainian=Скамʼяніла чайка;
+	}
+
+[Sea Shadow]
+	{
+	Ukrainian=Морська тінь;
+	}
+
+[Serf]
+	{
+	Ukrainian=Кріпак;
+	}
+
+[Serf Corpse]
+	{
+	Ukrainian=Труп кріпака;
+	}
+
+[Stone Serf]
+	{
+	Ukrainian=Скамʼянілий кріпак;
+	}
+
+[Ship Eater]
+	{
+	Ukrainian=Пожирач кораблів;
+	}
+
+[Ship Eater Carcass]
+	{
+	Ukrainian=Туша пожирача кораблів;
+	}
+
+[Stone Ship Eater]
+	{
+	Ukrainian=Скамʼянілий пожирач кораблів;
+	}
+
+[Shopkeeper]
+	{
+	Ukrainian=Крамар;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Ukrainian=Труп крамаря;
+	}
+
+[Stone Shopkeeper]
+	{
+	Ukrainian=Скамʼянілий крамар;
+	}
+
+[Small Livestock]
+	{
+	Ukrainian=Дрібна худоба;
+	}
+
+[Dead Livestock]
+	{
+	Ukrainian=Полегла худоба;
+	}
+
+[Stone Livestock]
+	{
+	Ukrainian=Скамʼяніла худоба;
+	}
+
+[Smuggler Ship]
+	{
+	Ukrainian=Корабель контрабандистів;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Ukrainian=Флагман Рікса;
+	}
+
+[Stone Solan Rixx]
+	{
+	Ukrainian=Скамʼянілий Солан Рікс;
+	}
+
+[Temple]
+	{
+	Ukrainian=Храм;
+	}
+
+[Vagrant]
+	{
+	Ukrainian=Волоцюга;
+	}
+
+[Vagrant Corpse]
+	{
+	Ukrainian=Труп волоцюги;
+	}
+
+[Stone Vagrant]
+	{
+	Ukrainian=Скамʼянілий волоцюга;
+	}
+
+[Wolf]
+	{
+	Ukrainian=Вовк;
+	}
+
+[Wolf Carcass]
+	{
+	Ukrainian=Туша вовка;
+	}
+
+[Stone Wolf]
+	{
+	Ukrainian=Скамʼянілий вовк;
+	}
+
+[Wreckage]
+	{
+	Ukrainian=Уламки;
+	}
+
+[Zhonian Tribesman]
+	{
+	Ukrainian=Тубілець Жону;
+	}
+
+[Zhonian Corpse]
+	{
+	Ukrainian=Труп жонця;
+	}
+
+[Stone Tribesman]
+	{
+	Ukrainian=Скамʼянілий тубілець;
+	}
+
+[Rictus]
+	{
+	Ukrainian=Ріктус;
+	}
+
+[Stone Rictus]
+	{
+	Ukrainian=Скамʼянілий ріктус;
+	}
+
+[Dark Hand]
+	{
+	Ukrainian=Темна рука;
+	}
+
+[Dark Hand Corpse]
+	{
+	Ukrainian=Труп темної руки;
+	}
+
+[Archer]
+	{
+	Ukrainian=Лучник;
+	}
+
+[Archer Corpse]
+	{
+	Ukrainian=Труп лучника;
+	}
+
+[Stone Archer]
+	{
+	Ukrainian=Скамʼянілий лучник;
+	}
+
+[Watch Tower]
+	{
+	Ukrainian=Дозорна вежа;
+	}
+
+[Mage Archer]
+	{
+	Ukrainian=Маг-лучник;
+	}
+
+[Mage Archer Corpse]
+	{
+	Ukrainian=Труп мага-лучника;
+	}
+
+[Stone Mage Archer]
+	{
+	Ukrainian=Скамʼянілий маг-лучник;
+	}
+
+[Barbarian]
+	{
+	Ukrainian=Варвар;
+	}
+
+[Barbarian Corpse]
+	{
+	Ukrainian=Труп варвара;
+	}
+
+[Stone Barbarian]
+	{
+	Ukrainian=Скамʼянілий варвар;
+	}
+
+[Mage Builder]
+	{
+	Ukrainian=Маг-будівник;
+	}
+
+[Mage Builder Corpse]
+	{
+	Ukrainian=Труп мага-будівника;
+	}
+
+[Cannoneer]
+	{
+	Ukrainian=Гармаш;
+	}
+
+[Stone Cannoneer]
+	{
+	Ukrainian=Скамʼянілий гармаш;
+	}
+
+[Keep]
+	{
+	Ukrainian=Фортеця;
+	}
+
+[Gold Dragon]
+	{
+	Ukrainian=Золотий дракон;
+	}
+
+[Dragon Carcass]
+	{
+	Ukrainian=Туша дракона;
+	}
+
+[Stone Gold Dragon]
+	{
+	Ukrainian=Скамʼянілий золотий дракон;
+	}
+
+[Spyhawk]
+	{
+	Ukrainian=Яструб-шпигун;
+	}
+
+[Spyhawk Carcass]
+	{
+	Ukrainian=Туша яструба-шпигуна;
+	}
+
+[Stone Spyhawk]
+	{
+	Ukrainian=Скамʼянілий яструб-шпигун;
+	}
+
+[Avatar of Anu]
+	{
+	Ukrainian=Аватар Ану;
+	}
+
+[Avatar Corpse]
+	{
+	Ukrainian=Труп аватара;
+	}
+
+[Barracks]
+	{
+	Ukrainian=Казарми;
+	}
+
+[Elsin]
+	{
+	Ukrainian=Елсін;
+	}
+
+[Elsin Corpse]
+	{
+	Ukrainian=Труп Елсіна;
+	}
+
+[Horseman]
+	{
+	Ukrainian=Вершник;
+	}
+
+[Horseman Corpse]
+	{
+	Ukrainian=Труп вершника;
+	}
+
+[Stone Horseman]
+	{
+	Ukrainian=Скамʼянілий вершник;
+	}
+
+[Lodestone]
+	{
+	Ukrainian=Камінь мани;
+	}
+
+[Divine Lodestone]
+	{
+	Ukrainian=Священний камінь;
+	}
+
+[Gate]
+	{
+	Ukrainian=Брама;
+	}
+
+[Knight]
+	{
+	Ukrainian=Лицар;
+	}
+
+[Knight Corpse]
+	{
+	Ukrainian=Труп лицаря;
+	}
+
+[Stone Knight]
+	{
+	Ukrainian=Скамʼянілий лицар;
+	}
+
+[Acolyte]
+	{
+	Ukrainian=Послушник;
+	}
+
+[Acolyte Corpse]
+	{
+	Ukrainian=Труп послушника;
+	}
+
+[Stone Acolyte]
+	{
+	Ukrainian=Скамʼянілий послушник;
+	}
+
+[Acolyte of Anu]
+	{
+	Ukrainian=Послушник Ану;
+	}
+
+[Catapult]
+	{
+	Ukrainian=Катапульта;
+	}
+
+[Stone Catapult]
+	{
+	Ukrainian=Скамʼяніла катапульта;
+	}
+
+[Titan]
+	{
+	Ukrainian=Титан;
+	}
+
+[Titan Corpse]
+	{
+	Ukrainian=Труп титана;
+	}
+
+[Stone Titan]
+	{
+	Ukrainian=Скамʼянілий титан;
+	}
+
+[Assassin]
+	{
+	Ukrainian=Асасин;
+	}
+
+[Assassin Corpse]
+	{
+	Ukrainian=Труп асасина;
+	}
+
+[Stone Assassin]
+	{
+	Ukrainian=Скамʼянілий асасин;
+	}
+
+[Stronghold]
+	{
+	Ukrainian=Твердиня;
+	}
+
+[Swordsman]
+	{
+	Ukrainian=Мечник;
+	}
+
+[Swordsman Corpse]
+	{
+	Ukrainian=Труп мечника;
+	}
+
+[Stone Swordsman]
+	{
+	Ukrainian=Скамʼянілий мечник;
+	}
+
+[Trebuchet]
+	{
+	Ukrainian=Требушет;
+	}
+
+[Stone Trebuchet]
+	{
+	Ukrainian=Скамʼянілий требушет;
+	}
+
+[Stone Wall]
+	{
+	Ukrainian=Камʼяний мур;
+	}
+
+[War Galley]
+	{
+	Ukrainian=Бойова галера;
+	}
+
+[Skeleton Archer]
+	{
+	Ukrainian=Скелет-лучник;
+	}
+
+[Bones]
+	{
+	Ukrainian=Кістки;
+	}
+
+[Stone Skeleton]
+	{
+	Ukrainian=Скамʼянілий скелет;
+	}
+
+[Iron Beak]
+	{
+	Ukrainian=Залізний дзьоб;
+	}
+
+[Iron Beak Carcass]
+	{
+	Ukrainian=Туша залізного дзьоба;
+	}
+
+[Stone Iron Beak]
+	{
+	Ukrainian=Скамʼянілий залізний дзьоб;
+	}
+
+[Black Knight]
+	{
+	Ukrainian=Чорний лицар;
+	}
+
+[Black Knight Corpse]
+	{
+	Ukrainian=Труп чорного лицаря;
+	}
+
+[Stone Black Knight]
+	{
+	Ukrainian=Скамʼянілий чорний лицар;
+	}
+
+[Caged Demon]
+	{
+	Ukrainian=Демон у клітці;
+	}
+
+[Cabal]
+	{
+	Ukrainian=Капище;
+	}
+
+[Blade Demon]
+	{
+	Ukrainian=Демон клинків;
+	}
+
+[Stone Blade Demon]
+	{
+	Ukrainian=Скамʼянілий демон клинків;
+	}
+
+[Black Dragon]
+	{
+	Ukrainian=Чорний дракон;
+	}
+
+[Stone Black Dragon]
+	{
+	Ukrainian=Скамʼянілий чорний дракон;
+	}
+
+[Abyss]
+	{
+	Ukrainian=Безодня;
+	}
+
+[Fire Demon]
+	{
+	Ukrainian=Вогняний демон;
+	}
+
+[Fire Demon Carcass]
+	{
+	Ukrainian=Труп вогняного демона;
+	}
+
+[Stone Fire Demon]
+	{
+	Ukrainian=Скамʼянілий вогняний демон;
+	}
+
+[Gargoyle]
+	{
+	Ukrainian=Горгулья;
+	}
+
+[Gargoyle Carcass]
+	{
+	Ukrainian=Туша горгульї;
+	}
+
+[Stone Gargoyle]
+	{
+	Ukrainian=Скамʼяніла горгулья;
+	}
+
+[Spawn of Belial]
+	{
+	Ukrainian=Поріддя Беліала;
+	}
+
+[Spawn Corpse]
+	{
+	Ukrainian=Труп поріддя;
+	}
+
+[Sky Knight]
+	{
+	Ukrainian=Небесний лицар;
+	}
+
+[Sky Knight Corpse]
+	{
+	Ukrainian=Труп небесного лицаря;
+	}
+
+[Stone Sky Knight]
+	{
+	Ukrainian=Скамʼянілий небесний лицар;
+	}
+
+[Lich]
+	{
+	Ukrainian=Ліч;
+	}
+
+[Lich Carcass]
+	{
+	Ukrainian=Труп ліча;
+	}
+
+[Stone Lich]
+	{
+	Ukrainian=Скамʼянілий ліч;
+	}
+
+[Fire Mage]
+	{
+	Ukrainian=Маг вогню;
+	}
+
+[Mage Carcass]
+	{
+	Ukrainian=Труп мага;
+	}
+
+[Stone Fire Mage]
+	{
+	Ukrainian=Скамʼянілий маг вогню;
+	}
+
+[Mind Mage]
+	{
+	Ukrainian=Маг розуму;
+	}
+
+[Mind Mage Carcass]
+	{
+	Ukrainian=Труп мага розуму;
+	}
+
+[Stone Mind Mage]
+	{
+	Ukrainian=Скамʼянілий маг розуму;
+	}
+
+[Lokken]
+	{
+	Ukrainian=Локкен;
+	}
+
+[Lokken Corpse]
+	{
+	Ukrainian=Труп Локкена;
+	}
+
+[Dark Priest]
+	{
+	Ukrainian=Темний жрець;
+	}
+
+[Dark Priest Carcass]
+	{
+	Ukrainian=Труп темного жерця;
+	}
+
+[Stone Dark Priest]
+	{
+	Ukrainian=Скамʼянілий темний жрець;
+	}
+
+[Darkest Priest]
+	{
+	Ukrainian=Жрець пітьми;
+	}
+
+[Mage Tower]
+	{
+	Ukrainian=Вежа магів;
+	}
+
+[Ghost Ship]
+	{
+	Ukrainian=Корабель-привид;
+	}
+
+[Fire Spout]
+	{
+	Ukrainian=Вогняний смерч;
+	}
+
+[Fire Spout Carcass]
+	{
+	Ukrainian=Рештки вогняного смерчу;
+	}
+
+[Stone Fire Spout]
+	{
+	Ukrainian=Скамʼянілий вогняний смерч;
+	}
+
+[Dark Mason]
+	{
+	Ukrainian=Темний муляр;
+	}
+
+[Dark Mason Corpse]
+	{
+	Ukrainian=Труп темного муляра;
+	}
+
+[Stone Dark Mason]
+	{
+	Ukrainian=Скамʼянілий темний муляр;
+	}
+
+[Executioner]
+	{
+	Ukrainian=Кат;
+	}
+
+[Executioner Corpse]
+	{
+	Ukrainian=Труп ката;
+	}
+
+[Stone Executioner]
+	{
+	Ukrainian=Скамʼянілий кат;
+	}
+
+[Weather Witch]
+	{
+	Ukrainian=Відьма негоди;
+	}
+
+[Witch Corpse]
+	{
+	Ukrainian=Труп відьми;
+	}
+
+[Stone Witch]
+	{
+	Ukrainian=Скамʼяніла відьма;
+	}
+
+[Zombie]
+	{
+	Ukrainian=Зомбі;
+	}
+
+[Zombie Carcass]
+	{
+	Ukrainian=Труп зомбі;
+	}
+
+[Stone Zombie]
+	{
+	Ukrainian=Скамʼянілий зомбі;
+	}
+
+[Crossbowman]
+	{
+	Ukrainian=Арбалетник;
+	}
+
+[Crossbowman Corpse]
+	{
+	Ukrainian=Труп арбалетника;
+	}
+
+[Stone Crossbowman]
+	{
+	Ukrainian=Скамʼянілий арбалетник;
+	}
+
+[Sea Fort]
+	{
+	Ukrainian=Морський форт;
+	}
+
+[Guard Tower]
+	{
+	Ukrainian=Сторожова вежа;
+	}
+
+[Dirigible]
+	{
+	Ukrainian=Дирижабль;
+	}
+
+[Stone Dirigible]
+	{
+	Ukrainian=Скамʼянілий дирижабль;
+	}
+
+[Berserker]
+	{
+	Ukrainian=Берсерк;
+	}
+
+[Berserker Corpse]
+	{
+	Ukrainian=Труп берсерка;
+	}
+
+[Stone Berserker]
+	{
+	Ukrainian=Скамʼянілий берсерк;
+	}
+
+[Citadel]
+	{
+	Ukrainian=Цитадель;
+	}
+
+[Crusader]
+	{
+	Ukrainian=Хрестоносець;
+	}
+
+[Crusader Corpse]
+	{
+	Ukrainian=Труп хрестоносця;
+	}
+
+[Stone Crusader]
+	{
+	Ukrainian=Скамʼянілий хрестоносець;
+	}
+
+[Sea Dragon]
+	{
+	Ukrainian=Морський дракон;
+	}
+
+[Stone Dragon]
+	{
+	Ukrainian=Скамʼянілий дракон;
+	}
+
+[Flagship]
+	{
+	Ukrainian=Флагман;
+	}
+
+[Floating Tower]
+	{
+	Ukrainian=Плавуча вежа;
+	}
+
+[Angel of Lihr]
+	{
+	Ukrainian=Янгол Ліра;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Ukrainian=Труп янгола Ліра;
+	}
+
+[Harpoon Ship]
+	{
+	Ukrainian=Гарпунне судно;
+	}
+
+[Enclave]
+	{
+	Ukrainian=Анклав;
+	}
+
+[Amazon Knight]
+	{
+	Ukrainian=Лицар-амазонка;
+	}
+
+[Amazon Corpse]
+	{
+	Ukrainian=Труп амазонки;
+	}
+
+[Stone Amazon]
+	{
+	Ukrainian=Скамʼяніла амазонка;
+	}
+
+[Priestess]
+	{
+	Ukrainian=Жриця;
+	}
+
+[Priestess Corpse]
+	{
+	Ukrainian=Труп жриці;
+	}
+
+[Stone Priestess]
+	{
+	Ukrainian=Скамʼяніла жриця;
+	}
+
+[Priest of Lihr]
+	{
+	Ukrainian=Жрець Ліра;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Ukrainian=Труп жерця Ліра;
+	}
+
+[Stone Priest]
+	{
+	Ukrainian=Скамʼянілий жрець;
+	}
+
+[Kirenna]
+	{
+	Ukrainian=Кіренна;
+	}
+
+[Kirenna Corpse]
+	{
+	Ukrainian=Труп Кіренни;
+	}
+
+[Man of War]
+	{
+	Ukrainian=Бойовий корабель;
+	}
+
+[Mortar]
+	{
+	Ukrainian=Мортира;
+	}
+
+[Stone Mortar]
+	{
+	Ukrainian=Скамʼяніла мортира;
+	}
+
+[Musketeer]
+	{
+	Ukrainian=Мушкетер;
+	}
+
+[Musketeer Corpse]
+	{
+	Ukrainian=Труп мушкетера;
+	}
+
+[Stone Musketeer]
+	{
+	Ukrainian=Скамʼянілий мушкетер;
+	}
+
+[Parrot]
+	{
+	Ukrainian=Папуга;
+	}
+
+[Parrot Carcass]
+	{
+	Ukrainian=Туша папуги;
+	}
+
+[Stone Parrot]
+	{
+	Ukrainian=Скамʼянілий папуга;
+	}
+
+[Pillar of Light]
+	{
+	Ukrainian=Стовп світла;
+	}
+
+[Skiff]
+	{
+	Ukrainian=Ялик;
+	}
+
+[Warrior]
+	{
+	Ukrainian=Воїн;
+	}
+
+[Warrior Corpse]
+	{
+	Ukrainian=Труп воїна;
+	}
+
+[Stone Warrior]
+	{
+	Ukrainian=Скамʼянілий воїн;
+	}
+
+[Bastion]
+	{
+	Ukrainian=Бастіон;
+	}
+
+[Transport Ship]
+	{
+	Ukrainian=Вантажне судно;
+	}
+
+[Trebuchet Ship]
+	{
+	Ukrainian=Судно-требушет;
+	}
+
+[Basilisk]
+	{
+	Ukrainian=Василіск;
+	}
+
+[Basilisk Carcass]
+	{
+	Ukrainian=Туша василіска;
+	}
+
+[Bat]
+	{
+	Ukrainian=Кажан;
+	}
+
+[Bat Carcass]
+	{
+	Ukrainian=Туша кажана;
+	}
+
+[Stone Bat]
+	{
+	Ukrainian=Скамʼянілий кажан;
+	}
+
+[Ancient Dragon]
+	{
+	Ukrainian=Прадавній дракон;
+	}
+
+[Drake]
+	{
+	Ukrainian=Дрейк;
+	}
+
+[Drake Carcass]
+	{
+	Ukrainian=Туша дрейка;
+	}
+
+[Stone Drake]
+	{
+	Ukrainian=Скамʼянілий дрейк;
+	}
+
+[Sacred Fire]
+	{
+	Ukrainian=Священний вогонь;
+	}
+
+[Wisp]
+	{
+	Ukrainian=Вогник;
+	}
+
+[Wisp Carcass]
+	{
+	Ukrainian=Згаслий вогник;
+	}
+
+[Stone Wisp]
+	{
+	Ukrainian=Скамʼянілий вогник;
+	}
+
+[Stone Giant]
+	{
+	Ukrainian=Камʼяний гігант;
+	}
+
+[Stone Giant Carcass]
+	{
+	Ukrainian=Рештки камʼяного гіганта;
+	}
+
+[Death Totem]
+	{
+	Ukrainian=Тотем смерті;
+	}
+
+[Goblin]
+	{
+	Ukrainian=Гоблін;
+	}
+
+[Goblin Carcass]
+	{
+	Ukrainian=Труп гобліна;
+	}
+
+[Stone Goblin]
+	{
+	Ukrainian=Скамʼянілий гоблін;
+	}
+
+[Wrath of Tammuz]
+	{
+	Ukrainian=Гнів Таммуза;
+	}
+
+[Wrath Corpse]
+	{
+	Ukrainian=Труп Гніву Таммуза;
+	}
+
+[Beast Handler]
+	{
+	Ukrainian=Доглядач звірів;
+	}
+
+[Handler Corpse]
+	{
+	Ukrainian=Труп доглядача звірів;
+	}
+
+[Stone Handler]
+	{
+	Ukrainian=Скамʼянілий доглядач звірів;
+	}
+
+[Harpy]
+	{
+	Ukrainian=Гарпія;
+	}
+
+[Harpy Carcass]
+	{
+	Ukrainian=Туша гарпії;
+	}
+
+[Stone Harpy]
+	{
+	Ukrainian=Скамʼяніла гарпія;
+	}
+
+[Thirsha]
+	{
+	Ukrainian=Тірша;
+	}
+
+[Thirsha Corpse]
+	{
+	Ukrainian=Труп Тірші;
+	}
+
+[Injured Thirsha]
+	{
+	Ukrainian=Поранена Тірша;
+	}
+
+[Kraken]
+	{
+	Ukrainian=Кракен;
+	}
+
+[Kraken Carcass]
+	{
+	Ukrainian=Туша кракена;
+	}
+
+[Stone Kraken]
+	{
+	Ukrainian=Скамʼянілий кракен;
+	}
+
+[Beast Lord]
+	{
+	Ukrainian=Володар звірів;
+	}
+
+[Beast Lord Corpse]
+	{
+	Ukrainian=Труп володаря звірів;
+	}
+
+[Stone Beast Lord]
+	{
+	Ukrainian=Скамʼянілий володар звірів;
+	}
+
+[Jungle Orc]
+	{
+	Ukrainian=Орк джунглів;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Ukrainian=Труп орка джунглів;
+	}
+
+[Stone Orc]
+	{
+	Ukrainian=Скамʼянілий орк;
+	}
+
+[Roc]
+	{
+	Ukrainian=Птах Рух;
+	}
+
+[Roc Carcass]
+	{
+	Ukrainian=Туша птаха Рух;
+	}
+
+[Stone Roc]
+	{
+	Ukrainian=Скамʼянілий птах Рух;
+	}
+
+[Shaman]
+	{
+	Ukrainian=Шаман;
+	}
+
+[Shaman Corpse]
+	{
+	Ukrainian=Труп шамана;
+	}
+
+[Stone Shaman]
+	{
+	Ukrainian=Скамʼянілий шаман;
+	}
+
+[Hunter]
+	{
+	Ukrainian=Мисливець;
+	}
+
+[Hunter Corpse]
+	{
+	Ukrainian=Труп мисливця;
+	}
+
+[Beast Tamer]
+	{
+	Ukrainian=Приборкувач;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Ukrainian=Труп приборкувача;
+	}
+
+[Stone Beast Tamer]
+	{
+	Ukrainian=Скамʼянілий приборкувач;
+	}
+
+[Troll]
+	{
+	Ukrainian=Троль;
+	}
+
+[Troll Carcass]
+	{
+	Ukrainian=Труп троля;
+	}
+
+[Stone Troll]
+	{
+	Ukrainian=Скамʼянілий троль;
+	}
+
+[Standard Arrow]
+	{
+	Ukrainian=Звичайна стріла;
+	}
+
+[Tracking Arrow]
+	{
+	Ukrainian=Самонавідна стріла;
+	}
+
+[Paralyze Arrow]
+	{
+	Ukrainian=Паралізаційна стріла;
+	}
+
+[Fire Breath]
+	{
+	Ukrainian=Вогняний подих;
+	}
+
+[Fire Ball]
+	{
+	Ukrainian=Вогняна куля;
+	}
+
+[Earthquake]
+	{
+	Ukrainian=Землетрус;
+	}
+
+[Lightning]
+	{
+	Ukrainian=Блискавка;
+	}
+
+[Meteor]
+	{
+	Ukrainian=Метеор;
+	}
+
+[Earthen Wave]
+	{
+	Ukrainian=Земляна хвиля;
+	}
+
+[Hail Shower]
+	{
+	Ukrainian=Град;
+	}
+
+[Turn To Stone]
+	{
+	Ukrainian=Обернення на камінь;
+	}
+
+[Ring of Fire]
+	{
+	Ukrainian=Вогняне кільце;
+	}
+
+[Death Breath]
+	{
+	Ukrainian=Подих смерті;
+	}
+
+[Fire Swirl]
+	{
+	Ukrainian=Вогняний вихор;
+	}
+
+[Fire Storm]
+	{
+	Ukrainian=Вогняна буря;
+	}
+
+[Area Mind Control]
+	{
+	Ukrainian=Влада над юрбою;
+	}
+
+[Individual Mind Control]
+	{
+	Ukrainian=Влада над розумом;
+	}
+
+[Guided Fire Ball]
+	{
+	Ukrainian=Керована вогняна куля;
+	}
+
+[Fire Wave]
+	{
+	Ukrainian=Хвиля вогню;
+	}
+
+[Ball Lightning]
+	{
+	Ukrainian=Кульова блискавка;
+	}
+
+[Fire Bomb]
+	{
+	Ukrainian=Вогняна бомба;
+	}
+
+[Tornado]
+	{
+	Ukrainian=Торнадо;
+	}
+
+[Thunderbolt]
+	{
+	Ukrainian=Удар грому;
+	}
+
+[Ice Storm]
+	{
+	Ukrainian=Крижана буря;
+	}
+
+[Water Ball]
+	{
+	Ukrainian=Водяна куля;
+	}
+
+[Tsunami]
+	{
+	Ukrainian=Цунамі;
+	}
+
+[Water Burst]
+	{
+	Ukrainian=Водяний вибух;
+	}
+
+[Water Blast]
+	{
+	Ukrainian=Удар води;
+	}
+
+[Lightning Ball]
+	{
+	Ukrainian=Куля блискавок;
+	}
+
+[Shockring]
+	{
+	Ukrainian=Кільце розрядів;
+	}
+
+[Wind Wave]
+	{
+	Ukrainian=Хвиля вітру;
+	}
+
+[Ballista]
+	{
+	Ukrainian=Баліста;
+	}
+
+[Stone Ballista]
+	{
+	Ukrainian=Скамʼяніла баліста;
+	}
+
+[Centaur]
+	{
+	Ukrainian=Кентавр;
+	}
+
+[Centaur Carcass]
+	{
+	Ukrainian=Туша кентавра;
+	}
+
+[Stone Centaur]
+	{
+	Ukrainian=Скамʼянілий кентавр;
+	}
+
+[Lighthouse]
+	{
+	Ukrainian=Маяк;
+	}
+
+[Flame Beam]
+	{
+	Ukrainian=Промінь полумʼя;
+	}
+
+[Paralyze Beam]
+	{
+	Ukrainian=Паралізаційний промінь;
+	}
+
+[Mer Warrior]
+	{
+	Ukrainian=Морський воїн;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Ukrainian=Труп морського воїна;
+	}
+
+[Stone Mer Warrior]
+	{
+	Ukrainian=Скамʼянілий морський воїн;
+	}
+
+[Giant Orm]
+	{
+	Ukrainian=Гігантський орм;
+	}
+
+[Orm Carcass]
+	{
+	Ukrainian=Туша орма;
+	}
+
+[Stone Orm]
+	{
+	Ukrainian=Скамʼянілий орм;
+	}
+
+[Giant Barracuda]
+	{
+	Ukrainian=Баракуда;
+	}
+
+[Barracuda Carcass]
+	{
+	Ukrainian=Туша баракуди;
+	}
+
+[Stone Barracuda]
+	{
+	Ukrainian=Скамʼяніла баракуда;
+	}
+
+[Trapdoor Spider]
+	{
+	Ukrainian=Павук-засідник;
+	}
+
+[Spider Carcass]
+	{
+	Ukrainian=Туша павука;
+	}
+
+[Swamp Beast]
+	{
+	Ukrainian=Болотна потвора;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Ukrainian=Туша болотної потвори;
+	}
+
+[Stone Swamp Beast]
+	{
+	Ukrainian=Скамʼяніла болотна потвора;
+	}
+
+[Spirit Wolf]
+	{
+	Ukrainian=Вовк-привид;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Ukrainian=Скамʼянілий вовк-привид;
+	}
+
+[Risen Wolf]
+	{
+	Ukrainian=Воскреслий вовк;
+	}
+
+[Bow and Arrows]
+	{
+	Ukrainian=Лук і стріли;
+	}
+
+[Arrow]
+	{
+	Ukrainian=Стріла;
+	}
+
+[Sword]
+	{
+	Ukrainian=Меч;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Ukrainian=Молот храму мулярів;
+	}
+
+[Cannon]
+	{
+	Ukrainian=Гармата;
+	}
+
+[Magical Sword]
+	{
+	Ukrainian=Чарівний меч;
+	}
+
+[Flail]
+	{
+	Ukrainian=Кистень;
+	}
+
+[Cannonball]
+	{
+	Ukrainian=Гарматне ядро;
+	}
+
+[Mounted Ballista]
+	{
+	Ukrainian=Станкова баліста;
+	}
+
+[Anti-Air Arrows]
+	{
+	Ukrainian=Зенітні стріли;
+	}
+
+[Hammer]
+	{
+	Ukrainian=Молот;
+	}
+
+[Deadly Dagger]
+	{
+	Ukrainian=Смертоносний кинджал;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Ukrainian=Гарматні ядра;
+	}
+
+[cannon]
+	{
+	Ukrainian=Гармата;
+	}
+
+[Academy]
+	{
+	Ukrainian=Академія;
+	}
+
+[Aerial Juggernaut]
+	{
+	Ukrainian=Небесний колос;
+	}
+
+[anti-air arrows]
+	{
+	Ukrainian=Зенітні стріли;
+	}
+
+[Automaton]
+	{
+	Ukrainian=Автоматон;
+	}
+
+[Barnstormer]
+	{
+	Ukrainian=Шибайголова;
+	}
+
+[Beast Rider]
+	{
+	Ukrainian=Звіриний вершник;
+	}
+
+[Beast Claws]
+	{
+	Ukrainian=Звірячі кігті;
+	}
+
+[Bomb Sprinkler]
+	{
+	Ukrainian=Сівач бомб;
+	}
+
+[Chief Engineer]
+	{
+	Ukrainian=Головний інженер;
+	}
+
+[Taser]
+	{
+	Ukrainian=Розрядник;
+	}
+
+[Freeze Blast]
+	{
+	Ukrainian=Крижаний удар;
+	}
+
+[Long Term Stun]
+	{
+	Ukrainian=Довге оглушення;
+	}
+
+[Neo Dragon]
+	{
+	Ukrainian=Неодракон;
+	}
+
+[Blue Flame]
+	{
+	Ukrainian=Синє полумʼя;
+	}
+
+[Freezing Breath]
+	{
+	Ukrainian=Крижаний подих;
+	}
+
+[Freezing Storm]
+	{
+	Ukrainian=Морозна буря;
+	}
+
+[Fire Wagon]
+	{
+	Ukrainian=Вогняний віз;
+	}
+
+[Real fire]
+	{
+	Ukrainian=Справжній вогонь;
+	}
+
+[Gatling Crossbow]
+	{
+	Ukrainian=Арбалет Гатлінга;
+	}
+
+[Ghost of Garacaius]
+	{
+	Ukrainian=Привид Гаракая;
+	}
+
+[Supernatural Staff]
+	{
+	Ukrainian=Надприродний посох;
+	}
+
+[Earthquakes]
+	{
+	Ukrainian=Землетруси;
+	}
+
+[Ice Storms]
+	{
+	Ukrainian=Крижані бурі;
+	}
+
+[Iron Clad]
+	{
+	Ukrainian=Панцерник;
+	}
+
+[Mana Refinery]
+	{
+	Ukrainian=Очисник мани;
+	}
+
+[Mana Amplifier]
+	{
+	Ukrainian=Підсилювач мани;
+	}
+
+[Mechanic]
+	{
+	Ukrainian=Механік;
+	}
+
+[Freeze Beam]
+	{
+	Ukrainian=Крижаний промінь;
+	}
+
+[Navy Yard]
+	{
+	Ukrainian=Корабельня;
+	}
+
+[Prismatic Mirror]
+	{
+	Ukrainian=Дзеркало-призма;
+	}
+
+[Lightbeam]
+	{
+	Ukrainian=Промінь світла;
+	}
+
+[Sage]
+	{
+	Ukrainian=Мудрець;
+	}
+
+[Energy Blast]
+	{
+	Ukrainian=Удар сили;
+	}
+
+[Shock Trooper]
+	{
+	Ukrainian=Штурмовик;
+	}
+
+[Smithy]
+	{
+	Ukrainian=Кузня;
+	}
+
+[Stern Wheeler]
+	{
+	Ukrainian=Пароплав;
+	}
+
+[Submersible]
+	{
+	Ukrainian=Субмарина;
+	}
+
+[Marine Mortar]
+	{
+	Ukrainian=Морська мортира;
+	}
+
+[Tortoise]
+	{
+	Ukrainian=Черепаха;
+	}
+
+[Claws]
+	{
+	Ukrainian=Кігті;
+	}
+
+[Tusks]
+	{
+	Ukrainian=Ікла;
+	}
+
+[Arms]
+	{
+	Ukrainian=Руки;
+	}
+
+[Sea Serpent]
+	{
+	Ukrainian=Морський змій;
+	}
+
+[Mummy]
+	{
+	Ukrainian=Мумія;
+	}
+
+[Fist]
+	{
+	Ukrainian=Кулак;
+	}
+
+[Teeth]
+	{
+	Ukrainian=Зуби;
+	}
+
+[Staff]
+	{
+	Ukrainian=Посох;
+	}
+
+[Dagger]
+	{
+	Ukrainian=Кинджал;
+	}
+
+[Hoe]
+	{
+	Ukrainian=Мотика;
+	}
+
+[Chains]
+	{
+	Ukrainian=Ланцюги;
+	}
+
+[Gibberish]
+	{
+	Ukrainian=Белькотіння;
+	}
+
+[Axe]
+	{
+	Ukrainian=Сокира;
+	}
+
+[Fallen Angel]
+	{
+	Ukrainian=Занепалий янгол;
+	}
+
+[Death Sword]
+	{
+	Ukrainian=Меч смерті;
+	}
+
+[Wrath]
+	{
+	Ukrainian=Гнів;
+	}
+
+[Flame Arrow]
+	{
+	Ukrainian=Вогненна стріла;
+	}
+
+[Egg Bomb]
+	{
+	Ukrainian=Яйце-бомба;
+	}
+
+[fireball]
+	{
+	Ukrainian=Вогняна куля;
+	}
+
+[Fireball]
+	{
+	Ukrainian=Вогняна куля;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Ukrainian=Корабель культу;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Ukrainian=Вогняна куля мороку;
+	}
+
+[Claws of Belial]
+	{
+	Ukrainian=Кігті Беліала;
+	}
+
+[Fire Vortex]
+	{
+	Ukrainian=Вогняна вирва;
+	}
+
+[Swinging Melee]
+	{
+	Ukrainian=Удар із розмаху;
+	}
+
+[Heligrin]
+	{
+	Ukrainian=Гелігрін;
+	}
+
+[Kamikaze Rat]
+	{
+	Ukrainian=Щур-камікадзе;
+	}
+
+[Bite]
+	{
+	Ukrainian=Укус;
+	}
+
+[fire_breath]
+	{
+	Ukrainian=Вогняний подих;
+	}
+
+[Death Aura]
+	{
+	Ukrainian=Аура смерті;
+	}
+
+[lightning]
+	{
+	Ukrainian=Блискавка;
+	}
+
+[Ghost Cannon]
+	{
+	Ukrainian=Примарна гармата;
+	}
+
+[Mean Swordy]
+	{
+	Ukrainian=Злий мечик;
+	}
+
+[Knuckle Samwich]
+	{
+	Ukrainian=Канапка з кулаків;
+	}
+
+[Bolt]
+	{
+	Ukrainian=Арбалетний болт;
+	}
+
+[dropped cannonball of love]
+	{
+	Ukrainian=Ядро з любовʼю;
+	}
+
+[Axe/Sword]
+	{
+	Ukrainian=Сокира й меч;
+	}
+
+[harpoon]
+	{
+	Ukrainian=Гарпун;
+	}
+
+[Trident of the Angel]
+	{
+	Ukrainian=Тризуб янгола;
+	}
+
+[Water Vortex]
+	{
+	Ukrainian=Водяна вирва;
+	}
+
+[Spear]
+	{
+	Ukrainian=Спис;
+	}
+
+[Trident]
+	{
+	Ukrainian=Тризуб;
+	}
+
+[Musket]
+	{
+	Ukrainian=Мушкет;
+	}
+
+[Rocky in the Sky]
+	{
+	Ukrainian=Камінчик із неба;
+	}
+
+[arrow]
+	{
+	Ukrainian=Стріла;
+	}
+
+[trebuchet]
+	{
+	Ukrainian=Требушет;
+	}
+
+[Individual Turn To Stone]
+	{
+	Ukrainian=Обернення одного на камінь;
+	}
+
+[Flying Stones]
+	{
+	Ukrainian=Летюче каміння;
+	}
+
+[Dead Guy Bone]
+	{
+	Ukrainian=Кістка мерця;
+	}
+
+[Hurricane]
+	{
+	Ukrainian=Ураган;
+	}
+
+[Throwing spear]
+	{
+	Ukrainian=Метальний спис;
+	}
+
+[Whip]
+	{
+	Ukrainian=Батіг;
+	}
+
+[bolo]
+	{
+	Ukrainian=Болас;
+	}
+
+[South Paw Sally]
+	{
+	Ukrainian=Шульга Саллі;
+	}
+
+[spear]
+	{
+	Ukrainian=Спис;
+	}
+
+[Axe Thingy]
+	{
+	Ukrainian=Така собі сокира;
+	}
+
+[Blade]
+	{
+	Ukrainian=Клинок;
+	}
+
+[Aramon]
+	{
+	Ukrainian=Арамон;
+	}
+
+[Taros]
+	{
+	Ukrainian=Тарос;
+	}
+
+[Veruna]
+	{
+	Ukrainian=Веруна;
+	}
+
+[Zhon]
+	{
+	Ukrainian=Жон;
+	}
+
+[Creon]
+	{
+	Ukrainian=Креон;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Ukrainian=Покинутий віз;
+	}
+
+[Ancient Temple]
+	{
+	Ukrainian=Давній храм;
+	}
+
+[Bonfire]
+	{
+	Ukrainian=Багаття;
+	}
+
+[Building]
+	{
+	Ukrainian=Будівля;
+	}
+
+[Cart]
+	{
+	Ukrainian=Візок;
+	}
+
+[Cheese Factory]
+	{
+	Ukrainian=Сироварня;
+	}
+
+[Corn Stalks]
+	{
+	Ukrainian=Кукурудзиння;
+	}
+
+[Damaged Building]
+	{
+	Ukrainian=Пошкоджена будівля;
+	}
+
+[Damaged Factory]
+	{
+	Ukrainian=Пошкоджена майстерня;
+	}
+
+[Damaged Impaler]
+	{
+	Ukrainian=Пошкоджена паля;
+	}
+
+[Damaged Prison]
+	{
+	Ukrainian=Пошкоджена темниця;
+	}
+
+[Damaged Temple]
+	{
+	Ukrainian=Пошкоджений храм;
+	}
+
+[Damaged Tent]
+	{
+	Ukrainian=Пошкоджений намет;
+	}
+
+[Damaged Tower]
+	{
+	Ukrainian=Пошкоджена вежа;
+	}
+
+[Damaged Wall]
+	{
+	Ukrainian=Пошкоджений мур;
+	}
+
+[Dead Fern]
+	{
+	Ukrainian=Суха папороть;
+	}
+
+[Dead Groundcover]
+	{
+	Ukrainian=Сухі зарості;
+	}
+
+[Dead Ivy]
+	{
+	Ukrainian=Сухий плющ;
+	}
+
+[Dead Lettuce]
+	{
+	Ukrainian=Сухий салат;
+	}
+
+[Dead Plant]
+	{
+	Ukrainian=Суха рослина;
+	}
+
+[Dead Tree]
+	{
+	Ukrainian=Сухе дерево;
+	}
+
+[Debris]
+	{
+	Ukrainian=Уламки;
+	}
+
+[Desert Fern]
+	{
+	Ukrainian=Пустельна папороть;
+	}
+
+[Destroyed Building]
+	{
+	Ukrainian=Зруйнована будівля;
+	}
+
+[Destroyed Cart]
+	{
+	Ukrainian=Розбитий візок;
+	}
+
+[Destroyed Crops]
+	{
+	Ukrainian=Знищений урожай;
+	}
+
+[Destroyed Gibbet]
+	{
+	Ukrainian=Зруйнована шибениця;
+	}
+
+[Destroyed Hovel]
+	{
+	Ukrainian=Зруйнована халупа;
+	}
+
+[Destroyed Hut]
+	{
+	Ukrainian=Зруйнована хатина;
+	}
+
+[Destroyed Impaler]
+	{
+	Ukrainian=Зламана паля;
+	}
+
+[Destroyed Lamp]
+	{
+	Ukrainian=Розбитий ліхтар;
+	}
+
+[Destroyed Plant]
+	{
+	Ukrainian=Знищена рослина;
+	}
+
+[Destroyed Shed]
+	{
+	Ukrainian=Зруйнована повітка;
+	}
+
+[Destroyed Stocks]
+	{
+	Ukrainian=Зламані колодки;
+	}
+
+[Destroyed Tent]
+	{
+	Ukrainian=Подертий намет;
+	}
+
+[Destroyed Tomb]
+	{
+	Ukrainian=Зруйнована гробниця;
+	}
+
+[Dock]
+	{
+	Ukrainian=Причал;
+	}
+
+[Fence]
+	{
+	Ukrainian=Паркан;
+	}
+
+[Fir Tree]
+	{
+	Ukrainian=Ялиця;
+	}
+
+[Fire Ring]
+	{
+	Ukrainian=Кострище;
+	}
+
+[Fountain]
+	{
+	Ukrainian=Фонтан;
+	}
+
+[Gibbet]
+	{
+	Ukrainian=Шибениця;
+	}
+
+[Granary]
+	{
+	Ukrainian=Комора;
+	}
+
+[Grass]
+	{
+	Ukrainian=Трава;
+	}
+
+[Groundcover]
+	{
+	Ukrainian=Зарості;
+	}
+
+[Guillotine]
+	{
+	Ukrainian=Гільйотина;
+	}
+
+[Haystack]
+	{
+	Ukrainian=Стіг сіна;
+	}
+
+[House]
+	{
+	Ukrainian=Будинок;
+	}
+
+[Hovel]
+	{
+	Ukrainian=Халупа;
+	}
+
+[Hut]
+	{
+	Ukrainian=Хатина;
+	}
+
+[Impaler]
+	{
+	Ukrainian=Паля;
+	}
+
+[Ivy]
+	{
+	Ukrainian=Плющ;
+	}
+
+[Kandran Ruins]
+	{
+	Ukrainian=Кандранські руїни;
+	}
+
+[Kandran Tomb]
+	{
+	Ukrainian=Кандранська гробниця;
+	}
+
+[Lamp]
+	{
+	Ukrainian=Ліхтар;
+	}
+
+[Lettuce]
+	{
+	Ukrainian=Салат;
+	}
+
+[Pillaged House]
+	{
+	Ukrainian=Пограбований будинок;
+	}
+
+[Plant]
+	{
+	Ukrainian=Рослина;
+	}
+
+[Plundered Building]
+	{
+	Ukrainian=Пограбована будівля;
+	}
+
+[Plundered Factory]
+	{
+	Ukrainian=Пограбована майстерня;
+	}
+
+[Prison]
+	{
+	Ukrainian=Темниця;
+	}
+
+[Pumpkin Patch]
+	{
+	Ukrainian=Гарбузова грядка;
+	}
+
+[Pumpkins]
+	{
+	Ukrainian=Гарбузи;
+	}
+
+[Ransacked Building]
+	{
+	Ukrainian=Обібрана будівля;
+	}
+
+[Rock]
+	{
+	Ukrainian=Скеля;
+	}
+
+[Rubble]
+	{
+	Ukrainian=Щебінь;
+	}
+
+[Ruined Building]
+	{
+	Ukrainian=Будівля в руїнах;
+	}
+
+[Ruined Fence]
+	{
+	Ukrainian=Зламаний паркан;
+	}
+
+[Ruined Fountain]
+	{
+	Ukrainian=Розбитий фонтан;
+	}
+
+[Ruined Granary]
+	{
+	Ukrainian=Комора в руїнах;
+	}
+
+[Ruined Guillotine]
+	{
+	Ukrainian=Зламана гільйотина;
+	}
+
+[Ruined Haystack]
+	{
+	Ukrainian=Розкиданий стіг;
+	}
+
+[Ruined House]
+	{
+	Ukrainian=Будинок у руїнах;
+	}
+
+[Ruined Hovel]
+	{
+	Ukrainian=Халупа в руїнах;
+	}
+
+[Ruined Temple]
+	{
+	Ukrainian=Храм у руїнах;
+	}
+
+[Ruined Well]
+	{
+	Ukrainian=Завалений колодязь;
+	}
+
+[Sacked Dock]
+	{
+	Ukrainian=Розграбований причал;
+	}
+
+[Sacked Granary]
+	{
+	Ukrainian=Розграбована комора;
+	}
+
+[Sacked House]
+	{
+	Ukrainian=Розорений будинок;
+	}
+
+[Sacred Stone]
+	{
+	Ukrainian=Камінь святилища;
+	}
+
+[Sand]
+	{
+	Ukrainian=Пісок;
+	}
+
+[Shed]
+	{
+	Ukrainian=Повітка;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Ukrainian=Розчавлені гарбузи;
+	}
+
+[Spire]
+	{
+	Ukrainian=Шпиль;
+	}
+
+[Standing Stones]
+	{
+	Ukrainian=Стоячі камені;
+	}
+
+[Stocks]
+	{
+	Ukrainian=Колодки;
+	}
+
+[Temple of Anu]
+	{
+	Ukrainian=Храм Ану;
+	}
+
+[Temple of Belial]
+	{
+	Ukrainian=Храм Беліала;
+	}
+
+[Tent]
+	{
+	Ukrainian=Намет;
+	}
+
+[Termite Mound]
+	{
+	Ukrainian=Термітник;
+	}
+
+[Tower]
+	{
+	Ukrainian=Вежа;
+	}
+
+[Tree]
+	{
+	Ukrainian=Дерево;
+	}
+
+[Wall]
+	{
+	Ukrainian=Мур;
+	}
+
+[Waves]
+	{
+	Ukrainian=Хвилі;
+	}
+
+[Well]
+	{
+	Ukrainian=Колодязь;
+	}
+
+[Wretched Hovel]
+	{
+	Ukrainian=Убога халупа;
+	}
+
+[Frozen Archer]
+	{
+	Ukrainian=Замерзлий лучник;
+	}
+
+[Frozen Mage Archer]
+	{
+	Ukrainian=Замерзлий маг-лучник;
+	}
+
+[Frozen Barbarian]
+	{
+	Ukrainian=Замерзлий варвар;
+	}
+
+[Frozen Builder]
+	{
+	Ukrainian=Замерзлий будівник;
+	}
+
+[Frozen Grenadier]
+	{
+	Ukrainian=Замерзлий гренадер;
+	}
+
+[Frozen Acolyte]
+	{
+	Ukrainian=Замерзлий послушник;
+	}
+
+[Frozen Catapult]
+	{
+	Ukrainian=Замерзла катапульта;
+	}
+
+[Frozen Titan]
+	{
+	Ukrainian=Замерзлий титан;
+	}
+
+[Frozen Assassin]
+	{
+	Ukrainian=Замерзлий асасин;
+	}
+
+[Frozen Beast Rider]
+	{
+	Ukrainian=Замерзлий звіриний вершник;
+	}
+
+[Stone Beast Rider]
+	{
+	Ukrainian=Скамʼянілий звіриний вершник;
+	}
+
+[Frozen Engineer]
+	{
+	Ukrainian=Замерзлий інженер;
+	}
+
+[Stone Chief Engineer]
+	{
+	Ukrainian=Скамʼянілий головний інженер;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Ukrainian=Замерзлий вогняний віз;
+	}
+
+[Stone Fire Wagon]
+	{
+	Ukrainian=Скамʼянілий вогняний віз;
+	}
+
+[Frozen Mechanic]
+	{
+	Ukrainian=Замерзлий механік;
+	}
+
+[Stone Mechanic]
+	{
+	Ukrainian=Скамʼянілий механік;
+	}
+
+[Frozen Trooper]
+	{
+	Ukrainian=Замерзлий штурмовик;
+	}
+
+[Stone Shock Trooper]
+	{
+	Ukrainian=Скамʼянілий штурмовик;
+	}
+
+[Frozen Cow]
+	{
+	Ukrainian=Замерзла корова;
+	}
+
+[Frozen Deer]
+	{
+	Ukrainian=Замерзлий олень;
+	}
+
+[Frozen Tiger]
+	{
+	Ukrainian=Замерзлий тигр;
+	}
+
+[Frozen Wolf]
+	{
+	Ukrainian=Замерзлий вовк;
+	}
+
+[Frozen Boar]
+	{
+	Ukrainian=Замерзлий вепр;
+	}
+
+[Frozen Devourer]
+	{
+	Ukrainian=Замерзлий пожирач;
+	}
+
+[Frozen Ghoul]
+	{
+	Ukrainian=Замерзлий упир;
+	}
+
+[Frozen Mummy]
+	{
+	Ukrainian=Замерзла мумія;
+	}
+
+[Stone Mummy]
+	{
+	Ukrainian=Скамʼяніла мумія;
+	}
+
+[Frozen Alchemist]
+	{
+	Ukrainian=Замерзлий алхімік;
+	}
+
+[Frozen Ayla]
+	{
+	Ukrainian=Замерзла Айла;
+	}
+
+[Frozen Beggar]
+	{
+	Ukrainian=Замерзлий жебрак;
+	}
+
+[Frozen Farmer]
+	{
+	Ukrainian=Замерзлий фермер;
+	}
+
+[Frozen Heket]
+	{
+	Ukrainian=Замерзла Гекет;
+	}
+
+[Frozen Hunter]
+	{
+	Ukrainian=Замерзлий мисливець;
+	}
+
+[Frozen Leim]
+	{
+	Ukrainian=Замерзлий Леймар;
+	}
+
+[Frozen Peasant]
+	{
+	Ukrainian=Замерзлий селянин;
+	}
+
+[Frozen Prisoner]
+	{
+	Ukrainian=Замерзлий бранець;
+	}
+
+[Frozen Refugee]
+	{
+	Ukrainian=Замерзлий біженець;
+	}
+
+[Frozen Sailor]
+	{
+	Ukrainian=Замерзлий моряк;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Ukrainian=Замерзлий крамар;
+	}
+
+[Frozen Tribesman]
+	{
+	Ukrainian=Замерзлий тубілець;
+	}
+
+[Frozen Skeleton]
+	{
+	Ukrainian=Замерзлий скелет;
+	}
+
+[Frozen Rictus]
+	{
+	Ukrainian=Замерзлий ріктус;
+	}
+
+[Frozen Blade Demon]
+	{
+	Ukrainian=Замерзлий демон клинків;
+	}
+
+[Frozen Fire Demon]
+	{
+	Ukrainian=Замерзлий вогняний демон;
+	}
+
+[Stone Dark Hand]
+	{
+	Ukrainian=Скамʼяніла темна рука;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Ukrainian=Замерзлий щур-камікадзе;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Ukrainian=Скамʼянілий щур-камікадзе;
+	}
+
+[Frozen Lich]
+	{
+	Ukrainian=Замерзлий ліч;
+	}
+
+[Frozen Fire Mage]
+	{
+	Ukrainian=Замерзлий маг вогню;
+	}
+
+[Frozen Mind Mage]
+	{
+	Ukrainian=Замерзлий маг розуму;
+	}
+
+[Frozen Fire Spout]
+	{
+	Ukrainian=Замерзлий вогняний смерч;
+	}
+
+[Frozen Dark Mason]
+	{
+	Ukrainian=Замерзлий темний муляр;
+	}
+
+[Frozen Witch]
+	{
+	Ukrainian=Замерзла відьма;
+	}
+
+[Frozen Zombie]
+	{
+	Ukrainian=Замерзлий зомбі;
+	}
+
+[Frozen Crossbowman]
+	{
+	Ukrainian=Замерзлий арбалетник;
+	}
+
+[Frozen Ballista]
+	{
+	Ukrainian=Замерзла баліста;
+	}
+
+[Frozen Berserker]
+	{
+	Ukrainian=Замерзлий берсерк;
+	}
+
+[Frozen Centaur]
+	{
+	Ukrainian=Замерзлий кентавр;
+	}
+
+[Frozen Priestess]
+	{
+	Ukrainian=Замерзла жриця;
+	}
+
+[Frozen Priest]
+	{
+	Ukrainian=Замерзлий жрець;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Ukrainian=Замерзлий морський воїн;
+	}
+
+[Frozen Musketeer]
+	{
+	Ukrainian=Замерзлий мушкетер;
+	}
+
+[Frozen Orm]
+	{
+	Ukrainian=Замерзлий орм;
+	}
+
+[Frozen Basilisk]
+	{
+	Ukrainian=Замерзлий василіск;
+	}
+
+[Frozen Goblin]
+	{
+	Ukrainian=Замерзлий гоблін;
+	}
+
+[Frozen Handler]
+	{
+	Ukrainian=Замерзлий доглядач звірів;
+	}
+
+[Frozen Beast Lord]
+	{
+	Ukrainian=Замерзлий володар звірів;
+	}
+
+[Frozen Orc]
+	{
+	Ukrainian=Замерзлий орк;
+	}
+
+[Frozen Shaman]
+	{
+	Ukrainian=Замерзлий шаман;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Ukrainian=Замерзла болотна потвора;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Ukrainian=Замерзлий приборкувач;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Ukrainian=Замерзлий вовк-привид;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Ukrainian=Скамʼянілий вовк-привид;
+	}
+
+[Jungle Sound]
+	{
+	Ukrainian=Звуки джунглів;
+	}
+
+[Seatown Sound]
+	{
+	Ukrainian=Звуки порту;
+	}
+
+[Spooky Sound]
+	{
+	Ukrainian=Моторошні звуки;
+	}
+
+[Town Sound]
+	{
+	Ukrainian=Звуки міста;
+	}
+
+[Waves Sound]
+	{
+	Ukrainian=Шум хвиль;
+	}
+
+[Wind Sound]
+	{
+	Ukrainian=Шум вітру;
+	}
+
+[Woodland Sound]
+	{
+	Ukrainian=Звуки лісу;
+	}
+
+[Stalagmite]
+	{
+	Ukrainian=Сталагміт;
+	}
+
+[Chest of Gold]
+	{
+	Ukrainian=Скриня із золотом;
+	}
+
+[Automaton Corpse]
+	{
+	Ukrainian=Труп автоматона;
+	}
+
+[Beast Rider Corpse]
+	{
+	Ukrainian=Труп звіриного вершника;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Ukrainian=Труп головного інженера;
+	}
+
+[Mechanic Corpse]
+	{
+	Ukrainian=Труп механіка;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Ukrainian=Туша морського змія;
+	}
+
+[Mummy Corpse]
+	{
+	Ukrainian=Труп мумії;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Ukrainian=Уламки «Морської тіні»;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Ukrainian=Мертве Серце Теша;
+	}
+
+[Helagrin Corpse]
+	{
+	Ukrainian=Труп Гелігрін;
+	}
+
+[Centaur Corpse]
+	{
+	Ukrainian=Туша кентавра;
+	}
+
+[Palace]
+	{
+	Ukrainian=Палац;
+	}
+
+[Damaged Palace]
+	{
+	Ukrainian=Пошкоджений палац;
+	}
+
+[Destroyed Palace]
+	{
+	Ukrainian=Зруйнований палац;
+	}
+
+[Great Hall]
+	{
+	Ukrainian=Велика зала;
+	}
+
+[Damaged Great Hall]
+	{
+	Ukrainian=Пошкоджена велика зала;
+	}
+
+[Destroyed Great Hall]
+	{
+	Ukrainian=Зруйнована велика зала;
+	}
+
+[Senate]
+	{
+	Ukrainian=Сенат;
+	}
+
+[Damaged Senate]
+	{
+	Ukrainian=Пошкоджений сенат;
+	}
+
+[Destroyed Senate]
+	{
+	Ukrainian=Зруйнований сенат;
+	}
+
+[Institute]
+	{
+	Ukrainian=Інститут;
+	}
+
+[Damaged Institute]
+	{
+	Ukrainian=Пошкоджений інститут;
+	}
+
+[Destroyed Institute]
+	{
+	Ukrainian=Зруйнований інститут;
+	}
+
+[Coliseum]
+	{
+	Ukrainian=Колізей;
+	}
+
+[Damaged Coliseum]
+	{
+	Ukrainian=Пошкоджений колізей;
+	}
+
+[Destroyed Coliseum]
+	{
+	Ukrainian=Зруйнований колізей;
+	}
+
+[Observatory]
+	{
+	Ukrainian=Обсерваторія;
+	}
+
+[Hurt Observatory]
+	{
+	Ukrainian=Пошкоджена обсерваторія;
+	}
+
+[Ruined Observatory]
+	{
+	Ukrainian=Обсерваторія в руїнах;
+	}
+
+[Embassy]
+	{
+	Ukrainian=Посольство;
+	}
+
+[Damaged Embassy]
+	{
+	Ukrainian=Пошкоджене посольство;
+	}
+
+[Destroyed Embassy]
+	{
+	Ukrainian=Зруйноване посольство;
+	}
+
+[Stable]
+	{
+	Ukrainian=Стайня;
+	}
+
+[Ruined Stable]
+	{
+	Ukrainian=Стайня в руїнах;
+	}
+
+[Manor]
+	{
+	Ukrainian=Маєток;
+	}
+
+[Ruined Manor]
+	{
+	Ukrainian=Маєток у руїнах;
+	}
+
+[Villa]
+	{
+	Ukrainian=Вілла;
+	}
+
+[Destroyed Villa]
+	{
+	Ukrainian=Зруйнована вілла;
+	}
+
+[Destroyed House]
+	{
+	Ukrainian=Зруйнований будинок;
+	}
+
+[Distillery]
+	{
+	Ukrainian=Гуральня;
+	}
+
+[Ruined Distillery]
+	{
+	Ukrainian=Гуральня в руїнах;
+	}
+
+[Extractor]
+	{
+	Ukrainian=Екстрактор;
+	}
+
+[Destroyed Extractor]
+	{
+	Ukrainian=Зруйнований екстрактор;
+	}
+
+[Refinery]
+	{
+	Ukrainian=Очисня;
+	}
+
+[Destroyed Refinery]
+	{
+	Ukrainian=Зруйнована очисня;
+	}
+
+[Argus Generator]
+	{
+	Ukrainian=Генератор «Аргус»;
+	}
+
+[Destroyed Generator]
+	{
+	Ukrainian=Зруйнований генератор;
+	}
+
+[Ruined Cart]
+	{
+	Ukrainian=Зламаний візок;
+	}
+
+[Destroyed Fence]
+	{
+	Ukrainian=Повалений паркан;
+	}
+
+[Ruined Shed]
+	{
+	Ukrainian=Повітка в руїнах;
+	}
+
+[Tomb of Garacaius]
+	{
+	Ukrainian=Гробниця Гаракая;
+	}
+
+[waves]
+	{
+	Ukrainian=Хвилі;
+	}
+
+[Kandran Altar]
+	{
+	Ukrainian=Кандранський вівтар;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Ukrainian=Назва гри;
+	}
+
+[BYName]
+	{
+	Ukrainian=Імʼя;
+	}
+
+[BYGame Continues]
+	{
+	Ukrainian=Гра триває;
+	}
+
+[BYGame Ends]
+	{
+	Ukrainian=Кінець гри;
+	}
+
+[BYPassword]
+	{
+	Ukrainian=Пароль;
+	}
+
+[BYKills]
+	{
+	Ukrainian=Убито;
+	}
+
+[BYLosses]
+	{
+	Ukrainian=Втрати;
+	}
+
+[BYPlayer]
+	{
+	Ukrainian=Гравець;
+	}
+
+[BYGame]
+	{
+	Ukrainian=Гра;
+	}
+
+[BYStatus]
+	{
+	Ukrainian=Стан;
+	}
+
+[BYHouse]
+	{
+	Ukrainian=Дім;
+	}
+
+[BYPlayer Name]
+	{
+	Ukrainian=Імʼя гравця;
+	}
+
+[BYHost a Game]
+	{
+	Ukrainian=Створити гру;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Ukrainian=Безкоштовна гра через інтернет на Mplayer.com;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Ukrainian=Перевірка оновлення не вдалася.  Помилка: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Ukrainian=Не вдалося почати перевірку.;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Ukrainian=Потрібно %3.1f МБ на диску %c:;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Ukrainian=Є оновлення (%3.1f МБ);
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Ukrainian=Не вдалося почати оновлення.  Помилка: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Ukrainian=Не вдалося почати повне оновлення;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Ukrainian=Збій ResetLocalVerifies.  Помилка: %d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Ukrainian=Внутрішня помилка.;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Ukrainian=Потрібне повне оновлення;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Ukrainian=Автоматичний перезапуск іще триває.;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Ukrainian=Серйозні негаразди з оновленням.  Можливо, гру доведеться встановити заново.  Див. www.cavedog.com/boneyards/support.;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Ukrainian=«ЗБІЙ ЗАВАНТАЖЕННЯ DLL»;
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Ukrainian=інтерфейс версії %d новіший, ніж %s (версія %d);
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Ukrainian=Не вдалося оновити програму оновлення (версія).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Ukrainian=Не вдалося оновити програму оновлення (назва пакета).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Ukrainian=Не вдалося оновити програму оновлення (версія пакета).;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Ukrainian=Немає DLL: %s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Ukrainian=Не вдалося завантажити DLL: %s (код помилки = %xh);
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Ukrainian=Помилка пакета %ld: %s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Ukrainian=Помилка переміщення %d: %s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Ukrainian=Помилка передавання %d: %s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Ukrainian=Помилка відкриття %d: %s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Ukrainian=Помилка перевірки %d: %s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Ukrainian=Не вдалося відкрити джерело: %s;
+	}
+
+[READING_METAMAP...]
+	{
+	Ukrainian=Читання мапи Хрестових походів...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Ukrainian=Триває передавання (розмір невідомий);
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Ukrainian=Передавання (%ld байт);
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Ukrainian=%s (%ld байт);
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Ukrainian=обробка %ld байт (%s);
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Ukrainian=готово %ld%% (%s);
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Ukrainian=Бракує місця на диску %c.;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Ukrainian=Бракує місця на диску;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Ukrainian=помилка обробки %d: %s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Ukrainian=УВАГА (код %d): %s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Ukrainian=Підключення до %s:%ld;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Ukrainian=Підключення до %s;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Ukrainian=Схоже, ви не підключені до інтернету.  Якщо ви певні, що підключені, натисніть «Так».;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Ukrainian=Минув час очікування хоста.;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Ukrainian=Неприпустиме імʼя гравця (задовге): %s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Ukrainian=Виклик надіслано. Гравець: %s.;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Ukrainian=Виклик надіслано (скорочено). Гравець: %s.;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Ukrainian=Викликати гравців можна, лише якщо гру запущено з Boneyards.;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Ukrainian=Команда виклику: +page <гравець> <текст>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Ukrainian=Минув час очікування підключення до лобі DirectPlay!;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Ukrainian=Не вдалося почати надсилання результатів.  Помилка %d.;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Ukrainian=Вихід через невдале завантаження;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Ukrainian=Direct Play не вдалося додати нового гравця.  Поверніться на попередній екран і приєднайтеся до гри знову.;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Ukrainian=Direct Play не вдалося додати нового гравця.  Поверніться на попередній екран і створіть гру заново.;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Ukrainian=Очікування хоста.\n\nНатисніть «OK», щоб не чекати.;
+	}
+
+[Accept All]
+	{
+	Ukrainian=Прийняти всіх;
+	}
+
+[Reject All]
+	{
+	Ukrainian=Відмова всім;
+	}
+
+[Game Type]
+	{
+	Ukrainian=Тип гри;
+	}
+
+[Players Connected]
+	{
+	Ukrainian=Підʼєдналися;
+	}
+
+[Number of Players]
+	{
+	Ukrainian=Кількість гравців;
+	}
+
+[On Monarch Death]
+	{
+	Ukrainian=Після загибелі монарха;
+	}
+
+[Novice]
+	{
+	Ukrainian=Новачок;
+	}
+
+[Seasoned]
+	{
+	Ukrainian=Бувалий;
+	}
+
+[Expert]
+	{
+	Ukrainian=Знавець;
+	}
+
+[Password (optional)]
+	{
+	Ukrainian=Пароль (необовʼязково);
+	}
+
+[Player Skill]
+	{
+	Ukrainian=Майстерність гравців;
+	}
+
+[On Monarch Death:]
+	{
+	Ukrainian=Загибель монарха:;
+	}
+
+[Public Chat]
+	{
+	Ukrainian=Загальний чат;
+	}
+
+[In Gathering]
+	{
+	Ukrainian=Зібрання;
+	}
+
+[Order of Honor]
+	{
+	Ukrainian=Орден Честі;
+	}
+
+[Council of Terror]
+	{
+	Ukrainian=Рада Жаху;
+	}
+
+[Login Password]
+	{
+	Ukrainian=Пароль для входу;
+	}
+
+[Email Address]
+	{
+	Ukrainian=Ел. пошта;
+	}
+
+[Unfiltered]
+	{
+	Ukrainian=Без фільтра;
+	}
+
+[Houses of]
+	{
+	Ukrainian=Доми сторони;
+	}
+
+[Less than]
+	{
+	Ukrainian=Менше;
+	}
+
+[Greater than]
+	{
+	Ukrainian=Більше;
+	}
+
+[Members]
+	{
+	Ukrainian=Члени;
+	}
+
+[Win %]
+	{
+	Ukrainian=Перемог, %;
+	}
+
+[Stability]
+	{
+	Ukrainian=Стійкість;
+	}
+
+[Wins]
+	{
+	Ukrainian=Перемоги;
+	}
+
+[Terror]
+	{
+	Ukrainian=Жах;
+	}
+
+[Honor]
+	{
+	Ukrainian=Честь;
+	}
+
+[Gathering Name]
+	{
+	Ukrainian=Назва зібрання;
+	}
+
+[Description of Gathering]
+	{
+	Ukrainian=Опис зібрання;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Ukrainian=Зібрання живе, доки в ньому є хоч один гравець. Спорожніле доведеться скликати заново.;
+	}
+
+[House Creed]
+	{
+	Ukrainian=Кредо дому;
+	}
+
+[Orders of the Day]
+	{
+	Ukrainian=Накази дня;
+	}
+
+[Creed]
+	{
+	Ukrainian=Кредо;
+	}
+
+[Optional]
+	{
+	Ukrainian=Необовʼязково;
+	}
+
+[House Description]
+	{
+	Ukrainian=Опис дому;
+	}
+
+[Contact Information]
+	{
+	Ukrainian=Як звʼязатися;
+	}
+
+[Find Closest Match]
+	{
+	Ukrainian=Знайти подібний;
+	}
+
+[Previous]
+	{
+	Ukrainian=Назад;
+	}
+
+[Next]
+	{
+	Ukrainian=Далі;
+	}
+
+[Icon]
+	{
+	Ukrainian=Символ;
+	}
+
+[Icon Color]
+	{
+	Ukrainian=Колір символу;
+	}
+
+[Secondary Color]
+	{
+	Ukrainian=Другий колір;
+	}
+
+[Primary Color]
+	{
+	Ukrainian=Головний колір;
+	}
+
+[Shield]
+	{
+	Ukrainian=Щит;
+	}
+
+[House Name]
+	{
+	Ukrainian=Назва дому;
+	}
+
+[Exit Boneyards]
+	{
+	Ukrainian=Вийти з Boneyards;
+	}
+
+[Darien Crusades]
+	{
+	Ukrainian=Хрестові походи Дарієну;
+	}
+
+[War Room]
+	{
+	Ukrainian=Військова зала;
+	}
+
+[News and Information]
+	{
+	Ukrainian=Новини й відомості;
+	}
+
+[Quickplay]
+	{
+	Ukrainian=Швидка гра;
+	}
+
+[Boneyards Help]
+	{
+	Ukrainian=Довідка про Boneyards;
+	}
+
+[Search]
+	{
+	Ukrainian=Шукати;
+	}
+
+[Help]
+	{
+	Ukrainian=Довідка;
+	}
+
+[Crusades War Room]
+	{
+	Ukrainian=Військова зала Хрестових походів;
+	}
+
+[Member List]
+	{
+	Ukrainian=Список членів;
+	}
+
+[House Overview]
+	{
+	Ukrainian=Про дім;
+	}
+
+[Members Online]
+	{
+	Ukrainian=Члени в мережі;
+	}
+
+[Members Pending]
+	{
+	Ukrainian=Чекають на прийом;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Ukrainian=Ви не належите до жодного дому. Щоб відкрити розділ домів, вступіть до наявного дому або заснуйте власний.;
+	}
+
+[Take me to:]
+	{
+	Ukrainian=Перейти:;
+	}
+
+[Recruitment]
+	{
+	Ukrainian=Набір до домів;
+	}
+
+[Lists of Houses]
+	{
+	Ukrainian=Списки домів;
+	}
+
+[Help on Houses]
+	{
+	Ukrainian=Довідка про доми;
+	}
+
+[Create a House]
+	{
+	Ukrainian=Заснувати дім;
+	}
+
+[Search String]
+	{
+	Ukrainian=Рядок пошуку;
+	}
+
+[Server]
+	{
+	Ukrainian=Сервер;
+	}
+
+[Register]
+	{
+	Ukrainian=Реєстрація;
+	}
+
+[Guest Login]
+	{
+	Ukrainian=Вхід для гостя;
+	}
+
+[Allow Persistant Units]
+	{
+	Ukrainian=Постійні підрозділи;
+	}
+
+[Public War Room]
+	{
+	Ukrainian=Загальна військова зала;
+	}
+
+[House Information]
+	{
+	Ukrainian=Відомості про дім;
+	}
+
+[Territory Details]
+	{
+	Ukrainian=Про територію;
+	}
+
+[Crusades Room]
+	{
+	Ukrainian=Зала Хрестових походів;
+	}
+
+[Crusades Overview]
+	{
+	Ukrainian=Огляд Хрестових походів;
+	}
+
+[Checking Crusade Status...]
+	{
+	Ukrainian=Перевірка ходу Хрестових походів...;
+	}
+
+[Territory Name]
+	{
+	Ukrainian=Територія;
+	}
+
+[Players in Chat:]
+	{
+	Ukrainian=Гравці в чаті:;
+	}
+
+[Games Forming:]
+	{
+	Ukrainian=Ігри збираються:;
+	}
+
+[Games in Progress:]
+	{
+	Ukrainian=Ігри тривають:;
+	}
+
+[Map Type:]
+	{
+	Ukrainian=Мапа:;
+	}
+
+[Darien History]
+	{
+	Ukrainian=Історія Дарієну;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Ukrainian=Полишити Хрестові походи Дарієну?;
+	}
+
+[Don't show me this again.]
+	{
+	Ukrainian=Більше не показувати.;
+	}
+
+[Done]
+	{
+	Ukrainian=Готово;
+	}
+
+[People]
+	{
+	Ukrainian=Люди;
+	}
+
+[Gatherings]
+	{
+	Ukrainian=Зібрання;
+	}
+
+[Battles]
+	{
+	Ukrainian=Битви;
+	}
+
+[Locator]
+	{
+	Ukrainian=Пошук гравців;
+	}
+
+[Find Player/Game]
+	{
+	Ukrainian=Знайти гравця або гру;
+	}
+
+[Create a Gathering]
+	{
+	Ukrainian=Скликати зібрання;
+	}
+
+[Page a Player]
+	{
+	Ukrainian=Викликати гравця;
+	}
+
+[Play]
+	{
+	Ukrainian=Грати;
+	}
+
+[Pause]
+	{
+	Ukrainian=Пауза;
+	}
+
+[News Article]
+	{
+	Ukrainian=Новина;
+	}
+
+[Ladders]
+	{
+	Ukrainian=Рейтинги;
+	}
+
+[News]
+	{
+	Ukrainian=Новини;
+	}
+
+[Profile]
+	{
+	Ukrainian=Профіль;
+	}
+
+[Reply to Page]
+	{
+	Ukrainian=Відповісти на виклик;
+	}
+
+[Contact Info]
+	{
+	Ukrainian=Як звʼязатися;
+	}
+
+[Biography]
+	{
+	Ukrainian=Про себе;
+	}
+
+[Edit Registration]
+	{
+	Ukrainian=Змінити реєстрацію;
+	}
+
+[In Game Pages Ok]
+	{
+	Ukrainian=Виклики під час гри;
+	}
+
+[Obscenity Filter On]
+	{
+	Ukrainian=Фільтр лайки;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Ukrainian=Зібрані тут відомості призначено лише для внутрішнього користування. Cavedog не продає й не передає відомостей, які ви надаєте.;
+	}
+
+[CD Key]
+	{
+	Ukrainian=Ключ диска;
+	}
+
+[Boneyardian Update]
+	{
+	Ukrainian=Оновлення Boneyards;
+	}
+
+[Cancel Update]
+	{
+	Ukrainian=Скасувати оновлення;
+	}
+
+[Quick Play]
+	{
+	Ukrainian=Швидка гра;
+	}
+
+[Recipient]
+	{
+	Ukrainian=Одержувач;
+	}
+
+[Message]
+	{
+	Ukrainian=Повідомлення;
+	}
+
+[Recipient of Message]
+	{
+	Ukrainian=Одержувач повідомлення;
+	}
+
+[Message to Send]
+	{
+	Ukrainian=Текст повідомлення;
+	}
+
+[Page all House Members]
+	{
+	Ukrainian=Викликати всіх членів дому;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Ukrainian=Тераса Абнара;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Ukrainian=9 x 7, гравців: 4, 32 МБ;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Ukrainian=9 x 7, гравців: 2-4, 32 МБ;
+	}
+
+[adamantine gate]
+	{
+	Ukrainian=Адамантова брама;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Ukrainian=6 x 6, гравців: 2-4, 32 МБ;
+	}
+
+[aibel's seaport]
+	{
+	Ukrainian=Порт Ейбела;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Ukrainian=9 x 9, гравців: 2-4, 32 МБ;
+	}
+
+[alchemist glen]
+	{
+	Ukrainian=Долина алхіміка;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Ukrainian=5 x 5, гравців: 2, 32 МБ;
+	}
+
+[arches of zhon]
+	{
+	Ukrainian=Арки Жону;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Ukrainian=12 x 10, гравців: 2-6, 32 МБ;
+	}
+
+[barb coast]
+	{
+	Ukrainian=Колючий берег;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Ukrainian=8 x 8, гравців: 2, 32 МБ;
+	}
+
+[bay of mist]
+	{
+	Ukrainian=Затока Туманів;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Ukrainian=14 x 14, гравців: 2-4, 32 МБ;
+	}
+
+[bell toll]
+	{
+	Ukrainian=Застава Дзвону;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Ukrainian=10 x 8, гравців: 2-4, 32 МБ;
+	}
+
+[black forest]
+	{
+	Ukrainian=Чорний ліс;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Ukrainian=8 x 8, гравців: 2-4, 32 МБ;
+	}
+
+[blood feud]
+	{
+	Ukrainian=Кровна помста;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Ukrainian=12 x 12, гравців: 2-5, 32 МБ;
+	}
+
+[brandon's woods]
+	{
+	Ukrainian=Ліси Брендона;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Ukrainian=7 x 7, гравців: 2-4, 32 МБ;
+	}
+
+[burial mound]
+	{
+	Ukrainian=Могильний курган;
+	}
+
+[caer conlin]
+	{
+	Ukrainian=Каер-Конлін;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Ukrainian=11 x 11, гравців: 2-4, 32 МБ;
+	}
+
+[canal crossing]
+	{
+	Ukrainian=Перехрестя каналів;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Ukrainian=10 x 10, гравців: 2-4, 32 МБ;
+	}
+
+[canal walls]
+	{
+	Ukrainian=Мури біля каналу;
+	}
+
+[cauldron waters]
+	{
+	Ukrainian=Води Казана;
+	}
+
+[clan village]
+	{
+	Ukrainian=Село клану;
+	}
+
+[crab cove]
+	{
+	Ukrainian=Крабʼяча бухта;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Ukrainian=11 x 7, гравців: 2-4, 32 МБ;
+	}
+
+[crash barrens]
+	{
+	Ukrainian=Пустка Трощ;
+	}
+
+[crossings]
+	{
+	Ukrainian=Переправи;
+	}
+
+[cursed temple]
+	{
+	Ukrainian=Проклятий храм;
+	}
+
+[dancing river]
+	{
+	Ukrainian=Танцівна річка;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Ukrainian=9 x 7, гравців: 2, 32 МБ;
+	}
+
+[dan'gel ravine]
+	{
+	Ukrainian=Ущелина Данʼгел;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Ukrainian=6 x 8, гравців: 2-4, 32 МБ;
+	}
+
+[drake point]
+	{
+	Ukrainian=Мис Дрейка;
+	}
+
+[dreadrock canal]
+	{
+	Ukrainian=Канал Жаских Скель;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Ukrainian=6 x 4, гравців: 2, 32 МБ;
+	}
+
+[drialia's cliffs]
+	{
+	Ukrainian=Кручі Дріалії;
+	}
+
+[dry ring]
+	{
+	Ukrainian=Сухе кільце;
+	}
+
+[east kaluen]
+	{
+	Ukrainian=Східний Калуен;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Ukrainian=12 x 12, гравців: 2-4, 64 МБ;
+	}
+
+[edmont's field]
+	{
+	Ukrainian=Поле Едмонта;
+	}
+
+[endocott isle]
+	{
+	Ukrainian=Острів Ендокотт;
+	}
+
+[ensign's lament]
+	{
+	Ukrainian=Плач мічмана;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Ukrainian=12 x 10, гравців: 2-4, 32 МБ;
+	}
+
+[evergreen ridge]
+	{
+	Ukrainian=Вічнозелений кряж;
+	}
+
+[extinct volcano]
+	{
+	Ukrainian=Згаслий вулкан;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Ukrainian=9 x 8, гравців: 2-4, 32 МБ;
+	}
+
+[fallow fields]
+	{
+	Ukrainian=Поля під паром;
+	}
+
+[fel doom]
+	{
+	Ukrainian=Загибель Фела;
+	}
+
+[fey citadel]
+	{
+	Ukrainian=Цитадель фей;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Ukrainian=16 x 8, 2 гравці або 2 команди, 64 МБ;
+	}
+
+[field of dasanko]
+	{
+	Ukrainian=Поле Дасанко;
+	}
+
+[fire ant field]
+	{
+	Ukrainian=Поле вогняних мурах;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Ukrainian=9 x 9, гравців: 2-8, 32 МБ;
+	}
+
+[fossil cleft]
+	{
+	Ukrainian=Розколина скамʼянілостей;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Ukrainian=11 x 11, гравців: 2-8, 32 МБ;
+	}
+
+[fountainhead]
+	{
+	Ukrainian=Джерело;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Ukrainian=14 x 14, гравців: 2-4, 64 МБ;
+	}
+
+[four barracks]
+	{
+	Ukrainian=Чотири казарми;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Ukrainian=15 x 16, гравців: 2-4, 32 МБ;
+	}
+
+[gaerion wood]
+	{
+	Ukrainian=Ліс Гаеріон;
+	}
+
+[ghost shipping]
+	{
+	Ukrainian=Шлях кораблів-привидів;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Ukrainian=6 x 20, гравців: 2-4, 32 МБ;
+	}
+
+[green island]
+	{
+	Ukrainian=Зелений острів;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Ukrainian=6 x 6, гравців: 2, 32 МБ;
+	}
+
+[greenstone point]
+	{
+	Ukrainian=Мис Зеленого Каменю;
+	}
+
+[greenwater]
+	{
+	Ukrainian=Зелена Вода;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Ukrainian=5 x 4, гравців: 2-4, 32 МБ;
+	}
+
+[grimm farms]
+	{
+	Ukrainian=Ферми Грімма;
+	}
+
+[hall of heroes]
+	{
+	Ukrainian=Зала героїв;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Ukrainian=10 x 11, гравців: 2-4, 32 МБ;
+	}
+
+[hallowed river]
+	{
+	Ukrainian=Священна річка;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Ukrainian=6 x 16, гравців: 2, 32 МБ;
+	}
+
+[hanging gardens]
+	{
+	Ukrainian=Висячі сади;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Ukrainian=8 x 12, гравців: 2-4, 32 МБ;
+	}
+
+[harsh dunes]
+	{
+	Ukrainian=Суворі дюни;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Ukrainian=8 x 10, гравців: 2-4, 32 МБ;
+	}
+
+[highland village]
+	{
+	Ukrainian=Гірське село;
+	}
+
+[hedgemaze]
+	{
+	Ukrainian=Зелений лабіринт;
+	}
+
+[hillspire vista]
+	{
+	Ukrainian=Вид із Гострого пагорба;
+	}
+
+[human menagerie]
+	{
+	Ukrainian=Людський звіринець;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Ukrainian=7 x 9, гравців: 2-4, 32 МБ;
+	}
+
+[Icy Peaks]
+	{
+	Ukrainian=Крижані піки;
+	}
+
+[ihom coast]
+	{
+	Ukrainian=Узбережжя Ігом;
+	}
+
+[ill fens]
+	{
+	Ukrainian=Згубні болота;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Ukrainian=12 x 10, гравців: 2, 32 МБ;
+	}
+
+[inclined forest]
+	{
+	Ukrainian=Ліс на схилі;
+	}
+
+[into the woods]
+	{
+	Ukrainian=У хащі;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Ukrainian=10 x 10, гравців: 2-8, 32 МБ;
+	}
+
+[invasion bluffs]
+	{
+	Ukrainian=Кручі вторгнення;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Ukrainian=9 x 12, гравців: 2, 32 МБ;
+	}
+
+[inwaari temple]
+	{
+	Ukrainian=Храм Інваарі;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Ukrainian=14 x 14, гравців: 2-7, 64 МБ;
+	}
+
+[inzacata]
+	{
+	Ukrainian=Інзаката;
+	}
+
+[iobar's theatre]
+	{
+	Ukrainian=Театр Іобара;
+	}
+
+[irontaste lake]
+	{
+	Ukrainian=Озеро Присмак Заліза;
+	}
+
+[isle of sand]
+	{
+	Ukrainian=Піщаний острів;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Ukrainian=9 x 6, гравців: 2-3, 32 МБ;
+	}
+
+[ivy mountains]
+	{
+	Ukrainian=Плющові гори;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Ukrainian=13 x 13, гравців: 2-4, 32 МБ;
+	}
+
+[jungle adventure]
+	{
+	Ukrainian=Пригода в джунглях;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Ukrainian=15 x 15, гравців: 2-4, 64 МБ;
+	}
+
+[jungle hunt]
+	{
+	Ukrainian=Лови в джунглях;
+	}
+
+[jungle island]
+	{
+	Ukrainian=Острів джунглів;
+	}
+
+[kandran moat]
+	{
+	Ukrainian=Кандранський рів;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Ukrainian=12 x 12, гравців: 2-4, 32 МБ;
+	}
+
+[kraken temple]
+	{
+	Ukrainian=Храм Кракена;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Ukrainian=7 x 6, гравців: 2-4, 32 МБ;
+	}
+
+[lantern district]
+	{
+	Ukrainian=Квартал Ліхтарів;
+	}
+
+[lieber's project]
+	{
+	Ukrainian=Задум Лібера;
+	}
+
+[living wastes]
+	{
+	Ukrainian=Жива пустка;
+	}
+
+[lobster manor]
+	{
+	Ukrainian=Маєток «Омар»;
+	}
+
+[loch brynn]
+	{
+	Ukrainian=Лох-Брінн;
+	}
+
+[long canal]
+	{
+	Ukrainian=Довгий канал;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Ukrainian=7 x 18, гравців: 2-6, 32 МБ;
+	}
+
+[lost river valley]
+	{
+	Ukrainian=Долина Загубленої річки;
+	}
+
+[mana quarry]
+	{
+	Ukrainian=Каменярня мани;
+	}
+
+[manorhome]
+	{
+	Ukrainian=Родовий маєток;
+	}
+
+[marina largo]
+	{
+	Ukrainian=Маріна-Ларго;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Ukrainian=16 x 9, гравців: 2-4, 32 МБ;
+	}
+
+[marlok bay]
+	{
+	Ukrainian=Затока Марлок;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Ukrainian=15 x 15, гравців: 2-4, 32 МБ;
+	}
+
+[mateo grasslands]
+	{
+	Ukrainian=Луки Матео;
+	}
+
+[m'hari outskirts]
+	{
+	Ukrainian=Околиці Мʼгарі;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Ukrainian=10 x 12, гравців: 2-4, 64 МБ;
+	}
+
+[mithril run]
+	{
+	Ukrainian=Міфрилова жила;
+	}
+
+[mogrium mound]
+	{
+	Ukrainian=Могріїв пагорб;
+	}
+
+[mountain madness]
+	{
+	Ukrainian=Гірський шал;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Ukrainian=14 x 14, гравців: 2-6, 32 МБ;
+	}
+
+[mountain temple]
+	{
+	Ukrainian=Гірський храм;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Ukrainian=8 x 8, гравців: 2-8, 32 МБ;
+	}
+
+[mud fern lakes]
+	{
+	Ukrainian=Озера Багнистої Папороті;
+	}
+
+[mukiltrom valley]
+	{
+	Ukrainian=Долина Мукілтром;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Ukrainian=6 x 10, гравців: 2-4, 32 МБ;
+	}
+
+[narmer harbor]
+	{
+	Ukrainian=Гавань Нармера;
+	}
+
+[navigator island]
+	{
+	Ukrainian=Острів Мореплавця;
+	}
+
+[neegam's pass]
+	{
+	Ukrainian=Перевал Нігам;
+	}
+
+[new hindigal]
+	{
+	Ukrainian=Новий Гіндігал;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Ukrainian=12 x 13, гравців: 2-4, 32 МБ;
+	}
+
+[oggin landing]
+	{
+	Ukrainian=Причал Оггін;
+	}
+
+[oldhenge]
+	{
+	Ukrainian=Олдгендж;
+	}
+
+[oracle at pentus]
+	{
+	Ukrainian=Оракул у Пентусі;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Ukrainian=11 x 11, гравців: 2-5, 32 МБ;
+	}
+
+[orc rocks]
+	{
+	Ukrainian=Скелі орків;
+	}
+
+[overseer island]
+	{
+	Ukrainian=Острів наглядача;
+	}
+
+[overseer plateau]
+	{
+	Ukrainian=Плато наглядача;
+	}
+
+[parched sea]
+	{
+	Ukrainian=Висохле море;
+	}
+
+[path of pardu]
+	{
+	Ukrainian=Шлях Парду;
+	}
+
+[peasant grove]
+	{
+	Ukrainian=Селянський гай;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Ukrainian=10 x 10, гравців: 2-4, 64 МБ;
+	}
+
+[peninsular vina]
+	{
+	Ukrainian=Півострів Віна;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Ukrainian=10 x 14, гравців: 2-6, 32 МБ;
+	}
+
+[peream land]
+	{
+	Ukrainian=Земля Переам;
+	}
+
+[phantom crest]
+	{
+	Ukrainian=Гребінь примар;
+	}
+
+[plateau aerinarr]
+	{
+	Ukrainian=Плато Аерінарр;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Ukrainian=10 x 8, гравців: 2-3, 32 МБ;
+	}
+
+[precipices]
+	{
+	Ukrainian=Урвища;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Ukrainian=8 x 6, гравців: 2-4, 32 МБ;
+	}
+
+[qinzi plazas]
+	{
+	Ukrainian=Площі Кінзі;
+	}
+
+[quartz springs]
+	{
+	Ukrainian=Кварцові джерела;
+	}
+
+[red rivers]
+	{
+	Ukrainian=Червоні ріки;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Ukrainian=12 x 12, гравців: 2-6, 32 МБ;
+	}
+
+[riverfork wood]
+	{
+	Ukrainian=Ліс біля розвилки;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Ukrainian=7 x 7, гравців: 2, 32 МБ;
+	}
+
+[riverlook]
+	{
+	Ukrainian=Вид на річку;
+	}
+
+[robber road]
+	{
+	Ukrainian=Розбійницька дорога;
+	}
+
+[rump's roost]
+	{
+	Ukrainian=Гніздо Рампа;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Ukrainian=11 x 8, гравців: 2-6, 32 МБ;
+	}
+
+[rynn's valley]
+	{
+	Ukrainian=Долина Рінна;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Ukrainian=15 x 6, гравців: 2, 32 МБ;
+	}
+
+[salt pillars]
+	{
+	Ukrainian=Соляні стовпи;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Ukrainian=10 x 6, гравців: 2, 32 МБ;
+	}
+
+[sandy shore]
+	{
+	Ukrainian=Піщаний берег;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Ukrainian=8 x 5, гравців: 2, 32 МБ;
+	}
+
+[sardonic isles]
+	{
+	Ukrainian=Сардонічні острови;
+	}
+
+[savage isle]
+	{
+	Ukrainian=Дикий острів;
+	}
+
+[scribe's slough]
+	{
+	Ukrainian=Багно писаря;
+	}
+
+[sea castle]
+	{
+	Ukrainian=Морський замок;
+	}
+
+[sea snake]
+	{
+	Ukrainian=Морська змія;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Ukrainian=15 x 15, гравців: 2-6, 32 МБ;
+	}
+
+[seas of flame]
+	{
+	Ukrainian=Моря полумʼя;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Ukrainian=9 x 10, гравців: 2-4, 32 МБ;
+	}
+
+[seygon canal]
+	{
+	Ukrainian=Канал Сейгон;
+	}
+
+[shiaugh lakes]
+	{
+	Ukrainian=Озера Шіо;
+	}
+
+[shifting sands]
+	{
+	Ukrainian=Сипкі піски;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Ukrainian=5 x 7, гравців: 2, 32 МБ;
+	}
+
+[sinibad's cove]
+	{
+	Ukrainian=Бухта Сінібада;
+	}
+
+[siren rocks]
+	{
+	Ukrainian=Скелі сирен;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Ukrainian=14 x 12, гравців: 2-5, 32 МБ;
+	}
+
+[slaver den]
+	{
+	Ukrainian=Лігво работорговців;
+	}
+
+[soulspit]
+	{
+	Ukrainian=Плювок Душі;
+	}
+
+[sparkly bay]
+	{
+	Ukrainian=Іскриста затока;
+	}
+
+[spectre keep]
+	{
+	Ukrainian=Фортеця привида;
+	}
+
+[still lake]
+	{
+	Ukrainian=Тихе озеро;
+	}
+
+[stone baths]
+	{
+	Ukrainian=Камʼяні купальні;
+	}
+
+[streets of pain]
+	{
+	Ukrainian=Вулиці болю;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Ukrainian=4 x 7, гравців: 2, 32 МБ;
+	}
+
+[syphon channels]
+	{
+	Ukrainian=Протоки Сифона;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Ukrainian=16 x 16, гравців: 2-6, 64 МБ;
+	}
+
+[talgath's toll]
+	{
+	Ukrainian=Данина Талгата;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Ukrainian=9 x 8, гравців: 2-6, 32 МБ;
+	}
+
+[tartaglia narrows]
+	{
+	Ukrainian=Тіснина Тарталья;
+	}
+
+[tarza's river]
+	{
+	Ukrainian=Річка Тарзи;
+	}
+
+[temple of blood]
+	{
+	Ukrainian=Храм крові;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Ukrainian=Лише мережева гра за сценарієм;
+	}
+
+[tenfinger road]
+	{
+	Ukrainian=Дорога Десяти Пальців;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Ukrainian=12 x 9, гравців: 2-4, 32 МБ;
+	}
+
+[terror hamlet]
+	{
+	Ukrainian=Сільце жаху;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Ukrainian=7 x 7, гравців: 2-4, 64 МБ;
+	}
+
+[terror town]
+	{
+	Ukrainian=Місто жаху;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Ukrainian=9 x 9, гравців: 2-4, 96 МБ;
+	}
+
+[the glavnos]
+	{
+	Ukrainian=Главнос;
+	}
+
+[the lochs]
+	{
+	Ukrainian=Гірські озера;
+	}
+
+[the magic knot]
+	{
+	Ukrainian=Чарівний вузол;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Ukrainian=5 x 5, гравців: 2-4, 32 МБ;
+	}
+
+[the muldoons]
+	{
+	Ukrainian=Малдуни;
+	}
+
+[the quandary]
+	{
+	Ukrainian=Дилема;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Ukrainian=14 x 10, гравців: 2-3, 32 МБ;
+	}
+
+[the sea wood]
+	{
+	Ukrainian=Приморський ліс;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Ukrainian=10 x 8, гравців: 2-5, 32 МБ;
+	}
+
+[the vault]
+	{
+	Ukrainian=Сховище;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Ukrainian=7 x 10, гравців: 2, 32 МБ;
+	}
+
+[theatre of cruelty]
+	{
+	Ukrainian=Театр жорстокості;
+	}
+
+[thorn boscage]
+	{
+	Ukrainian=Терновий гай;
+	}
+
+[three jewels]
+	{
+	Ukrainian=Три самоцвіти;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Ukrainian=20 x 20, гравців: 2-4, 32 МБ;
+	}
+
+[toad river]
+	{
+	Ukrainian=Жабʼяча річка;
+	}
+
+[treehenge]
+	{
+	Ukrainian=Древогендж;
+	}
+
+[tribal shores]
+	{
+	Ukrainian=Береги племен;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Ukrainian=10 x 12, гравців: 2-4, 32 МБ;
+	}
+
+[tribelands]
+	{
+	Ukrainian=Землі племені;
+	}
+
+[troubled waters]
+	{
+	Ukrainian=Неспокійні води;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Ukrainian=5 x 4, гравців: 2, 32 МБ;
+	}
+
+[twisted grove]
+	{
+	Ukrainian=Викривлений гай;
+	}
+
+[twitching rock]
+	{
+	Ukrainian=Тремтлива скеля;
+	}
+
+[two sins]
+	{
+	Ukrainian=Два гріхи;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Ukrainian=9 x 13, гравців: 2, 32 МБ;
+	}
+
+[ulasem]
+	{
+	Ukrainian=Уласем;
+	}
+
+[unholy purpose]
+	{
+	Ukrainian=Нечестива мета;
+	}
+
+[urban riverside]
+	{
+	Ukrainian=Місто над річкою;
+	}
+
+[valysia city]
+	{
+	Ukrainian=Місто Валісія;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Ukrainian=15 x 15, гравців: 2-8, 96 МБ;
+	}
+
+[verdun cliffs]
+	{
+	Ukrainian=Кручі Верден;
+	}
+
+[volcanic isles]
+	{
+	Ukrainian=Вулканічні острови;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Ukrainian=16 x 16, гравців: 2, 32 МБ;
+	}
+
+[volcanic stone]
+	{
+	Ukrainian=Вулканічний камінь;
+	}
+
+[voyager isles]
+	{
+	Ukrainian=Острови мандрівника;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Ukrainian=15 x 15, гравців: 2, 32 МБ;
+	}
+
+[walls of carin vel]
+	{
+	Ukrainian=Мури Карін-Вел;
+	}
+
+[walls of elam]
+	{
+	Ukrainian=Мури Елама;
+	}
+
+[waterworks]
+	{
+	Ukrainian=Водогін;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Ukrainian=18 x 4, гравців: 2, 32 МБ;
+	}
+
+[whispering wood]
+	{
+	Ukrainian=Шепітливий ліс;
+	}
+
+[windswept isle]
+	{
+	Ukrainian=Острів вітрів;
+	}
+
+[worm wood]
+	{
+	Ukrainian=Хробачий ліс;
+	}
+
+[yew wood]
+	{
+	Ukrainian=Тисовий ліс;
+	}
+
+[zhon highlands]
+	{
+	Ukrainian=Нагірʼя Жону;
+	}
+
+[zhorl valley]
+	{
+	Ukrainian=Долина Жорл;
+	}
+
+[zirra channel]
+	{
+	Ukrainian=Протока Зірра;
+	}
+
+[living dead]
+	{
+	Ukrainian=Живі мерці;
+	}
+
+[trick or treat]
+	{
+	Ukrainian=Цукерки або капость;
+	}
+
+[home cookin']
+	{
+	Ukrainian=Домашня страва;
+	}
+
+[pilgrims' passage]
+	{
+	Ukrainian=Шлях прочан;
+	}
+
+[black heart jungle]
+	{
+	Ukrainian=Джунглі Чорного Серця;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 8, 32 МБ;
+	}
+
+[blood and roses]
+	{
+	Ukrainian=Кров і троянди;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Ukrainian=16 x 17, гравців: 4, 32 МБ;
+	}
+
+[crusader's keep]
+	{
+	Ukrainian=Фортеця хрестоносця;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Ukrainian=15 x 13, гравців: 6, 32 МБ;
+	}
+
+[eye of belial]
+	{
+	Ukrainian=Око Беліала;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Ukrainian=11 x 11, гравців: 4, 32 МБ;
+	}
+
+[gemini run]
+	{
+	Ukrainian=Біг Близнюків;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 4, 32 МБ;
+	}
+
+[haunted waterworks]
+	{
+	Ukrainian=Проклятий водогін;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Ukrainian=12 x 12, гравців: 6, 32 МБ;
+	}
+
+[islands of the mer warrior]
+	{
+	Ukrainian=Острови морського воїна;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Ukrainian=13 x 13, гравців: 5, 64 МБ;
+	}
+
+[isle of palms]
+	{
+	Ukrainian=Острів пальм;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 2, 32 МБ;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Ukrainian=Озеро Чумоніванакілья;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Ukrainian=15 x 15, гравців: 5, 64 МБ;
+	}
+
+[lost lake]
+	{
+	Ukrainian=Загублене озеро;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 3, 32 МБ;
+	}
+
+[no zhonian is an island]
+	{
+	Ukrainian=Жонець — не острів;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Ukrainian=12 x 12, гравців: 4, 64 МБ;
+	}
+
+[nobia's temple]
+	{
+	Ukrainian=Храм Нобії;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Ukrainian=12 x 12, гравців: 4, 32 МБ;
+	}
+
+[rival hill]
+	{
+	Ukrainian=Пагорб суперників;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Ukrainian=8 x 8, гравців: 2, 32 МБ;
+	}
+
+[sand river plain]
+	{
+	Ukrainian=Рівнина Піщаної річки;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Ukrainian=14 x 14, гравців: 8, 16 МБ;
+	}
+
+[the gardens of atys]
+	{
+	Ukrainian=Сади Атіса;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Ukrainian=11 x 11, гравців: 6, 16 МБ;
+	}
+
+[ulasem arena]
+	{
+	Ukrainian=Арена Уласема;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Ukrainian=20 x 20, гравців: 8, 32 МБ;
+	}
+
+[whisper hills pass]
+	{
+	Ukrainian=Перевал Шепітливих пагорбів;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Ukrainian=10 x 7, гравців: 4, 16 МБ;
+	}
+
+[theion's island]
+	{
+	Ukrainian=Острів Тейона;
+	}
+
+[yaviza]
+	{
+	Ukrainian=Явіза;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Ukrainian=11 x 11, гравців: 3, 32 МБ;
+	}
+
+[moka's fingers]
+	{
+	Ukrainian=Пальці Моки;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Ukrainian=14 x 14, гравців: 5, 32 МБ;
+	}
+
+[alkhest quadrille]
+	{
+	Ukrainian=Кадриль Алкеста;
+	}
+
+[dinfrost pass]
+	{
+	Ukrainian=Перевал Дінфрост;
+	}
+
+[the drafis bridge]
+	{
+	Ukrainian=Міст Драфіс;
+	}
+
+[kaf's pit]
+	{
+	Ukrainian=Яма Кафа;
+	}
+
+[rift of grief]
+	{
+	Ukrainian=Розлам скорботи;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Ukrainian=15 x 15, гравців: 4, 32 МБ;
+	}
+
+[angvir's maze]
+	{
+	Ukrainian=Лабіринт Ангвіра;
+	}
+
+[athri cay]
+	{
+	Ukrainian=Риф Атрі;
+	}
+
+[cairbray coast landing]
+	{
+	Ukrainian=Висадка на березі Кербрей;
+	}
+
+[castle]
+	{
+	Ukrainian=Замок;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Ukrainian=17 x 17, гравців: 8, 128 МБ;
+	}
+
+[fortresses of laingen]
+	{
+	Ukrainian=Укріплення Лайнгена;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Ukrainian=12 x 12, гравців: 3, 64 МБ;
+	}
+
+[frey river plain]
+	{
+	Ukrainian=Рівнина річки Фрей;
+	}
+
+[ground war]
+	{
+	Ukrainian=Наземна війна;
+	}
+
+[iapur narrows]
+	{
+	Ukrainian=Тіснина Япур;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Ukrainian=16 x 4, гравців: 3, 32 МБ;
+	}
+
+[increasing strength]
+	{
+	Ukrainian=Дедалі більша сила;
+	}
+
+[inner circle]
+	{
+	Ukrainian=Внутрішнє коло;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Ukrainian=6 x 6, гравців: 4, 32 МБ;
+	}
+
+[king of the hill]
+	{
+	Ukrainian=Цар гори;
+	}
+
+[Multiplayer scripted map]
+	{
+	Ukrainian=Лише мережева гра за сценарієм;
+	}
+
+[lake ferrix_jm]
+	{
+	Ukrainian=Озеро Феррікс;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Ukrainian=15 x 12, гравців: 8, 64 МБ;
+	}
+
+[lake lokken]
+	{
+	Ukrainian=Озеро Локкена;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Ukrainian=15 x 15, гравців: 4, 64 МБ;
+	}
+
+[ladron's tarn]
+	{
+	Ukrainian=Озерце Ладрона;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Ukrainian=14 x 10, гравців: 8, 64 МБ;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Ukrainian=Озера Лернського лісу;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Ukrainian=12 x 8, гравців: 6, 32 МБ;
+	}
+
+[meredoc keys_jm]
+	{
+	Ukrainian=Острови Мередок;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Ukrainian=6 x 13, гравців: 5, 32 МБ;
+	}
+
+[muntil's ford guard]
+	{
+	Ukrainian=Варта Мунтілового броду;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Ukrainian=11 x 7, гравців: 6, 32 МБ;
+	}
+
+[per mare per terras]
+	{
+	Ukrainian=Per Mare Per Terras;
+	}
+
+[riparian conflict]
+	{
+	Ukrainian=Битва над річкою;
+	}
+
+[savannah hunt]
+	{
+	Ukrainian=Лови в савані;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Ukrainian=Лише мережева гра за сценарієм;
+	}
+
+[sea dragon spine]
+	{
+	Ukrainian=Хребет морського дракона;
+	}
+
+[sewers of elam]
+	{
+	Ukrainian=Стоки Елама;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Ukrainian=8 x 8, гравців: 8, 32 МБ;
+	}
+
+[tarosian plain]
+	{
+	Ukrainian=Тароська рівнина;
+	}
+
+[the old riverbed]
+	{
+	Ukrainian=Старе річище;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Ukrainian=6 x 6, гравців: 3, 32 МБ;
+	}
+
+[threesacharm]
+	{
+	Ukrainian=Бог любить трійцю;
+	}
+
+[two castles]
+	{
+	Ukrainian=Два замки;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Ukrainian=12 x 12, гравців: 2, 32 МБ;
+	}
+
+[ulin's folly]
+	{
+	Ukrainian=Безум Уліна;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Ukrainian=12 x 10, гравців: 3, 64 МБ;
+	}
+
+[varro passage]
+	{
+	Ukrainian=Прохід Варро;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Ukrainian=Лише мережева гра за сценарієм;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 4, 32 МБ;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 4, 32 МБ;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 8, 32 МБ;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Ukrainian=16 x 17, гравців: 4, 32 МБ;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Ukrainian=15 x 13, гравців: 6, 32 МБ;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Ukrainian=11 x 11, гравців: 4, 32 МБ;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 2-4, 32 МБ;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Ukrainian=12 x 12, гравців: 2-6, 32 МБ;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Ukrainian=13 x 13, гравців: 4, 64 МБ;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 2, 32 МБ;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Ukrainian=15 x 15, гравців: 4, 32 МБ;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Ukrainian=10 x 10, гравців: 3, 32 МБ;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Ukrainian=12 x 12, гравців: 2-4, 64 МБ;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Ukrainian=12 x 12, гравців: 4, 32 МБ;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Ukrainian=15 x 15, гравців: 4, 32 МБ;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Ukrainian=8 x 8, гравців: 2, 32 МБ;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Ukrainian=14 x 14, гравців: 2-8, 16 МБ;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Ukrainian=11 x 11, гравців: 6, 16 МБ;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Ukrainian=20 x 20, гравців: 8, 128 МБ;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Ukrainian=10 x 7, гравців: 2-4, 16 МБ;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Ukrainian=8 x 9, гравців: 2-4, 32 МБ;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Ukrainian=14 x 14, гравців: 2-8, 64 МБ;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Ukrainian=12 x 16, гравців: 2-7, 32 МБ;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Ukrainian=14 x 14, гравців: 2-8, 32 МБ;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Ukrainian=12 x 14, гравців: 2-4, 32 МБ;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Ukrainian=14 x 12, гравців: 2-5, 32 МБ;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Ukrainian=6 x 10, гравців: 2, 32 МБ;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Ukrainian=18 x 4, гравців: 2, 32 МБ;
+	}
