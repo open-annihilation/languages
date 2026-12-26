@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Traditional Chinese, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Chinese=%s 已經倒下。;
+	}
+
+[DEATH2]
+	{
+	Chinese=%s 已被征服。;
+	}
+
+[DEATH3]
+	{
+	Chinese=%s 已不復存在。;
+	}
+
+[DEATH4]
+	{
+	Chinese=%s 已被擊敗。;
+	}
+
+[Activate]
+	{
+	Chinese=啟用;
+	}
+
+[Attack]
+	{
+	Chinese=攻擊;
+	}
+
+[Clear]
+	{
+	Chinese=清理;
+	}
+
+[Cloak]
+	{
+	Chinese=隱形;
+	}
+
+[Closed]
+	{
+	Chinese=關閉;
+	}
+
+[Deactivate]
+	{
+	Chinese=停用;
+	}
+
+[Defensive]
+	{
+	Chinese=防守;
+	}
+
+[Game Speed Normal]
+	{
+	Chinese=遊戲速度正常;
+	}
+
+[Game Time]
+	{
+	Chinese=遊戲時間;
+	}
+
+[Guard]
+	{
+	Chinese=護衛;
+	}
+
+[Heal]
+	{
+	Chinese=治療;
+	}
+
+[Load]
+	{
+	Chinese=裝載;
+	}
+
+[Move]
+	{
+	Chinese=移動;
+	}
+
+[Offensive]
+	{
+	Chinese=進攻;
+	}
+
+[Open]
+	{
+	Chinese=開啟;
+	}
+
+[Passive]
+	{
+	Chinese=被動;
+	}
+
+[Patrol]
+	{
+	Chinese=巡邏;
+	}
+
+[Stop]
+	{
+	Chinese=停止;
+	}
+
+[UnCloak]
+	{
+	Chinese=現身;
+	}
+
+[Unload]
+	{
+	Chinese=卸載;
+	}
+
+[Adjust maximum number of units]
+	{
+	Chinese=調整單位數量上限;
+	}
+
+[Allow non-playing observers]
+	{
+	Chinese=允許不參戰的玩家觀戰;
+	}
+
+[Blocked]
+	{
+	Chinese=封鎖;
+	}
+
+[Click to create teams]
+	{
+	Chinese=點擊組隊;
+	}
+
+[Click to select color]
+	{
+	Chinese=點擊選擇顏色;
+	}
+
+[Click to select side]
+	{
+	Chinese=點擊選擇陣營;
+	}
+
+[Click when ready to play]
+	{
+	Chinese=準備好後點擊此處;
+	}
+
+[Color]
+	{
+	Chinese=顏色;
+	}
+
+[_MPColor_]
+	{
+	Chinese=顏色;
+	}
+
+[Empty]
+	{
+	Chinese=空位;
+	}
+
+[Fog of War]
+	{
+	Chinese=戰爭迷霧;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Chinese=君主陣亡後遊戲繼續;
+	}
+
+[Game Information]
+	{
+	Chinese=遊戲資訊;
+	}
+
+[Go]
+	{
+	Chinese=備;
+	}
+
+[_MPGo_]
+	{
+	Chinese=備;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Chinese=本機電腦;
+	}
+
+[Line of Sight]
+	{
+	Chinese=視野;
+	}
+
+[Map Revealed]
+	{
+	Chinese=地圖全開;
+	}
+
+[Maximum number of units]
+	{
+	Chinese=單位數量上限;
+	}
+
+[Monarch Expendable]
+	{
+	Chinese=君主可犧牲;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Chinese=君主隨機出現在地圖上;
+	}
+
+[Name]
+	{
+	Chinese=名稱;
+	}
+
+[_MPName_]
+	{
+	Chinese=名稱;
+	}
+
+[Network latency]
+	{
+	Chinese=網路延遲;
+	}
+
+[Options]
+	{
+	Chinese=選項;
+	}
+
+[Permanent alliances]
+	{
+	Chinese=永久結盟;
+	}
+
+[Ping]
+	{
+	Chinese=延遲;
+	}
+
+[_MPPing_]
+	{
+	Chinese=延遲;
+	}
+
+[Play custom scenario]
+	{
+	Chinese=遊玩自訂場景;
+	}
+
+[Player]
+	{
+	Chinese=玩家;
+	}
+
+[Previous Screen]
+	{
+	Chinese=上一介面;
+	}
+
+[Random Start Locations]
+	{
+	Chinese=隨機起始位置;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Chinese=遠端電腦;
+	}
+
+[Select Map]
+	{
+	Chinese=選擇地圖;
+	}
+
+[Select map]
+	{
+	Chinese=選擇地圖;
+	}
+
+[Selected map]
+	{
+	Chinese=所選地圖;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Chinese=選擇玩家或電腦;
+	}
+
+[Select player or AI]
+	{
+	Chinese=選擇玩家或電腦;
+	}
+
+[Side]
+	{
+	Chinese=陣營;
+	}
+
+[_MPSide_]
+	{
+	Chinese=陣營;
+	}
+
+[Start Game]
+	{
+	Chinese=開始遊戲;
+	}
+
+[Team]
+	{
+	Chinese=隊伍;
+	}
+
+[Team 1]
+	{
+	Chinese=隊伍1;
+	}
+
+[Team 2]
+	{
+	Chinese=隊伍2;
+	}
+
+[Team 3]
+	{
+	Chinese=隊伍3;
+	}
+
+[Team 4]
+	{
+	Chinese=隊伍4;
+	}
+
+[_MPTeam_]
+	{
+	Chinese=隊伍;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Chinese=開局即可看到地形;
+	}
+
+[Unbreakable Teams]
+	{
+	Chinese=固定隊伍;
+	}
+
+[Unit los reveals map]
+	{
+	Chinese=單位視野揭開地圖;
+	}
+
+[Units]
+	{
+	Chinese=單位;
+	}
+
+[_MPUnits_]
+	{
+	Chinese=單位;
+	}
+
+[Use Map Script]
+	{
+	Chinese=使用地圖腳本;
+	}
+
+[View Map]
+	{
+	Chinese=查看地圖;
+	}
+
+[Watching]
+	{
+	Chinese=觀戰;
+	}
+
+[_SPColor_]
+	{
+	Chinese=顏色;
+	}
+
+[Map description]
+	{
+	Chinese=地圖說明;
+	}
+
+[Map Name]
+	{
+	Chinese=地圖名稱;
+	}
+
+[Map view]
+	{
+	Chinese=地圖預覽;
+	}
+
+[_SPName_]
+	{
+	Chinese=名稱;
+	}
+
+[Power Codes]
+	{
+	Chinese=密技;
+	}
+
+[Power codes are allowed]
+	{
+	Chinese=允許使用密技;
+	}
+
+[_SPSide_]
+	{
+	Chinese=陣營;
+	}
+
+[_SPTeam_]
+	{
+	Chinese=隊伍;
+	}
+
+[Book of]
+	{
+	Chinese=書主;
+	}
+
+[C]
+	{
+	Chinese=章;
+	}
+
+[HAPTER]
+	{
+	Chinese=節;
+	}
+
+[Change User Name]
+	{
+	Chinese=變更使用者名稱;
+	}
+
+[Load Game]
+	{
+	Chinese=載入遊戲;
+	}
+
+[Next Chapter]
+	{
+	Chinese=下一章;
+	}
+
+[Player Name]
+	{
+	Chinese=玩家名稱;
+	}
+
+[Previous Chapter]
+	{
+	Chinese=上一章;
+	}
+
+[Map]
+	{
+	Chinese=地圖;
+	}
+
+[Kills]
+	{
+	Chinese=擊殺;
+	}
+
+[Losses]
+	{
+	Chinese=損失;
+	}
+
+[Main Menu]
+	{
+	Chinese=主選單;
+	}
+
+[Score]
+	{
+	Chinese=得分;
+	}
+
+[Time]
+	{
+	Chinese=時間;
+	}
+
+[Defeat]
+	{
+	Chinese=全軍覆沒;
+	}
+
+[Paused]
+	{
+	Chinese=已暫停;
+	}
+
+[Reject]
+	{
+	Chinese=拒絕;
+	}
+
+[Victory]
+	{
+	Chinese=勝利;
+	}
+
+[Chat]
+	{
+	Chinese=聊天;
+	}
+
+[Mana]
+	{
+	Chinese=法力;
+	}
+
+[None]
+	{
+	Chinese=無;
+	}
+
+[Share]
+	{
+	Chinese=共享;
+	}
+
+[Team Victory]
+	{
+	Chinese=團隊勝利;
+	}
+
+[_DIPUnits_]
+	{
+	Chinese=單位;
+	}
+
+[Vision]
+	{
+	Chinese=視野;
+	}
+
+[Cancel]
+	{
+	Chinese=取消;
+	}
+
+[Enter Password]
+	{
+	Chinese=輸入密碼;
+	}
+
+[OK]
+	{
+	Chinese=確定;
+	}
+
+[Enter IP Address]
+	{
+	Chinese=輸入IP地址;
+	}
+
+[Leave blank to search subnet]
+	{
+	Chinese=留空則搜尋子網路;
+	}
+
+[Control]
+	{
+	Chinese=控制;
+	}
+
+[Diplomacy]
+	{
+	Chinese=外交;
+	}
+
+[Quit Game]
+	{
+	Chinese=離開遊戲;
+	}
+
+[Resume Game]
+	{
+	Chinese=繼續遊戲;
+	}
+
+[Exit]
+	{
+	Chinese=離開;
+	}
+
+[Exit/Restart Game]
+	{
+	Chinese=離開/重新開始;
+	}
+
+[Save Game]
+	{
+	Chinese=儲存遊戲;
+	}
+
+[Briefing]
+	{
+	Chinese=任務簡報;
+	}
+
+[Fixed]
+	{
+	Chinese=固定;
+	}
+
+[Game Attribute]
+	{
+	Chinese=遊戲屬性;
+	}
+
+[Game Settings]
+	{
+	Chinese=遊戲設定;
+	}
+
+[Line of Sight:]
+	{
+	Chinese=視野：;
+	}
+
+[Map Revealed:]
+	{
+	Chinese=地圖全開：;
+	}
+
+[Max Units:]
+	{
+	Chinese=單位上限：;
+	}
+
+[Monarch Expendable:]
+	{
+	Chinese=君主可犧牲：;
+	}
+
+[Random]
+	{
+	Chinese=隨機;
+	}
+
+[Setting]
+	{
+	Chinese=設定;
+	}
+
+[Start Locations:]
+	{
+	Chinese=起始位置：;
+	}
+
+[Game Name]
+	{
+	Chinese=遊戲名稱;
+	}
+
+[Password]
+	{
+	Chinese=密碼;
+	}
+
+[Default Settings]
+	{
+	Chinese=預設設定;
+	}
+
+[Game Speed]
+	{
+	Chinese=遊戲速度;
+	}
+
+[Right-Click Interface]
+	{
+	Chinese=右鍵點擊介面;
+	}
+
+[Scroll Speed]
+	{
+	Chinese=滾動速度;
+	}
+
+[Text Delay]
+	{
+	Chinese=文字停留;
+	}
+
+[Text Lines]
+	{
+	Chinese=文字行數;
+	}
+
+[Unit Chat On]
+	{
+	Chinese=單位對話;
+	}
+
+[Delete selected game]
+	{
+	Chinese=刪除所選存檔;
+	}
+
+[Game Time:]
+	{
+	Chinese=遊戲時間：;
+	}
+
+[Map:]
+	{
+	Chinese=地圖：;
+	}
+
+[Side:]
+	{
+	Chinese=陣營：;
+	}
+
+[Exit to Windows]
+	{
+	Chinese=離開遊戲;
+	}
+
+[Play an Opponent]
+	{
+	Chinese=挑戰對手;
+	}
+
+[Play the Adventure]
+	{
+	Chinese=踏上征途;
+	}
+
+[Play the Machine]
+	{
+	Chinese=挑戰電腦;
+	}
+
+[v]
+	{
+	Chinese=v;
+	}
+
+[Allow Watching]
+	{
+	Chinese=允許觀戰;
+	}
+
+[Boot]
+	{
+	Chinese=踢出;
+	}
+
+[Exit Battle]
+	{
+	Chinese=離開戰鬥;
+	}
+
+[Exit Program]
+	{
+	Chinese=離開程式;
+	}
+
+[Music On]
+	{
+	Chinese=開啟音樂;
+	}
+
+[Music Volume]
+	{
+	Chinese=音樂音量;
+	}
+
+[Interface]
+	{
+	Chinese=介面;
+	}
+
+[Music]
+	{
+	Chinese=音樂;
+	}
+
+[Sound]
+	{
+	Chinese=聲音;
+	}
+
+[Visual]
+	{
+	Chinese=畫面;
+	}
+
+[Chapter]
+	{
+	Chinese=章節;
+	}
+
+[Delete user name]
+	{
+	Chinese=刪除使用者名稱;
+	}
+
+[Enter Your Name]
+	{
+	Chinese=輸入你的名字;
+	}
+
+[List of user names]
+	{
+	Chinese=使用者名稱列表;
+	}
+
+[Game Name:]
+	{
+	Chinese=遊戲名稱：;
+	}
+
+[Connect to Boneyards]
+	{
+	Chinese=Cavedog提供的免費網際網路對戰;
+	}
+
+[Death:]
+	{
+	Chinese=陣亡：;
+	}
+
+[Find Game Using IP Address]
+	{
+	Chinese=以IP地址尋找遊戲;
+	}
+
+[Game:]
+	{
+	Chinese=遊戲：;
+	}
+
+[Game Continues]
+	{
+	Chinese=遊戲繼續;
+	}
+
+[Game Ends]
+	{
+	Chinese=遊戲結束;
+	}
+
+[Host]
+	{
+	Chinese=主持;
+	}
+
+[Host:]
+	{
+	Chinese=主持：;
+	}
+
+[Host a Game]
+	{
+	Chinese=主持遊戲;
+	}
+
+[Join Selected Game]
+	{
+	Chinese=加入所選遊戲;
+	}
+
+[LoS:]
+	{
+	Chinese=視野：;
+	}
+
+[Mapping:]
+	{
+	Chinese=地形：;
+	}
+
+[Mplayer.com]
+	{
+	Chinese=Mplayer.com上的免費網際網路對戰;
+	}
+
+[Off]
+	{
+	Chinese=關閉;
+	}
+
+[On]
+	{
+	Chinese=打開;
+	}
+
+[Players:]
+	{
+	Chinese=玩家：;
+	}
+
+[Scripted:]
+	{
+	Chinese=腳本：;
+	}
+
+[Status:]
+	{
+	Chinese=狀態：;
+	}
+
+[Update List]
+	{
+	Chinese=刷新列表;
+	}
+
+[Restart]
+	{
+	Chinese=重新開始;
+	}
+
+[Sound On]
+	{
+	Chinese=開啟聲音;
+	}
+
+[Master Volume]
+	{
+	Chinese=主音量;
+	}
+
+[Unit Sounds]
+	{
+	Chinese=單位音效;
+	}
+
+[Anti-Aliasing]
+	{
+	Chinese=抗鋸齒;
+	}
+
+[Hardware Cursor]
+	{
+	Chinese=硬體指針;
+	}
+
+[Health Bars]
+	{
+	Chinese=傷害條;
+	}
+
+[Screen Size]
+	{
+	Chinese=螢幕大小;
+	}
+
+[Shading]
+	{
+	Chinese=光影;
+	}
+
+[Shadows]
+	{
+	Chinese=陰影;
+	}
+
+[Show Blood]
+	{
+	Chinese=顯示血跡;
+	}
+
+[No]
+	{
+	Chinese=否;
+	}
+
+[Yes]
+	{
+	Chinese=是;
+	}
+
+[Campaign]
+	{
+	Chinese=戰役;
+	}
+
+[List of campaign names]
+	{
+	Chinese=戰役名稱列表;
+	}
+
+[List of campaigns]
+	{
+	Chinese=戰役列表;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Chinese=變更使用者名稱/戰役;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Chinese=請插入《鐵疫》CD-ROM，然後重試。;
+	}
+
+[book of darien.tdf]
+	{
+	Chinese=達里恩之書;
+	}
+
+[the iron plague.tdf]
+	{
+	Chinese=鐵疫;
+	}
+
+[Creon:]
+	{
+	Chinese=克里昂：;
+	}
+
+[Allow Creon]
+	{
+	Chinese=允許克里昂;
+	}
+
+[Allowed]
+	{
+	Chinese=允許;
+	}
+
+[Not Allowed]
+	{
+	Chinese=不允許;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Chinese=必須安裝資料片《鐵疫》，才能加入允許克里昂參戰的遊戲。;
+	}
+
+[Crusades Balance]
+	{
+	Chinese=遠征平衡;
+	}
+
+[Use Crusades Units]
+	{
+	Chinese=使用遠征單位;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Chinese=名稱;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Chinese=得分;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Chinese=擊殺;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Chinese=損失;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Chinese=單位;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Chinese=取得領先;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Chinese=正在取得單位列表;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Chinese=正在下載地圖;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Chinese=紋理;
+	}
+
+[LOAD_POCKY]
+	{
+	Chinese=遊戲資料;
+	}
+
+[LOAD_MAP]
+	{
+	Chinese=地圖;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Chinese=地形;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Chinese=地圖資料;
+	}
+
+[LOAD_UNITS]
+	{
+	Chinese=單位;
+	}
+
+[LOAD_FEATURES]
+	{
+	Chinese=地物;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Chinese=移動資料;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Chinese=正在等待;
+	}
+
+[SLOWING DOWN]
+	{
+	Chinese=遊戲減速，正在等待;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Chinese=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Chinese=未知主持者;
+	}
+
+[MESG_BOX_YES]
+	{
+	Chinese=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Chinese=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Chinese=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Chinese=你的DirectX版本不正確，無法執行Kingdoms。請安裝DX 6.1;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Chinese=安裝錯誤;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Chinese=找不到TA: Kingdoms遊戲光碟。請將它插入CD-ROM光碟機。;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Chinese=缺少遊戲資料;
+	}
+
+[Slow Game]
+	{
+	Chinese=慢速遊戲;
+	}
+
+[Degrade Performance]
+	{
+	Chinese=會降低效能;
+	}
+
+[Map Description]
+	{
+	Chinese=地圖說明;
+	}
+
+[Unit LOS reveals map]
+	{
+	Chinese=單位視野揭開地圖;
+	}
+
+[Select Map to Play]
+	{
+	Chinese=選擇要玩的地圖;
+	}
+
+[Game]
+	{
+	Chinese=遊戲;
+	}
+
+[Searching for games...]
+	{
+	Chinese=正在搜尋遊戲……;
+	}
+
+[Host Name]
+	{
+	Chinese=主持者名稱;
+	}
+
+[Max Velocity]
+	{
+	Chinese=最大速度;
+	}
+
+[Acceleration]
+	{
+	Chinese=加速度;
+	}
+
+[Turn Rate]
+	{
+	Chinese=轉向速度;
+	}
+
+[Unit Info]
+	{
+	Chinese=單位資訊;
+	}
+
+[Bilinear Filter]
+	{
+	Chinese=雙線性過濾;
+	}
+
+[Bilinear Filtering]
+	{
+	Chinese=雙線性過濾;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Chinese=%s 將在 %d 秒後被拒絕;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Chinese=並非所有玩家的這張地圖都是同一版本;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Chinese=創建者已拒絕你加入此遊戲。;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Chinese=這張地圖最多容納 %d 名玩家。;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Chinese=戰鬥房間裡沒有人類玩家。;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Chinese=戰鬥房間裡沒有對手。;
+	}
+
+[INSERT_CD]
+	{
+	Chinese=請插入TA: Kingdoms CD-ROM，然後重試。;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Chinese=關閉;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Chinese=輸入的檔案名無效。;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Chinese=硬體指針已啟用。如果看不到指針，或指針移動異常，請按ESC復原此變更。否則請點擊“確定”繼續。;
+	}
+
+[AI_NAME]
+	{
+	Chinese=電腦 %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Chinese=配置檔案中設定的地圖未知。已選用預設地圖。;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Chinese=確定要刪除玩家“%s”嗎？;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Chinese=所有玩家都在同一隊伍，遊戲無法開始。;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Chinese=選擇多人遊戲;
+	}
+
+[GAME_LAUNCH]
+	{
+	Chinese=遊戲啟動系統;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Chinese=遭遇戰戰鬥房間;
+	}
+
+[REPLAY_MISSION]
+	{
+	Chinese=重玩任務;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Chinese=進行下一任務;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Chinese=播放勝利影片;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Chinese=玩家人數已變化，“控制”選單已重置。;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Chinese=玩家人數已變化，“外交”選單已重置。;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Chinese=沒有合適的地圖可選。;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Chinese=正在搜尋遊戲……;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Chinese=正在TCP/IP地址 %s 搜尋遊戲……;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Chinese=你輸了！要繼續觀戰嗎？;
+	}
+
+[WATCH_MODE]
+	{
+	Chinese=由於你主持的電腦玩家仍然存活，你已進入觀戰模式。如果你離開，它們將被終止。;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Chinese=放棄本場戰鬥並返回主選單？;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Chinese=離開戰鬥？;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Chinese=放棄本場戰鬥並離開遊戲？;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Chinese=不再支援舊的TED格式！;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Chinese=沒有存檔。;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Chinese=存檔檔案已損壞。;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Chinese=開始遊戲前，請先創建一本新書。;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Chinese=沒有地圖可選。;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Chinese=沒有戰役可選。;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Chinese=任務 %s 不存在。;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Chinese=無法打開Quickstart.tdf檔案。抱歉！;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Chinese=確定要拒絕這名玩家嗎？;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Chinese=必須輸入遊戲名稱。;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Chinese=必須輸入名稱。;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Chinese=必須輸入你的名字。;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Chinese=加入遊戲時出錯。;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Chinese=你沒有與此遊戲相容的版本。\n你的版本 = %s (%i)。\n創建者的版本 = %s (%i)。;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Chinese=地圖 %s 不存在。;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Chinese=你沒有地圖 %s。;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Chinese=玩家 %d 沒有這張地圖。;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Chinese=請求的戰役檔案 %s 不存在;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Chinese=請求的任務檔案 %s 不存在;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Chinese=任務 %s 沒有任務定義。;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Chinese=任務檔案 %s 已損壞（找不到檔案標頭）。;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Chinese=這是英格麗德的奇幻字串，用來測試又長又大的外語訊息。;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Chinese=創建者已離開遊戲。正在返回選擇介面。;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Chinese=等待創建者逾時。正在返回選擇介面。;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Chinese=正在等待遊戲創建者回應。;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Chinese=TCP/IP地址格式不正確。;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Chinese=該TCP/IP地址似乎是保留地址。;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Chinese=TCP/IP地址有效。;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Chinese=遊戲已鎖定或正在進行。;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Chinese=你輸入的密碼不正確。;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Chinese=花費;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Chinese=載有;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Chinese=法力;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Chinese=聲音系統初始化失敗，將被停用。請關閉所有其他應用程式，然後重新啟動遊戲。錯誤代碼：;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Chinese=TA: Kingdoms錯誤;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Chinese=消耗 %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Chinese=效率 %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Chinese=確定要拒絕 %s 嗎？此操作無法復原。;
+	}
+
+[ZON]
+	{
+	Chinese=佐恩;
+	}
+
+[Zon]
+	{
+	Chinese=佐恩;
+	}
+
+[No Narration]
+	{
+	Chinese=無旁白;
+	}
+
+[Narration]
+	{
+	Chinese=旁白;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Chinese=將在 %d 秒後被拒絕;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Chinese=你沒有與此遊戲相容的版本;
+	}
+
+[is not responding]
+	{
+	Chinese=沒有回應;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Chinese=連接DirectPlay大廳逾時！;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Chinese=執行按鈕動作時出錯;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Chinese=“%s”服務失敗或%s耗時過長。詳情請參閱%s說明檔案。;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Chinese=無法連接DirectPlay大廳;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Chinese=無法打開網址：%s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Chinese=無法調用DLL：%s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Chinese=無法執行命令：%s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Chinese=無法匹配用於同步的武器類型“%s”！;
+	}
+
+[Updating...]
+	{
+	Chinese=正在更新……;
+	}
+
+[You must enter a game name]
+	{
+	Chinese=必須輸入遊戲名稱;
+	}
+
+[You must enter your name]
+	{
+	Chinese=必須輸入你的名字;
+	}
+
+[You were rejected from the game]
+	{
+	Chinese=你已被拒絕加入此遊戲;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Chinese=%s服務失敗或%s耗時過長。詳情請參閱%s說明檔案。;
+	}
+
+[Direct Connections]
+	{
+	Chinese=直接連接;
+	}
+
+[Internet Access]
+	{
+	Chinese=網際網路接入;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Chinese=沒有可選擇的多人遊戲;
+	}
+
+[Player has left the game]
+	{
+	Chinese=玩家已離開遊戲;
+	}
+
+[Player is joining the game]
+	{
+	Chinese=玩家正在加入遊戲;
+	}
+
+[Player has disconnected]
+	{
+	Chinese=玩家已斷開連接;
+	}
+
+[Player %s has disconnected]
+	{
+	Chinese=玩家 %s 已斷開連接;
+	}
+
+[You did not have the correct password]
+	{
+	Chinese=密碼不正確;
+	}
+
+[Waiting for other players]
+	{
+	Chinese=等待其他玩家;
+	}
+
+[10 seconds]
+	{
+	Chinese=10秒;
+	}
+
+[Please Select Provider]
+	{
+	Chinese=請選擇連接方式;
+	}
+
+[Select Provider]
+	{
+	Chinese=選擇連接方式;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Chinese=警告！\n\n無法為DirectPlay註冊 %1。;
+	}
+
+[Unidentified object]
+	{
+	Chinese=不明物體;
+	}
+
+[Error]
+	{
+	Chinese=錯誤;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Chinese=此地圖啟用的玩家過多;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Chinese=至少需要一名人類玩家和一名電腦對手;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Chinese=至少需要一名玩家和一名電腦對手;
+	}
+
+[You have lost connection with the game]
+	{
+	Chinese=你已與遊戲斷開連接;
+	}
+
+[Lost connection with game]
+	{
+	Chinese=與遊戲的連接已斷開;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Chinese=此遊戲需要一個你沒有的單位;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Chinese=你需要更新版本的遊戲才能加入;
+	}
+
+[No watching is allowed for this game]
+	{
+	Chinese=此遊戲不允許觀戰;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Chinese=記憶體不足！你的硬碟可能已滿。;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Chinese=請求的戰役檔案 %s 不存在;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Chinese=錯誤：未命名任務;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Chinese=請求的任務檔案 %s 不存在;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Chinese=任務檔案中沒有GlobalHeader塊！;
+	}
+
+[No description available]
+	{
+	Chinese=暫無說明;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Chinese=任務檔案中沒有合適的方案類型！;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Chinese=大事不妙！沒有MSG！;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Chinese=嘿，笨蛋！預設的流星雨資料有誤！;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Chinese=無法打開影片檔案，請檢查INI中的檔案名;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Chinese=無法設定Direct Draw來播放影片;
+	}
+
+[Unsupported pixel format.]
+	{
+	Chinese=不支援的像素格式;
+	}
+
+[Smacker Error]
+	{
+	Chinese=Smacker錯誤;
+	}
+
+[Summary]
+	{
+	Chinese=概要;
+	}
+
+[getbuilt]
+	{
+	Chinese=正在被建造;
+	}
+
+[TransportDrop]
+	{
+	Chinese=運輸卸載;
+	}
+
+[QueryTransport]
+	{
+	Chinese=請求運輸;
+	}
+
+[EndTransport]
+	{
+	Chinese=結束運輸;
+	}
+
+[QueryLandingPad]
+	{
+	Chinese=請求停機坪;
+	}
+
+[Landing aborted]
+	{
+	Chinese=降落中止;
+	}
+
+[Invalid logo setting]
+	{
+	Chinese=無效的標誌設定;
+	}
+
+[Unable to start the thread!]
+	{
+	Chinese=無法啟動執行緒！;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Chinese=地物檔案中缺少記錄“%s”;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Chinese=使用此服務時出錯;
+	}
+
+[expecting int]
+	{
+	Chinese=應為整數;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Chinese=讀取AI配置檔案%s時解析出錯\n%s\n最後的字串 =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Chinese=發現不相容的單位。這些單位將被忽略。請下載最新版本的遊戲。;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Chinese=無法載入MOVEINFO.TDF;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Chinese=無法載入GAMEDATA.TDF;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Chinese=正在連接（按ESC中止）;
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Chinese=遊戲光碟數量不足，無法進行遊戲;
+	}
+
+[You must select a map before starting]
+	{
+	Chinese=開始前必須選擇地圖;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Chinese=\n開始前必須選擇地圖\n\n;
+	}
+
+[n/a]
+	{
+	Chinese=無;
+	}
+
+[N/A]
+	{
+	Chinese=無;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Chinese=找不到多人遊戲地圖！！;
+	}
+
+[does not have this map]
+	{
+	Chinese=沒有此地圖;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Chinese=沒有可選擇的已存列表;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Chinese=因逾時（TIMEOUT_SECS）移除一名玩家;
+	}
+
+[%s is joining the game...]
+	{
+	Chinese=%s 正在加入遊戲……;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Chinese=玩家已被移除：DPSYS_;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Chinese=玩家“%s”的起始位置設為 %d\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Chinese=你出局了！繼續觀戰？;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Chinese=沒有可選擇的遭遇戰地圖;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Chinese=沒有可選擇的多人遊戲地圖;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Chinese=所選地圖的地形不存在;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Chinese=所有玩家不能都在同一個結盟組中;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Chinese=錯誤：聲音系統初始化失敗;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Chinese=%s 以 %d 次擊殺取得領先;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Chinese=以 %d 次擊殺取得領先;
+	}
+
+[has taken the lead with]
+	{
+	Chinese=取得領先：;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Chinese=玩家編號 %d 對單位 %s 無效;
+	}
+
+[deg/s]
+	{
+	Chinese=度/秒;
+	}
+
+[Invalid savegame file]
+	{
+	Chinese=無效的存檔檔案;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Chinese=無法啟動載入執行緒！;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Chinese=DirectPlay註冊失敗;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Chinese=警告！你的Revision.GPF與此程式的版本不符。繼續遊戲可能會出現問題。請從www.cavedog.com下載最新的TA修補程式並重新安裝。;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Chinese=遊戲已關閉，無法再添加玩家;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Chinese=Direct Play添加新玩家失敗。\n\n建議返回上一介面並重新創建遊戲。\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Chinese=Direct Play添加新玩家失敗。\n\n建議返回上一介面並重新加入遊戲。\n;
+	}
+
+[has joined the]
+	{
+	Chinese=已加入;
+	}
+
+[has left the]
+	{
+	Chinese=已離開;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Chinese=由於你主持的電腦玩家仍然存活，你已進入觀戰模式。如果你離開，它們將被終止。;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Chinese=無法初始化成績報告;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Chinese=沒有可用的聲音驅動程式\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Chinese=偵錯：必須在全螢幕模式下才能播放影片;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Chinese=不再支援舊的TED格式！;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Chinese=所有玩家在同一隊伍時無法開始遊戲;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Chinese=修理中止;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Chinese=修理未成功;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Chinese=修理任務失敗;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Chinese=建造已停止;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Chinese=建造已終止;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Chinese=已達單位上限，無法再召喚單位;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Chinese=我無法到達建造地點;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Chinese=等待目標區域清空;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Chinese=目標區域被阻擋;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Chinese=我到不了那裡;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Chinese=清理失敗;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Chinese=復活失敗;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Chinese=運輸任務失敗;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Chinese=單位無法運輸目標;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Chinese=待命;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Chinese=遊蕩中;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Chinese=編隊移動中;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Chinese=移動中;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Chinese=尋找運輸單位;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Chinese=護衛中;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Chinese=壓制射擊;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Chinese=攻擊中;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Chinese=停駐;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Chinese=巡邏中;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Chinese=裝載中;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Chinese=正在卸載;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Chinese=召喚中;
+	}
+
+[Being Conjured]
+	{
+	Chinese=正在被召喚;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Chinese=修理中;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Chinese=復活亡者;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Chinese=清理中;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Chinese=清理區域中;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Chinese=轉向中;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Chinese=停止中;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Chinese=啟用;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Chinese=停用;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Chinese=隱形中;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Chinese=解除隱形;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Chinese=收到;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Chinese=脫離你的指揮;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Chinese=脫離你的指揮;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Chinese=麻痺;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Chinese=無形之體;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Chinese=運輸中;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Chinese=單位可用;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Chinese=等待中;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Chinese=等待攻擊;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Chinese=就緒;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Chinese=命令就緒;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Chinese=空襲;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Chinese=交戰中;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Chinese=規避中;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Chinese=尋找攻擊目標;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Chinese=尋找護衛目標;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Chinese=尋找降落點;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Chinese=避讓空中單位;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Chinese=章節;
+	}
+
+[takx01_dh]
+	{
+	Chinese=血與黃金;
+	}
+
+[takx02_ph]
+	{
+	Chinese=黑色船影;
+	}
+
+[takx03_ph]
+	{
+	Chinese=加入我們;
+	}
+
+[takx04_ph]
+	{
+	Chinese=國之罪;
+	}
+
+[takx05_ph]
+	{
+	Chinese=偽神;
+	}
+
+[takx06_dh]
+	{
+	Chinese=落入敵手;
+	}
+
+[takx07_ph]
+	{
+	Chinese=收攏陣線;
+	}
+
+[takx08_ph]
+	{
+	Chinese=黑暗風暴;
+	}
+
+[takx09_mt]
+	{
+	Chinese=考驗;
+	}
+
+[takx10_mt]
+	{
+	Chinese=戰爭玩具;
+	}
+
+[takx11_mt]
+	{
+	Chinese=王塚丘陵;
+	}
+
+[takx12_mt]
+	{
+	Chinese=揭開秘密;
+	}
+
+[takx13_mt]
+	{
+	Chinese=兵行險著;
+	}
+
+[takx14_mt]
+	{
+	Chinese=黃蜂群;
+	}
+
+[takx15_dh]
+	{
+	Chinese=結盟;
+	}
+
+[takx16_mt]
+	{
+	Chinese=暗夜驚魂;
+	}
+
+[takx17_ph]
+	{
+	Chinese=科學勝於魔法;
+	}
+
+[takx18_ph]
+	{
+	Chinese=閃耀的希望;
+	}
+
+[takx19_dh]
+	{
+	Chinese=凶險的上升氣流;
+	}
+
+[takx20_dh]
+	{
+	Chinese=駭人暴行;
+	}
+
+[takx21_dh]
+	{
+	Chinese=死靈法師歸來;
+	}
+
+[takx22_mt]
+	{
+	Chinese=加拉凱烏斯之子;
+	}
+
+[takx23_ph]
+	{
+	Chinese=黎明進軍;
+	}
+
+[takx24_mt]
+	{
+	Chinese=賢者的決意;
+	}
+
+[takx25_dh]
+	{
+	Chinese=危險的平衡;
+	}
+
+[takx26_dh]
+	{
+	Chinese=父親節;
+	}
+
+[takmission01_mt]
+	{
+	Chinese=群魔出籠;
+	}
+
+[takmission02_mt]
+	{
+	Chinese=是受害者，不是勝利者;
+	}
+
+[takmission03_mt]
+	{
+	Chinese=秩序傾覆;
+	}
+
+[takmission04_ph]
+	{
+	Chinese=楔子;
+	}
+
+[takmission05_dh]
+	{
+	Chinese=黑暗和平;
+	}
+
+[takmission06_ph]
+	{
+	Chinese=叢林尖嘯;
+	}
+
+[takmission07_ph]
+	{
+	Chinese=淨化;
+	}
+
+[takmission08_dh]
+	{
+	Chinese=毫不留情;
+	}
+
+[takmission09_dh]
+	{
+	Chinese=無形之手;
+	}
+
+[takmission10_dh]
+	{
+	Chinese=夢魘軍團;
+	}
+
+[takmission11_dh]
+	{
+	Chinese=邪惡使命;
+	}
+
+[takmission12_mt]
+	{
+	Chinese=以太之怒;
+	}
+
+[takmission13_ph]
+	{
+	Chinese=瘋狂與疫病;
+	}
+
+[takmission14_ph]
+	{
+	Chinese=不速之客;
+	}
+
+[takmission15_ph]
+	{
+	Chinese=怒海翻騰;
+	}
+
+[takmission16_mt]
+	{
+	Chinese=新艦隊;
+	}
+
+[takmission17_mt]
+	{
+	Chinese=行走的高塔;
+	}
+
+[takmission18_ph]
+	{
+	Chinese=戰爭;
+	}
+
+[takmission19_ph]
+	{
+	Chinese=同執一劍;
+	}
+
+[takmission20_ph]
+	{
+	Chinese=登陸;
+	}
+
+[takmission21_ph]
+	{
+	Chinese=末日戰艦;
+	}
+
+[takmission22_ph]
+	{
+	Chinese=打靶練習;
+	}
+
+[takmission23_ph]
+	{
+	Chinese=扎庫姆的屠夫;
+	}
+
+[takmission24_mt]
+	{
+	Chinese=可怕的發現;
+	}
+
+[takmission25_dh]
+	{
+	Chinese=背叛;
+	}
+
+[takmission26_dh]
+	{
+	Chinese=我們就是未來;
+	}
+
+[takmission27_mt]
+	{
+	Chinese=不宜人居之地;
+	}
+
+[takmission28_dh]
+	{
+	Chinese=埋葬死者;
+	}
+
+[takmission29_dh]
+	{
+	Chinese=空蕩的街道;
+	}
+
+[takmission30_dh]
+	{
+	Chinese=死亡小隊;
+	}
+
+[takmission31_dh]
+	{
+	Chinese=謝克萊什大屠殺;
+	}
+
+[takmission32_mt]
+	{
+	Chinese=誘餌;
+	}
+
+[takmission33_mt]
+	{
+	Chinese=一個沉默的人;
+	}
+
+[takmission34_mt]
+	{
+	Chinese=復仇;
+	}
+
+[takmission35_mt]
+	{
+	Chinese=艾門的口信;
+	}
+
+[takmission36_mt]
+	{
+	Chinese=平民百姓;
+	}
+
+[takmission37_mt]
+	{
+	Chinese=特什之心;
+	}
+
+[takmission38_mt]
+	{
+	Chinese=力量交織;
+	}
+
+[takmission39a_mt]
+	{
+	Chinese=焚入史冊;
+	}
+
+[takmission39_mt]
+	{
+	Chinese=輝煌之翼;
+	}
+
+[takmission40_dh]
+	{
+	Chinese=崩潰;
+	}
+
+[takmission41_dh]
+	{
+	Chinese=逃亡;
+	}
+
+[takmission42_dh]
+	{
+	Chinese=珍貴的貨物;
+	}
+
+[takmission43_ph]
+	{
+	Chinese=絞索收緊;
+	}
+
+[takmission44_dh]
+	{
+	Chinese=險象環生;
+	}
+
+[takmission45_ph]
+	{
+	Chinese=埃蘭之心;
+	}
+
+[takmission46_dh]
+	{
+	Chinese=海影號;
+	}
+
+[takmission47_ph]
+	{
+	Chinese=天穹震顫;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Chinese=飛行工匠;
+	}
+
+[Builder Corpse]
+	{
+	Chinese=工匠屍體;
+	}
+
+[Stone Builder]
+	{
+	Chinese=石化工匠;
+	}
+
+[Grenadier]
+	{
+	Chinese=擲彈兵;
+	}
+
+[Grenadier Corpse]
+	{
+	Chinese=擲彈兵屍體;
+	}
+
+[Stone Grenadier]
+	{
+	Chinese=石化擲彈兵;
+	}
+
+[Explosive]
+	{
+	Chinese=爆炸彈;
+	}
+
+[Incendiary]
+	{
+	Chinese=燃燒彈;
+	}
+
+[Stun]
+	{
+	Chinese=暈眩彈;
+	}
+
+[Rolling Tower]
+	{
+	Chinese=移動塔樓;
+	}
+
+[Ark]
+	{
+	Chinese=方舟;
+	}
+
+[Alchemist]
+	{
+	Chinese=鍊金術士;
+	}
+
+[Alchemist Corpse]
+	{
+	Chinese=鍊金術士屍體;
+	}
+
+[Stone Alchemist]
+	{
+	Chinese=石化鍊金術士;
+	}
+
+[Ayla]
+	{
+	Chinese=艾拉;
+	}
+
+[Ayla Corpse]
+	{
+	Chinese=艾拉屍體;
+	}
+
+[Stone Ayla]
+	{
+	Chinese=石化艾拉;
+	}
+
+[Basic Demon]
+	{
+	Chinese=低階惡魔;
+	}
+
+[Demon Carcass]
+	{
+	Chinese=惡魔屍骸;
+	}
+
+[Stone Demon]
+	{
+	Chinese=石化惡魔;
+	}
+
+[Beggar]
+	{
+	Chinese=乞丐;
+	}
+
+[Beggar Corpse]
+	{
+	Chinese=乞丐屍體;
+	}
+
+[Stone Beggar]
+	{
+	Chinese=石化乞丐;
+	}
+
+[Bird]
+	{
+	Chinese=鳥;
+	}
+
+[Bird Carcass]
+	{
+	Chinese=鳥屍骸;
+	}
+
+[Stone Bird]
+	{
+	Chinese=石化鳥;
+	}
+
+[Bottle Wagon]
+	{
+	Chinese=魔瓶馬車;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Chinese=石化魔瓶馬車;
+	}
+
+[Buck]
+	{
+	Chinese=雄鹿;
+	}
+
+[Buck Carcass]
+	{
+	Chinese=雄鹿屍骸;
+	}
+
+[Stone Buck]
+	{
+	Chinese=石化雄鹿;
+	}
+
+[Cow]
+	{
+	Chinese=母牛;
+	}
+
+[Cow Carcass]
+	{
+	Chinese=母牛屍骸;
+	}
+
+[Stone Cow]
+	{
+	Chinese=石化母牛;
+	}
+
+[Crow]
+	{
+	Chinese=烏鴉;
+	}
+
+[Crow Carcass]
+	{
+	Chinese=烏鴉屍骸;
+	}
+
+[Stone Crow]
+	{
+	Chinese=石化烏鴉;
+	}
+
+[Deer]
+	{
+	Chinese=鹿;
+	}
+
+[Deer Carcass]
+	{
+	Chinese=鹿屍骸;
+	}
+
+[Stone Deer]
+	{
+	Chinese=石化鹿;
+	}
+
+[Devourer]
+	{
+	Chinese=吞噬者;
+	}
+
+[Devourer Carcass]
+	{
+	Chinese=吞噬者屍骸;
+	}
+
+[Stone Devourer]
+	{
+	Chinese=石化吞噬者;
+	}
+
+[Duma Goh]
+	{
+	Chinese=杜馬·戈;
+	}
+
+[Duma Goh Corpse]
+	{
+	Chinese=杜馬·戈屍體;
+	}
+
+[Stone Duma Goh]
+	{
+	Chinese=石化杜馬·戈;
+	}
+
+[Emen the Messenger]
+	{
+	Chinese=信使艾門;
+	}
+
+[Emen Corpse]
+	{
+	Chinese=艾門屍體;
+	}
+
+[Stone Emen]
+	{
+	Chinese=石化艾門;
+	}
+
+[Farmer]
+	{
+	Chinese=農夫;
+	}
+
+[Farmer Corpse]
+	{
+	Chinese=農夫屍體;
+	}
+
+[Stone Farmer]
+	{
+	Chinese=石化農夫;
+	}
+
+[Feral Kandran]
+	{
+	Chinese=狂野坎德蘭;
+	}
+
+[Kandran Carcass]
+	{
+	Chinese=坎德蘭屍骸;
+	}
+
+[Stone Kandran]
+	{
+	Chinese=石化坎德蘭;
+	}
+
+[Field Hand]
+	{
+	Chinese=雇農;
+	}
+
+[Field Hand Corpse]
+	{
+	Chinese=雇農屍體;
+	}
+
+[Stone Field Hand]
+	{
+	Chinese=石化雇農;
+	}
+
+[Flag]
+	{
+	Chinese=旗幟;
+	}
+
+[Flag Corpse]
+	{
+	Chinese=旗幟殘骸;
+	}
+
+[Ghoul]
+	{
+	Chinese=食屍鬼;
+	}
+
+[Ghoul Carcass]
+	{
+	Chinese=食屍鬼屍骸;
+	}
+
+[Stone Ghoul]
+	{
+	Chinese=石化食屍鬼;
+	}
+
+[Giant Boar]
+	{
+	Chinese=巨型野豬;
+	}
+
+[Boar Carcass]
+	{
+	Chinese=野豬屍骸;
+	}
+
+[Stone Boar]
+	{
+	Chinese=石化野豬;
+	}
+
+[Gryphon]
+	{
+	Chinese=獅鷲;
+	}
+
+[Gryphon Carcass]
+	{
+	Chinese=獅鷲屍骸;
+	}
+
+[Stone Gryphon]
+	{
+	Chinese=石化獅鷲;
+	}
+
+[Heart of Thesh]
+	{
+	Chinese=特什之心;
+	}
+
+[Joreth of Heldain]
+	{
+	Chinese=赫爾丹的喬雷斯;
+	}
+
+[Joreth]
+	{
+	Chinese=喬雷斯;
+	}
+
+[Joreth Corpse]
+	{
+	Chinese=喬雷斯屍體;
+	}
+
+[Stone Joreth]
+	{
+	Chinese=石化喬雷斯;
+	}
+
+[Baron Leimar]
+	{
+	Chinese=萊瑪爾男爵;
+	}
+
+[Leim Corpse]
+	{
+	Chinese=萊瑪爾屍體;
+	}
+
+[Stone Leim]
+	{
+	Chinese=石化萊瑪爾;
+	}
+
+[Lord Buriash]
+	{
+	Chinese=布里亞什勳爵;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Chinese=布里亞什勳爵屍體;
+	}
+
+[Stone Buriash]
+	{
+	Chinese=石化布里亞什;
+	}
+
+[Lordling Dernhest]
+	{
+	Chinese=德恩赫斯特少主;
+	}
+
+[Dernhest Corpse]
+	{
+	Chinese=德恩赫斯特屍體;
+	}
+
+[Stone Dernhest]
+	{
+	Chinese=石化德恩赫斯特;
+	}
+
+[Merchant]
+	{
+	Chinese=商人;
+	}
+
+[Merchant Corpse]
+	{
+	Chinese=商人屍體;
+	}
+
+[Stone Merchant]
+	{
+	Chinese=石化商人;
+	}
+
+[Mirazi Heket]
+	{
+	Chinese=米拉齊·赫克特;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Chinese=米拉齊·赫克特屍體;
+	}
+
+[Stone Heket]
+	{
+	Chinese=石化赫克特;
+	}
+
+[Non-human Farmer]
+	{
+	Chinese=非人農夫;
+	}
+
+[Non-human Corpse]
+	{
+	Chinese=非人屍體;
+	}
+
+[Nyrian Hunter]
+	{
+	Chinese=尼里亞獵人;
+	}
+
+[Nyrian Corpse]
+	{
+	Chinese=尼里亞人屍體;
+	}
+
+[Stone Hunter]
+	{
+	Chinese=石化獵人;
+	}
+
+[Peasant]
+	{
+	Chinese=農民;
+	}
+
+[Peasant Corpse]
+	{
+	Chinese=農民屍體;
+	}
+
+[Stone Peasant]
+	{
+	Chinese=石化農民;
+	}
+
+[Piranha]
+	{
+	Chinese=食人魚;
+	}
+
+[Piranha Carcass]
+	{
+	Chinese=食人魚屍骸;
+	}
+
+[Stone Piranha]
+	{
+	Chinese=石化食人魚;
+	}
+
+[Prisoner I]
+	{
+	Chinese=囚犯 I;
+	}
+
+[Prisoner Corpse]
+	{
+	Chinese=囚犯屍體;
+	}
+
+[Stone Prisoner]
+	{
+	Chinese=石化囚犯;
+	}
+
+[Prisoner]
+	{
+	Chinese=囚犯;
+	}
+
+[Refugee]
+	{
+	Chinese=難民;
+	}
+
+[Refugee Corpse]
+	{
+	Chinese=難民屍體;
+	}
+
+[Stone Refugee]
+	{
+	Chinese=石化難民;
+	}
+
+[Restless Spirit]
+	{
+	Chinese=不安的亡魂;
+	}
+
+[Dead Spirit]
+	{
+	Chinese=消逝的亡魂;
+	}
+
+[Stone Spirit]
+	{
+	Chinese=石化亡魂;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Chinese=劍齒虎;
+	}
+
+[Tiger Carcass]
+	{
+	Chinese=劍齒虎屍骸;
+	}
+
+[Stone Tiger]
+	{
+	Chinese=石化劍齒虎;
+	}
+
+[Sailor]
+	{
+	Chinese=水手;
+	}
+
+[Sailor Corpse]
+	{
+	Chinese=水手屍體;
+	}
+
+[Stone Sailor]
+	{
+	Chinese=石化水手;
+	}
+
+[Satyr]
+	{
+	Chinese=薩提爾;
+	}
+
+[Satyr Carcass]
+	{
+	Chinese=薩提爾屍骸;
+	}
+
+[Stone Satyr]
+	{
+	Chinese=石化薩提爾;
+	}
+
+[Seagull]
+	{
+	Chinese=海鷗;
+	}
+
+[Seagull Carcass]
+	{
+	Chinese=海鷗屍骸;
+	}
+
+[Stone Seagull]
+	{
+	Chinese=石化海鷗;
+	}
+
+[Sea Shadow]
+	{
+	Chinese=海影號;
+	}
+
+[Serf]
+	{
+	Chinese=農奴;
+	}
+
+[Serf Corpse]
+	{
+	Chinese=農奴屍體;
+	}
+
+[Stone Serf]
+	{
+	Chinese=石化農奴;
+	}
+
+[Ship Eater]
+	{
+	Chinese=噬船獸;
+	}
+
+[Ship Eater Carcass]
+	{
+	Chinese=噬船獸屍骸;
+	}
+
+[Stone Ship Eater]
+	{
+	Chinese=石化噬船獸;
+	}
+
+[Shopkeeper]
+	{
+	Chinese=店主;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Chinese=店主屍體;
+	}
+
+[Stone Shopkeeper]
+	{
+	Chinese=石化店主;
+	}
+
+[Small Livestock]
+	{
+	Chinese=小牲畜;
+	}
+
+[Dead Livestock]
+	{
+	Chinese=死牲畜;
+	}
+
+[Stone Livestock]
+	{
+	Chinese=石化牲畜;
+	}
+
+[Smuggler Ship]
+	{
+	Chinese=走私船;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Chinese=索蘭·里克斯旗艦;
+	}
+
+[Stone Solan Rixx]
+	{
+	Chinese=石化索蘭·里克斯;
+	}
+
+[Temple]
+	{
+	Chinese=神殿;
+	}
+
+[Vagrant]
+	{
+	Chinese=流浪漢;
+	}
+
+[Vagrant Corpse]
+	{
+	Chinese=流浪漢屍體;
+	}
+
+[Stone Vagrant]
+	{
+	Chinese=石化流浪漢;
+	}
+
+[Wolf]
+	{
+	Chinese=狼;
+	}
+
+[Wolf Carcass]
+	{
+	Chinese=狼屍骸;
+	}
+
+[Stone Wolf]
+	{
+	Chinese=石化狼;
+	}
+
+[Wreckage]
+	{
+	Chinese=殘骸;
+	}
+
+[Zhonian Tribesman]
+	{
+	Chinese=佐恩部落民;
+	}
+
+[Zhonian Corpse]
+	{
+	Chinese=佐恩人屍體;
+	}
+
+[Stone Tribesman]
+	{
+	Chinese=石化部落民;
+	}
+
+[Rictus]
+	{
+	Chinese=獰笑者;
+	}
+
+[Stone Rictus]
+	{
+	Chinese=石化獰笑者;
+	}
+
+[Dark Hand]
+	{
+	Chinese=黑暗之手;
+	}
+
+[Dark Hand Corpse]
+	{
+	Chinese=黑暗之手屍體;
+	}
+
+[Archer]
+	{
+	Chinese=弓箭手;
+	}
+
+[Archer Corpse]
+	{
+	Chinese=弓箭手屍體;
+	}
+
+[Stone Archer]
+	{
+	Chinese=石化弓箭手;
+	}
+
+[Watch Tower]
+	{
+	Chinese=瞭望塔;
+	}
+
+[Mage Archer]
+	{
+	Chinese=法師弓手;
+	}
+
+[Mage Archer Corpse]
+	{
+	Chinese=法師弓手屍體;
+	}
+
+[Stone Mage Archer]
+	{
+	Chinese=石化法師弓手;
+	}
+
+[Barbarian]
+	{
+	Chinese=野蠻人;
+	}
+
+[Barbarian Corpse]
+	{
+	Chinese=野蠻人屍體;
+	}
+
+[Stone Barbarian]
+	{
+	Chinese=石化野蠻人;
+	}
+
+[Mage Builder]
+	{
+	Chinese=法師工匠;
+	}
+
+[Mage Builder Corpse]
+	{
+	Chinese=法師工匠屍體;
+	}
+
+[Cannoneer]
+	{
+	Chinese=加農炮手;
+	}
+
+[Stone Cannoneer]
+	{
+	Chinese=石化加農炮手;
+	}
+
+[Keep]
+	{
+	Chinese=主堡;
+	}
+
+[Gold Dragon]
+	{
+	Chinese=金龍;
+	}
+
+[Dragon Carcass]
+	{
+	Chinese=龍屍骸;
+	}
+
+[Stone Gold Dragon]
+	{
+	Chinese=石化金龍;
+	}
+
+[Spyhawk]
+	{
+	Chinese=偵察鷹;
+	}
+
+[Spyhawk Carcass]
+	{
+	Chinese=偵察鷹屍骸;
+	}
+
+[Stone Spyhawk]
+	{
+	Chinese=石化偵察鷹;
+	}
+
+[Avatar of Anu]
+	{
+	Chinese=安努化身;
+	}
+
+[Avatar Corpse]
+	{
+	Chinese=化身屍體;
+	}
+
+[Barracks]
+	{
+	Chinese=兵營;
+	}
+
+[Elsin]
+	{
+	Chinese=艾爾辛;
+	}
+
+[Elsin Corpse]
+	{
+	Chinese=艾爾辛屍體;
+	}
+
+[Horseman]
+	{
+	Chinese=騎兵;
+	}
+
+[Horseman Corpse]
+	{
+	Chinese=騎兵屍體;
+	}
+
+[Stone Horseman]
+	{
+	Chinese=石化騎兵;
+	}
+
+[Lodestone]
+	{
+	Chinese=法力石;
+	}
+
+[Divine Lodestone]
+	{
+	Chinese=神聖法力石;
+	}
+
+[Gate]
+	{
+	Chinese=城門;
+	}
+
+[Knight]
+	{
+	Chinese=騎士;
+	}
+
+[Knight Corpse]
+	{
+	Chinese=騎士屍體;
+	}
+
+[Stone Knight]
+	{
+	Chinese=石化騎士;
+	}
+
+[Acolyte]
+	{
+	Chinese=侍僧;
+	}
+
+[Acolyte Corpse]
+	{
+	Chinese=侍僧屍體;
+	}
+
+[Stone Acolyte]
+	{
+	Chinese=石化侍僧;
+	}
+
+[Acolyte of Anu]
+	{
+	Chinese=安努侍僧;
+	}
+
+[Catapult]
+	{
+	Chinese=投石車;
+	}
+
+[Stone Catapult]
+	{
+	Chinese=石化投石車;
+	}
+
+[Titan]
+	{
+	Chinese=泰坦;
+	}
+
+[Titan Corpse]
+	{
+	Chinese=泰坦屍體;
+	}
+
+[Stone Titan]
+	{
+	Chinese=石化泰坦;
+	}
+
+[Assassin]
+	{
+	Chinese=刺客;
+	}
+
+[Assassin Corpse]
+	{
+	Chinese=刺客屍體;
+	}
+
+[Stone Assassin]
+	{
+	Chinese=石化刺客;
+	}
+
+[Stronghold]
+	{
+	Chinese=要塞;
+	}
+
+[Swordsman]
+	{
+	Chinese=劍士;
+	}
+
+[Swordsman Corpse]
+	{
+	Chinese=劍士屍體;
+	}
+
+[Stone Swordsman]
+	{
+	Chinese=石化劍士;
+	}
+
+[Trebuchet]
+	{
+	Chinese=重型拋石機;
+	}
+
+[Stone Trebuchet]
+	{
+	Chinese=石化重型拋石機;
+	}
+
+[Stone Wall]
+	{
+	Chinese=石牆;
+	}
+
+[War Galley]
+	{
+	Chinese=槳帆戰艦;
+	}
+
+[Skeleton Archer]
+	{
+	Chinese=骷髏弓箭手;
+	}
+
+[Bones]
+	{
+	Chinese=白骨;
+	}
+
+[Stone Skeleton]
+	{
+	Chinese=石化骷髏;
+	}
+
+[Iron Beak]
+	{
+	Chinese=鐵喙鳥;
+	}
+
+[Iron Beak Carcass]
+	{
+	Chinese=鐵喙鳥屍骸;
+	}
+
+[Stone Iron Beak]
+	{
+	Chinese=石化鐵喙鳥;
+	}
+
+[Black Knight]
+	{
+	Chinese=黑騎士;
+	}
+
+[Black Knight Corpse]
+	{
+	Chinese=黑騎士屍體;
+	}
+
+[Stone Black Knight]
+	{
+	Chinese=石化黑騎士;
+	}
+
+[Caged Demon]
+	{
+	Chinese=籠中惡魔;
+	}
+
+[Cabal]
+	{
+	Chinese=秘教堂;
+	}
+
+[Blade Demon]
+	{
+	Chinese=刃魔;
+	}
+
+[Stone Blade Demon]
+	{
+	Chinese=石化刃魔;
+	}
+
+[Black Dragon]
+	{
+	Chinese=黑龍;
+	}
+
+[Stone Black Dragon]
+	{
+	Chinese=石化黑龍;
+	}
+
+[Abyss]
+	{
+	Chinese=深淵;
+	}
+
+[Fire Demon]
+	{
+	Chinese=炎魔;
+	}
+
+[Fire Demon Carcass]
+	{
+	Chinese=炎魔屍骸;
+	}
+
+[Stone Fire Demon]
+	{
+	Chinese=石化炎魔;
+	}
+
+[Gargoyle]
+	{
+	Chinese=石像鬼;
+	}
+
+[Gargoyle Carcass]
+	{
+	Chinese=石像鬼屍骸;
+	}
+
+[Stone Gargoyle]
+	{
+	Chinese=石化石像鬼;
+	}
+
+[Spawn of Belial]
+	{
+	Chinese=彼列之裔;
+	}
+
+[Spawn Corpse]
+	{
+	Chinese=彼列之裔屍體;
+	}
+
+[Sky Knight]
+	{
+	Chinese=天空騎士;
+	}
+
+[Sky Knight Corpse]
+	{
+	Chinese=天空騎士屍體;
+	}
+
+[Stone Sky Knight]
+	{
+	Chinese=石化天空騎士;
+	}
+
+[Lich]
+	{
+	Chinese=巫妖;
+	}
+
+[Lich Carcass]
+	{
+	Chinese=巫妖屍骸;
+	}
+
+[Stone Lich]
+	{
+	Chinese=石化巫妖;
+	}
+
+[Fire Mage]
+	{
+	Chinese=火焰法師;
+	}
+
+[Mage Carcass]
+	{
+	Chinese=法師屍骸;
+	}
+
+[Stone Fire Mage]
+	{
+	Chinese=石化火焰法師;
+	}
+
+[Mind Mage]
+	{
+	Chinese=心靈法師;
+	}
+
+[Mind Mage Carcass]
+	{
+	Chinese=心靈法師屍骸;
+	}
+
+[Stone Mind Mage]
+	{
+	Chinese=石化心靈法師;
+	}
+
+[Lokken]
+	{
+	Chinese=洛肯;
+	}
+
+[Lokken Corpse]
+	{
+	Chinese=洛肯屍體;
+	}
+
+[Dark Priest]
+	{
+	Chinese=黑暗祭司;
+	}
+
+[Dark Priest Carcass]
+	{
+	Chinese=黑暗祭司屍骸;
+	}
+
+[Stone Dark Priest]
+	{
+	Chinese=石化黑暗祭司;
+	}
+
+[Darkest Priest]
+	{
+	Chinese=至暗祭司;
+	}
+
+[Mage Tower]
+	{
+	Chinese=法師塔;
+	}
+
+[Ghost Ship]
+	{
+	Chinese=幽靈船;
+	}
+
+[Fire Spout]
+	{
+	Chinese=噴火怪;
+	}
+
+[Fire Spout Carcass]
+	{
+	Chinese=噴火怪屍骸;
+	}
+
+[Stone Fire Spout]
+	{
+	Chinese=石化噴火怪;
+	}
+
+[Dark Mason]
+	{
+	Chinese=黑暗石匠;
+	}
+
+[Dark Mason Corpse]
+	{
+	Chinese=黑暗石匠屍體;
+	}
+
+[Stone Dark Mason]
+	{
+	Chinese=石化黑暗石匠;
+	}
+
+[Executioner]
+	{
+	Chinese=劊子手;
+	}
+
+[Executioner Corpse]
+	{
+	Chinese=劊子手屍體;
+	}
+
+[Stone Executioner]
+	{
+	Chinese=石化劊子手;
+	}
+
+[Weather Witch]
+	{
+	Chinese=天候女巫;
+	}
+
+[Witch Corpse]
+	{
+	Chinese=女巫屍體;
+	}
+
+[Stone Witch]
+	{
+	Chinese=石化女巫;
+	}
+
+[Zombie]
+	{
+	Chinese=殭屍;
+	}
+
+[Zombie Carcass]
+	{
+	Chinese=殭屍屍骸;
+	}
+
+[Stone Zombie]
+	{
+	Chinese=石化殭屍;
+	}
+
+[Crossbowman]
+	{
+	Chinese=弩手;
+	}
+
+[Crossbowman Corpse]
+	{
+	Chinese=弩手屍體;
+	}
+
+[Stone Crossbowman]
+	{
+	Chinese=石化弩手;
+	}
+
+[Sea Fort]
+	{
+	Chinese=海上堡壘;
+	}
+
+[Guard Tower]
+	{
+	Chinese=守衛塔;
+	}
+
+[Dirigible]
+	{
+	Chinese=飛艇;
+	}
+
+[Stone Dirigible]
+	{
+	Chinese=石化飛艇;
+	}
+
+[Berserker]
+	{
+	Chinese=狂戰士;
+	}
+
+[Berserker Corpse]
+	{
+	Chinese=狂戰士屍體;
+	}
+
+[Stone Berserker]
+	{
+	Chinese=石化狂戰士;
+	}
+
+[Citadel]
+	{
+	Chinese=衛城;
+	}
+
+[Crusader]
+	{
+	Chinese=聖戰士;
+	}
+
+[Crusader Corpse]
+	{
+	Chinese=聖戰士屍體;
+	}
+
+[Stone Crusader]
+	{
+	Chinese=石化聖戰士;
+	}
+
+[Sea Dragon]
+	{
+	Chinese=海龍;
+	}
+
+[Stone Dragon]
+	{
+	Chinese=石化龍;
+	}
+
+[Flagship]
+	{
+	Chinese=旗艦;
+	}
+
+[Floating Tower]
+	{
+	Chinese=浮塔;
+	}
+
+[Angel of Lihr]
+	{
+	Chinese=利爾天使;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Chinese=利爾天使屍體;
+	}
+
+[Harpoon Ship]
+	{
+	Chinese=魚叉船;
+	}
+
+[Enclave]
+	{
+	Chinese=據點;
+	}
+
+[Amazon Knight]
+	{
+	Chinese=亞馬遜騎士;
+	}
+
+[Amazon Corpse]
+	{
+	Chinese=亞馬遜騎士屍體;
+	}
+
+[Stone Amazon]
+	{
+	Chinese=石化亞馬遜騎士;
+	}
+
+[Priestess]
+	{
+	Chinese=女祭司;
+	}
+
+[Priestess Corpse]
+	{
+	Chinese=女祭司屍體;
+	}
+
+[Stone Priestess]
+	{
+	Chinese=石化女祭司;
+	}
+
+[Priest of Lihr]
+	{
+	Chinese=利爾祭司;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Chinese=利爾祭司屍體;
+	}
+
+[Stone Priest]
+	{
+	Chinese=石化祭司;
+	}
+
+[Kirenna]
+	{
+	Chinese=琪倫娜;
+	}
+
+[Kirenna Corpse]
+	{
+	Chinese=琪倫娜屍體;
+	}
+
+[Man of War]
+	{
+	Chinese=戰列艦;
+	}
+
+[Mortar]
+	{
+	Chinese=臼炮;
+	}
+
+[Stone Mortar]
+	{
+	Chinese=石化臼炮;
+	}
+
+[Musketeer]
+	{
+	Chinese=火槍手;
+	}
+
+[Musketeer Corpse]
+	{
+	Chinese=火槍手屍體;
+	}
+
+[Stone Musketeer]
+	{
+	Chinese=石化火槍手;
+	}
+
+[Parrot]
+	{
+	Chinese=鸚鵡;
+	}
+
+[Parrot Carcass]
+	{
+	Chinese=鸚鵡屍骸;
+	}
+
+[Stone Parrot]
+	{
+	Chinese=石化鸚鵡;
+	}
+
+[Pillar of Light]
+	{
+	Chinese=光之柱;
+	}
+
+[Skiff]
+	{
+	Chinese=小艇;
+	}
+
+[Warrior]
+	{
+	Chinese=戰士;
+	}
+
+[Warrior Corpse]
+	{
+	Chinese=戰士屍體;
+	}
+
+[Stone Warrior]
+	{
+	Chinese=石化戰士;
+	}
+
+[Bastion]
+	{
+	Chinese=稜堡;
+	}
+
+[Transport Ship]
+	{
+	Chinese=運輸船;
+	}
+
+[Trebuchet Ship]
+	{
+	Chinese=拋石船;
+	}
+
+[Basilisk]
+	{
+	Chinese=蛇怪;
+	}
+
+[Basilisk Carcass]
+	{
+	Chinese=蛇怪屍骸;
+	}
+
+[Bat]
+	{
+	Chinese=蝙蝠;
+	}
+
+[Bat Carcass]
+	{
+	Chinese=蝙蝠屍骸;
+	}
+
+[Stone Bat]
+	{
+	Chinese=石化蝙蝠;
+	}
+
+[Ancient Dragon]
+	{
+	Chinese=遠古巨龍;
+	}
+
+[Drake]
+	{
+	Chinese=飛龍;
+	}
+
+[Drake Carcass]
+	{
+	Chinese=飛龍屍骸;
+	}
+
+[Stone Drake]
+	{
+	Chinese=石化飛龍;
+	}
+
+[Sacred Fire]
+	{
+	Chinese=聖火;
+	}
+
+[Wisp]
+	{
+	Chinese=鬼火;
+	}
+
+[Wisp Carcass]
+	{
+	Chinese=鬼火殘骸;
+	}
+
+[Stone Wisp]
+	{
+	Chinese=石化鬼火;
+	}
+
+[Stone Giant]
+	{
+	Chinese=石巨人;
+	}
+
+[Stone Giant Carcass]
+	{
+	Chinese=石巨人屍骸;
+	}
+
+[Death Totem]
+	{
+	Chinese=死亡圖騰;
+	}
+
+[Goblin]
+	{
+	Chinese=哥布林;
+	}
+
+[Goblin Carcass]
+	{
+	Chinese=哥布林屍骸;
+	}
+
+[Stone Goblin]
+	{
+	Chinese=石化哥布林;
+	}
+
+[Wrath of Tammuz]
+	{
+	Chinese=塔穆茲之怒;
+	}
+
+[Wrath Corpse]
+	{
+	Chinese=塔穆茲之怒屍體;
+	}
+
+[Beast Handler]
+	{
+	Chinese=牧獸人;
+	}
+
+[Handler Corpse]
+	{
+	Chinese=牧獸人屍體;
+	}
+
+[Stone Handler]
+	{
+	Chinese=石化牧獸人;
+	}
+
+[Harpy]
+	{
+	Chinese=鷹身女妖;
+	}
+
+[Harpy Carcass]
+	{
+	Chinese=鷹身女妖屍骸;
+	}
+
+[Stone Harpy]
+	{
+	Chinese=石化鷹身女妖;
+	}
+
+[Thirsha]
+	{
+	Chinese=瑟爾莎;
+	}
+
+[Thirsha Corpse]
+	{
+	Chinese=瑟爾莎屍體;
+	}
+
+[Injured Thirsha]
+	{
+	Chinese=受傷的瑟爾莎;
+	}
+
+[Kraken]
+	{
+	Chinese=海怪;
+	}
+
+[Kraken Carcass]
+	{
+	Chinese=海怪屍骸;
+	}
+
+[Stone Kraken]
+	{
+	Chinese=石化海怪;
+	}
+
+[Beast Lord]
+	{
+	Chinese=獸王;
+	}
+
+[Beast Lord Corpse]
+	{
+	Chinese=獸王屍體;
+	}
+
+[Stone Beast Lord]
+	{
+	Chinese=石化獸王;
+	}
+
+[Jungle Orc]
+	{
+	Chinese=叢林獸人;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Chinese=叢林獸人屍骸;
+	}
+
+[Stone Orc]
+	{
+	Chinese=石化獸人;
+	}
+
+[Roc]
+	{
+	Chinese=巨鵬;
+	}
+
+[Roc Carcass]
+	{
+	Chinese=巨鵬屍骸;
+	}
+
+[Stone Roc]
+	{
+	Chinese=石化巨鵬;
+	}
+
+[Shaman]
+	{
+	Chinese=薩滿;
+	}
+
+[Shaman Corpse]
+	{
+	Chinese=薩滿屍體;
+	}
+
+[Stone Shaman]
+	{
+	Chinese=石化薩滿;
+	}
+
+[Hunter]
+	{
+	Chinese=獵人;
+	}
+
+[Hunter Corpse]
+	{
+	Chinese=獵人屍體;
+	}
+
+[Beast Tamer]
+	{
+	Chinese=馴獸師;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Chinese=馴獸師屍體;
+	}
+
+[Stone Beast Tamer]
+	{
+	Chinese=石化馴獸師;
+	}
+
+[Troll]
+	{
+	Chinese=巨魔;
+	}
+
+[Troll Carcass]
+	{
+	Chinese=巨魔屍骸;
+	}
+
+[Stone Troll]
+	{
+	Chinese=石化巨魔;
+	}
+
+[Standard Arrow]
+	{
+	Chinese=普通箭;
+	}
+
+[Tracking Arrow]
+	{
+	Chinese=追蹤箭;
+	}
+
+[Paralyze Arrow]
+	{
+	Chinese=麻痺箭;
+	}
+
+[Fire Breath]
+	{
+	Chinese=火焰吐息;
+	}
+
+[Fire Ball]
+	{
+	Chinese=火球;
+	}
+
+[Earthquake]
+	{
+	Chinese=地震;
+	}
+
+[Lightning]
+	{
+	Chinese=閃電;
+	}
+
+[Meteor]
+	{
+	Chinese=隕石;
+	}
+
+[Earthen Wave]
+	{
+	Chinese=大地之波;
+	}
+
+[Hail Shower]
+	{
+	Chinese=冰雹;
+	}
+
+[Turn To Stone]
+	{
+	Chinese=石化術;
+	}
+
+[Ring of Fire]
+	{
+	Chinese=火環;
+	}
+
+[Death Breath]
+	{
+	Chinese=死亡吐息;
+	}
+
+[Fire Swirl]
+	{
+	Chinese=火焰漩渦;
+	}
+
+[Fire Storm]
+	{
+	Chinese=烈焰風暴;
+	}
+
+[Area Mind Control]
+	{
+	Chinese=群體精神控制;
+	}
+
+[Individual Mind Control]
+	{
+	Chinese=單體精神控制;
+	}
+
+[Guided Fire Ball]
+	{
+	Chinese=追蹤火球;
+	}
+
+[Fire Wave]
+	{
+	Chinese=火浪;
+	}
+
+[Ball Lightning]
+	{
+	Chinese=球狀閃電;
+	}
+
+[Fire Bomb]
+	{
+	Chinese=火焰炸彈;
+	}
+
+[Tornado]
+	{
+	Chinese=龍捲風;
+	}
+
+[Thunderbolt]
+	{
+	Chinese=雷霆一擊;
+	}
+
+[Ice Storm]
+	{
+	Chinese=冰風暴;
+	}
+
+[Water Ball]
+	{
+	Chinese=水球;
+	}
+
+[Tsunami]
+	{
+	Chinese=海嘯;
+	}
+
+[Water Burst]
+	{
+	Chinese=水爆;
+	}
+
+[Water Blast]
+	{
+	Chinese=水流衝擊;
+	}
+
+[Lightning Ball]
+	{
+	Chinese=閃電球;
+	}
+
+[Shockring]
+	{
+	Chinese=震盪環;
+	}
+
+[Wind Wave]
+	{
+	Chinese=風浪;
+	}
+
+[Ballista]
+	{
+	Chinese=弩炮;
+	}
+
+[Stone Ballista]
+	{
+	Chinese=石化弩炮;
+	}
+
+[Centaur]
+	{
+	Chinese=半人馬;
+	}
+
+[Centaur Carcass]
+	{
+	Chinese=半人馬屍骸;
+	}
+
+[Stone Centaur]
+	{
+	Chinese=石化半人馬;
+	}
+
+[Lighthouse]
+	{
+	Chinese=燈塔;
+	}
+
+[Flame Beam]
+	{
+	Chinese=火焰光束;
+	}
+
+[Paralyze Beam]
+	{
+	Chinese=麻痺光束;
+	}
+
+[Mer Warrior]
+	{
+	Chinese=人魚戰士;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Chinese=人魚戰士屍體;
+	}
+
+[Stone Mer Warrior]
+	{
+	Chinese=石化人魚戰士;
+	}
+
+[Giant Orm]
+	{
+	Chinese=巨型蠕蟲;
+	}
+
+[Orm Carcass]
+	{
+	Chinese=蠕蟲屍骸;
+	}
+
+[Stone Orm]
+	{
+	Chinese=石化蠕蟲;
+	}
+
+[Giant Barracuda]
+	{
+	Chinese=巨型梭魚;
+	}
+
+[Barracuda Carcass]
+	{
+	Chinese=梭魚屍骸;
+	}
+
+[Stone Barracuda]
+	{
+	Chinese=石化梭魚;
+	}
+
+[Trapdoor Spider]
+	{
+	Chinese=伏地蜘蛛;
+	}
+
+[Spider Carcass]
+	{
+	Chinese=蜘蛛屍骸;
+	}
+
+[Swamp Beast]
+	{
+	Chinese=沼澤獸;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Chinese=沼澤獸屍骸;
+	}
+
+[Stone Swamp Beast]
+	{
+	Chinese=石化沼澤獸;
+	}
+
+[Spirit Wolf]
+	{
+	Chinese=幽靈狼;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Chinese=石化幽靈狼;
+	}
+
+[Risen Wolf]
+	{
+	Chinese=復生之狼;
+	}
+
+[Bow and Arrows]
+	{
+	Chinese=弓箭;
+	}
+
+[Arrow]
+	{
+	Chinese=箭;
+	}
+
+[Sword]
+	{
+	Chinese=劍;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Chinese=石匠神殿之錘;
+	}
+
+[Cannon]
+	{
+	Chinese=加農炮;
+	}
+
+[Magical Sword]
+	{
+	Chinese=魔法劍;
+	}
+
+[Flail]
+	{
+	Chinese=連枷;
+	}
+
+[Cannonball]
+	{
+	Chinese=炮彈;
+	}
+
+[Mounted Ballista]
+	{
+	Chinese=車載弩炮;
+	}
+
+[Anti-Air Arrows]
+	{
+	Chinese=防空箭;
+	}
+
+[Hammer]
+	{
+	Chinese=戰錘;
+	}
+
+[Deadly Dagger]
+	{
+	Chinese=致命匕首;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Chinese=ARASSH炮彈;
+	}
+
+[cannon]
+	{
+	Chinese=加農炮;
+	}
+
+[Academy]
+	{
+	Chinese=學院;
+	}
+
+[Aerial Juggernaut]
+	{
+	Chinese=空中巨艦;
+	}
+
+[anti-air arrows]
+	{
+	Chinese=防空箭;
+	}
+
+[Automaton]
+	{
+	Chinese=自動人偶;
+	}
+
+[Barnstormer]
+	{
+	Chinese=特技飛行員;
+	}
+
+[Beast Rider]
+	{
+	Chinese=野獸騎手;
+	}
+
+[Beast Claws]
+	{
+	Chinese=獸爪;
+	}
+
+[Bomb Sprinkler]
+	{
+	Chinese=炸彈播撒機;
+	}
+
+[Chief Engineer]
+	{
+	Chinese=總工程師;
+	}
+
+[Taser]
+	{
+	Chinese=電擊器;
+	}
+
+[Freeze Blast]
+	{
+	Chinese=冰凍衝擊;
+	}
+
+[Long Term Stun]
+	{
+	Chinese=長時暈眩;
+	}
+
+[Neo Dragon]
+	{
+	Chinese=新世龍;
+	}
+
+[Blue Flame]
+	{
+	Chinese=藍色火焰;
+	}
+
+[Freezing Breath]
+	{
+	Chinese=冰凍吐息;
+	}
+
+[Freezing Storm]
+	{
+	Chinese=冰凍風暴;
+	}
+
+[Fire Wagon]
+	{
+	Chinese=噴火戰車;
+	}
+
+[Real fire]
+	{
+	Chinese=真火;
+	}
+
+[Gatling Crossbow]
+	{
+	Chinese=格林機弩;
+	}
+
+[Ghost of Garacaius]
+	{
+	Chinese=加拉凱烏斯之魂;
+	}
+
+[Supernatural Staff]
+	{
+	Chinese=靈異法杖;
+	}
+
+[Earthquakes]
+	{
+	Chinese=地震;
+	}
+
+[Ice Storms]
+	{
+	Chinese=冰風暴;
+	}
+
+[Iron Clad]
+	{
+	Chinese=鐵甲艦;
+	}
+
+[Mana Refinery]
+	{
+	Chinese=法力精煉廠;
+	}
+
+[Mana Amplifier]
+	{
+	Chinese=法力增幅器;
+	}
+
+[Mechanic]
+	{
+	Chinese=機械師;
+	}
+
+[Freeze Beam]
+	{
+	Chinese=冰凍光束;
+	}
+
+[Navy Yard]
+	{
+	Chinese=海軍船塢;
+	}
+
+[Prismatic Mirror]
+	{
+	Chinese=稜鏡;
+	}
+
+[Lightbeam]
+	{
+	Chinese=光束;
+	}
+
+[Sage]
+	{
+	Chinese=賢者;
+	}
+
+[Energy Blast]
+	{
+	Chinese=能量衝擊;
+	}
+
+[Shock Trooper]
+	{
+	Chinese=突擊兵;
+	}
+
+[Smithy]
+	{
+	Chinese=鐵匠鋪;
+	}
+
+[Stern Wheeler]
+	{
+	Chinese=明輪船;
+	}
+
+[Submersible]
+	{
+	Chinese=潛水艇;
+	}
+
+[Marine Mortar]
+	{
+	Chinese=艦載臼炮;
+	}
+
+[Tortoise]
+	{
+	Chinese=陸龜;
+	}
+
+[Claws]
+	{
+	Chinese=利爪;
+	}
+
+[Tusks]
+	{
+	Chinese=獠牙;
+	}
+
+[Arms]
+	{
+	Chinese=雙臂;
+	}
+
+[Sea Serpent]
+	{
+	Chinese=大海蛇;
+	}
+
+[Mummy]
+	{
+	Chinese=木乃伊;
+	}
+
+[Fist]
+	{
+	Chinese=拳頭;
+	}
+
+[Teeth]
+	{
+	Chinese=牙齒;
+	}
+
+[Staff]
+	{
+	Chinese=法杖;
+	}
+
+[Dagger]
+	{
+	Chinese=匕首;
+	}
+
+[Hoe]
+	{
+	Chinese=鋤頭;
+	}
+
+[Chains]
+	{
+	Chinese=鎖鏈;
+	}
+
+[Gibberish]
+	{
+	Chinese=胡言亂語;
+	}
+
+[Axe]
+	{
+	Chinese=斧頭;
+	}
+
+[Fallen Angel]
+	{
+	Chinese=墮落天使;
+	}
+
+[Death Sword]
+	{
+	Chinese=死亡之劍;
+	}
+
+[Wrath]
+	{
+	Chinese=怒火;
+	}
+
+[Flame Arrow]
+	{
+	Chinese=火焰箭;
+	}
+
+[Egg Bomb]
+	{
+	Chinese=蛋形炸彈;
+	}
+
+[fireball]
+	{
+	Chinese=火球;
+	}
+
+[Fireball]
+	{
+	Chinese=火球;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Chinese=洛肯教團船;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Chinese=幽暗火球;
+	}
+
+[Claws of Belial]
+	{
+	Chinese=彼列之爪;
+	}
+
+[Fire Vortex]
+	{
+	Chinese=烈焰渦流;
+	}
+
+[Swinging Melee]
+	{
+	Chinese=揮砍;
+	}
+
+[Heligrin]
+	{
+	Chinese=赫利格林;
+	}
+
+[Kamikaze Rat]
+	{
+	Chinese=自爆鼠;
+	}
+
+[Bite]
+	{
+	Chinese=撕咬;
+	}
+
+[fire_breath]
+	{
+	Chinese=火焰吐息;
+	}
+
+[Death Aura]
+	{
+	Chinese=死亡光環;
+	}
+
+[lightning]
+	{
+	Chinese=閃電;
+	}
+
+[Ghost Cannon]
+	{
+	Chinese=幽靈加農炮;
+	}
+
+[Mean Swordy]
+	{
+	Chinese=凶惡小劍;
+	}
+
+[Knuckle Samwich]
+	{
+	Chinese=拳頭三明治;
+	}
+
+[Bolt]
+	{
+	Chinese=弩箭;
+	}
+
+[dropped cannonball of love]
+	{
+	Chinese=掉落的愛心炮彈;
+	}
+
+[Axe/Sword]
+	{
+	Chinese=斧/劍;
+	}
+
+[harpoon]
+	{
+	Chinese=魚叉;
+	}
+
+[Trident of the Angel]
+	{
+	Chinese=天使三叉戟;
+	}
+
+[Water Vortex]
+	{
+	Chinese=水之漩渦;
+	}
+
+[Spear]
+	{
+	Chinese=長矛;
+	}
+
+[Trident]
+	{
+	Chinese=三叉戟;
+	}
+
+[Musket]
+	{
+	Chinese=火槍;
+	}
+
+[Rocky in the Sky]
+	{
+	Chinese=天上飛石;
+	}
+
+[arrow]
+	{
+	Chinese=箭;
+	}
+
+[trebuchet]
+	{
+	Chinese=重型拋石機;
+	}
+
+[Individual Turn To Stone]
+	{
+	Chinese=單體石化術;
+	}
+
+[Flying Stones]
+	{
+	Chinese=飛石;
+	}
+
+[Dead Guy Bone]
+	{
+	Chinese=死人骨頭;
+	}
+
+[Hurricane]
+	{
+	Chinese=颶風;
+	}
+
+[Throwing spear]
+	{
+	Chinese=投矛;
+	}
+
+[Whip]
+	{
+	Chinese=鞭子;
+	}
+
+[bolo]
+	{
+	Chinese=流星索;
+	}
+
+[South Paw Sally]
+	{
+	Chinese=左撇子莎莉;
+	}
+
+[spear]
+	{
+	Chinese=長矛;
+	}
+
+[Axe Thingy]
+	{
+	Chinese=斧頭之類;
+	}
+
+[Blade]
+	{
+	Chinese=利刃;
+	}
+
+[Aramon]
+	{
+	Chinese=阿拉蒙;
+	}
+
+[Taros]
+	{
+	Chinese=塔羅斯;
+	}
+
+[Veruna]
+	{
+	Chinese=維魯納;
+	}
+
+[Zhon]
+	{
+	Chinese=佐恩;
+	}
+
+[Creon]
+	{
+	Chinese=克里昂;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Chinese=廢棄的馬車;
+	}
+
+[Ancient Temple]
+	{
+	Chinese=古神殿;
+	}
+
+[Bonfire]
+	{
+	Chinese=篝火;
+	}
+
+[Building]
+	{
+	Chinese=建築;
+	}
+
+[Cart]
+	{
+	Chinese=馬車;
+	}
+
+[Cheese Factory]
+	{
+	Chinese=奶酪工廠;
+	}
+
+[Corn Stalks]
+	{
+	Chinese=玉米稈;
+	}
+
+[Damaged Building]
+	{
+	Chinese=受損的建築;
+	}
+
+[Damaged Factory]
+	{
+	Chinese=受損的工廠;
+	}
+
+[Damaged Impaler]
+	{
+	Chinese=受損的刺刑樁;
+	}
+
+[Damaged Prison]
+	{
+	Chinese=受損的監獄;
+	}
+
+[Damaged Temple]
+	{
+	Chinese=受損的神殿;
+	}
+
+[Damaged Tent]
+	{
+	Chinese=受損的帳篷;
+	}
+
+[Damaged Tower]
+	{
+	Chinese=受損的塔樓;
+	}
+
+[Damaged Wall]
+	{
+	Chinese=受損的城牆;
+	}
+
+[Dead Fern]
+	{
+	Chinese=枯萎的蕨類;
+	}
+
+[Dead Groundcover]
+	{
+	Chinese=枯萎的地被植物;
+	}
+
+[Dead Ivy]
+	{
+	Chinese=枯萎的常春藤;
+	}
+
+[Dead Lettuce]
+	{
+	Chinese=枯萎的萵苣;
+	}
+
+[Dead Plant]
+	{
+	Chinese=枯萎的植物;
+	}
+
+[Dead Tree]
+	{
+	Chinese=枯樹;
+	}
+
+[Debris]
+	{
+	Chinese=殘片;
+	}
+
+[Desert Fern]
+	{
+	Chinese=沙漠蕨;
+	}
+
+[Destroyed Building]
+	{
+	Chinese=被毀的建築;
+	}
+
+[Destroyed Cart]
+	{
+	Chinese=被毀的馬車;
+	}
+
+[Destroyed Crops]
+	{
+	Chinese=被毀的莊稼;
+	}
+
+[Destroyed Gibbet]
+	{
+	Chinese=被毀的絞刑架;
+	}
+
+[Destroyed Hovel]
+	{
+	Chinese=被毀的陋屋;
+	}
+
+[Destroyed Hut]
+	{
+	Chinese=被毀的小屋;
+	}
+
+[Destroyed Impaler]
+	{
+	Chinese=被毀的刺刑樁;
+	}
+
+[Destroyed Lamp]
+	{
+	Chinese=被毀的燈;
+	}
+
+[Destroyed Plant]
+	{
+	Chinese=被毀的植物;
+	}
+
+[Destroyed Shed]
+	{
+	Chinese=被毀的棚屋;
+	}
+
+[Destroyed Stocks]
+	{
+	Chinese=被毀的枷刑架;
+	}
+
+[Destroyed Tent]
+	{
+	Chinese=被毀的帳篷;
+	}
+
+[Destroyed Tomb]
+	{
+	Chinese=被毀的陵墓;
+	}
+
+[Dock]
+	{
+	Chinese=碼頭;
+	}
+
+[Fence]
+	{
+	Chinese=柵欄;
+	}
+
+[Fir Tree]
+	{
+	Chinese=冷杉;
+	}
+
+[Fire Ring]
+	{
+	Chinese=火圈;
+	}
+
+[Fountain]
+	{
+	Chinese=噴泉;
+	}
+
+[Gibbet]
+	{
+	Chinese=絞刑架;
+	}
+
+[Granary]
+	{
+	Chinese=糧倉;
+	}
+
+[Grass]
+	{
+	Chinese=草;
+	}
+
+[Groundcover]
+	{
+	Chinese=地被植物;
+	}
+
+[Guillotine]
+	{
+	Chinese=斷頭臺;
+	}
+
+[Haystack]
+	{
+	Chinese=乾草堆;
+	}
+
+[House]
+	{
+	Chinese=房屋;
+	}
+
+[Hovel]
+	{
+	Chinese=陋屋;
+	}
+
+[Hut]
+	{
+	Chinese=小屋;
+	}
+
+[Impaler]
+	{
+	Chinese=刺刑樁;
+	}
+
+[Ivy]
+	{
+	Chinese=常春藤;
+	}
+
+[Kandran Ruins]
+	{
+	Chinese=坎德蘭遺跡;
+	}
+
+[Kandran Tomb]
+	{
+	Chinese=坎德蘭陵墓;
+	}
+
+[Lamp]
+	{
+	Chinese=燈;
+	}
+
+[Lettuce]
+	{
+	Chinese=萵苣;
+	}
+
+[Pillaged House]
+	{
+	Chinese=遭劫的房屋;
+	}
+
+[Plant]
+	{
+	Chinese=植物;
+	}
+
+[Plundered Building]
+	{
+	Chinese=遭劫的建築;
+	}
+
+[Plundered Factory]
+	{
+	Chinese=遭劫的工廠;
+	}
+
+[Prison]
+	{
+	Chinese=監獄;
+	}
+
+[Pumpkin Patch]
+	{
+	Chinese=南瓜田;
+	}
+
+[Pumpkins]
+	{
+	Chinese=南瓜;
+	}
+
+[Ransacked Building]
+	{
+	Chinese=遭劫的建築;
+	}
+
+[Rock]
+	{
+	Chinese=岩石;
+	}
+
+[Rubble]
+	{
+	Chinese=碎石;
+	}
+
+[Ruined Building]
+	{
+	Chinese=殘破的建築;
+	}
+
+[Ruined Fence]
+	{
+	Chinese=殘破的柵欄;
+	}
+
+[Ruined Fountain]
+	{
+	Chinese=殘破的噴泉;
+	}
+
+[Ruined Granary]
+	{
+	Chinese=殘破的糧倉;
+	}
+
+[Ruined Guillotine]
+	{
+	Chinese=殘破的斷頭臺;
+	}
+
+[Ruined Haystack]
+	{
+	Chinese=散亂的乾草堆;
+	}
+
+[Ruined House]
+	{
+	Chinese=殘破的房屋;
+	}
+
+[Ruined Hovel]
+	{
+	Chinese=殘破的陋屋;
+	}
+
+[Ruined Temple]
+	{
+	Chinese=殘破的神殿;
+	}
+
+[Ruined Well]
+	{
+	Chinese=殘破的水井;
+	}
+
+[Sacked Dock]
+	{
+	Chinese=遭劫的碼頭;
+	}
+
+[Sacked Granary]
+	{
+	Chinese=遭劫的糧倉;
+	}
+
+[Sacked House]
+	{
+	Chinese=遭劫的房屋;
+	}
+
+[Sacred Stone]
+	{
+	Chinese=聖石;
+	}
+
+[Sand]
+	{
+	Chinese=沙地;
+	}
+
+[Shed]
+	{
+	Chinese=棚屋;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Chinese=壓爛的南瓜;
+	}
+
+[Spire]
+	{
+	Chinese=尖岩;
+	}
+
+[Standing Stones]
+	{
+	Chinese=立石;
+	}
+
+[Stocks]
+	{
+	Chinese=枷刑架;
+	}
+
+[Temple of Anu]
+	{
+	Chinese=安努神殿;
+	}
+
+[Temple of Belial]
+	{
+	Chinese=彼列神殿;
+	}
+
+[Tent]
+	{
+	Chinese=帳篷;
+	}
+
+[Termite Mound]
+	{
+	Chinese=白蟻丘;
+	}
+
+[Tower]
+	{
+	Chinese=塔樓;
+	}
+
+[Tree]
+	{
+	Chinese=樹;
+	}
+
+[Wall]
+	{
+	Chinese=城牆;
+	}
+
+[Waves]
+	{
+	Chinese=海浪;
+	}
+
+[Well]
+	{
+	Chinese=水井;
+	}
+
+[Wretched Hovel]
+	{
+	Chinese=破敗的陋屋;
+	}
+
+[Frozen Archer]
+	{
+	Chinese=冰凍弓箭手;
+	}
+
+[Frozen Mage Archer]
+	{
+	Chinese=冰凍法師弓手;
+	}
+
+[Frozen Barbarian]
+	{
+	Chinese=冰凍野蠻人;
+	}
+
+[Frozen Builder]
+	{
+	Chinese=冰凍工匠;
+	}
+
+[Frozen Grenadier]
+	{
+	Chinese=冰凍擲彈兵;
+	}
+
+[Frozen Acolyte]
+	{
+	Chinese=冰凍侍僧;
+	}
+
+[Frozen Catapult]
+	{
+	Chinese=冰凍投石車;
+	}
+
+[Frozen Titan]
+	{
+	Chinese=冰凍泰坦;
+	}
+
+[Frozen Assassin]
+	{
+	Chinese=冰凍刺客;
+	}
+
+[Frozen Beast Rider]
+	{
+	Chinese=冰凍野獸騎手;
+	}
+
+[Stone Beast Rider]
+	{
+	Chinese=石化野獸騎手;
+	}
+
+[Frozen Engineer]
+	{
+	Chinese=冰凍工程師;
+	}
+
+[Stone Chief Engineer]
+	{
+	Chinese=石化總工程師;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Chinese=冰凍噴火戰車;
+	}
+
+[Stone Fire Wagon]
+	{
+	Chinese=石化噴火戰車;
+	}
+
+[Frozen Mechanic]
+	{
+	Chinese=冰凍機械師;
+	}
+
+[Stone Mechanic]
+	{
+	Chinese=石化機械師;
+	}
+
+[Frozen Trooper]
+	{
+	Chinese=冰凍突擊兵;
+	}
+
+[Stone Shock Trooper]
+	{
+	Chinese=石化突擊兵;
+	}
+
+[Frozen Cow]
+	{
+	Chinese=冰凍母牛;
+	}
+
+[Frozen Deer]
+	{
+	Chinese=冰凍鹿;
+	}
+
+[Frozen Tiger]
+	{
+	Chinese=冰凍劍齒虎;
+	}
+
+[Frozen Wolf]
+	{
+	Chinese=冰凍狼;
+	}
+
+[Frozen Boar]
+	{
+	Chinese=冰凍野豬;
+	}
+
+[Frozen Devourer]
+	{
+	Chinese=冰凍吞噬者;
+	}
+
+[Frozen Ghoul]
+	{
+	Chinese=冰凍食屍鬼;
+	}
+
+[Frozen Mummy]
+	{
+	Chinese=冰凍木乃伊;
+	}
+
+[Stone Mummy]
+	{
+	Chinese=石化木乃伊;
+	}
+
+[Frozen Alchemist]
+	{
+	Chinese=冰凍鍊金術士;
+	}
+
+[Frozen Ayla]
+	{
+	Chinese=冰凍艾拉;
+	}
+
+[Frozen Beggar]
+	{
+	Chinese=冰凍乞丐;
+	}
+
+[Frozen Farmer]
+	{
+	Chinese=冰凍農夫;
+	}
+
+[Frozen Heket]
+	{
+	Chinese=冰凍赫克特;
+	}
+
+[Frozen Hunter]
+	{
+	Chinese=冰凍獵人;
+	}
+
+[Frozen Leim]
+	{
+	Chinese=冰凍萊瑪爾;
+	}
+
+[Frozen Peasant]
+	{
+	Chinese=冰凍農民;
+	}
+
+[Frozen Prisoner]
+	{
+	Chinese=冰凍囚犯;
+	}
+
+[Frozen Refugee]
+	{
+	Chinese=冰凍難民;
+	}
+
+[Frozen Sailor]
+	{
+	Chinese=冰凍水手;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Chinese=冰凍店主;
+	}
+
+[Frozen Tribesman]
+	{
+	Chinese=冰凍部落民;
+	}
+
+[Frozen Skeleton]
+	{
+	Chinese=冰凍骷髏;
+	}
+
+[Frozen Rictus]
+	{
+	Chinese=冰凍獰笑者;
+	}
+
+[Frozen Blade Demon]
+	{
+	Chinese=冰凍刃魔;
+	}
+
+[Frozen Fire Demon]
+	{
+	Chinese=冰凍炎魔;
+	}
+
+[Stone Dark Hand]
+	{
+	Chinese=石化黑暗之手;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Chinese=冰凍自爆鼠;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Chinese=石化自爆鼠;
+	}
+
+[Frozen Lich]
+	{
+	Chinese=冰凍巫妖;
+	}
+
+[Frozen Fire Mage]
+	{
+	Chinese=冰凍火焰法師;
+	}
+
+[Frozen Mind Mage]
+	{
+	Chinese=冰凍心靈法師;
+	}
+
+[Frozen Fire Spout]
+	{
+	Chinese=冰凍噴火怪;
+	}
+
+[Frozen Dark Mason]
+	{
+	Chinese=冰凍黑暗石匠;
+	}
+
+[Frozen Witch]
+	{
+	Chinese=冰凍女巫;
+	}
+
+[Frozen Zombie]
+	{
+	Chinese=冰凍殭屍;
+	}
+
+[Frozen Crossbowman]
+	{
+	Chinese=冰凍弩手;
+	}
+
+[Frozen Ballista]
+	{
+	Chinese=冰凍弩炮;
+	}
+
+[Frozen Berserker]
+	{
+	Chinese=冰凍狂戰士;
+	}
+
+[Frozen Centaur]
+	{
+	Chinese=冰凍半人馬;
+	}
+
+[Frozen Priestess]
+	{
+	Chinese=冰凍女祭司;
+	}
+
+[Frozen Priest]
+	{
+	Chinese=冰凍祭司;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Chinese=冰凍人魚戰士;
+	}
+
+[Frozen Musketeer]
+	{
+	Chinese=冰凍火槍手;
+	}
+
+[Frozen Orm]
+	{
+	Chinese=冰凍蠕蟲;
+	}
+
+[Frozen Basilisk]
+	{
+	Chinese=冰凍蛇怪;
+	}
+
+[Frozen Goblin]
+	{
+	Chinese=冰凍哥布林;
+	}
+
+[Frozen Handler]
+	{
+	Chinese=冰凍牧獸人;
+	}
+
+[Frozen Beast Lord]
+	{
+	Chinese=冰凍獸王;
+	}
+
+[Frozen Orc]
+	{
+	Chinese=冰凍獸人;
+	}
+
+[Frozen Shaman]
+	{
+	Chinese=冰凍薩滿;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Chinese=冰凍沼澤獸;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Chinese=冰凍馴獸師;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Chinese=冰凍幽靈狼;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Chinese=石化部落狼;
+	}
+
+[Jungle Sound]
+	{
+	Chinese=叢林音效;
+	}
+
+[Seatown Sound]
+	{
+	Chinese=海濱城鎮音效;
+	}
+
+[Spooky Sound]
+	{
+	Chinese=陰森音效;
+	}
+
+[Town Sound]
+	{
+	Chinese=城鎮音效;
+	}
+
+[Waves Sound]
+	{
+	Chinese=海浪音效;
+	}
+
+[Wind Sound]
+	{
+	Chinese=風聲音效;
+	}
+
+[Woodland Sound]
+	{
+	Chinese=林地音效;
+	}
+
+[Stalagmite]
+	{
+	Chinese=石筍;
+	}
+
+[Chest of Gold]
+	{
+	Chinese=一箱黃金;
+	}
+
+[Automaton Corpse]
+	{
+	Chinese=自動人偶殘骸;
+	}
+
+[Beast Rider Corpse]
+	{
+	Chinese=野獸騎手屍體;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Chinese=總工程師屍體;
+	}
+
+[Mechanic Corpse]
+	{
+	Chinese=機械師屍體;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Chinese=大海蛇屍骸;
+	}
+
+[Mummy Corpse]
+	{
+	Chinese=木乃伊屍體;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Chinese=海影號殘骸;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Chinese=死寂的特什之心;
+	}
+
+[Helagrin Corpse]
+	{
+	Chinese=赫利格林屍體;
+	}
+
+[Centaur Corpse]
+	{
+	Chinese=半人馬屍體;
+	}
+
+[Palace]
+	{
+	Chinese=宮殿;
+	}
+
+[Damaged Palace]
+	{
+	Chinese=受損的宮殿;
+	}
+
+[Destroyed Palace]
+	{
+	Chinese=被毀的宮殿;
+	}
+
+[Great Hall]
+	{
+	Chinese=大廳;
+	}
+
+[Damaged Great Hall]
+	{
+	Chinese=受損的大廳;
+	}
+
+[Destroyed Great Hall]
+	{
+	Chinese=被毀的大廳;
+	}
+
+[Senate]
+	{
+	Chinese=元老院;
+	}
+
+[Damaged Senate]
+	{
+	Chinese=受損的元老院;
+	}
+
+[Destroyed Senate]
+	{
+	Chinese=被毀的元老院;
+	}
+
+[Institute]
+	{
+	Chinese=研究院;
+	}
+
+[Damaged Institute]
+	{
+	Chinese=受損的研究院;
+	}
+
+[Destroyed Institute]
+	{
+	Chinese=被毀的研究院;
+	}
+
+[Coliseum]
+	{
+	Chinese=競技場;
+	}
+
+[Damaged Coliseum]
+	{
+	Chinese=受損的競技場;
+	}
+
+[Destroyed Coliseum]
+	{
+	Chinese=被毀的競技場;
+	}
+
+[Observatory]
+	{
+	Chinese=天文臺;
+	}
+
+[Hurt Observatory]
+	{
+	Chinese=受損的天文臺;
+	}
+
+[Ruined Observatory]
+	{
+	Chinese=殘破的天文臺;
+	}
+
+[Embassy]
+	{
+	Chinese=使館;
+	}
+
+[Damaged Embassy]
+	{
+	Chinese=受損的使館;
+	}
+
+[Destroyed Embassy]
+	{
+	Chinese=被毀的使館;
+	}
+
+[Stable]
+	{
+	Chinese=馬廄;
+	}
+
+[Ruined Stable]
+	{
+	Chinese=殘破的馬廄;
+	}
+
+[Manor]
+	{
+	Chinese=莊園;
+	}
+
+[Ruined Manor]
+	{
+	Chinese=殘破的莊園;
+	}
+
+[Villa]
+	{
+	Chinese=別墅;
+	}
+
+[Destroyed Villa]
+	{
+	Chinese=被毀的別墅;
+	}
+
+[Destroyed House]
+	{
+	Chinese=被毀的房屋;
+	}
+
+[Distillery]
+	{
+	Chinese=釀酒廠;
+	}
+
+[Ruined Distillery]
+	{
+	Chinese=殘破的釀酒廠;
+	}
+
+[Extractor]
+	{
+	Chinese=萃取器;
+	}
+
+[Destroyed Extractor]
+	{
+	Chinese=被毀的萃取器;
+	}
+
+[Refinery]
+	{
+	Chinese=精煉廠;
+	}
+
+[Destroyed Refinery]
+	{
+	Chinese=被毀的精煉廠;
+	}
+
+[Argus Generator]
+	{
+	Chinese=阿爾戈斯發電機;
+	}
+
+[Destroyed Generator]
+	{
+	Chinese=被毀的發電機;
+	}
+
+[Ruined Cart]
+	{
+	Chinese=殘破的馬車;
+	}
+
+[Destroyed Fence]
+	{
+	Chinese=被毀的柵欄;
+	}
+
+[Ruined Shed]
+	{
+	Chinese=殘破的棚屋;
+	}
+
+[Tomb of Garacaius]
+	{
+	Chinese=加拉凱烏斯之墓;
+	}
+
+[waves]
+	{
+	Chinese=海浪;
+	}
+
+[Kandran Altar]
+	{
+	Chinese=坎德蘭祭壇;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Chinese=遊戲名稱;
+	}
+
+[BYName]
+	{
+	Chinese=名稱;
+	}
+
+[BYGame Continues]
+	{
+	Chinese=遊戲繼續;
+	}
+
+[BYGame Ends]
+	{
+	Chinese=遊戲結束;
+	}
+
+[BYPassword]
+	{
+	Chinese=密碼;
+	}
+
+[BYKills]
+	{
+	Chinese=擊殺;
+	}
+
+[BYLosses]
+	{
+	Chinese=損失;
+	}
+
+[BYPlayer]
+	{
+	Chinese=玩家;
+	}
+
+[BYGame]
+	{
+	Chinese=遊戲;
+	}
+
+[BYStatus]
+	{
+	Chinese=狀態;
+	}
+
+[BYHouse]
+	{
+	Chinese=家族;
+	}
+
+[BYPlayer Name]
+	{
+	Chinese=玩家名稱;
+	}
+
+[BYHost a Game]
+	{
+	Chinese=主持遊戲;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Chinese=Mplayer.com上的免費網際網路對戰;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Chinese=更新測試失敗。錯誤：%d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Chinese=無法啟動驗證。;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Chinese=需要 %3.1fM 位元組空間，所在磁碟機：%c:;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Chinese=有可用更新（%3.1fM 位元組）;
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Chinese=無法開始更新。錯誤：%d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Chinese=無法啟動完整更新;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Chinese=ResetLocalVerifies失敗。錯誤：%d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Chinese=內部錯誤。;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Chinese=需要進行完整更新;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Chinese=自動重新啟動仍在執行。;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Chinese=更新出現嚴重問題。可能需要重新安裝。請造訪www.cavedog.com/boneyards/support。;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Chinese=“DLL載入失敗”;
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Chinese=版本 %d 的介面比 %s（版本 %d）更新;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Chinese=更新程式自身無法更新（版本）。;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Chinese=更新程式自身無法更新（套件名稱）。;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Chinese=更新程式自身無法更新（套件版本）。;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Chinese=缺少DLL：%s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Chinese=無法載入DLL：%s（錯誤代碼 = %xh）;
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Chinese=更新套件錯誤 %ld：%s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Chinese=移動錯誤 %d：%s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Chinese=傳輸錯誤 %d：%s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Chinese=打開錯誤 %d：%s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Chinese=驗證錯誤 %d：%s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Chinese=無法打開來源：%s;
+	}
+
+[READING_METAMAP...]
+	{
+	Chinese=正在讀取metamap……;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Chinese=正在傳輸（大小未知）;
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Chinese=正在傳輸（%ld 位元組）;
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Chinese=%s（%ld 位元組）;
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Chinese=正在處理 %ld 位元組（%s）;
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Chinese=已完成 %ld%%（%s）;
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Chinese=磁碟機 %c 磁碟空間不足。;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Chinese=磁碟空間不足;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Chinese=處理錯誤 %d：%s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Chinese=警告（代碼 %d）：%s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Chinese=正在連接 %s:%ld;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Chinese=正在連接 %s;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Chinese=你似乎沒有連接到網際網路。如果確定已連接，請按“是”繼續。;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Chinese=等待創建者初始化逾時。;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Chinese=使用者名稱無效（過長）：%s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Chinese=已向 %s 發送傳呼。;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Chinese=已向 %s 發送傳呼（內容已截斷）。;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Chinese=只有從Boneyards啟動遊戲才能使用傳呼命令。;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Chinese=傳呼命令格式：+page <使用者> <文字>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Chinese=連接DirectPlay大廳逾時！;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Chinese=無法初始化外部成績報告。錯誤 %d。;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Chinese=下載失敗，正在離開;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Chinese=Direct Play添加新玩家失敗。建議返回上一介面並重新加入遊戲。;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Chinese=Direct Play添加新玩家失敗。建議返回上一介面並重新創建遊戲。;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Chinese=正在等待主持者。\n\n按“確定”取消等待。;
+	}
+
+[Accept All]
+	{
+	Chinese=全部接受;
+	}
+
+[Reject All]
+	{
+	Chinese=全部拒絕;
+	}
+
+[Game Type]
+	{
+	Chinese=遊戲類型;
+	}
+
+[Players Connected]
+	{
+	Chinese=已連接的玩家;
+	}
+
+[Number of Players]
+	{
+	Chinese=玩家人數;
+	}
+
+[On Monarch Death]
+	{
+	Chinese=君主陣亡時;
+	}
+
+[Novice]
+	{
+	Chinese=新手;
+	}
+
+[Seasoned]
+	{
+	Chinese=老手;
+	}
+
+[Expert]
+	{
+	Chinese=高手;
+	}
+
+[Password (optional)]
+	{
+	Chinese=密碼（選填）;
+	}
+
+[Player Skill]
+	{
+	Chinese=玩家水準;
+	}
+
+[On Monarch Death:]
+	{
+	Chinese=君主陣亡時：;
+	}
+
+[Public Chat]
+	{
+	Chinese=公共聊天;
+	}
+
+[In Gathering]
+	{
+	Chinese=所在集會;
+	}
+
+[Order of Honor]
+	{
+	Chinese=榮譽騎士團;
+	}
+
+[Council of Terror]
+	{
+	Chinese=恐怖議會;
+	}
+
+[Login Password]
+	{
+	Chinese=登入密碼;
+	}
+
+[Email Address]
+	{
+	Chinese=電子郵件地址;
+	}
+
+[Unfiltered]
+	{
+	Chinese=不過濾;
+	}
+
+[Houses of]
+	{
+	Chinese=家族陣營;
+	}
+
+[Less than]
+	{
+	Chinese=少於;
+	}
+
+[Greater than]
+	{
+	Chinese=多於;
+	}
+
+[Members]
+	{
+	Chinese=成員;
+	}
+
+[Win %]
+	{
+	Chinese=勝率 %;
+	}
+
+[Stability]
+	{
+	Chinese=穩定度;
+	}
+
+[Wins]
+	{
+	Chinese=勝場;
+	}
+
+[Terror]
+	{
+	Chinese=恐怖;
+	}
+
+[Honor]
+	{
+	Chinese=榮譽;
+	}
+
+[Gathering Name]
+	{
+	Chinese=集會名稱;
+	}
+
+[Description of Gathering]
+	{
+	Chinese=集會說明;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Chinese=自訂集會至少要有一名玩家。空無一人的集會需要重新創建。;
+	}
+
+[House Creed]
+	{
+	Chinese=家族信條;
+	}
+
+[Orders of the Day]
+	{
+	Chinese=今日軍令;
+	}
+
+[Creed]
+	{
+	Chinese=信條;
+	}
+
+[Optional]
+	{
+	Chinese=選填;
+	}
+
+[House Description]
+	{
+	Chinese=家族說明;
+	}
+
+[Contact Information]
+	{
+	Chinese=聯絡方式;
+	}
+
+[Find Closest Match]
+	{
+	Chinese=尋找最接近的相符項;
+	}
+
+[Previous]
+	{
+	Chinese=上一頁;
+	}
+
+[Next]
+	{
+	Chinese=下一頁;
+	}
+
+[Icon]
+	{
+	Chinese=圖示;
+	}
+
+[Icon Color]
+	{
+	Chinese=圖示顏色;
+	}
+
+[Secondary Color]
+	{
+	Chinese=次要顏色;
+	}
+
+[Primary Color]
+	{
+	Chinese=主要顏色;
+	}
+
+[Shield]
+	{
+	Chinese=盾牌;
+	}
+
+[House Name]
+	{
+	Chinese=家族名稱;
+	}
+
+[Exit Boneyards]
+	{
+	Chinese=離開Boneyards;
+	}
+
+[Darien Crusades]
+	{
+	Chinese=達里恩遠征;
+	}
+
+[War Room]
+	{
+	Chinese=作戰室;
+	}
+
+[News and Information]
+	{
+	Chinese=新聞與資訊;
+	}
+
+[Quickplay]
+	{
+	Chinese=快速遊戲;
+	}
+
+[Boneyards Help]
+	{
+	Chinese=Boneyards說明;
+	}
+
+[Search]
+	{
+	Chinese=搜尋;
+	}
+
+[Help]
+	{
+	Chinese=說明;
+	}
+
+[Crusades War Room]
+	{
+	Chinese=遠征作戰室;
+	}
+
+[Member List]
+	{
+	Chinese=成員列表;
+	}
+
+[House Overview]
+	{
+	Chinese=家族概覽;
+	}
+
+[Members Online]
+	{
+	Chinese=線上成員;
+	}
+
+[Members Pending]
+	{
+	Chinese=待核准成員;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Chinese=你還不是任何家族的成員。你必須加入現有的家族，或創建自己的家族，才能進入家族區。;
+	}
+
+[Take me to:]
+	{
+	Chinese=帶我前往：;
+	}
+
+[Recruitment]
+	{
+	Chinese=招募;
+	}
+
+[Lists of Houses]
+	{
+	Chinese=家族列表;
+	}
+
+[Help on Houses]
+	{
+	Chinese=家族說明檔;
+	}
+
+[Create a House]
+	{
+	Chinese=創建家族;
+	}
+
+[Search String]
+	{
+	Chinese=搜尋內容;
+	}
+
+[Server]
+	{
+	Chinese=伺服器;
+	}
+
+[Register]
+	{
+	Chinese=註冊;
+	}
+
+[Guest Login]
+	{
+	Chinese=訪客登入;
+	}
+
+[Allow Persistant Units]
+	{
+	Chinese=允許持久單位;
+	}
+
+[Public War Room]
+	{
+	Chinese=公共作戰室;
+	}
+
+[House Information]
+	{
+	Chinese=家族資訊;
+	}
+
+[Territory Details]
+	{
+	Chinese=領地詳情;
+	}
+
+[Crusades Room]
+	{
+	Chinese=遠征房間;
+	}
+
+[Crusades Overview]
+	{
+	Chinese=遠征概覽;
+	}
+
+[Checking Crusade Status...]
+	{
+	Chinese=正在查詢遠征狀態……;
+	}
+
+[Territory Name]
+	{
+	Chinese=領地名稱;
+	}
+
+[Players in Chat:]
+	{
+	Chinese=聊天中的玩家：;
+	}
+
+[Games Forming:]
+	{
+	Chinese=組建中的遊戲：;
+	}
+
+[Games in Progress:]
+	{
+	Chinese=進行中的遊戲：;
+	}
+
+[Map Type:]
+	{
+	Chinese=地圖類型：;
+	}
+
+[Darien History]
+	{
+	Chinese=達里恩歷史;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Chinese=你即將離開達里恩遠征。確定要離開嗎？;
+	}
+
+[Don't show me this again.]
+	{
+	Chinese=不再顯示此提示。;
+	}
+
+[Done]
+	{
+	Chinese=完成;
+	}
+
+[People]
+	{
+	Chinese=玩家;
+	}
+
+[Gatherings]
+	{
+	Chinese=集會;
+	}
+
+[Battles]
+	{
+	Chinese=戰鬥;
+	}
+
+[Locator]
+	{
+	Chinese=定位;
+	}
+
+[Find Player/Game]
+	{
+	Chinese=尋找玩家/遊戲;
+	}
+
+[Create a Gathering]
+	{
+	Chinese=創建集會;
+	}
+
+[Page a Player]
+	{
+	Chinese=傳呼玩家;
+	}
+
+[Play]
+	{
+	Chinese=開始遊戲;
+	}
+
+[Pause]
+	{
+	Chinese=暫停;
+	}
+
+[News Article]
+	{
+	Chinese=新聞文章;
+	}
+
+[Ladders]
+	{
+	Chinese=排行榜;
+	}
+
+[News]
+	{
+	Chinese=新聞;
+	}
+
+[Profile]
+	{
+	Chinese=個人檔案;
+	}
+
+[Reply to Page]
+	{
+	Chinese=回覆傳呼;
+	}
+
+[Contact Info]
+	{
+	Chinese=聯絡方式;
+	}
+
+[Biography]
+	{
+	Chinese=個人簡介;
+	}
+
+[Edit Registration]
+	{
+	Chinese=編輯註冊資訊;
+	}
+
+[In Game Pages Ok]
+	{
+	Chinese=遊戲中接收傳呼;
+	}
+
+[Obscenity Filter On]
+	{
+	Chinese=開啟髒話過濾;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Chinese=本站收集的資訊僅供內部使用。Cavedog不會出售或散布你提供的資訊。;
+	}
+
+[CD Key]
+	{
+	Chinese=CD金鑰;
+	}
+
+[Boneyardian Update]
+	{
+	Chinese=Boneyards更新;
+	}
+
+[Cancel Update]
+	{
+	Chinese=取消更新;
+	}
+
+[Quick Play]
+	{
+	Chinese=快速遊戲;
+	}
+
+[Recipient]
+	{
+	Chinese=收件人;
+	}
+
+[Message]
+	{
+	Chinese=訊息;
+	}
+
+[Recipient of Message]
+	{
+	Chinese=訊息收件人;
+	}
+
+[Message to Send]
+	{
+	Chinese=要發送的訊息;
+	}
+
+[Page all House Members]
+	{
+	Chinese=傳呼全體家族成員;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Chinese=阿布納臺地;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Chinese=9 x 7，4人，32MB;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Chinese=9 x 7，2-4人，32MB;
+	}
+
+[adamantine gate]
+	{
+	Chinese=精金之門;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Chinese=6 x 6，2-4人，32MB;
+	}
+
+[aibel's seaport]
+	{
+	Chinese=艾貝爾海港;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Chinese=9 x 9，2-4人，32MB;
+	}
+
+[alchemist glen]
+	{
+	Chinese=鍊金術士幽谷;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Chinese=5 x 5，2人，32MB;
+	}
+
+[arches of zhon]
+	{
+	Chinese=佐恩拱門;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Chinese=12 x 10，2-6人，32MB;
+	}
+
+[barb coast]
+	{
+	Chinese=倒刺海岸;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Chinese=8 x 8，2人，32MB;
+	}
+
+[bay of mist]
+	{
+	Chinese=迷霧灣;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Chinese=14 x 14，2-4人，32MB;
+	}
+
+[bell toll]
+	{
+	Chinese=鐘鳴關卡;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Chinese=10 x 8，2-4人，32MB;
+	}
+
+[black forest]
+	{
+	Chinese=黑森林;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Chinese=8 x 8，2-4人，32MB;
+	}
+
+[blood feud]
+	{
+	Chinese=血仇;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Chinese=12 x 12，2-5人，32MB;
+	}
+
+[brandon's woods]
+	{
+	Chinese=布蘭登森林;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Chinese=7 x 7，2-4人，32MB;
+	}
+
+[burial mound]
+	{
+	Chinese=墓丘;
+	}
+
+[caer conlin]
+	{
+	Chinese=卡爾康林;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Chinese=11 x 11，2-4人，32MB;
+	}
+
+[canal crossing]
+	{
+	Chinese=運河渡口;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Chinese=10 x 10，2-4人，32MB;
+	}
+
+[canal walls]
+	{
+	Chinese=運河之牆;
+	}
+
+[cauldron waters]
+	{
+	Chinese=大釜湖;
+	}
+
+[clan village]
+	{
+	Chinese=氏族村莊;
+	}
+
+[crab cove]
+	{
+	Chinese=螃蟹灣;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Chinese=11 x 7，2-4人，32MB;
+	}
+
+[crash barrens]
+	{
+	Chinese=沉船荒原;
+	}
+
+[crossings]
+	{
+	Chinese=交匯之地;
+	}
+
+[cursed temple]
+	{
+	Chinese=詛咒神殿;
+	}
+
+[dancing river]
+	{
+	Chinese=舞之河;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Chinese=9 x 7，2人，32MB;
+	}
+
+[dan'gel ravine]
+	{
+	Chinese=丹吉爾峽谷;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Chinese=6 x 8，2-4人，32MB;
+	}
+
+[drake point]
+	{
+	Chinese=飛龍角;
+	}
+
+[dreadrock canal]
+	{
+	Chinese=恐岩運河;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Chinese=6 x 4，2人，32MB;
+	}
+
+[drialia's cliffs]
+	{
+	Chinese=德莉亞莉婭懸崖;
+	}
+
+[dry ring]
+	{
+	Chinese=乾涸之環;
+	}
+
+[east kaluen]
+	{
+	Chinese=東卡盧恩;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Chinese=12 x 12，2-4人，64MB;
+	}
+
+[edmont's field]
+	{
+	Chinese=埃德蒙特原野;
+	}
+
+[endocott isle]
+	{
+	Chinese=恩迪科特島;
+	}
+
+[ensign's lament]
+	{
+	Chinese=少尉哀歌;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Chinese=12 x 10，2-4人，32MB;
+	}
+
+[evergreen ridge]
+	{
+	Chinese=常青嶺;
+	}
+
+[extinct volcano]
+	{
+	Chinese=死火山;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Chinese=9 x 8，2-4人，32MB;
+	}
+
+[fallow fields]
+	{
+	Chinese=休耕地;
+	}
+
+[fel doom]
+	{
+	Chinese=費爾之殤;
+	}
+
+[fey citadel]
+	{
+	Chinese=妖精衛城;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Chinese=16 x 8，2人或2隊，64MB;
+	}
+
+[field of dasanko]
+	{
+	Chinese=達桑科原野;
+	}
+
+[fire ant field]
+	{
+	Chinese=火蟻原野;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Chinese=9 x 9，2-8人，32MB;
+	}
+
+[fossil cleft]
+	{
+	Chinese=化石裂谷;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Chinese=11 x 11，2-8人，32MB;
+	}
+
+[fountainhead]
+	{
+	Chinese=泉源;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Chinese=14 x 14，2-4人，64MB;
+	}
+
+[four barracks]
+	{
+	Chinese=四座兵營;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Chinese=15 x 16，2-4人，32MB;
+	}
+
+[gaerion wood]
+	{
+	Chinese=蓋里昂森林;
+	}
+
+[ghost shipping]
+	{
+	Chinese=幽靈航道;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Chinese=6 x 20，2-4人，32MB;
+	}
+
+[green island]
+	{
+	Chinese=綠島;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Chinese=6 x 6，2人，32MB;
+	}
+
+[greenstone point]
+	{
+	Chinese=綠石角;
+	}
+
+[greenwater]
+	{
+	Chinese=綠水;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Chinese=5 x 4，2-4人，32MB;
+	}
+
+[grimm farms]
+	{
+	Chinese=格林農場;
+	}
+
+[hall of heroes]
+	{
+	Chinese=英雄殿堂;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Chinese=10 x 11，2-4人，32MB;
+	}
+
+[hallowed river]
+	{
+	Chinese=聖河;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Chinese=6 x 16，2人，32MB;
+	}
+
+[hanging gardens]
+	{
+	Chinese=空中花園;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Chinese=8 x 12，2-4人，32MB;
+	}
+
+[harsh dunes]
+	{
+	Chinese=嚴酷沙丘;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Chinese=8 x 10，2-4人，32MB;
+	}
+
+[highland village]
+	{
+	Chinese=高地村莊;
+	}
+
+[hedgemaze]
+	{
+	Chinese=樹籬迷宮;
+	}
+
+[hillspire vista]
+	{
+	Chinese=尖丘遠眺;
+	}
+
+[human menagerie]
+	{
+	Chinese=人類動物園;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Chinese=7 x 9，2-4人，32MB;
+	}
+
+[Icy Peaks]
+	{
+	Chinese=冰封群峰;
+	}
+
+[ihom coast]
+	{
+	Chinese=伊霍姆海岸;
+	}
+
+[ill fens]
+	{
+	Chinese=惡沼;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Chinese=12 x 10，2人，32MB;
+	}
+
+[inclined forest]
+	{
+	Chinese=斜坡森林;
+	}
+
+[into the woods]
+	{
+	Chinese=走入森林;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Chinese=10 x 10，2-8人，32MB;
+	}
+
+[invasion bluffs]
+	{
+	Chinese=入侵崖;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Chinese=9 x 12，2人，32MB;
+	}
+
+[inwaari temple]
+	{
+	Chinese=因瓦里神殿;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Chinese=14 x 14，2-7人，64MB;
+	}
+
+[inzacata]
+	{
+	Chinese=因扎卡塔;
+	}
+
+[iobar's theatre]
+	{
+	Chinese=伊奧巴劇場;
+	}
+
+[irontaste lake]
+	{
+	Chinese=鐵味湖;
+	}
+
+[isle of sand]
+	{
+	Chinese=沙之島;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Chinese=9 x 6，2-3人，32MB;
+	}
+
+[ivy mountains]
+	{
+	Chinese=常春藤山脈;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Chinese=13 x 13，2-4人，32MB;
+	}
+
+[jungle adventure]
+	{
+	Chinese=叢林冒險;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Chinese=15 x 15，2-4人，64MB;
+	}
+
+[jungle hunt]
+	{
+	Chinese=叢林狩獵;
+	}
+
+[jungle island]
+	{
+	Chinese=叢林島;
+	}
+
+[kandran moat]
+	{
+	Chinese=坎德蘭護城河;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Chinese=12 x 12，2-4人，32MB;
+	}
+
+[kraken temple]
+	{
+	Chinese=海怪神殿;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Chinese=7 x 6，2-4人，32MB;
+	}
+
+[lantern district]
+	{
+	Chinese=燈火區;
+	}
+
+[lieber's project]
+	{
+	Chinese=利伯的工程;
+	}
+
+[living wastes]
+	{
+	Chinese=生者荒原;
+	}
+
+[lobster manor]
+	{
+	Chinese=龍蝦莊園;
+	}
+
+[loch brynn]
+	{
+	Chinese=布林湖;
+	}
+
+[long canal]
+	{
+	Chinese=長運河;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Chinese=7 x 18，2-6人，32MB;
+	}
+
+[lost river valley]
+	{
+	Chinese=失落河谷;
+	}
+
+[mana quarry]
+	{
+	Chinese=法力採石場;
+	}
+
+[manorhome]
+	{
+	Chinese=莊園宅邸;
+	}
+
+[marina largo]
+	{
+	Chinese=拉戈碼頭;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Chinese=16 x 9，2-4人，32MB;
+	}
+
+[marlok bay]
+	{
+	Chinese=馬洛克灣;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Chinese=15 x 15，2-4人，32MB;
+	}
+
+[mateo grasslands]
+	{
+	Chinese=馬特奧草原;
+	}
+
+[m'hari outskirts]
+	{
+	Chinese=姆哈里郊外;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Chinese=10 x 12，2-4人，64MB;
+	}
+
+[mithril run]
+	{
+	Chinese=秘銀礦脈;
+	}
+
+[mogrium mound]
+	{
+	Chinese=莫格里姆丘;
+	}
+
+[mountain madness]
+	{
+	Chinese=瘋狂群山;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Chinese=14 x 14，2-6人，32MB;
+	}
+
+[mountain temple]
+	{
+	Chinese=山中神殿;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Chinese=8 x 8，2-8人，32MB;
+	}
+
+[mud fern lakes]
+	{
+	Chinese=泥蕨湖;
+	}
+
+[mukiltrom valley]
+	{
+	Chinese=穆基爾特羅姆谷;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Chinese=6 x 10，2-4人，32MB;
+	}
+
+[narmer harbor]
+	{
+	Chinese=納爾邁港;
+	}
+
+[navigator island]
+	{
+	Chinese=領航者島;
+	}
+
+[neegam's pass]
+	{
+	Chinese=尼甘隘口;
+	}
+
+[new hindigal]
+	{
+	Chinese=新欣迪加爾;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Chinese=12 x 13，2-4人，32MB;
+	}
+
+[oggin landing]
+	{
+	Chinese=奧金灘;
+	}
+
+[oldhenge]
+	{
+	Chinese=古石陣;
+	}
+
+[oracle at pentus]
+	{
+	Chinese=彭圖斯神諭所;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Chinese=11 x 11，2-5人，32MB;
+	}
+
+[orc rocks]
+	{
+	Chinese=獸人岩;
+	}
+
+[overseer island]
+	{
+	Chinese=監工島;
+	}
+
+[overseer plateau]
+	{
+	Chinese=監工高原;
+	}
+
+[parched sea]
+	{
+	Chinese=焦渴之海;
+	}
+
+[path of pardu]
+	{
+	Chinese=帕爾杜之路;
+	}
+
+[peasant grove]
+	{
+	Chinese=農家小林;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Chinese=10 x 10，2-4人，64MB;
+	}
+
+[peninsular vina]
+	{
+	Chinese=維納半島;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Chinese=10 x 14，2-6人，32MB;
+	}
+
+[peream land]
+	{
+	Chinese=佩雷姆之地;
+	}
+
+[phantom crest]
+	{
+	Chinese=幻影峰;
+	}
+
+[plateau aerinarr]
+	{
+	Chinese=艾里納爾高原;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Chinese=10 x 8，2-3人，32MB;
+	}
+
+[precipices]
+	{
+	Chinese=絕壁;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Chinese=8 x 6，2-4人，32MB;
+	}
+
+[qinzi plazas]
+	{
+	Chinese=欽齊廣場;
+	}
+
+[quartz springs]
+	{
+	Chinese=石英泉;
+	}
+
+[red rivers]
+	{
+	Chinese=紅河;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Chinese=12 x 12，2-6人，32MB;
+	}
+
+[riverfork wood]
+	{
+	Chinese=岔河森林;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Chinese=7 x 7，2人，32MB;
+	}
+
+[riverlook]
+	{
+	Chinese=望河崖;
+	}
+
+[robber road]
+	{
+	Chinese=強盜之路;
+	}
+
+[rump's roost]
+	{
+	Chinese=朗普之巢;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Chinese=11 x 8，2-6人，32MB;
+	}
+
+[rynn's valley]
+	{
+	Chinese=萊恩谷;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Chinese=15 x 6，2人，32MB;
+	}
+
+[salt pillars]
+	{
+	Chinese=鹽柱;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Chinese=10 x 6，2人，32MB;
+	}
+
+[sandy shore]
+	{
+	Chinese=沙岸;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Chinese=8 x 5，2人，32MB;
+	}
+
+[sardonic isles]
+	{
+	Chinese=譏嘲群島;
+	}
+
+[savage isle]
+	{
+	Chinese=蠻荒島;
+	}
+
+[scribe's slough]
+	{
+	Chinese=抄寫員泥沼;
+	}
+
+[sea castle]
+	{
+	Chinese=海上城堡;
+	}
+
+[sea snake]
+	{
+	Chinese=海蛇島;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Chinese=15 x 15，2-6人，32MB;
+	}
+
+[seas of flame]
+	{
+	Chinese=烈焰之海;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Chinese=9 x 10，2-4人，32MB;
+	}
+
+[seygon canal]
+	{
+	Chinese=塞貢運河;
+	}
+
+[shiaugh lakes]
+	{
+	Chinese=希奧湖群;
+	}
+
+[shifting sands]
+	{
+	Chinese=流沙;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Chinese=5 x 7，2人，32MB;
+	}
+
+[sinibad's cove]
+	{
+	Chinese=西尼巴德灣;
+	}
+
+[siren rocks]
+	{
+	Chinese=海妖岩;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Chinese=14 x 12，2-5人，32MB;
+	}
+
+[slaver den]
+	{
+	Chinese=奴隸販子巢穴;
+	}
+
+[soulspit]
+	{
+	Chinese=唾魂崖;
+	}
+
+[sparkly bay]
+	{
+	Chinese=閃光灣;
+	}
+
+[spectre keep]
+	{
+	Chinese=幽魂主堡;
+	}
+
+[still lake]
+	{
+	Chinese=靜湖;
+	}
+
+[stone baths]
+	{
+	Chinese=巨石浴場;
+	}
+
+[streets of pain]
+	{
+	Chinese=痛苦街巷;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Chinese=4 x 7，2人，32MB;
+	}
+
+[syphon channels]
+	{
+	Chinese=虹吸水道;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Chinese=16 x 16，2-6人，64MB;
+	}
+
+[talgath's toll]
+	{
+	Chinese=塔爾加斯關卡;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Chinese=9 x 8，2-6人，32MB;
+	}
+
+[tartaglia narrows]
+	{
+	Chinese=塔塔利亞海峽;
+	}
+
+[tarza's river]
+	{
+	Chinese=塔爾扎河;
+	}
+
+[temple of blood]
+	{
+	Chinese=鮮血神殿;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Chinese=僅限多人腳本遊戲;
+	}
+
+[tenfinger road]
+	{
+	Chinese=十指路;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Chinese=12 x 9，2-4人，32MB;
+	}
+
+[terror hamlet]
+	{
+	Chinese=恐怖小村;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Chinese=7 x 7，2-4人，64MB;
+	}
+
+[terror town]
+	{
+	Chinese=恐怖鎮;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Chinese=9 x 9，2-4人，96MB;
+	}
+
+[the glavnos]
+	{
+	Chinese=格拉夫諾斯;
+	}
+
+[the lochs]
+	{
+	Chinese=群湖;
+	}
+
+[the magic knot]
+	{
+	Chinese=魔法結;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Chinese=5 x 5，2-4人，32MB;
+	}
+
+[the muldoons]
+	{
+	Chinese=穆爾敦群島;
+	}
+
+[the quandary]
+	{
+	Chinese=兩難之地;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Chinese=14 x 10，2-3人，32MB;
+	}
+
+[the sea wood]
+	{
+	Chinese=海林;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Chinese=10 x 8，2-5人，32MB;
+	}
+
+[the vault]
+	{
+	Chinese=秘庫;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Chinese=7 x 10，2人，32MB;
+	}
+
+[theatre of cruelty]
+	{
+	Chinese=殘酷劇場;
+	}
+
+[thorn boscage]
+	{
+	Chinese=荊棘密林;
+	}
+
+[three jewels]
+	{
+	Chinese=三顆寶石;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Chinese=20 x 20，2-4人，32MB;
+	}
+
+[toad river]
+	{
+	Chinese=蟾蜍河;
+	}
+
+[treehenge]
+	{
+	Chinese=巨木陣;
+	}
+
+[tribal shores]
+	{
+	Chinese=部落海岸;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Chinese=10 x 12，2-4人，32MB;
+	}
+
+[tribelands]
+	{
+	Chinese=部落之地;
+	}
+
+[troubled waters]
+	{
+	Chinese=動盪之水;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Chinese=5 x 4，2人，32MB;
+	}
+
+[twisted grove]
+	{
+	Chinese=扭曲林地;
+	}
+
+[twitching rock]
+	{
+	Chinese=抽搐岩;
+	}
+
+[two sins]
+	{
+	Chinese=雙罪;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Chinese=9 x 13，2人，32MB;
+	}
+
+[ulasem]
+	{
+	Chinese=烏拉塞姆;
+	}
+
+[unholy purpose]
+	{
+	Chinese=邪惡意圖;
+	}
+
+[urban riverside]
+	{
+	Chinese=河畔城鎮;
+	}
+
+[valysia city]
+	{
+	Chinese=瓦利西亞城;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Chinese=15 x 15，2-8人，96MB;
+	}
+
+[verdun cliffs]
+	{
+	Chinese=凡爾登懸崖;
+	}
+
+[volcanic isles]
+	{
+	Chinese=火山群島;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Chinese=16 x 16，2人，32MB;
+	}
+
+[volcanic stone]
+	{
+	Chinese=火山岩;
+	}
+
+[voyager isles]
+	{
+	Chinese=旅者群島;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Chinese=15 x 15，2人，32MB;
+	}
+
+[walls of carin vel]
+	{
+	Chinese=卡琳維爾之牆;
+	}
+
+[walls of elam]
+	{
+	Chinese=埃蘭之牆;
+	}
+
+[waterworks]
+	{
+	Chinese=水廠;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Chinese=18 x 4，2人，32MB;
+	}
+
+[whispering wood]
+	{
+	Chinese=低語森林;
+	}
+
+[windswept isle]
+	{
+	Chinese=風掠島;
+	}
+
+[worm wood]
+	{
+	Chinese=蠕蟲林;
+	}
+
+[yew wood]
+	{
+	Chinese=紫杉林;
+	}
+
+[zhon highlands]
+	{
+	Chinese=佐恩高地;
+	}
+
+[zhorl valley]
+	{
+	Chinese=佐爾谷;
+	}
+
+[zirra channel]
+	{
+	Chinese=齊拉水道;
+	}
+
+[living dead]
+	{
+	Chinese=活死人;
+	}
+
+[trick or treat]
+	{
+	Chinese=不給糖就搗蛋;
+	}
+
+[home cookin']
+	{
+	Chinese=家常菜;
+	}
+
+[pilgrims' passage]
+	{
+	Chinese=朝聖者之路;
+	}
+
+[black heart jungle]
+	{
+	Chinese=黑心叢林;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Chinese=10 x 10，8人，32MB;
+	}
+
+[blood and roses]
+	{
+	Chinese=血與玫瑰;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Chinese=16 x 17，4人，32MB;
+	}
+
+[crusader's keep]
+	{
+	Chinese=聖戰士主堡;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Chinese=15 x 13，6人，32MB;
+	}
+
+[eye of belial]
+	{
+	Chinese=彼列之眼;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Chinese=11 x 11，4人，32MB;
+	}
+
+[gemini run]
+	{
+	Chinese=雙子水道;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Chinese=10 x 10，4人，32MB;
+	}
+
+[haunted waterworks]
+	{
+	Chinese=鬧鬼的水廠;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Chinese=12 x 12，6人，32MB;
+	}
+
+[islands of the mer warrior]
+	{
+	Chinese=人魚戰士群島;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Chinese=13 x 13，5人，64MB;
+	}
+
+[isle of palms]
+	{
+	Chinese=棕櫚島;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Chinese=10 x 10，2人，32MB;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Chinese=庫莫尼瓦納基利亞湖;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Chinese=15 x 15，5人，64MB;
+	}
+
+[lost lake]
+	{
+	Chinese=失落湖;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Chinese=10 x 10，3人，32MB;
+	}
+
+[no zhonian is an island]
+	{
+	Chinese=沒有佐恩人是孤島;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Chinese=12 x 12，4人，64MB;
+	}
+
+[nobia's temple]
+	{
+	Chinese=諾比亞神殿;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Chinese=12 x 12，4人，32MB;
+	}
+
+[rival hill]
+	{
+	Chinese=對峙山丘;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Chinese=8 x 8，2人，32MB;
+	}
+
+[sand river plain]
+	{
+	Chinese=沙河平原;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Chinese=14 x 14，8人，16MB;
+	}
+
+[the gardens of atys]
+	{
+	Chinese=阿提斯花園;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Chinese=11 x 11，6人，16MB;
+	}
+
+[ulasem arena]
+	{
+	Chinese=烏拉塞姆競技場;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Chinese=20 x 20，8人，32MB;
+	}
+
+[whisper hills pass]
+	{
+	Chinese=低語丘陵隘口;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Chinese=10 x 7，4人，16MB;
+	}
+
+[theion's island]
+	{
+	Chinese=泰昂島;
+	}
+
+[yaviza]
+	{
+	Chinese=亞維薩;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Chinese=11 x 11，3人，32MB;
+	}
+
+[moka's fingers]
+	{
+	Chinese=莫卡之指;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Chinese=14 x 14，5人，32MB;
+	}
+
+[alkhest quadrille]
+	{
+	Chinese=阿爾赫斯特方陣;
+	}
+
+[dinfrost pass]
+	{
+	Chinese=丁弗羅斯特隘口;
+	}
+
+[the drafis bridge]
+	{
+	Chinese=德拉菲斯橋;
+	}
+
+[kaf's pit]
+	{
+	Chinese=卡夫深坑;
+	}
+
+[rift of grief]
+	{
+	Chinese=悲傷裂谷;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Chinese=15 x 15，4人，32MB;
+	}
+
+[angvir's maze]
+	{
+	Chinese=安格維爾迷宮;
+	}
+
+[athri cay]
+	{
+	Chinese=阿斯里礁島;
+	}
+
+[cairbray coast landing]
+	{
+	Chinese=凱爾布雷海岸登陸;
+	}
+
+[castle]
+	{
+	Chinese=城堡;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Chinese=17 x 17，8人，128MB;
+	}
+
+[fortresses of laingen]
+	{
+	Chinese=蘭根堡壘;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Chinese=12 x 12，3人，64MB;
+	}
+
+[frey river plain]
+	{
+	Chinese=弗雷河平原;
+	}
+
+[ground war]
+	{
+	Chinese=地面戰爭;
+	}
+
+[iapur narrows]
+	{
+	Chinese=亞普爾海峽;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Chinese=16 x 4，3人，32MB;
+	}
+
+[increasing strength]
+	{
+	Chinese=力量遞增;
+	}
+
+[inner circle]
+	{
+	Chinese=內環;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Chinese=6 x 6，4人，32MB;
+	}
+
+[king of the hill]
+	{
+	Chinese=山丘之王;
+	}
+
+[Multiplayer scripted map]
+	{
+	Chinese=僅限多人腳本遊戲;
+	}
+
+[lake ferrix_jm]
+	{
+	Chinese=費里克斯湖;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Chinese=15 x 12，8人，64MB;
+	}
+
+[lake lokken]
+	{
+	Chinese=洛肯湖;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Chinese=15 x 15，4人，64MB;
+	}
+
+[ladron's tarn]
+	{
+	Chinese=拉德隆山湖;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Chinese=14 x 10，8人，64MB;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Chinese=勒恩森林湖群;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Chinese=12 x 8，6人，32MB;
+	}
+
+[meredoc keys_jm]
+	{
+	Chinese=梅雷多克礁島;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Chinese=6 x 13，5人，32MB;
+	}
+
+[muntil's ford guard]
+	{
+	Chinese=蒙蒂爾渡口守衛;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Chinese=11 x 7，6人，32MB;
+	}
+
+[per mare per terras]
+	{
+	Chinese=跨海越陸;
+	}
+
+[riparian conflict]
+	{
+	Chinese=河岸衝突;
+	}
+
+[savannah hunt]
+	{
+	Chinese=草原狩獵;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Chinese=僅限多人腳本遊戲;
+	}
+
+[sea dragon spine]
+	{
+	Chinese=海龍之脊;
+	}
+
+[sewers of elam]
+	{
+	Chinese=埃蘭下水道;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Chinese=8 x 8，8人，32MB;
+	}
+
+[tarosian plain]
+	{
+	Chinese=塔羅斯平原;
+	}
+
+[the old riverbed]
+	{
+	Chinese=古河床;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Chinese=6 x 6，3人，32MB;
+	}
+
+[threesacharm]
+	{
+	Chinese=三連珠;
+	}
+
+[two castles]
+	{
+	Chinese=兩座城堡;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Chinese=12 x 12，2人，32MB;
+	}
+
+[ulin's folly]
+	{
+	Chinese=烏林的愚行;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Chinese=12 x 10，3人，64MB;
+	}
+
+[varro passage]
+	{
+	Chinese=瓦羅通道;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Chinese=僅限多人腳本遊戲;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Chinese=10 x 10，4人，32MB;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Chinese=10 x 10，4人，32MB;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Chinese=10 x 10，8人，32MB;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Chinese=16 x 17，4人，32MB;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Chinese=15 x 13，6人，32MB;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Chinese=11 x 11，4人，32MB;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Chinese=10 x 10，2-4人，32MB;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Chinese=12 x 12，2-6人，32MB;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Chinese=13 x 13，4人，64MB;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Chinese=10 x 10，2人，32MB;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Chinese=15 x 15，4人，32MB;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Chinese=10 x 10，3人，32MB;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Chinese=12 x 12，2-4人，64MB;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Chinese=12 x 12，4人，32MB;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Chinese=15 x 15，4人，32MB;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Chinese=8 x 8，2人，32MB;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Chinese=14 x 14，2-8人，16MB;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Chinese=11 x 11，6人，16MB;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Chinese=20 x 20，8人，128MB;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Chinese=10 x 7，2-4人，16MB;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Chinese=8 x 9，2-4人，32MB;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Chinese=14 x 14，2-8人，64MB;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Chinese=12 x 16，2-7人，32MB;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Chinese=14 x 14，2-8人，32MB;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Chinese=12 x 14，2-4人，32MB;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Chinese=14 x 12，2-5人，32MB;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Chinese=6 x 10，2人，32MB;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Chinese=18 x 4，2人，32MB;
+	}
