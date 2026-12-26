@@ -610,3 +610,62 @@ game's own data and in mods, and translating them would hide the unit.
 - The keys: Beyin laboratuvarını duraklat, Beyin laboratuvarı panelleri,
   Sonraki / Önceki koltuğun görünümü, Beyin laboratuvarında tüm harita,
   Beyin laboratuvarı çizimleri, Beyin laboratuvarı düzenleyicisi.
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+Turkish words. The voice is fantasy war: the informal imperative in the
+briefings (`yok et`, `koru`, `hayatta tut`), the plain present in the maps'
+stories. No `â î û`, as in the rest of the pack.
+
+- **Sides:** Aramon, Taros, Veruna, Zhon, Creon; Darien. A side beside a noun
+  has no ending (`Veruna limanı`, `Taros devriyeleri`). Its people take `-lı`
+  with no apostrophe: Aramonlu, Taroslu, Verunalı, Zhonlu, Creonlu.
+- **Endings on a name** follow an apostrophe and the name's last vowel:
+  `Elsin'i`, `Kirenna'yı`, `Thirsha'nın`, `Lokken'in`, `Emen'in`, `Joreth'i`,
+  `Buriash'ın`, `Dernhest'in`, `Leimar'ın`, `Heligrin'i`, `Solan Rixx'in`,
+  `Taros'un`, `Creon'un`. `Belial'in` takes the front vowel. Never an ending
+  on a value that is filled in: `Harita bulunamadı: %s.`
+- **People:** the Sage is Bilge. Lordling Dernhest is Genç Lord Dernhest.
+  Heligrin is spelled so everywhere, Leim is Leimar.
+- **Gods:** Anu, Belial, Lihr, Tammuz, Garacaius.
+- **Places:** as in the English; an ordinary word beside one is translated
+  (Narmer Limanı, Ullin'in Parmakları, Thesh'in Kalbi). A map's name is a
+  place's name, so each of its words has a capital (Sis Körfezi). A chapter's
+  name is a title in sentence case (Kan ve altın).
+- **Mana:** mana. Lodestone mana taşı, Divine Lodestone ilahi mana taşı,
+  Sacred Stone kutsal taş, sacred site kutsal alan.
+- **Making:** yaratmak for units and buildings by magic (Yaratılıyor),
+  çağırmak for soldiers, kurmak for a base or an army. Intangible Mass
+  Cisimsiz kütle.
+- **Monarch** hükümdar. **Crusades** Haçlı Seferleri, Darien Crusades Darien
+  Haçlı Seferleri; in a caption Haçlı (Haçlı dengesi). The Iron Plague Demir
+  Veba.
+- **The Boneyards** stays; House hane, House Creed hane düsturu, War Room
+  harekat odası (the battle room stays savaş odası), Gathering meclis, Order
+  of Honor Onur Yoldaşlığı, Council of Terror Dehşet Konseyi, Territory
+  bölge, page çağrı. Novice, Seasoned, Expert: Çaylak, Deneyimli, Usta.
+- **Buildings:** Keep Hisar, Stronghold Kale, Citadel İç kale, Bastion Tabya,
+  Castle Şato, Sea Fort Deniz kalesi, Barracks Kışla, Cabal Kara mabet, Abyss
+  Dipsiz çukur, Enclave Enklav, Watch Tower Gözcü kulesi, Guard Tower Muhafız
+  kulesi, Floating Tower Yüzen kule. Temple is tapınak, a garrison garnizon,
+  an outpost karakol, a camp kamp.
+- **Mages and priests:** büyücü in all (Büyücü okçu, Büyücü inşaatçı, Ateş
+  büyücüsü, Zihin büyücüsü, Büyücü kulesi), witch cadı; Mürit, Rahip, Rahibe,
+  Kara rahip, Zifiri rahip.
+- **Beasts and their masters:** canavar; bakıcısı (Handler), terbiyecisi
+  (Tamer), efendisi (Lord), binicisi (Rider). Roc Rok kuşu, Dragon Ejderha,
+  Drake Ejder, Wisp Cin ışığı, Trapdoor Spider Tuzakçı örümcek, Spirit Wolf
+  Ruh kurdu.
+- **Soldiers and ships:** Swordsman Kılıçlı asker, Musketeer Tüfekli asker,
+  Grenadier Humbaracı, Shock Trooper Hücum eri; Skiff Sandal, War Galley Savaş
+  kadırgası, Man of War Savaş kalyonu, Flagship Amiral gemisi, Ark Mavna.
+- **What a unit leaves:** `cesedi` of a person, a troll, an orc or an undead,
+  `leşi` of a beast or a demon, after the unit's name (`Okçu cesedi`, `Kurt
+  leşi`), after the genitive of a person's name (`Elsin'in cesedi`).
+  Taşlaşmış and Donmuş go before the name (`Taşlaşmış okçu`).
+- **A map's size** is `6 x 6, 2-4 oyuncu, 32 MB`, in the Crusades followed by
+  `, Darien Haçlı Seferleri haritası.` and the story.
+- **Results:** Kills Öldürme (Total Annihilation's is İmha: its units are
+  machines), Losses Kayıp. The ready mark is Hzr, a seat's Empty is Boş.
+- **Chapter** Bölüm: the large letter is B and the rest ÖLÜM.

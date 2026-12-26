@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Turkish, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Turkish=%s düştü.;
+	}
+
+[DEATH2]
+	{
+	Turkish=%s bozguna uğradı.;
+	}
+
+[DEATH3]
+	{
+	Turkish=%s artık yok.;
+	}
+
+[DEATH4]
+	{
+	Turkish=%s yenildi.;
+	}
+
+[Activate]
+	{
+	Turkish=Etkinleştir;
+	}
+
+[Attack]
+	{
+	Turkish=Saldır;
+	}
+
+[Clear]
+	{
+	Turkish=Temizle;
+	}
+
+[Cloak]
+	{
+	Turkish=Gizlen;
+	}
+
+[Closed]
+	{
+	Turkish=Kapalı;
+	}
+
+[Deactivate]
+	{
+	Turkish=Durdur;
+	}
+
+[Defensive]
+	{
+	Turkish=Savunma;
+	}
+
+[Game Speed Normal]
+	{
+	Turkish=Oyun hızı normal;
+	}
+
+[Game Time]
+	{
+	Turkish=Oyun süresi;
+	}
+
+[Guard]
+	{
+	Turkish=Koru;
+	}
+
+[Heal]
+	{
+	Turkish=İyileştir;
+	}
+
+[Load]
+	{
+	Turkish=Yükle;
+	}
+
+[Move]
+	{
+	Turkish=Git;
+	}
+
+[Offensive]
+	{
+	Turkish=Hücum;
+	}
+
+[Open]
+	{
+	Turkish=Açık;
+	}
+
+[Passive]
+	{
+	Turkish=Saldırma;
+	}
+
+[Patrol]
+	{
+	Turkish=Devriye;
+	}
+
+[Stop]
+	{
+	Turkish=Dur;
+	}
+
+[UnCloak]
+	{
+	Turkish=Görün;
+	}
+
+[Unload]
+	{
+	Turkish=Boşalt;
+	}
+
+[Adjust maximum number of units]
+	{
+	Turkish=En çok birim sayısını ayarla;
+	}
+
+[Allow non-playing observers]
+	{
+	Turkish=Oynamayan izleyicilere izin ver;
+	}
+
+[Blocked]
+	{
+	Turkish=Kapalı;
+	}
+
+[Click to create teams]
+	{
+	Turkish=Takım kurmak için tıkla;
+	}
+
+[Click to select color]
+	{
+	Turkish=Renk seçmek için tıkla;
+	}
+
+[Click to select side]
+	{
+	Turkish=Taraf seçmek için tıkla;
+	}
+
+[Click when ready to play]
+	{
+	Turkish=Oynamaya hazır olunca tıkla;
+	}
+
+[Color]
+	{
+	Turkish=Renk;
+	}
+
+[_MPColor_]
+	{
+	Turkish=Renk;
+	}
+
+[Empty]
+	{
+	Turkish=Boş;
+	}
+
+[Fog of War]
+	{
+	Turkish=Savaş sisi;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Turkish=Hükümdar ölse de oyun sürer;
+	}
+
+[Game Information]
+	{
+	Turkish=Oyun bilgisi;
+	}
+
+[Go]
+	{
+	Turkish=Hzr;
+	}
+
+[_MPGo_]
+	{
+	Turkish=Hzr;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Turkish=Yerel YZ;
+	}
+
+[Line of Sight]
+	{
+	Turkish=Görüş hattı;
+	}
+
+[Map Revealed]
+	{
+	Turkish=Harita açık;
+	}
+
+[Maximum number of units]
+	{
+	Turkish=En çok birim sayısı;
+	}
+
+[Monarch Expendable]
+	{
+	Turkish=Hükümdarsız devam;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Turkish=Hükümdarlar haritada rastgele yerlere konur;
+	}
+
+[Name]
+	{
+	Turkish=Ad;
+	}
+
+[_MPName_]
+	{
+	Turkish=Ad;
+	}
+
+[Network latency]
+	{
+	Turkish=Ağ gecikmesi;
+	}
+
+[Options]
+	{
+	Turkish=Seçenekler;
+	}
+
+[Permanent alliances]
+	{
+	Turkish=Kalıcı ittifaklar;
+	}
+
+[Ping]
+	{
+	Turkish=Ping;
+	}
+
+[_MPPing_]
+	{
+	Turkish=Ping;
+	}
+
+[Play custom scenario]
+	{
+	Turkish=Özel senaryoyu oyna;
+	}
+
+[Player]
+	{
+	Turkish=Oyuncu;
+	}
+
+[Previous Screen]
+	{
+	Turkish=Önceki ekran;
+	}
+
+[Random Start Locations]
+	{
+	Turkish=Rastgele başlangıç;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Turkish=Uzak YZ;
+	}
+
+[Select Map]
+	{
+	Turkish=Harita seç;
+	}
+
+[Select map]
+	{
+	Turkish=Harita seç;
+	}
+
+[Selected map]
+	{
+	Turkish=Seçilen harita;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Turkish=Oyuncu veya YZ seç;
+	}
+
+[Select player or AI]
+	{
+	Turkish=Oyuncu veya YZ seç;
+	}
+
+[Side]
+	{
+	Turkish=Taraf;
+	}
+
+[_MPSide_]
+	{
+	Turkish=Taraf;
+	}
+
+[Start Game]
+	{
+	Turkish=Oyunu başlat;
+	}
+
+[Team]
+	{
+	Turkish=Takım;
+	}
+
+[Team 1]
+	{
+	Turkish=Tk. 1;
+	}
+
+[Team 2]
+	{
+	Turkish=Tk. 2;
+	}
+
+[Team 3]
+	{
+	Turkish=Tk. 3;
+	}
+
+[Team 4]
+	{
+	Turkish=Tk. 4;
+	}
+
+[_MPTeam_]
+	{
+	Turkish=Takım;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Turkish=Arazi oyunun başında görünür;
+	}
+
+[Unbreakable Teams]
+	{
+	Turkish=Bozulmaz takımlar;
+	}
+
+[Unit los reveals map]
+	{
+	Turkish=Haritayı birimlerin görüşü açar;
+	}
+
+[Units]
+	{
+	Turkish=Birim;
+	}
+
+[_MPUnits_]
+	{
+	Turkish=Birim;
+	}
+
+[Use Map Script]
+	{
+	Turkish=Harita senaryosu;
+	}
+
+[View Map]
+	{
+	Turkish=Haritayı gör;
+	}
+
+[Watching]
+	{
+	Turkish=İzliyor;
+	}
+
+[_SPColor_]
+	{
+	Turkish=Renk;
+	}
+
+[Map description]
+	{
+	Turkish=Harita açıklaması;
+	}
+
+[Map Name]
+	{
+	Turkish=Harita adı;
+	}
+
+[Map view]
+	{
+	Turkish=Harita görünümü;
+	}
+
+[_SPName_]
+	{
+	Turkish=Ad;
+	}
+
+[Power Codes]
+	{
+	Turkish=Güç kodları;
+	}
+
+[Power codes are allowed]
+	{
+	Turkish=Güç kodlarına izin var;
+	}
+
+[_SPSide_]
+	{
+	Turkish=Taraf;
+	}
+
+[_SPTeam_]
+	{
+	Turkish=Takım;
+	}
+
+[Book of]
+	{
+	Turkish=Kitap;
+	}
+
+[C]
+	{
+	Turkish=B;
+	}
+
+[HAPTER]
+	{
+	Turkish=ÖLÜM;
+	}
+
+[Change User Name]
+	{
+	Turkish=Oyuncu adını değiştir;
+	}
+
+[Load Game]
+	{
+	Turkish=Oyunu yükle;
+	}
+
+[Next Chapter]
+	{
+	Turkish=Sonraki bölüm;
+	}
+
+[Player Name]
+	{
+	Turkish=Oyuncu adı;
+	}
+
+[Previous Chapter]
+	{
+	Turkish=Önceki bölüm;
+	}
+
+[Map]
+	{
+	Turkish=Harita;
+	}
+
+[Kills]
+	{
+	Turkish=Öldürme;
+	}
+
+[Losses]
+	{
+	Turkish=Kayıp;
+	}
+
+[Main Menu]
+	{
+	Turkish=Ana menü;
+	}
+
+[Score]
+	{
+	Turkish=Puan;
+	}
+
+[Time]
+	{
+	Turkish=Zaman;
+	}
+
+[Defeat]
+	{
+	Turkish=Yenilgi;
+	}
+
+[Paused]
+	{
+	Turkish=Duraklatıldı;
+	}
+
+[Reject]
+	{
+	Turkish=Reddet;
+	}
+
+[Victory]
+	{
+	Turkish=Zafer;
+	}
+
+[Chat]
+	{
+	Turkish=Sohbet;
+	}
+
+[Mana]
+	{
+	Turkish=Mana;
+	}
+
+[None]
+	{
+	Turkish=Yok;
+	}
+
+[Share]
+	{
+	Turkish=Paylaş;
+	}
+
+[Team Victory]
+	{
+	Turkish=Takım zaferi;
+	}
+
+[_DIPUnits_]
+	{
+	Turkish=Birim;
+	}
+
+[Vision]
+	{
+	Turkish=Görüş;
+	}
+
+[Cancel]
+	{
+	Turkish=İptal;
+	}
+
+[Enter Password]
+	{
+	Turkish=Parolayı yaz;
+	}
+
+[OK]
+	{
+	Turkish=OK;
+	}
+
+[Enter IP Address]
+	{
+	Turkish=IP adresini yaz;
+	}
+
+[Leave blank to search subnet]
+	{
+	Turkish=Alt ağda aramak için boş bırak;
+	}
+
+[Control]
+	{
+	Turkish=Denetim;
+	}
+
+[Diplomacy]
+	{
+	Turkish=Diplomasi;
+	}
+
+[Quit Game]
+	{
+	Turkish=Oyundan çık;
+	}
+
+[Resume Game]
+	{
+	Turkish=Oyunu sürdür;
+	}
+
+[Exit]
+	{
+	Turkish=Çık;
+	}
+
+[Exit/Restart Game]
+	{
+	Turkish=Oyundan çık / Yeniden başlat;
+	}
+
+[Save Game]
+	{
+	Turkish=Oyunu kaydet;
+	}
+
+[Briefing]
+	{
+	Turkish=Bilgilendirme;
+	}
+
+[Fixed]
+	{
+	Turkish=Sabit;
+	}
+
+[Game Attribute]
+	{
+	Turkish=Oyun özelliği;
+	}
+
+[Game Settings]
+	{
+	Turkish=Oyun ayarları;
+	}
+
+[Line of Sight:]
+	{
+	Turkish=Görüş hattı:;
+	}
+
+[Map Revealed:]
+	{
+	Turkish=Harita açık:;
+	}
+
+[Max Units:]
+	{
+	Turkish=Birim sınırı:;
+	}
+
+[Monarch Expendable:]
+	{
+	Turkish=Hükümdarsız devam:;
+	}
+
+[Random]
+	{
+	Turkish=Rastgele;
+	}
+
+[Setting]
+	{
+	Turkish=Ayar;
+	}
+
+[Start Locations:]
+	{
+	Turkish=Başlangıç yerleri:;
+	}
+
+[Game Name]
+	{
+	Turkish=Oyun adı;
+	}
+
+[Password]
+	{
+	Turkish=Parola;
+	}
+
+[Default Settings]
+	{
+	Turkish=Varsayılan ayarlar;
+	}
+
+[Game Speed]
+	{
+	Turkish=Oyun hızı;
+	}
+
+[Right-Click Interface]
+	{
+	Turkish=Sağ tuşla emir;
+	}
+
+[Scroll Speed]
+	{
+	Turkish=Kaydırma hızı;
+	}
+
+[Text Delay]
+	{
+	Turkish=Yazı süresi;
+	}
+
+[Text Lines]
+	{
+	Turkish=Yazı satırları;
+	}
+
+[Unit Chat On]
+	{
+	Turkish=Birim raporu;
+	}
+
+[Delete selected game]
+	{
+	Turkish=Seçili oyunu sil;
+	}
+
+[Game Time:]
+	{
+	Turkish=Oyun süresi:;
+	}
+
+[Map:]
+	{
+	Turkish=Harita:;
+	}
+
+[Side:]
+	{
+	Turkish=Taraf:;
+	}
+
+[Exit to Windows]
+	{
+	Turkish=Sistemden çık;
+	}
+
+[Play an Opponent]
+	{
+	Turkish=Rakibe karşı oyna;
+	}
+
+[Play the Adventure]
+	{
+	Turkish=Maceraya başla;
+	}
+
+[Play the Machine]
+	{
+	Turkish=Bilgisayara karşı oyna;
+	}
+
+[v]
+	{
+	Turkish=v;
+	}
+
+[Allow Watching]
+	{
+	Turkish=İzleyiciye izin ver;
+	}
+
+[Boot]
+	{
+	Turkish=Kov;
+	}
+
+[Exit Battle]
+	{
+	Turkish=Savaştan çık;
+	}
+
+[Exit Program]
+	{
+	Turkish=Programdan çık;
+	}
+
+[Music On]
+	{
+	Turkish=Müzik açık;
+	}
+
+[Music Volume]
+	{
+	Turkish=Müzik sesi;
+	}
+
+[Interface]
+	{
+	Turkish=Arayüz;
+	}
+
+[Music]
+	{
+	Turkish=Müzik;
+	}
+
+[Sound]
+	{
+	Turkish=Ses;
+	}
+
+[Visual]
+	{
+	Turkish=Görüntü;
+	}
+
+[Chapter]
+	{
+	Turkish=Bölüm;
+	}
+
+[Delete user name]
+	{
+	Turkish=Oyuncu adını sil;
+	}
+
+[Enter Your Name]
+	{
+	Turkish=Adını yaz;
+	}
+
+[List of user names]
+	{
+	Turkish=Oyuncu adları listesi;
+	}
+
+[Game Name:]
+	{
+	Turkish=Oyun adı:;
+	}
+
+[Connect to Boneyards]
+	{
+	Turkish=Cavedog'dan ücretsiz internet oyunu;
+	}
+
+[Death:]
+	{
+	Turkish=Ölüm:;
+	}
+
+[Find Game Using IP Address]
+	{
+	Turkish=IP adresiyle oyun bul;
+	}
+
+[Game:]
+	{
+	Turkish=Oyun:;
+	}
+
+[Game Continues]
+	{
+	Turkish=Oyun sürer;
+	}
+
+[Game Ends]
+	{
+	Turkish=Oyun biter;
+	}
+
+[Host]
+	{
+	Turkish=Kur;
+	}
+
+[Host:]
+	{
+	Turkish=Kurucu:;
+	}
+
+[Host a Game]
+	{
+	Turkish=Oyun kur;
+	}
+
+[Join Selected Game]
+	{
+	Turkish=Seçili oyuna katıl;
+	}
+
+[LoS:]
+	{
+	Turkish=Görüş:;
+	}
+
+[Mapping:]
+	{
+	Turkish=Arazi:;
+	}
+
+[Mplayer.com]
+	{
+	Turkish=Mplayer.com'da ücretsiz internet oyunu;
+	}
+
+[Off]
+	{
+	Turkish=Kapalı;
+	}
+
+[On]
+	{
+	Turkish=Açık;
+	}
+
+[Players:]
+	{
+	Turkish=Oyuncular:;
+	}
+
+[Scripted:]
+	{
+	Turkish=Senaryo:;
+	}
+
+[Status:]
+	{
+	Turkish=Durum:;
+	}
+
+[Update List]
+	{
+	Turkish=Listeyi yenile;
+	}
+
+[Restart]
+	{
+	Turkish=Yeniden başlat;
+	}
+
+[Sound On]
+	{
+	Turkish=Ses açık;
+	}
+
+[Master Volume]
+	{
+	Turkish=Ana ses;
+	}
+
+[Unit Sounds]
+	{
+	Turkish=Birim sesleri;
+	}
+
+[Anti-Aliasing]
+	{
+	Turkish=Yumuşatma;
+	}
+
+[Hardware Cursor]
+	{
+	Turkish=Donanım imleci;
+	}
+
+[Health Bars]
+	{
+	Turkish=Can çubukları;
+	}
+
+[Screen Size]
+	{
+	Turkish=Ekran boyutu;
+	}
+
+[Shading]
+	{
+	Turkish=Gölgeleme;
+	}
+
+[Shadows]
+	{
+	Turkish=Gölgeler;
+	}
+
+[Show Blood]
+	{
+	Turkish=Kanı göster;
+	}
+
+[No]
+	{
+	Turkish=Hayır;
+	}
+
+[Yes]
+	{
+	Turkish=Evet;
+	}
+
+[Campaign]
+	{
+	Turkish=Sefer;
+	}
+
+[List of campaign names]
+	{
+	Turkish=Sefer adları listesi;
+	}
+
+[List of campaigns]
+	{
+	Turkish=Sefer listesi;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Turkish=Oyuncu adını veya seferi değiştir;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Turkish=Demir Veba CD'sini tak ve yeniden dene.;
+	}
+
+[book of darien.tdf]
+	{
+	Turkish=Darien'in Kitabı;
+	}
+
+[the iron plague.tdf]
+	{
+	Turkish=Demir Veba;
+	}
+
+[Creon:]
+	{
+	Turkish=Creon:;
+	}
+
+[Allow Creon]
+	{
+	Turkish=Creon açık;
+	}
+
+[Allowed]
+	{
+	Turkish=İzinli;
+	}
+
+[Not Allowed]
+	{
+	Turkish=Yasak;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Turkish=Creon'a izin veren bir oyuna katılmak için Demir Veba genişlemesi kurulu olmalı.;
+	}
+
+[Crusades Balance]
+	{
+	Turkish=Haçlı dengesi;
+	}
+
+[Use Crusades Units]
+	{
+	Turkish=Haçlı Seferleri birimlerini kullan;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Turkish=Ad;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Turkish=Puan;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Turkish=Öldürme;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Turkish=Kayıp;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Turkish=Birimler;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Turkish=öne geçti;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Turkish=Birim listesi alınıyor;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Turkish=Harita indiriliyor;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Turkish=Dokular;
+	}
+
+[LOAD_POCKY]
+	{
+	Turkish=Oyun verisi;
+	}
+
+[LOAD_MAP]
+	{
+	Turkish=Harita;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Turkish=Arazi;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Turkish=Harita verisi;
+	}
+
+[LOAD_UNITS]
+	{
+	Turkish=Birimler;
+	}
+
+[LOAD_FEATURES]
+	{
+	Turkish=Yer öğeleri;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Turkish=Hareket verisi;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Turkish=Beklenen oyuncu:;
+	}
+
+[SLOWING DOWN]
+	{
+	Turkish=Oyun yavaşladı, beklenen oyuncu:;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Turkish=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Turkish=Bilinmeyen kurucu;
+	}
+
+[MESG_BOX_YES]
+	{
+	Turkish=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Turkish=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Turkish=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Turkish=Kingdoms'ı oynamak için doğru DirectX sürümü yüklü değil.  DX 6.1 sürümünü kur.;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Turkish=Kurulum hatası;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Turkish=TA: Kingdoms oyun CD'si bulunamadı.  CD'yi sürücüye tak.;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Turkish=Oyun verisi eksik;
+	}
+
+[Slow Game]
+	{
+	Turkish=Oyunu yavaşlatır;
+	}
+
+[Degrade Performance]
+	{
+	Turkish=Başarımı düşürür;
+	}
+
+[Map Description]
+	{
+	Turkish=Harita açıklaması;
+	}
+
+[Unit LOS reveals map]
+	{
+	Turkish=Haritayı birimlerin görüşü açar;
+	}
+
+[Select Map to Play]
+	{
+	Turkish=Oynanacak haritayı seç;
+	}
+
+[Game]
+	{
+	Turkish=Oyun;
+	}
+
+[Searching for games...]
+	{
+	Turkish=Oyunlar aranıyor...;
+	}
+
+[Host Name]
+	{
+	Turkish=Kurucunun adı;
+	}
+
+[Max Velocity]
+	{
+	Turkish=Azami hız;
+	}
+
+[Acceleration]
+	{
+	Turkish=İvme;
+	}
+
+[Turn Rate]
+	{
+	Turkish=Dönüş hızı;
+	}
+
+[Unit Info]
+	{
+	Turkish=Birim bilgisi;
+	}
+
+[Bilinear Filter]
+	{
+	Turkish=İkili filtre;
+	}
+
+[Bilinear Filtering]
+	{
+	Turkish=İkili doğrusal filtreleme;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Turkish=%s %d saniye içinde reddedilecek;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Turkish=Bu haritanın sürümü bütün oyuncularda aynı değil;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Turkish=Kurucu seni oyundan çıkardı.;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Turkish=Bu harita en çok %d oyuncu alır.;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Turkish=Savaş odasında insan oyuncu yok.;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Turkish=Savaş odasında rakip yok.;
+	}
+
+[INSERT_CD]
+	{
+	Turkish=TA: Kingdoms CD'sini tak ve yeniden dene.;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Turkish=Kapalı;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Turkish=Yazdığın dosya adı geçerli değil.;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Turkish=Donanım imleci ayarlandı.  İmleci görmüyorsan veya imleç düzensiz hareket ediyorsa bu değişikliği geri almak için ESC'ye bas.  Yoksa devam etmek için OK'e tıkla.;
+	}
+
+[AI_NAME]
+	{
+	Turkish=YZ %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Turkish=Yapılandırma dosyasında bilinmeyen bir harita var.  Varsayılan harita seçildi.;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Turkish='%s' adlı oyuncu silinsin mi?;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Turkish=Bütün oyuncular aynı takımda, oyun başlamaz.;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Turkish=Çok oyunculu oyun seçimi;
+	}
+
+[GAME_LAUNCH]
+	{
+	Turkish=Oyun başlatma sistemi;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Turkish=Çatışma savaş odası;
+	}
+
+[REPLAY_MISSION]
+	{
+	Turkish=Görevi yeniden oyna;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Turkish=Sonraki görevi oyna;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Turkish=Zafer filmini oynat;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Turkish=Oyuncu sayısı değiştiği için Denetim menüsü sıfırlandı.;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Turkish=Oyuncu sayısı değiştiği için Diplomasi menüsü sıfırlandı.;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Turkish=Seçilecek uygun harita yok.;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Turkish=Oyunlar aranıyor...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Turkish=%s TCP/IP adresinde oyun aranıyor...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Turkish=Kaybettin!  Oyunu izlemek ister misin?;
+	}
+
+[WATCH_MODE]
+	{
+	Turkish=Hala yaşayan YZ oyuncularının kurucusu olduğun için izleme kipindesin.  Çıkarsan onlar sonlandırılır.;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Turkish=Savaş bırakılıp ana menüye dönülsün mü?;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Turkish=Savaştan çıkılsın mı?;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Turkish=Savaş bırakılıp sistemden çıkılsın mı?;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Turkish=Eski TED biçimi artık desteklenmiyor!;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Turkish=Kayıtlı oyun yok.;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Turkish=Kayıtlı oyun dosyası bozuk.;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Turkish=Oynamadan önce yeni bir kitap oluşturmalısın.;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Turkish=Seçilecek harita yok.;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Turkish=Seçilecek sefer yok.;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Turkish=Görev bulunamadı: %s.;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Turkish=Quickstart.tdf dosyası açılamadı.  Üzgünüz!;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Turkish=Bu oyuncu gerçekten reddedilsin mi?;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Turkish=Bir oyun adı yazmalısın.;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Turkish=Bir ad yazmalısın.;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Turkish=Adını yazmalısın.;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Turkish=Oyuna katılırken hata oluştu.;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Turkish=Bu oyun için uyumlu bir sürümün yok.\nSenin sürümün = %s (%i).\nKurucunun sürümü = %s (%i).;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Turkish=Harita bulunamadı: %s.;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Turkish=Bu harita sende yok: %s.;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Turkish=Harita %d numaralı oyuncuda yok.;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Turkish=İstenen sefer dosyası bulunamadı: %s.;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Turkish=İstenen görev dosyası bulunamadı: %s.;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Turkish=Görevin tanımı yok: %s.;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Turkish=Görev dosyası bozuk: %s (başlık bulunamadı).;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Turkish=Bu, Ingrid'in uzun mu uzun yabancı iletileri denemek için yazdığı hayali metindir.;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Turkish=Kurucu oyundan ayrıldı.  Seçim ekranına dönülüyor.;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Turkish=Kurucuyu bekleme süresi doldu.  Seçim ekranına dönülüyor.;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Turkish=Oyunun kurucusundan yanıt bekleniyor.;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Turkish=TCP/IP adresi hatalı yazılmış.;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Turkish=TCP/IP adresi ayrılmış bir adrese benziyor.;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Turkish=TCP/IP adresi geçerli.;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Turkish=Oyun kilitli veya sürüyor.;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Turkish=Yazdığın parola yanlış.;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Turkish=bedel;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Turkish=Taşıyor;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Turkish=Mana;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Turkish=Ses sistemi başlatılamadı ve kapatılacak. Diğer bütün uygulamalardan çıkıp oyunu yeniden başlat. Hata kodu:;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Turkish=TA: Kingdoms hatası;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Turkish=Kullanılan %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Turkish=Verim %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Turkish=%s gerçekten reddedilsin mi?  Bu işlem geri alınamaz.;
+	}
+
+[ZON]
+	{
+	Turkish=Zhon;
+	}
+
+[Zon]
+	{
+	Turkish=Zhon;
+	}
+
+[No Narration]
+	{
+	Turkish=Anlatım yok;
+	}
+
+[Narration]
+	{
+	Turkish=Anlatım;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Turkish=%d saniye içinde reddedilecek;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Turkish=Bu oyun için uyumlu bir sürümün yok.;
+	}
+
+[is not responding]
+	{
+	Turkish=yanıt vermiyor;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Turkish=DirectPlay lobisine bağlanırken süre doldu!;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Turkish=Düğme eylemi çalıştırılırken hata oluştu.;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Turkish="%s" hizmeti başarısız oldu veya%sçok uzun sürdü. Daha fazla bilgi için readme%sdosyasına bak.;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Turkish=DirectPlay lobisine bağlanılamadı.;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Turkish=URL açılamadı: %s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Turkish=DLL çağrılamadı: %s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Turkish=Komut çalıştırılamadı: %s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Turkish=Eşitleme için "%s" silah türü bulunamadı!;
+	}
+
+[Updating...]
+	{
+	Turkish=Güncelleniyor...;
+	}
+
+[You must enter a game name]
+	{
+	Turkish=Bir oyun adı yaz;
+	}
+
+[You must enter your name]
+	{
+	Turkish=Adını yaz;
+	}
+
+[You were rejected from the game]
+	{
+	Turkish=Oyundan reddedildin;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Turkish=%s hizmeti başarısız oldu veya%sçok uzun sürdü. Daha fazla bilgi için readme%sdosyasına bak.;
+	}
+
+[Direct Connections]
+	{
+	Turkish=Doğrudan bağlantılar;
+	}
+
+[Internet Access]
+	{
+	Turkish=İnternet erişimi;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Turkish=Seçilecek çok oyunculu oyun yok;
+	}
+
+[Player has left the game]
+	{
+	Turkish=Oyuncu oyundan ayrıldı;
+	}
+
+[Player is joining the game]
+	{
+	Turkish=Oyuncu oyuna katılıyor;
+	}
+
+[Player has disconnected]
+	{
+	Turkish=Oyuncunun bağlantısı kesildi;
+	}
+
+[Player %s has disconnected]
+	{
+	Turkish=Oyuncu %s bağlantıyı kesti;
+	}
+
+[You did not have the correct password]
+	{
+	Turkish=Parola yanlış;
+	}
+
+[Waiting for other players]
+	{
+	Turkish=Diğer oyuncular bekleniyor;
+	}
+
+[10 seconds]
+	{
+	Turkish=10 saniye;
+	}
+
+[Please Select Provider]
+	{
+	Turkish=Bir bağlantı seç;
+	}
+
+[Select Provider]
+	{
+	Turkish=Bağlantı seç;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Turkish=Uyarı!\n\n%1 DirectPlay için kaydedilemedi.;
+	}
+
+[Unidentified object]
+	{
+	Turkish=Tanımlanamayan nesne;
+	}
+
+[Error]
+	{
+	Turkish=Hata;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Turkish=Bu harita için çok fazla oyuncu açık;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Turkish=En az bir insan oyuncu ve bir YZ rakibi olmalı;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Turkish=En az bir oyuncu ve bir Bilgisayar rakibi olmalı;
+	}
+
+[You have lost connection with the game]
+	{
+	Turkish=Oyunla bağlantın koptu;
+	}
+
+[Lost connection with game]
+	{
+	Turkish=Oyunla bağlantı koptu;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Turkish=Bu oyun için sende olmayan bir birim gerekli;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Turkish=Girmek için daha yeni bir oyun sürümü gerekli;
+	}
+
+[No watching is allowed for this game]
+	{
+	Turkish=Bu oyunda izlemeye izin yok;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Turkish=Bellek yetersiz! Sabit diskin dolu olabilir.;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Turkish=İstenen sefer dosyası bulunamadı: %s.;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Turkish=Hata -- adsız görev;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Turkish=İstenen görev dosyası bulunamadı: %s.;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Turkish=Görev dosyasında GlobalHeader bloğu yok!;
+	}
+
+[No description available]
+	{
+	Turkish=Açıklama yok;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Turkish=Görev dosyasında uygun şema türü yok!;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Turkish=Çok kötü haber!  MSG yok!;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Turkish=Hey, şapşal!  Varsayılan meteor yağmuru verisi bozuktu!;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Turkish=Film dosyası açılamadı, INI içindeki dosya adına bak.;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Turkish=Filmi oynatmak için Direct Draw ayarlanamadı.;
+	}
+
+[Unsupported pixel format.]
+	{
+	Turkish=Desteklenmeyen piksel biçimi.;
+	}
+
+[Smacker Error]
+	{
+	Turkish=Smacker hatası;
+	}
+
+[Summary]
+	{
+	Turkish=Özet;
+	}
+
+[getbuilt]
+	{
+	Turkish=inşa ediliyor;
+	}
+
+[TransportDrop]
+	{
+	Turkish=Nakliye boşaltma;
+	}
+
+[QueryTransport]
+	{
+	Turkish=Nakliye sorgusu;
+	}
+
+[EndTransport]
+	{
+	Turkish=Nakliye sonu;
+	}
+
+[QueryLandingPad]
+	{
+	Turkish=İniş pisti sorgusu;
+	}
+
+[Landing aborted]
+	{
+	Turkish=İniş iptal edildi;
+	}
+
+[Invalid logo setting]
+	{
+	Turkish=Geçersiz logo ayarı;
+	}
+
+[Unable to start the thread!]
+	{
+	Turkish=İş parçacığı başlatılamadı!;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Turkish=Yer öğesi dosyalarında "%s" kaydı yok;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Turkish=Bu hizmet kullanılırken hata oluştu;
+	}
+
+[expecting int]
+	{
+	Turkish=int bekleniyor;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Turkish=YZ profili %s okunurken ayrıştırma hatası\n%s\nson dizge =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Turkish=Uyumsuz birimler bulundu. Yok sayılacaklar. Oyunun son sürümünü indir.;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Turkish=MOVEINFO.TDF yüklenemedi;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Turkish=GAMEDATA.TDF yüklenemedi;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Turkish=Bağlanıyor  (iptal için ESC);
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Turkish=Yeterli sayıda oyun CD yok;
+	}
+
+[You must select a map before starting]
+	{
+	Turkish=Başlamadan önce bir harita seç;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Turkish=\nBaşlamadan önce bir harita seç\n\n;
+	}
+
+[n/a]
+	{
+	Turkish=yok;
+	}
+
+[N/A]
+	{
+	Turkish=YOK;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Turkish=Çok oyunculu harita bulunamadı!!;
+	}
+
+[does not have this map]
+	{
+	Turkish=bu haritaya sahip değil;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Turkish=Seçilecek kayıtlı liste yok;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Turkish=TIMEOUT_SECS yüzünden oyuncu çıkarılıyor;
+	}
+
+[%s is joining the game...]
+	{
+	Turkish=%s oyuna katılıyor...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Turkish=DPSYS_ yüzünden oyuncu düştü;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Turkish=oyuncu '%s' başlangıç yeri %d\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Turkish=Elendin!  İzlemeye devam edilsin mi?;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Turkish=Seçilecek çatışma haritası yok;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Turkish=Seçilecek çok oyunculu harita yok;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Turkish=Seçilen haritanın arazisi yok.;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Turkish=Bütün oyuncular aynı müttefik grubunda olamaz.;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Turkish=Hata: Ses sistemi başlatılamadı.;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Turkish=%s %d öldürmeyle öne geçti;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Turkish=%d öldürmeyle öne geçti;
+	}
+
+[has taken the lead with]
+	{
+	Turkish=öne geçti, öldürme:;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Turkish=Oyuncu numarası %d birim %s için geçersiz;
+	}
+
+[deg/s]
+	{
+	Turkish=der./sn;
+	}
+
+[Invalid savegame file]
+	{
+	Turkish=Geçersiz kayıt dosyası;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Turkish=Yükleme iş parçacığı başlatılamadı!;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Turkish=DirectPlay kaydı başarısız.;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Turkish=Uyarı!  Sendeki Revision.GPF kopyası bu oyun dosyası için yanlış sürüm.  Oynamaya devam edersen sorun yaşayabilirsin.  TA yamasının son sürümünü www.cavedog.com adresinden indirip yamayı yeniden kur.;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Turkish=Oyun kapalıyken başka oyuncu eklenemez.;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Turkish=Direct Play yeni oyuncuyu ekleyemedi.\n\nÖnceki ekrana dön ve oyun oturumunu yeniden kur.\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Turkish=Direct Play yeni oyuncuyu ekleyemedi.\n\nÖnceki ekrana dön ve oyun oturumuna yeniden katıl.\n;
+	}
+
+[has joined the]
+	{
+	Turkish=gruba katıldı;
+	}
+
+[has left the]
+	{
+	Turkish=gruptan ayrıldı;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Turkish=Hala yaşayan YZ oyuncularının kurucusu olduğun için izleme kipindesin. Çıkarsan onlar sonlandırılır.;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Turkish=Puan bildirimi başlatılamadı.;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Turkish=Kullanılabilir ses sürücüsü yok.\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Turkish=Hata ayıklama: Film oynatmak için tam ekran gerekir.;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Turkish=Eski TED biçimi artık desteklenmiyor!;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Turkish=Bütün oyuncular aynı takımdayken oyun başlamaz.;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Turkish=Onarım iptal edildi;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Turkish=Onarım başarısız;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Turkish=Onarım görevi başarısız;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Turkish=Yaratma durdu;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Turkish=Yaratma sonlandı;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Turkish=Birim sınırına ulaşıldı, yeni birim yaratılamaz;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Turkish=Yapı alanına ulaşamam;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Turkish=Hedef alanın boşalmasını bekliyor;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Turkish=Hedef alan tıkalıydı;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Turkish=Oraya gidemem;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Turkish=Temizleme başarısız;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Turkish=Diriltme başarısız;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Turkish=Taşıma görevi başarısız;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Turkish=Birim hedefi taşıyamaz;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Turkish=Beklemede;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Turkish=Geziniyor;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Turkish=Düzende gidiyor;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Turkish=Gidiyor;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Turkish=Nakliye arıyor;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Turkish=Koruyor;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Turkish=Bastırma ateşi;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Turkish=Saldırıyor;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Turkish=Park ediyor;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Turkish=Devriyede;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Turkish=Yüklüyor;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Turkish=Boşaltıyor;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Turkish=Yaratıyor;
+	}
+
+[Being Conjured]
+	{
+	Turkish=Yaratılıyor;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Turkish=Onarıyor;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Turkish=Ölü diriltiyor;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Turkish=Temizliyor;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Turkish=Alanı temizliyor;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Turkish=Dönüyor;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Turkish=Duruyor;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Turkish=Etkinleştir;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Turkish=Durdur;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Turkish=Gizleniyor;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Turkish=Gizlenme kalkıyor;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Turkish=Anlaşıldı;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Turkish=Emrinden ayrılıyor;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Turkish=Emrinden ayrılıyor;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Turkish=Felçli;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Turkish=Cisimsiz kütle;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Turkish=Taşınıyor;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Turkish=Birim mevcut;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Turkish=Bekliyor;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Turkish=Saldırı bekliyor;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Turkish=Hazır;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Turkish=Emirlerle hazır;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Turkish=Hava saldırısı;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Turkish=Hedefle çatışıyor;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Turkish=Kaçınıyor;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Turkish=Saldırmaya gidiyor;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Turkish=Korumaya gidiyor;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Turkish=İnmeye gidiyor;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Turkish=Havada yol veriyor;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Turkish=Bölüm;
+	}
+
+[takx01_dh]
+	{
+	Turkish=Kan ve altın;
+	}
+
+[takx02_ph]
+	{
+	Turkish=Kara tekneler;
+	}
+
+[takx03_ph]
+	{
+	Turkish=Bize katılın;
+	}
+
+[takx04_ph]
+	{
+	Turkish=Devletin günahları;
+	}
+
+[takx05_ph]
+	{
+	Turkish=Teneke tanrılar;
+	}
+
+[takx06_dh]
+	{
+	Turkish=Düşman eller;
+	}
+
+[takx07_ph]
+	{
+	Turkish=Safları sıklaştır;
+	}
+
+[takx08_ph]
+	{
+	Turkish=Kara fırtına;
+	}
+
+[takx09_mt]
+	{
+	Turkish=Sınav;
+	}
+
+[takx10_mt]
+	{
+	Turkish=Savaş oyuncakları;
+	}
+
+[takx11_mt]
+	{
+	Turkish=Kral mezarı tepeleri;
+	}
+
+[takx12_mt]
+	{
+	Turkish=Açığa çıkan sırlar;
+	}
+
+[takx13_mt]
+	{
+	Turkish=Cesur ve tehlikeli bir plan;
+	}
+
+[takx14_mt]
+	{
+	Turkish=Sarı ceketliler;
+	}
+
+[takx15_dh]
+	{
+	Turkish=İttifak;
+	}
+
+[takx16_mt]
+	{
+	Turkish=Gecenin dehşetleri;
+	}
+
+[takx17_ph]
+	{
+	Turkish=Bilim büyüden üstündür;
+	}
+
+[takx18_ph]
+	{
+	Turkish=Parlayan umut;
+	}
+
+[takx19_dh]
+	{
+	Turkish=Hain hava akımları;
+	}
+
+[takx20_dh]
+	{
+	Turkish=Korkunç zulümler;
+	}
+
+[takx21_dh]
+	{
+	Turkish=Ölü büyücüsü dönüyor;
+	}
+
+[takx22_mt]
+	{
+	Turkish=Garacaius'un oğlu;
+	}
+
+[takx23_ph]
+	{
+	Turkish=Şafakta yürüyüş;
+	}
+
+[takx24_mt]
+	{
+	Turkish=Kararlı bir bilge;
+	}
+
+[takx25_dh]
+	{
+	Turkish=Tehlikeli denge;
+	}
+
+[takx26_dh]
+	{
+	Turkish=Babalar günü;
+	}
+
+[takmission01_mt]
+	{
+	Turkish=Kıyamet koptu;
+	}
+
+[takmission02_mt]
+	{
+	Turkish=Galip değil, kurban;
+	}
+
+[takmission03_mt]
+	{
+	Turkish=Yıkılan düzen;
+	}
+
+[takmission04_ph]
+	{
+	Turkish=Kama;
+	}
+
+[takmission05_dh]
+	{
+	Turkish=Kara barış;
+	}
+
+[takmission06_ph]
+	{
+	Turkish=Ormandaki çığlıklar;
+	}
+
+[takmission07_ph]
+	{
+	Turkish=Arınma;
+	}
+
+[takmission08_dh]
+	{
+	Turkish=Acıma yok;
+	}
+
+[takmission09_dh]
+	{
+	Turkish=Görünmeyen eller;
+	}
+
+[takmission10_dh]
+	{
+	Turkish=Kabus orduları;
+	}
+
+[takmission11_dh]
+	{
+	Turkish=Kutsal olmayan arayış;
+	}
+
+[takmission12_mt]
+	{
+	Turkish=Göklerin öfkesi;
+	}
+
+[takmission13_ph]
+	{
+	Turkish=Delilik ve hastalık;
+	}
+
+[takmission14_ph]
+	{
+	Turkish=Davetsiz misafirler;
+	}
+
+[takmission15_ph]
+	{
+	Turkish=Kabaran okyanuslar;
+	}
+
+[takmission16_mt]
+	{
+	Turkish=Yeni bir filo;
+	}
+
+[takmission17_mt]
+	{
+	Turkish=Yürüyen kuleler;
+	}
+
+[takmission18_ph]
+	{
+	Turkish=Savaş;
+	}
+
+[takmission19_ph]
+	{
+	Turkish=Tek kılıç;
+	}
+
+[takmission20_ph]
+	{
+	Turkish=Kıyıya çıkış;
+	}
+
+[takmission21_ph]
+	{
+	Turkish=Kıyamet gemileri;
+	}
+
+[takmission22_ph]
+	{
+	Turkish=Atış talimi;
+	}
+
+[takmission23_ph]
+	{
+	Turkish=Zakum kasabı;
+	}
+
+[takmission24_mt]
+	{
+	Turkish=Korkunç keşif;
+	}
+
+[takmission25_dh]
+	{
+	Turkish=İhanet;
+	}
+
+[takmission26_dh]
+	{
+	Turkish=Gelecek biziz;
+	}
+
+[takmission27_mt]
+	{
+	Turkish=İnsana yaramaz bir toprak;
+	}
+
+[takmission28_dh]
+	{
+	Turkish=Ölüleri gömün;
+	}
+
+[takmission29_dh]
+	{
+	Turkish=Boş sokaklar;
+	}
+
+[takmission30_dh]
+	{
+	Turkish=Ölüm mangaları;
+	}
+
+[takmission31_dh]
+	{
+	Turkish=Shekelesh katliamı;
+	}
+
+[takmission32_mt]
+	{
+	Turkish=Yem;
+	}
+
+[takmission33_mt]
+	{
+	Turkish=Sessiz bir adam;
+	}
+
+[takmission34_mt]
+	{
+	Turkish=İntikam;
+	}
+
+[takmission35_mt]
+	{
+	Turkish=Emen'in haberi;
+	}
+
+[takmission36_mt]
+	{
+	Turkish=Sıradan insanlar;
+	}
+
+[takmission37_mt]
+	{
+	Turkish=Thesh'in Kalbi;
+	}
+
+[takmission38_mt]
+	{
+	Turkish=Güçlerin örgüsü;
+	}
+
+[takmission39a_mt]
+	{
+	Turkish=Tarihe ateşle yazılmak;
+	}
+
+[takmission39_mt]
+	{
+	Turkish=Görkemli kanatlar;
+	}
+
+[takmission40_dh]
+	{
+	Turkish=Çöküş;
+	}
+
+[takmission41_dh]
+	{
+	Turkish=Kaçış;
+	}
+
+[takmission42_dh]
+	{
+	Turkish=Değerli yük;
+	}
+
+[takmission43_ph]
+	{
+	Turkish=İlmik daralıyor;
+	}
+
+[takmission44_dh]
+	{
+	Turkish=Dört yanı tehlike;
+	}
+
+[takmission45_ph]
+	{
+	Turkish=Elam'ın kalbi;
+	}
+
+[takmission46_dh]
+	{
+	Turkish=Deniz Gölgesi;
+	}
+
+[takmission47_ph]
+	{
+	Turkish=Gökler titreyecek;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Turkish=Uçan inşaatçı;
+	}
+
+[Builder Corpse]
+	{
+	Turkish=İnşaatçı cesedi;
+	}
+
+[Stone Builder]
+	{
+	Turkish=Taşlaşmış inşaatçı;
+	}
+
+[Grenadier]
+	{
+	Turkish=Humbaracı;
+	}
+
+[Grenadier Corpse]
+	{
+	Turkish=Humbaracı cesedi;
+	}
+
+[Stone Grenadier]
+	{
+	Turkish=Taşlaşmış humbaracı;
+	}
+
+[Explosive]
+	{
+	Turkish=Patlayıcı;
+	}
+
+[Incendiary]
+	{
+	Turkish=Yangın;
+	}
+
+[Stun]
+	{
+	Turkish=Sersemletme;
+	}
+
+[Rolling Tower]
+	{
+	Turkish=Tekerlekli kule;
+	}
+
+[Ark]
+	{
+	Turkish=Mavna;
+	}
+
+[Alchemist]
+	{
+	Turkish=Simyacı;
+	}
+
+[Alchemist Corpse]
+	{
+	Turkish=Simyacı cesedi;
+	}
+
+[Stone Alchemist]
+	{
+	Turkish=Taşlaşmış simyacı;
+	}
+
+[Ayla]
+	{
+	Turkish=Ayla;
+	}
+
+[Ayla Corpse]
+	{
+	Turkish=Ayla'nın cesedi;
+	}
+
+[Stone Ayla]
+	{
+	Turkish=Taşlaşmış Ayla;
+	}
+
+[Basic Demon]
+	{
+	Turkish=Sıradan iblis;
+	}
+
+[Demon Carcass]
+	{
+	Turkish=İblis leşi;
+	}
+
+[Stone Demon]
+	{
+	Turkish=Taşlaşmış iblis;
+	}
+
+[Beggar]
+	{
+	Turkish=Dilenci;
+	}
+
+[Beggar Corpse]
+	{
+	Turkish=Dilenci cesedi;
+	}
+
+[Stone Beggar]
+	{
+	Turkish=Taşlaşmış dilenci;
+	}
+
+[Bird]
+	{
+	Turkish=Kuş;
+	}
+
+[Bird Carcass]
+	{
+	Turkish=Kuş leşi;
+	}
+
+[Stone Bird]
+	{
+	Turkish=Taşlaşmış kuş;
+	}
+
+[Bottle Wagon]
+	{
+	Turkish=Şişe arabası;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Turkish=Taşlaşmış şişe arabası;
+	}
+
+[Buck]
+	{
+	Turkish=Erkek geyik;
+	}
+
+[Buck Carcass]
+	{
+	Turkish=Erkek geyik leşi;
+	}
+
+[Stone Buck]
+	{
+	Turkish=Taşlaşmış erkek geyik;
+	}
+
+[Cow]
+	{
+	Turkish=İnek;
+	}
+
+[Cow Carcass]
+	{
+	Turkish=İnek leşi;
+	}
+
+[Stone Cow]
+	{
+	Turkish=Taşlaşmış inek;
+	}
+
+[Crow]
+	{
+	Turkish=Karga;
+	}
+
+[Crow Carcass]
+	{
+	Turkish=Karga leşi;
+	}
+
+[Stone Crow]
+	{
+	Turkish=Taşlaşmış karga;
+	}
+
+[Deer]
+	{
+	Turkish=Geyik;
+	}
+
+[Deer Carcass]
+	{
+	Turkish=Geyik leşi;
+	}
+
+[Stone Deer]
+	{
+	Turkish=Taşlaşmış geyik;
+	}
+
+[Devourer]
+	{
+	Turkish=Yutucu;
+	}
+
+[Devourer Carcass]
+	{
+	Turkish=Yutucu leşi;
+	}
+
+[Stone Devourer]
+	{
+	Turkish=Taşlaşmış yutucu;
+	}
+
+[Duma Goh]
+	{
+	Turkish=Duma Goh;
+	}
+
+[Duma Goh Corpse]
+	{
+	Turkish=Duma Goh'un cesedi;
+	}
+
+[Stone Duma Goh]
+	{
+	Turkish=Taşlaşmış Duma Goh;
+	}
+
+[Emen the Messenger]
+	{
+	Turkish=Haberci Emen;
+	}
+
+[Emen Corpse]
+	{
+	Turkish=Emen'in cesedi;
+	}
+
+[Stone Emen]
+	{
+	Turkish=Taşlaşmış Emen;
+	}
+
+[Farmer]
+	{
+	Turkish=Çiftçi;
+	}
+
+[Farmer Corpse]
+	{
+	Turkish=Çiftçi cesedi;
+	}
+
+[Stone Farmer]
+	{
+	Turkish=Taşlaşmış çiftçi;
+	}
+
+[Feral Kandran]
+	{
+	Turkish=Vahşi Kandran;
+	}
+
+[Kandran Carcass]
+	{
+	Turkish=Kandran leşi;
+	}
+
+[Stone Kandran]
+	{
+	Turkish=Taşlaşmış Kandran;
+	}
+
+[Field Hand]
+	{
+	Turkish=Irgat;
+	}
+
+[Field Hand Corpse]
+	{
+	Turkish=Irgat cesedi;
+	}
+
+[Stone Field Hand]
+	{
+	Turkish=Taşlaşmış ırgat;
+	}
+
+[Flag]
+	{
+	Turkish=Bayrak;
+	}
+
+[Flag Corpse]
+	{
+	Turkish=Devrik bayrak;
+	}
+
+[Ghoul]
+	{
+	Turkish=Gulyabani;
+	}
+
+[Ghoul Carcass]
+	{
+	Turkish=Gulyabani cesedi;
+	}
+
+[Stone Ghoul]
+	{
+	Turkish=Taşlaşmış gulyabani;
+	}
+
+[Giant Boar]
+	{
+	Turkish=Dev yaban domuzu;
+	}
+
+[Boar Carcass]
+	{
+	Turkish=Yaban domuzu leşi;
+	}
+
+[Stone Boar]
+	{
+	Turkish=Taşlaşmış yaban domuzu;
+	}
+
+[Gryphon]
+	{
+	Turkish=Grifon;
+	}
+
+[Gryphon Carcass]
+	{
+	Turkish=Grifon leşi;
+	}
+
+[Stone Gryphon]
+	{
+	Turkish=Taşlaşmış grifon;
+	}
+
+[Heart of Thesh]
+	{
+	Turkish=Thesh'in Kalbi;
+	}
+
+[Joreth of Heldain]
+	{
+	Turkish=Heldainli Joreth;
+	}
+
+[Joreth]
+	{
+	Turkish=Joreth;
+	}
+
+[Joreth Corpse]
+	{
+	Turkish=Joreth'in cesedi;
+	}
+
+[Stone Joreth]
+	{
+	Turkish=Taşlaşmış Joreth;
+	}
+
+[Baron Leimar]
+	{
+	Turkish=Baron Leimar;
+	}
+
+[Leim Corpse]
+	{
+	Turkish=Leimar'ın cesedi;
+	}
+
+[Stone Leim]
+	{
+	Turkish=Taşlaşmış Leimar;
+	}
+
+[Lord Buriash]
+	{
+	Turkish=Lord Buriash;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Turkish=Lord Buriash'ın cesedi;
+	}
+
+[Stone Buriash]
+	{
+	Turkish=Taşlaşmış Buriash;
+	}
+
+[Lordling Dernhest]
+	{
+	Turkish=Genç Lord Dernhest;
+	}
+
+[Dernhest Corpse]
+	{
+	Turkish=Dernhest'in cesedi;
+	}
+
+[Stone Dernhest]
+	{
+	Turkish=Taşlaşmış Dernhest;
+	}
+
+[Merchant]
+	{
+	Turkish=Tüccar;
+	}
+
+[Merchant Corpse]
+	{
+	Turkish=Tüccar cesedi;
+	}
+
+[Stone Merchant]
+	{
+	Turkish=Taşlaşmış tüccar;
+	}
+
+[Mirazi Heket]
+	{
+	Turkish=Mirazi Heket;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Turkish=Mirazi Heket'in cesedi;
+	}
+
+[Stone Heket]
+	{
+	Turkish=Taşlaşmış Heket;
+	}
+
+[Non-human Farmer]
+	{
+	Turkish=İnsan olmayan çiftçi;
+	}
+
+[Non-human Corpse]
+	{
+	Turkish=İnsan olmayan çiftçi cesedi;
+	}
+
+[Nyrian Hunter]
+	{
+	Turkish=Nyrialı avcı;
+	}
+
+[Nyrian Corpse]
+	{
+	Turkish=Nyrialı avcı cesedi;
+	}
+
+[Stone Hunter]
+	{
+	Turkish=Taşlaşmış avcı;
+	}
+
+[Peasant]
+	{
+	Turkish=Köylü;
+	}
+
+[Peasant Corpse]
+	{
+	Turkish=Köylü cesedi;
+	}
+
+[Stone Peasant]
+	{
+	Turkish=Taşlaşmış köylü;
+	}
+
+[Piranha]
+	{
+	Turkish=Pirana;
+	}
+
+[Piranha Carcass]
+	{
+	Turkish=Pirana leşi;
+	}
+
+[Stone Piranha]
+	{
+	Turkish=Taşlaşmış pirana;
+	}
+
+[Prisoner I]
+	{
+	Turkish=Esir I;
+	}
+
+[Prisoner Corpse]
+	{
+	Turkish=Esir cesedi;
+	}
+
+[Stone Prisoner]
+	{
+	Turkish=Taşlaşmış esir;
+	}
+
+[Prisoner]
+	{
+	Turkish=Esir;
+	}
+
+[Refugee]
+	{
+	Turkish=Mülteci;
+	}
+
+[Refugee Corpse]
+	{
+	Turkish=Mülteci cesedi;
+	}
+
+[Stone Refugee]
+	{
+	Turkish=Taşlaşmış mülteci;
+	}
+
+[Restless Spirit]
+	{
+	Turkish=Huzursuz ruh;
+	}
+
+[Dead Spirit]
+	{
+	Turkish=Ölü ruh;
+	}
+
+[Stone Spirit]
+	{
+	Turkish=Taşlaşmış ruh;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Turkish=Kılıç dişli kaplan;
+	}
+
+[Tiger Carcass]
+	{
+	Turkish=Kaplan leşi;
+	}
+
+[Stone Tiger]
+	{
+	Turkish=Taşlaşmış kaplan;
+	}
+
+[Sailor]
+	{
+	Turkish=Denizci;
+	}
+
+[Sailor Corpse]
+	{
+	Turkish=Denizci cesedi;
+	}
+
+[Stone Sailor]
+	{
+	Turkish=Taşlaşmış denizci;
+	}
+
+[Satyr]
+	{
+	Turkish=Satir;
+	}
+
+[Satyr Carcass]
+	{
+	Turkish=Satir leşi;
+	}
+
+[Stone Satyr]
+	{
+	Turkish=Taşlaşmış satir;
+	}
+
+[Seagull]
+	{
+	Turkish=Martı;
+	}
+
+[Seagull Carcass]
+	{
+	Turkish=Martı leşi;
+	}
+
+[Stone Seagull]
+	{
+	Turkish=Taşlaşmış martı;
+	}
+
+[Sea Shadow]
+	{
+	Turkish=Deniz Gölgesi;
+	}
+
+[Serf]
+	{
+	Turkish=Serf;
+	}
+
+[Serf Corpse]
+	{
+	Turkish=Serf cesedi;
+	}
+
+[Stone Serf]
+	{
+	Turkish=Taşlaşmış serf;
+	}
+
+[Ship Eater]
+	{
+	Turkish=Gemi yiyen;
+	}
+
+[Ship Eater Carcass]
+	{
+	Turkish=Gemi yiyen leşi;
+	}
+
+[Stone Ship Eater]
+	{
+	Turkish=Taşlaşmış gemi yiyen;
+	}
+
+[Shopkeeper]
+	{
+	Turkish=Dükkancı;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Turkish=Dükkancı cesedi;
+	}
+
+[Stone Shopkeeper]
+	{
+	Turkish=Taşlaşmış dükkancı;
+	}
+
+[Small Livestock]
+	{
+	Turkish=Küçükbaş hayvan;
+	}
+
+[Dead Livestock]
+	{
+	Turkish=Ölü küçükbaş;
+	}
+
+[Stone Livestock]
+	{
+	Turkish=Taşlaşmış küçükbaş;
+	}
+
+[Smuggler Ship]
+	{
+	Turkish=Kaçakçı gemisi;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Turkish=Solan Rixx'in amiral gemisi;
+	}
+
+[Stone Solan Rixx]
+	{
+	Turkish=Taşlaşmış Solan Rixx;
+	}
+
+[Temple]
+	{
+	Turkish=Tapınak;
+	}
+
+[Vagrant]
+	{
+	Turkish=Serseri;
+	}
+
+[Vagrant Corpse]
+	{
+	Turkish=Serseri cesedi;
+	}
+
+[Stone Vagrant]
+	{
+	Turkish=Taşlaşmış serseri;
+	}
+
+[Wolf]
+	{
+	Turkish=Kurt;
+	}
+
+[Wolf Carcass]
+	{
+	Turkish=Kurt leşi;
+	}
+
+[Stone Wolf]
+	{
+	Turkish=Taşlaşmış kurt;
+	}
+
+[Wreckage]
+	{
+	Turkish=Enkaz;
+	}
+
+[Zhonian Tribesman]
+	{
+	Turkish=Zhonlu kabile üyesi;
+	}
+
+[Zhonian Corpse]
+	{
+	Turkish=Zhonlu cesedi;
+	}
+
+[Stone Tribesman]
+	{
+	Turkish=Taşlaşmış kabile üyesi;
+	}
+
+[Rictus]
+	{
+	Turkish=Rictus;
+	}
+
+[Stone Rictus]
+	{
+	Turkish=Taşlaşmış Rictus;
+	}
+
+[Dark Hand]
+	{
+	Turkish=Kara El;
+	}
+
+[Dark Hand Corpse]
+	{
+	Turkish=Kara El cesedi;
+	}
+
+[Archer]
+	{
+	Turkish=Okçu;
+	}
+
+[Archer Corpse]
+	{
+	Turkish=Okçu cesedi;
+	}
+
+[Stone Archer]
+	{
+	Turkish=Taşlaşmış okçu;
+	}
+
+[Watch Tower]
+	{
+	Turkish=Gözcü kulesi;
+	}
+
+[Mage Archer]
+	{
+	Turkish=Büyücü okçu;
+	}
+
+[Mage Archer Corpse]
+	{
+	Turkish=Büyücü okçu cesedi;
+	}
+
+[Stone Mage Archer]
+	{
+	Turkish=Taşlaşmış büyücü okçu;
+	}
+
+[Barbarian]
+	{
+	Turkish=Barbar;
+	}
+
+[Barbarian Corpse]
+	{
+	Turkish=Barbar cesedi;
+	}
+
+[Stone Barbarian]
+	{
+	Turkish=Taşlaşmış barbar;
+	}
+
+[Mage Builder]
+	{
+	Turkish=Büyücü inşaatçı;
+	}
+
+[Mage Builder Corpse]
+	{
+	Turkish=Büyücü inşaatçı cesedi;
+	}
+
+[Cannoneer]
+	{
+	Turkish=Topçu;
+	}
+
+[Stone Cannoneer]
+	{
+	Turkish=Taşlaşmış topçu;
+	}
+
+[Keep]
+	{
+	Turkish=Hisar;
+	}
+
+[Gold Dragon]
+	{
+	Turkish=Altın ejderha;
+	}
+
+[Dragon Carcass]
+	{
+	Turkish=Ejderha leşi;
+	}
+
+[Stone Gold Dragon]
+	{
+	Turkish=Taşlaşmış altın ejderha;
+	}
+
+[Spyhawk]
+	{
+	Turkish=Casus şahin;
+	}
+
+[Spyhawk Carcass]
+	{
+	Turkish=Casus şahin leşi;
+	}
+
+[Stone Spyhawk]
+	{
+	Turkish=Taşlaşmış casus şahin;
+	}
+
+[Avatar of Anu]
+	{
+	Turkish=Anu'nun avatarı;
+	}
+
+[Avatar Corpse]
+	{
+	Turkish=Avatar cesedi;
+	}
+
+[Barracks]
+	{
+	Turkish=Kışla;
+	}
+
+[Elsin]
+	{
+	Turkish=Elsin;
+	}
+
+[Elsin Corpse]
+	{
+	Turkish=Elsin'in cesedi;
+	}
+
+[Horseman]
+	{
+	Turkish=Atlı;
+	}
+
+[Horseman Corpse]
+	{
+	Turkish=Atlı cesedi;
+	}
+
+[Stone Horseman]
+	{
+	Turkish=Taşlaşmış atlı;
+	}
+
+[Lodestone]
+	{
+	Turkish=Mana taşı;
+	}
+
+[Divine Lodestone]
+	{
+	Turkish=İlahi mana taşı;
+	}
+
+[Gate]
+	{
+	Turkish=Kapı;
+	}
+
+[Knight]
+	{
+	Turkish=Şövalye;
+	}
+
+[Knight Corpse]
+	{
+	Turkish=Şövalye cesedi;
+	}
+
+[Stone Knight]
+	{
+	Turkish=Taşlaşmış şövalye;
+	}
+
+[Acolyte]
+	{
+	Turkish=Mürit;
+	}
+
+[Acolyte Corpse]
+	{
+	Turkish=Mürit cesedi;
+	}
+
+[Stone Acolyte]
+	{
+	Turkish=Taşlaşmış mürit;
+	}
+
+[Acolyte of Anu]
+	{
+	Turkish=Anu müridi;
+	}
+
+[Catapult]
+	{
+	Turkish=Mancınık;
+	}
+
+[Stone Catapult]
+	{
+	Turkish=Taşlaşmış mancınık;
+	}
+
+[Titan]
+	{
+	Turkish=Titan;
+	}
+
+[Titan Corpse]
+	{
+	Turkish=Titan cesedi;
+	}
+
+[Stone Titan]
+	{
+	Turkish=Taşlaşmış titan;
+	}
+
+[Assassin]
+	{
+	Turkish=Suikastçı;
+	}
+
+[Assassin Corpse]
+	{
+	Turkish=Suikastçı cesedi;
+	}
+
+[Stone Assassin]
+	{
+	Turkish=Taşlaşmış suikastçı;
+	}
+
+[Stronghold]
+	{
+	Turkish=Kale;
+	}
+
+[Swordsman]
+	{
+	Turkish=Kılıçlı asker;
+	}
+
+[Swordsman Corpse]
+	{
+	Turkish=Kılıçlı asker cesedi;
+	}
+
+[Stone Swordsman]
+	{
+	Turkish=Taşlaşmış kılıçlı asker;
+	}
+
+[Trebuchet]
+	{
+	Turkish=Trebuşet;
+	}
+
+[Stone Trebuchet]
+	{
+	Turkish=Taşlaşmış trebuşet;
+	}
+
+[Stone Wall]
+	{
+	Turkish=Taş duvar;
+	}
+
+[War Galley]
+	{
+	Turkish=Savaş kadırgası;
+	}
+
+[Skeleton Archer]
+	{
+	Turkish=İskelet okçu;
+	}
+
+[Bones]
+	{
+	Turkish=Kemikler;
+	}
+
+[Stone Skeleton]
+	{
+	Turkish=Taşlaşmış iskelet;
+	}
+
+[Iron Beak]
+	{
+	Turkish=Demir gaga;
+	}
+
+[Iron Beak Carcass]
+	{
+	Turkish=Demir gaga leşi;
+	}
+
+[Stone Iron Beak]
+	{
+	Turkish=Taşlaşmış demir gaga;
+	}
+
+[Black Knight]
+	{
+	Turkish=Kara şövalye;
+	}
+
+[Black Knight Corpse]
+	{
+	Turkish=Kara şövalye cesedi;
+	}
+
+[Stone Black Knight]
+	{
+	Turkish=Taşlaşmış kara şövalye;
+	}
+
+[Caged Demon]
+	{
+	Turkish=Kafesteki iblis;
+	}
+
+[Cabal]
+	{
+	Turkish=Kara mabet;
+	}
+
+[Blade Demon]
+	{
+	Turkish=Kılıç iblisi;
+	}
+
+[Stone Blade Demon]
+	{
+	Turkish=Taşlaşmış kılıç iblisi;
+	}
+
+[Black Dragon]
+	{
+	Turkish=Kara ejderha;
+	}
+
+[Stone Black Dragon]
+	{
+	Turkish=Taşlaşmış kara ejderha;
+	}
+
+[Abyss]
+	{
+	Turkish=Dipsiz çukur;
+	}
+
+[Fire Demon]
+	{
+	Turkish=Ateş iblisi;
+	}
+
+[Fire Demon Carcass]
+	{
+	Turkish=Ateş iblisi leşi;
+	}
+
+[Stone Fire Demon]
+	{
+	Turkish=Taşlaşmış ateş iblisi;
+	}
+
+[Gargoyle]
+	{
+	Turkish=Gargoyl;
+	}
+
+[Gargoyle Carcass]
+	{
+	Turkish=Gargoyl leşi;
+	}
+
+[Stone Gargoyle]
+	{
+	Turkish=Taşlaşmış gargoyl;
+	}
+
+[Spawn of Belial]
+	{
+	Turkish=Belial'in yavrusu;
+	}
+
+[Spawn Corpse]
+	{
+	Turkish=Belial'in yavrusunun cesedi;
+	}
+
+[Sky Knight]
+	{
+	Turkish=Gök şövalyesi;
+	}
+
+[Sky Knight Corpse]
+	{
+	Turkish=Gök şövalyesi cesedi;
+	}
+
+[Stone Sky Knight]
+	{
+	Turkish=Taşlaşmış gök şövalyesi;
+	}
+
+[Lich]
+	{
+	Turkish=Liç;
+	}
+
+[Lich Carcass]
+	{
+	Turkish=Liç cesedi;
+	}
+
+[Stone Lich]
+	{
+	Turkish=Taşlaşmış liç;
+	}
+
+[Fire Mage]
+	{
+	Turkish=Ateş büyücüsü;
+	}
+
+[Mage Carcass]
+	{
+	Turkish=Büyücü cesedi;
+	}
+
+[Stone Fire Mage]
+	{
+	Turkish=Taşlaşmış ateş büyücüsü;
+	}
+
+[Mind Mage]
+	{
+	Turkish=Zihin büyücüsü;
+	}
+
+[Mind Mage Carcass]
+	{
+	Turkish=Zihin büyücüsü cesedi;
+	}
+
+[Stone Mind Mage]
+	{
+	Turkish=Taşlaşmış zihin büyücüsü;
+	}
+
+[Lokken]
+	{
+	Turkish=Lokken;
+	}
+
+[Lokken Corpse]
+	{
+	Turkish=Lokken'in cesedi;
+	}
+
+[Dark Priest]
+	{
+	Turkish=Kara rahip;
+	}
+
+[Dark Priest Carcass]
+	{
+	Turkish=Kara rahip cesedi;
+	}
+
+[Stone Dark Priest]
+	{
+	Turkish=Taşlaşmış kara rahip;
+	}
+
+[Darkest Priest]
+	{
+	Turkish=Zifiri rahip;
+	}
+
+[Mage Tower]
+	{
+	Turkish=Büyücü kulesi;
+	}
+
+[Ghost Ship]
+	{
+	Turkish=Hayalet gemi;
+	}
+
+[Fire Spout]
+	{
+	Turkish=Alev püskürten;
+	}
+
+[Fire Spout Carcass]
+	{
+	Turkish=Alev püskürten leşi;
+	}
+
+[Stone Fire Spout]
+	{
+	Turkish=Taşlaşmış alev püskürten;
+	}
+
+[Dark Mason]
+	{
+	Turkish=Kara duvarcı;
+	}
+
+[Dark Mason Corpse]
+	{
+	Turkish=Kara duvarcı cesedi;
+	}
+
+[Stone Dark Mason]
+	{
+	Turkish=Taşlaşmış kara duvarcı;
+	}
+
+[Executioner]
+	{
+	Turkish=Cellat;
+	}
+
+[Executioner Corpse]
+	{
+	Turkish=Cellat cesedi;
+	}
+
+[Stone Executioner]
+	{
+	Turkish=Taşlaşmış cellat;
+	}
+
+[Weather Witch]
+	{
+	Turkish=Fırtına cadısı;
+	}
+
+[Witch Corpse]
+	{
+	Turkish=Cadı cesedi;
+	}
+
+[Stone Witch]
+	{
+	Turkish=Taşlaşmış cadı;
+	}
+
+[Zombie]
+	{
+	Turkish=Zombi;
+	}
+
+[Zombie Carcass]
+	{
+	Turkish=Zombi cesedi;
+	}
+
+[Stone Zombie]
+	{
+	Turkish=Taşlaşmış zombi;
+	}
+
+[Crossbowman]
+	{
+	Turkish=Arbaletçi;
+	}
+
+[Crossbowman Corpse]
+	{
+	Turkish=Arbaletçi cesedi;
+	}
+
+[Stone Crossbowman]
+	{
+	Turkish=Taşlaşmış arbaletçi;
+	}
+
+[Sea Fort]
+	{
+	Turkish=Deniz kalesi;
+	}
+
+[Guard Tower]
+	{
+	Turkish=Muhafız kulesi;
+	}
+
+[Dirigible]
+	{
+	Turkish=Zeplin;
+	}
+
+[Stone Dirigible]
+	{
+	Turkish=Taşlaşmış zeplin;
+	}
+
+[Berserker]
+	{
+	Turkish=Çılgın savaşçı;
+	}
+
+[Berserker Corpse]
+	{
+	Turkish=Çılgın savaşçı cesedi;
+	}
+
+[Stone Berserker]
+	{
+	Turkish=Taşlaşmış çılgın savaşçı;
+	}
+
+[Citadel]
+	{
+	Turkish=İç kale;
+	}
+
+[Crusader]
+	{
+	Turkish=Haçlı;
+	}
+
+[Crusader Corpse]
+	{
+	Turkish=Haçlı cesedi;
+	}
+
+[Stone Crusader]
+	{
+	Turkish=Taşlaşmış haçlı;
+	}
+
+[Sea Dragon]
+	{
+	Turkish=Deniz ejderhası;
+	}
+
+[Stone Dragon]
+	{
+	Turkish=Taşlaşmış ejderha;
+	}
+
+[Flagship]
+	{
+	Turkish=Amiral gemisi;
+	}
+
+[Floating Tower]
+	{
+	Turkish=Yüzen kule;
+	}
+
+[Angel of Lihr]
+	{
+	Turkish=Lihr'in meleği;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Turkish=Lihr'in meleğinin cesedi;
+	}
+
+[Harpoon Ship]
+	{
+	Turkish=Zıpkın gemisi;
+	}
+
+[Enclave]
+	{
+	Turkish=Enklav;
+	}
+
+[Amazon Knight]
+	{
+	Turkish=Amazon şövalyesi;
+	}
+
+[Amazon Corpse]
+	{
+	Turkish=Amazon cesedi;
+	}
+
+[Stone Amazon]
+	{
+	Turkish=Taşlaşmış Amazon;
+	}
+
+[Priestess]
+	{
+	Turkish=Rahibe;
+	}
+
+[Priestess Corpse]
+	{
+	Turkish=Rahibe cesedi;
+	}
+
+[Stone Priestess]
+	{
+	Turkish=Taşlaşmış rahibe;
+	}
+
+[Priest of Lihr]
+	{
+	Turkish=Lihr rahibi;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Turkish=Lihr rahibi cesedi;
+	}
+
+[Stone Priest]
+	{
+	Turkish=Taşlaşmış rahip;
+	}
+
+[Kirenna]
+	{
+	Turkish=Kirenna;
+	}
+
+[Kirenna Corpse]
+	{
+	Turkish=Kirenna'nın cesedi;
+	}
+
+[Man of War]
+	{
+	Turkish=Savaş kalyonu;
+	}
+
+[Mortar]
+	{
+	Turkish=Havan topu;
+	}
+
+[Stone Mortar]
+	{
+	Turkish=Taşlaşmış havan topu;
+	}
+
+[Musketeer]
+	{
+	Turkish=Tüfekli asker;
+	}
+
+[Musketeer Corpse]
+	{
+	Turkish=Tüfekli asker cesedi;
+	}
+
+[Stone Musketeer]
+	{
+	Turkish=Taşlaşmış tüfekli asker;
+	}
+
+[Parrot]
+	{
+	Turkish=Papağan;
+	}
+
+[Parrot Carcass]
+	{
+	Turkish=Papağan leşi;
+	}
+
+[Stone Parrot]
+	{
+	Turkish=Taşlaşmış papağan;
+	}
+
+[Pillar of Light]
+	{
+	Turkish=Işık sütunu;
+	}
+
+[Skiff]
+	{
+	Turkish=Sandal;
+	}
+
+[Warrior]
+	{
+	Turkish=Savaşçı;
+	}
+
+[Warrior Corpse]
+	{
+	Turkish=Savaşçı cesedi;
+	}
+
+[Stone Warrior]
+	{
+	Turkish=Taşlaşmış savaşçı;
+	}
+
+[Bastion]
+	{
+	Turkish=Tabya;
+	}
+
+[Transport Ship]
+	{
+	Turkish=Nakliye gemisi;
+	}
+
+[Trebuchet Ship]
+	{
+	Turkish=Trebuşet gemisi;
+	}
+
+[Basilisk]
+	{
+	Turkish=Basilisk;
+	}
+
+[Basilisk Carcass]
+	{
+	Turkish=Basilisk leşi;
+	}
+
+[Bat]
+	{
+	Turkish=Yarasa;
+	}
+
+[Bat Carcass]
+	{
+	Turkish=Yarasa leşi;
+	}
+
+[Stone Bat]
+	{
+	Turkish=Taşlaşmış yarasa;
+	}
+
+[Ancient Dragon]
+	{
+	Turkish=Kadim ejderha;
+	}
+
+[Drake]
+	{
+	Turkish=Ejder;
+	}
+
+[Drake Carcass]
+	{
+	Turkish=Ejder leşi;
+	}
+
+[Stone Drake]
+	{
+	Turkish=Taşlaşmış ejder;
+	}
+
+[Sacred Fire]
+	{
+	Turkish=Kutsal ateş;
+	}
+
+[Wisp]
+	{
+	Turkish=Cin ışığı;
+	}
+
+[Wisp Carcass]
+	{
+	Turkish=Cin ışığı leşi;
+	}
+
+[Stone Wisp]
+	{
+	Turkish=Taşlaşmış cin ışığı;
+	}
+
+[Stone Giant]
+	{
+	Turkish=Taş dev;
+	}
+
+[Stone Giant Carcass]
+	{
+	Turkish=Taş dev leşi;
+	}
+
+[Death Totem]
+	{
+	Turkish=Ölüm totemi;
+	}
+
+[Goblin]
+	{
+	Turkish=Goblin;
+	}
+
+[Goblin Carcass]
+	{
+	Turkish=Goblin cesedi;
+	}
+
+[Stone Goblin]
+	{
+	Turkish=Taşlaşmış goblin;
+	}
+
+[Wrath of Tammuz]
+	{
+	Turkish=Tammuz'un gazabı;
+	}
+
+[Wrath Corpse]
+	{
+	Turkish=Tammuz'un gazabının cesedi;
+	}
+
+[Beast Handler]
+	{
+	Turkish=Canavar bakıcısı;
+	}
+
+[Handler Corpse]
+	{
+	Turkish=Canavar bakıcısı cesedi;
+	}
+
+[Stone Handler]
+	{
+	Turkish=Taşlaşmış canavar bakıcısı;
+	}
+
+[Harpy]
+	{
+	Turkish=Harpi;
+	}
+
+[Harpy Carcass]
+	{
+	Turkish=Harpi leşi;
+	}
+
+[Stone Harpy]
+	{
+	Turkish=Taşlaşmış harpi;
+	}
+
+[Thirsha]
+	{
+	Turkish=Thirsha;
+	}
+
+[Thirsha Corpse]
+	{
+	Turkish=Thirsha'nın cesedi;
+	}
+
+[Injured Thirsha]
+	{
+	Turkish=Yaralı Thirsha;
+	}
+
+[Kraken]
+	{
+	Turkish=Kraken;
+	}
+
+[Kraken Carcass]
+	{
+	Turkish=Kraken leşi;
+	}
+
+[Stone Kraken]
+	{
+	Turkish=Taşlaşmış kraken;
+	}
+
+[Beast Lord]
+	{
+	Turkish=Canavar efendisi;
+	}
+
+[Beast Lord Corpse]
+	{
+	Turkish=Canavar efendisi cesedi;
+	}
+
+[Stone Beast Lord]
+	{
+	Turkish=Taşlaşmış canavar efendisi;
+	}
+
+[Jungle Orc]
+	{
+	Turkish=Orman orku;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Turkish=Orman orku cesedi;
+	}
+
+[Stone Orc]
+	{
+	Turkish=Taşlaşmış ork;
+	}
+
+[Roc]
+	{
+	Turkish=Rok kuşu;
+	}
+
+[Roc Carcass]
+	{
+	Turkish=Rok kuşu leşi;
+	}
+
+[Stone Roc]
+	{
+	Turkish=Taşlaşmış rok kuşu;
+	}
+
+[Shaman]
+	{
+	Turkish=Şaman;
+	}
+
+[Shaman Corpse]
+	{
+	Turkish=Şaman cesedi;
+	}
+
+[Stone Shaman]
+	{
+	Turkish=Taşlaşmış şaman;
+	}
+
+[Hunter]
+	{
+	Turkish=Avcı;
+	}
+
+[Hunter Corpse]
+	{
+	Turkish=Avcı cesedi;
+	}
+
+[Beast Tamer]
+	{
+	Turkish=Canavar terbiyecisi;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Turkish=Canavar terbiyecisi cesedi;
+	}
+
+[Stone Beast Tamer]
+	{
+	Turkish=Taşlaşmış canavar terbiyecisi;
+	}
+
+[Troll]
+	{
+	Turkish=Trol;
+	}
+
+[Troll Carcass]
+	{
+	Turkish=Trol cesedi;
+	}
+
+[Stone Troll]
+	{
+	Turkish=Taşlaşmış trol;
+	}
+
+[Standard Arrow]
+	{
+	Turkish=Sıradan ok;
+	}
+
+[Tracking Arrow]
+	{
+	Turkish=Takipçi ok;
+	}
+
+[Paralyze Arrow]
+	{
+	Turkish=Felç oku;
+	}
+
+[Fire Breath]
+	{
+	Turkish=Ateş nefesi;
+	}
+
+[Fire Ball]
+	{
+	Turkish=Ateş topu;
+	}
+
+[Earthquake]
+	{
+	Turkish=Deprem;
+	}
+
+[Lightning]
+	{
+	Turkish=Şimşek;
+	}
+
+[Meteor]
+	{
+	Turkish=Meteor;
+	}
+
+[Earthen Wave]
+	{
+	Turkish=Toprak dalgası;
+	}
+
+[Hail Shower]
+	{
+	Turkish=Dolu yağmuru;
+	}
+
+[Turn To Stone]
+	{
+	Turkish=Taşa çevirme;
+	}
+
+[Ring of Fire]
+	{
+	Turkish=Ateş çemberi;
+	}
+
+[Death Breath]
+	{
+	Turkish=Ölüm nefesi;
+	}
+
+[Fire Swirl]
+	{
+	Turkish=Ateş girdabı;
+	}
+
+[Fire Storm]
+	{
+	Turkish=Ateş fırtınası;
+	}
+
+[Area Mind Control]
+	{
+	Turkish=Toplu zihin denetimi;
+	}
+
+[Individual Mind Control]
+	{
+	Turkish=Tekli zihin denetimi;
+	}
+
+[Guided Fire Ball]
+	{
+	Turkish=Güdümlü ateş topu;
+	}
+
+[Fire Wave]
+	{
+	Turkish=Ateş dalgası;
+	}
+
+[Ball Lightning]
+	{
+	Turkish=Yıldırım topu;
+	}
+
+[Fire Bomb]
+	{
+	Turkish=Yangın bombası;
+	}
+
+[Tornado]
+	{
+	Turkish=Hortum;
+	}
+
+[Thunderbolt]
+	{
+	Turkish=Yıldırım;
+	}
+
+[Ice Storm]
+	{
+	Turkish=Buz fırtınası;
+	}
+
+[Water Ball]
+	{
+	Turkish=Su topu;
+	}
+
+[Tsunami]
+	{
+	Turkish=Tsunami;
+	}
+
+[Water Burst]
+	{
+	Turkish=Su patlaması;
+	}
+
+[Water Blast]
+	{
+	Turkish=Su darbesi;
+	}
+
+[Lightning Ball]
+	{
+	Turkish=Şimşek topu;
+	}
+
+[Shockring]
+	{
+	Turkish=Şok halkası;
+	}
+
+[Wind Wave]
+	{
+	Turkish=Rüzgar dalgası;
+	}
+
+[Ballista]
+	{
+	Turkish=Balista;
+	}
+
+[Stone Ballista]
+	{
+	Turkish=Taşlaşmış balista;
+	}
+
+[Centaur]
+	{
+	Turkish=Sentor;
+	}
+
+[Centaur Carcass]
+	{
+	Turkish=Sentor leşi;
+	}
+
+[Stone Centaur]
+	{
+	Turkish=Taşlaşmış sentor;
+	}
+
+[Lighthouse]
+	{
+	Turkish=Deniz feneri;
+	}
+
+[Flame Beam]
+	{
+	Turkish=Alev ışını;
+	}
+
+[Paralyze Beam]
+	{
+	Turkish=Felç ışını;
+	}
+
+[Mer Warrior]
+	{
+	Turkish=Deniz halkı savaşçısı;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Turkish=Deniz halkı savaşçısı cesedi;
+	}
+
+[Stone Mer Warrior]
+	{
+	Turkish=Taşlaşmış deniz halkı savaşçısı;
+	}
+
+[Giant Orm]
+	{
+	Turkish=Dev orm;
+	}
+
+[Orm Carcass]
+	{
+	Turkish=Orm leşi;
+	}
+
+[Stone Orm]
+	{
+	Turkish=Taşlaşmış orm;
+	}
+
+[Giant Barracuda]
+	{
+	Turkish=Dev barakuda;
+	}
+
+[Barracuda Carcass]
+	{
+	Turkish=Barakuda leşi;
+	}
+
+[Stone Barracuda]
+	{
+	Turkish=Taşlaşmış barakuda;
+	}
+
+[Trapdoor Spider]
+	{
+	Turkish=Tuzakçı örümcek;
+	}
+
+[Spider Carcass]
+	{
+	Turkish=Örümcek leşi;
+	}
+
+[Swamp Beast]
+	{
+	Turkish=Bataklık canavarı;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Turkish=Bataklık canavarı leşi;
+	}
+
+[Stone Swamp Beast]
+	{
+	Turkish=Taşlaşmış bataklık canavarı;
+	}
+
+[Spirit Wolf]
+	{
+	Turkish=Ruh kurdu;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Turkish=Taşlaşmış ruh kurdu;
+	}
+
+[Risen Wolf]
+	{
+	Turkish=Dirilen kurt;
+	}
+
+[Bow and Arrows]
+	{
+	Turkish=Yay ve ok;
+	}
+
+[Arrow]
+	{
+	Turkish=Ok;
+	}
+
+[Sword]
+	{
+	Turkish=Kılıç;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Turkish=Duvarcılar Tapınağı'nın çekici;
+	}
+
+[Cannon]
+	{
+	Turkish=Top;
+	}
+
+[Magical Sword]
+	{
+	Turkish=Büyülü kılıç;
+	}
+
+[Flail]
+	{
+	Turkish=Gürz;
+	}
+
+[Cannonball]
+	{
+	Turkish=Gülle;
+	}
+
+[Mounted Ballista]
+	{
+	Turkish=Gemi balistası;
+	}
+
+[Anti-Air Arrows]
+	{
+	Turkish=Uçaksavar okları;
+	}
+
+[Hammer]
+	{
+	Turkish=Çekiç;
+	}
+
+[Deadly Dagger]
+	{
+	Turkish=Ölümcül hançer;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Turkish=ARASSH gülleleri;
+	}
+
+[cannon]
+	{
+	Turkish=top;
+	}
+
+[Academy]
+	{
+	Turkish=Akademi;
+	}
+
+[Aerial Juggernaut]
+	{
+	Turkish=Gökyüzü devi;
+	}
+
+[anti-air arrows]
+	{
+	Turkish=uçaksavar okları;
+	}
+
+[Automaton]
+	{
+	Turkish=Otomat;
+	}
+
+[Barnstormer]
+	{
+	Turkish=Cambaz uçak;
+	}
+
+[Beast Rider]
+	{
+	Turkish=Canavar binicisi;
+	}
+
+[Beast Claws]
+	{
+	Turkish=Canavar pençeleri;
+	}
+
+[Bomb Sprinkler]
+	{
+	Turkish=Bomba serpici;
+	}
+
+[Chief Engineer]
+	{
+	Turkish=Baş mühendis;
+	}
+
+[Taser]
+	{
+	Turkish=Şok silahı;
+	}
+
+[Freeze Blast]
+	{
+	Turkish=Dondurucu darbe;
+	}
+
+[Long Term Stun]
+	{
+	Turkish=Uzun sersemletme;
+	}
+
+[Neo Dragon]
+	{
+	Turkish=Yeni ejderha;
+	}
+
+[Blue Flame]
+	{
+	Turkish=Mavi alev;
+	}
+
+[Freezing Breath]
+	{
+	Turkish=Dondurucu nefes;
+	}
+
+[Freezing Storm]
+	{
+	Turkish=Dondurucu fırtına;
+	}
+
+[Fire Wagon]
+	{
+	Turkish=Ateş arabası;
+	}
+
+[Real fire]
+	{
+	Turkish=Gerçek ateş;
+	}
+
+[Gatling Crossbow]
+	{
+	Turkish=Gatling arbaleti;
+	}
+
+[Ghost of Garacaius]
+	{
+	Turkish=Garacaius'un hayaleti;
+	}
+
+[Supernatural Staff]
+	{
+	Turkish=Doğaüstü asa;
+	}
+
+[Earthquakes]
+	{
+	Turkish=Depremler;
+	}
+
+[Ice Storms]
+	{
+	Turkish=Buz fırtınaları;
+	}
+
+[Iron Clad]
+	{
+	Turkish=Zırhlı gemi;
+	}
+
+[Mana Refinery]
+	{
+	Turkish=Mana arıtımevi;
+	}
+
+[Mana Amplifier]
+	{
+	Turkish=Mana yükselteci;
+	}
+
+[Mechanic]
+	{
+	Turkish=Makinist;
+	}
+
+[Freeze Beam]
+	{
+	Turkish=Dondurucu ışın;
+	}
+
+[Navy Yard]
+	{
+	Turkish=Donanma tersanesi;
+	}
+
+[Prismatic Mirror]
+	{
+	Turkish=Prizma ayna;
+	}
+
+[Lightbeam]
+	{
+	Turkish=Işık demeti;
+	}
+
+[Sage]
+	{
+	Turkish=Bilge;
+	}
+
+[Energy Blast]
+	{
+	Turkish=Enerji darbesi;
+	}
+
+[Shock Trooper]
+	{
+	Turkish=Hücum eri;
+	}
+
+[Smithy]
+	{
+	Turkish=Demirhane;
+	}
+
+[Stern Wheeler]
+	{
+	Turkish=Çarklı gemi;
+	}
+
+[Submersible]
+	{
+	Turkish=Denizaltı;
+	}
+
+[Marine Mortar]
+	{
+	Turkish=Gemi havanı;
+	}
+
+[Tortoise]
+	{
+	Turkish=Kaplumbağa;
+	}
+
+[Claws]
+	{
+	Turkish=Pençeler;
+	}
+
+[Tusks]
+	{
+	Turkish=Azı dişleri;
+	}
+
+[Arms]
+	{
+	Turkish=Kollar;
+	}
+
+[Sea Serpent]
+	{
+	Turkish=Deniz yılanı;
+	}
+
+[Mummy]
+	{
+	Turkish=Mumya;
+	}
+
+[Fist]
+	{
+	Turkish=Yumruk;
+	}
+
+[Teeth]
+	{
+	Turkish=Dişler;
+	}
+
+[Staff]
+	{
+	Turkish=Asa;
+	}
+
+[Dagger]
+	{
+	Turkish=Hançer;
+	}
+
+[Hoe]
+	{
+	Turkish=Çapa;
+	}
+
+[Chains]
+	{
+	Turkish=Zincirler;
+	}
+
+[Gibberish]
+	{
+	Turkish=Zırva;
+	}
+
+[Axe]
+	{
+	Turkish=Balta;
+	}
+
+[Fallen Angel]
+	{
+	Turkish=Düşmüş melek;
+	}
+
+[Death Sword]
+	{
+	Turkish=Ölüm kılıcı;
+	}
+
+[Wrath]
+	{
+	Turkish=Gazap;
+	}
+
+[Flame Arrow]
+	{
+	Turkish=Alevli ok;
+	}
+
+[Egg Bomb]
+	{
+	Turkish=Yumurta bombası;
+	}
+
+[fireball]
+	{
+	Turkish=ateş topu;
+	}
+
+[Fireball]
+	{
+	Turkish=Ateş topu;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Turkish=Lokken tarikatının gemisi;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Turkish=Kasvetli ateş topu;
+	}
+
+[Claws of Belial]
+	{
+	Turkish=Belial'in pençeleri;
+	}
+
+[Fire Vortex]
+	{
+	Turkish=Ateş burgacı;
+	}
+
+[Swinging Melee]
+	{
+	Turkish=Savurma;
+	}
+
+[Heligrin]
+	{
+	Turkish=Heligrin;
+	}
+
+[Kamikaze Rat]
+	{
+	Turkish=İntihar sıçanı;
+	}
+
+[Bite]
+	{
+	Turkish=Isırık;
+	}
+
+[fire_breath]
+	{
+	Turkish=ateş nefesi;
+	}
+
+[Death Aura]
+	{
+	Turkish=Ölüm halesi;
+	}
+
+[lightning]
+	{
+	Turkish=şimşek;
+	}
+
+[Ghost Cannon]
+	{
+	Turkish=Hayalet top;
+	}
+
+[Mean Swordy]
+	{
+	Turkish=Huysuz kılıç;
+	}
+
+[Knuckle Samwich]
+	{
+	Turkish=Yumruk sandviçi;
+	}
+
+[Bolt]
+	{
+	Turkish=Arbalet oku;
+	}
+
+[dropped cannonball of love]
+	{
+	Turkish=gökten düşen sevgi güllesi;
+	}
+
+[Axe/Sword]
+	{
+	Turkish=Balta/Kılıç;
+	}
+
+[harpoon]
+	{
+	Turkish=zıpkın;
+	}
+
+[Trident of the Angel]
+	{
+	Turkish=Meleğin üç dişli mızrağı;
+	}
+
+[Water Vortex]
+	{
+	Turkish=Su burgacı;
+	}
+
+[Spear]
+	{
+	Turkish=Mızrak;
+	}
+
+[Trident]
+	{
+	Turkish=Üç dişli mızrak;
+	}
+
+[Musket]
+	{
+	Turkish=Tüfek;
+	}
+
+[Rocky in the Sky]
+	{
+	Turkish=Havada bir kaya;
+	}
+
+[arrow]
+	{
+	Turkish=ok;
+	}
+
+[trebuchet]
+	{
+	Turkish=trebuşet;
+	}
+
+[Individual Turn To Stone]
+	{
+	Turkish=Tek hedefi taşa çevirme;
+	}
+
+[Flying Stones]
+	{
+	Turkish=Uçan taşlar;
+	}
+
+[Dead Guy Bone]
+	{
+	Turkish=Ölü adam kemiği;
+	}
+
+[Hurricane]
+	{
+	Turkish=Kasırga;
+	}
+
+[Throwing spear]
+	{
+	Turkish=Fırlatma mızrağı;
+	}
+
+[Whip]
+	{
+	Turkish=Kırbaç;
+	}
+
+[bolo]
+	{
+	Turkish=bola;
+	}
+
+[South Paw Sally]
+	{
+	Turkish=Solak Sally;
+	}
+
+[spear]
+	{
+	Turkish=mızrak;
+	}
+
+[Axe Thingy]
+	{
+	Turkish=Balta gibi bir şey;
+	}
+
+[Blade]
+	{
+	Turkish=Bıçak;
+	}
+
+[Aramon]
+	{
+	Turkish=Aramon;
+	}
+
+[Taros]
+	{
+	Turkish=Taros;
+	}
+
+[Veruna]
+	{
+	Turkish=Veruna;
+	}
+
+[Zhon]
+	{
+	Turkish=Zhon;
+	}
+
+[Creon]
+	{
+	Turkish=Creon;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Turkish=Terk edilmiş araba;
+	}
+
+[Ancient Temple]
+	{
+	Turkish=Kadim tapınak;
+	}
+
+[Bonfire]
+	{
+	Turkish=Şenlik ateşi;
+	}
+
+[Building]
+	{
+	Turkish=Bina;
+	}
+
+[Cart]
+	{
+	Turkish=At arabası;
+	}
+
+[Cheese Factory]
+	{
+	Turkish=Peynir fabrikası;
+	}
+
+[Corn Stalks]
+	{
+	Turkish=Mısır sapları;
+	}
+
+[Damaged Building]
+	{
+	Turkish=Hasarlı bina;
+	}
+
+[Damaged Factory]
+	{
+	Turkish=Hasarlı fabrika;
+	}
+
+[Damaged Impaler]
+	{
+	Turkish=Hasarlı kazık;
+	}
+
+[Damaged Prison]
+	{
+	Turkish=Hasarlı zindan;
+	}
+
+[Damaged Temple]
+	{
+	Turkish=Hasarlı tapınak;
+	}
+
+[Damaged Tent]
+	{
+	Turkish=Hasarlı çadır;
+	}
+
+[Damaged Tower]
+	{
+	Turkish=Hasarlı kule;
+	}
+
+[Damaged Wall]
+	{
+	Turkish=Hasarlı duvar;
+	}
+
+[Dead Fern]
+	{
+	Turkish=Kuru eğrelti otu;
+	}
+
+[Dead Groundcover]
+	{
+	Turkish=Kuru yer örtüsü;
+	}
+
+[Dead Ivy]
+	{
+	Turkish=Kuru sarmaşık;
+	}
+
+[Dead Lettuce]
+	{
+	Turkish=Kuru marul;
+	}
+
+[Dead Plant]
+	{
+	Turkish=Kuru bitki;
+	}
+
+[Dead Tree]
+	{
+	Turkish=Kuru ağaç;
+	}
+
+[Debris]
+	{
+	Turkish=Döküntü;
+	}
+
+[Desert Fern]
+	{
+	Turkish=Çöl eğreltisi;
+	}
+
+[Destroyed Building]
+	{
+	Turkish=Yıkık bina;
+	}
+
+[Destroyed Cart]
+	{
+	Turkish=Parçalanmış araba;
+	}
+
+[Destroyed Crops]
+	{
+	Turkish=Ezilmiş ekin;
+	}
+
+[Destroyed Gibbet]
+	{
+	Turkish=Yıkık darağacı;
+	}
+
+[Destroyed Hovel]
+	{
+	Turkish=Yıkık baraka;
+	}
+
+[Destroyed Hut]
+	{
+	Turkish=Yıkık kulübe;
+	}
+
+[Destroyed Impaler]
+	{
+	Turkish=Kırık kazık;
+	}
+
+[Destroyed Lamp]
+	{
+	Turkish=Kırık fener;
+	}
+
+[Destroyed Plant]
+	{
+	Turkish=Ezilmiş bitki;
+	}
+
+[Destroyed Shed]
+	{
+	Turkish=Yıkık sundurma;
+	}
+
+[Destroyed Stocks]
+	{
+	Turkish=Kırık tomruk;
+	}
+
+[Destroyed Tent]
+	{
+	Turkish=Yıkık çadır;
+	}
+
+[Destroyed Tomb]
+	{
+	Turkish=Yıkık mezar;
+	}
+
+[Dock]
+	{
+	Turkish=İskele;
+	}
+
+[Fence]
+	{
+	Turkish=Çit;
+	}
+
+[Fir Tree]
+	{
+	Turkish=Köknar;
+	}
+
+[Fire Ring]
+	{
+	Turkish=Ateş halkası;
+	}
+
+[Fountain]
+	{
+	Turkish=Çeşme;
+	}
+
+[Gibbet]
+	{
+	Turkish=Darağacı;
+	}
+
+[Granary]
+	{
+	Turkish=Tahıl ambarı;
+	}
+
+[Grass]
+	{
+	Turkish=Ot;
+	}
+
+[Groundcover]
+	{
+	Turkish=Yer örtüsü;
+	}
+
+[Guillotine]
+	{
+	Turkish=Giyotin;
+	}
+
+[Haystack]
+	{
+	Turkish=Saman yığını;
+	}
+
+[House]
+	{
+	Turkish=Ev;
+	}
+
+[Hovel]
+	{
+	Turkish=Baraka;
+	}
+
+[Hut]
+	{
+	Turkish=Kulübe;
+	}
+
+[Impaler]
+	{
+	Turkish=Kazık;
+	}
+
+[Ivy]
+	{
+	Turkish=Sarmaşık;
+	}
+
+[Kandran Ruins]
+	{
+	Turkish=Kandran harabeleri;
+	}
+
+[Kandran Tomb]
+	{
+	Turkish=Kandran mezarı;
+	}
+
+[Lamp]
+	{
+	Turkish=Fener;
+	}
+
+[Lettuce]
+	{
+	Turkish=Marul;
+	}
+
+[Pillaged House]
+	{
+	Turkish=Yağmalanmış ev;
+	}
+
+[Plant]
+	{
+	Turkish=Bitki;
+	}
+
+[Plundered Building]
+	{
+	Turkish=Yağmalanmış bina;
+	}
+
+[Plundered Factory]
+	{
+	Turkish=Yağmalanmış fabrika;
+	}
+
+[Prison]
+	{
+	Turkish=Zindan;
+	}
+
+[Pumpkin Patch]
+	{
+	Turkish=Balkabağı tarlası;
+	}
+
+[Pumpkins]
+	{
+	Turkish=Balkabakları;
+	}
+
+[Ransacked Building]
+	{
+	Turkish=Talan edilmiş bina;
+	}
+
+[Rock]
+	{
+	Turkish=Kaya;
+	}
+
+[Rubble]
+	{
+	Turkish=Moloz;
+	}
+
+[Ruined Building]
+	{
+	Turkish=Harap bina;
+	}
+
+[Ruined Fence]
+	{
+	Turkish=Harap çit;
+	}
+
+[Ruined Fountain]
+	{
+	Turkish=Harap çeşme;
+	}
+
+[Ruined Granary]
+	{
+	Turkish=Harap tahıl ambarı;
+	}
+
+[Ruined Guillotine]
+	{
+	Turkish=Harap giyotin;
+	}
+
+[Ruined Haystack]
+	{
+	Turkish=Dağılmış saman yığını;
+	}
+
+[Ruined House]
+	{
+	Turkish=Harap ev;
+	}
+
+[Ruined Hovel]
+	{
+	Turkish=Harap baraka;
+	}
+
+[Ruined Temple]
+	{
+	Turkish=Harap tapınak;
+	}
+
+[Ruined Well]
+	{
+	Turkish=Harap kuyu;
+	}
+
+[Sacked Dock]
+	{
+	Turkish=Yağmalanmış iskele;
+	}
+
+[Sacked Granary]
+	{
+	Turkish=Yağmalanmış ambar;
+	}
+
+[Sacked House]
+	{
+	Turkish=Talan edilmiş ev;
+	}
+
+[Sacred Stone]
+	{
+	Turkish=Kutsal taş;
+	}
+
+[Sand]
+	{
+	Turkish=Kum;
+	}
+
+[Shed]
+	{
+	Turkish=Sundurma;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Turkish=Ezilmiş balkabakları;
+	}
+
+[Spire]
+	{
+	Turkish=Sivri kaya;
+	}
+
+[Standing Stones]
+	{
+	Turkish=Dikili taşlar;
+	}
+
+[Stocks]
+	{
+	Turkish=Tomruk;
+	}
+
+[Temple of Anu]
+	{
+	Turkish=Anu tapınağı;
+	}
+
+[Temple of Belial]
+	{
+	Turkish=Belial tapınağı;
+	}
+
+[Tent]
+	{
+	Turkish=Çadır;
+	}
+
+[Termite Mound]
+	{
+	Turkish=Termit yuvası;
+	}
+
+[Tower]
+	{
+	Turkish=Kule;
+	}
+
+[Tree]
+	{
+	Turkish=Ağaç;
+	}
+
+[Wall]
+	{
+	Turkish=Duvar;
+	}
+
+[Waves]
+	{
+	Turkish=Dalgalar;
+	}
+
+[Well]
+	{
+	Turkish=Kuyu;
+	}
+
+[Wretched Hovel]
+	{
+	Turkish=Sefil baraka;
+	}
+
+[Frozen Archer]
+	{
+	Turkish=Donmuş okçu;
+	}
+
+[Frozen Mage Archer]
+	{
+	Turkish=Donmuş büyücü okçu;
+	}
+
+[Frozen Barbarian]
+	{
+	Turkish=Donmuş barbar;
+	}
+
+[Frozen Builder]
+	{
+	Turkish=Donmuş inşaatçı;
+	}
+
+[Frozen Grenadier]
+	{
+	Turkish=Donmuş humbaracı;
+	}
+
+[Frozen Acolyte]
+	{
+	Turkish=Donmuş mürit;
+	}
+
+[Frozen Catapult]
+	{
+	Turkish=Donmuş mancınık;
+	}
+
+[Frozen Titan]
+	{
+	Turkish=Donmuş titan;
+	}
+
+[Frozen Assassin]
+	{
+	Turkish=Donmuş suikastçı;
+	}
+
+[Frozen Beast Rider]
+	{
+	Turkish=Donmuş canavar binicisi;
+	}
+
+[Stone Beast Rider]
+	{
+	Turkish=Taşlaşmış canavar binicisi;
+	}
+
+[Frozen Engineer]
+	{
+	Turkish=Donmuş mühendis;
+	}
+
+[Stone Chief Engineer]
+	{
+	Turkish=Taşlaşmış baş mühendis;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Turkish=Donmuş ateş arabası;
+	}
+
+[Stone Fire Wagon]
+	{
+	Turkish=Taşlaşmış ateş arabası;
+	}
+
+[Frozen Mechanic]
+	{
+	Turkish=Donmuş makinist;
+	}
+
+[Stone Mechanic]
+	{
+	Turkish=Taşlaşmış makinist;
+	}
+
+[Frozen Trooper]
+	{
+	Turkish=Donmuş hücum eri;
+	}
+
+[Stone Shock Trooper]
+	{
+	Turkish=Taşlaşmış hücum eri;
+	}
+
+[Frozen Cow]
+	{
+	Turkish=Donmuş inek;
+	}
+
+[Frozen Deer]
+	{
+	Turkish=Donmuş geyik;
+	}
+
+[Frozen Tiger]
+	{
+	Turkish=Donmuş kaplan;
+	}
+
+[Frozen Wolf]
+	{
+	Turkish=Donmuş kurt;
+	}
+
+[Frozen Boar]
+	{
+	Turkish=Donmuş yaban domuzu;
+	}
+
+[Frozen Devourer]
+	{
+	Turkish=Donmuş yutucu;
+	}
+
+[Frozen Ghoul]
+	{
+	Turkish=Donmuş gulyabani;
+	}
+
+[Frozen Mummy]
+	{
+	Turkish=Donmuş mumya;
+	}
+
+[Stone Mummy]
+	{
+	Turkish=Taşlaşmış mumya;
+	}
+
+[Frozen Alchemist]
+	{
+	Turkish=Donmuş simyacı;
+	}
+
+[Frozen Ayla]
+	{
+	Turkish=Donmuş Ayla;
+	}
+
+[Frozen Beggar]
+	{
+	Turkish=Donmuş dilenci;
+	}
+
+[Frozen Farmer]
+	{
+	Turkish=Donmuş çiftçi;
+	}
+
+[Frozen Heket]
+	{
+	Turkish=Donmuş Heket;
+	}
+
+[Frozen Hunter]
+	{
+	Turkish=Donmuş avcı;
+	}
+
+[Frozen Leim]
+	{
+	Turkish=Donmuş Leimar;
+	}
+
+[Frozen Peasant]
+	{
+	Turkish=Donmuş köylü;
+	}
+
+[Frozen Prisoner]
+	{
+	Turkish=Donmuş esir;
+	}
+
+[Frozen Refugee]
+	{
+	Turkish=Donmuş mülteci;
+	}
+
+[Frozen Sailor]
+	{
+	Turkish=Donmuş denizci;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Turkish=Donmuş dükkancı;
+	}
+
+[Frozen Tribesman]
+	{
+	Turkish=Donmuş kabile üyesi;
+	}
+
+[Frozen Skeleton]
+	{
+	Turkish=Donmuş iskelet;
+	}
+
+[Frozen Rictus]
+	{
+	Turkish=Donmuş Rictus;
+	}
+
+[Frozen Blade Demon]
+	{
+	Turkish=Donmuş kılıç iblisi;
+	}
+
+[Frozen Fire Demon]
+	{
+	Turkish=Donmuş ateş iblisi;
+	}
+
+[Stone Dark Hand]
+	{
+	Turkish=Taşlaşmış Kara El;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Turkish=Donmuş intihar sıçanı;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Turkish=Taşlaşmış intihar sıçanı;
+	}
+
+[Frozen Lich]
+	{
+	Turkish=Donmuş liç;
+	}
+
+[Frozen Fire Mage]
+	{
+	Turkish=Donmuş ateş büyücüsü;
+	}
+
+[Frozen Mind Mage]
+	{
+	Turkish=Donmuş zihin büyücüsü;
+	}
+
+[Frozen Fire Spout]
+	{
+	Turkish=Donmuş alev püskürten;
+	}
+
+[Frozen Dark Mason]
+	{
+	Turkish=Donmuş kara duvarcı;
+	}
+
+[Frozen Witch]
+	{
+	Turkish=Donmuş cadı;
+	}
+
+[Frozen Zombie]
+	{
+	Turkish=Donmuş zombi;
+	}
+
+[Frozen Crossbowman]
+	{
+	Turkish=Donmuş arbaletçi;
+	}
+
+[Frozen Ballista]
+	{
+	Turkish=Donmuş balista;
+	}
+
+[Frozen Berserker]
+	{
+	Turkish=Donmuş çılgın savaşçı;
+	}
+
+[Frozen Centaur]
+	{
+	Turkish=Donmuş sentor;
+	}
+
+[Frozen Priestess]
+	{
+	Turkish=Donmuş rahibe;
+	}
+
+[Frozen Priest]
+	{
+	Turkish=Donmuş rahip;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Turkish=Donmuş deniz halkı savaşçısı;
+	}
+
+[Frozen Musketeer]
+	{
+	Turkish=Donmuş tüfekli asker;
+	}
+
+[Frozen Orm]
+	{
+	Turkish=Donmuş orm;
+	}
+
+[Frozen Basilisk]
+	{
+	Turkish=Donmuş basilisk;
+	}
+
+[Frozen Goblin]
+	{
+	Turkish=Donmuş goblin;
+	}
+
+[Frozen Handler]
+	{
+	Turkish=Donmuş canavar bakıcısı;
+	}
+
+[Frozen Beast Lord]
+	{
+	Turkish=Donmuş canavar efendisi;
+	}
+
+[Frozen Orc]
+	{
+	Turkish=Donmuş ork;
+	}
+
+[Frozen Shaman]
+	{
+	Turkish=Donmuş şaman;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Turkish=Donmuş bataklık canavarı;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Turkish=Donmuş canavar terbiyecisi;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Turkish=Donmuş ruh kurdu;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Turkish=Taşlaşmış kabile kurdu;
+	}
+
+[Jungle Sound]
+	{
+	Turkish=Orman sesi;
+	}
+
+[Seatown Sound]
+	{
+	Turkish=Liman kasabası sesi;
+	}
+
+[Spooky Sound]
+	{
+	Turkish=Ürkütücü ses;
+	}
+
+[Town Sound]
+	{
+	Turkish=Kasaba sesi;
+	}
+
+[Waves Sound]
+	{
+	Turkish=Dalga sesi;
+	}
+
+[Wind Sound]
+	{
+	Turkish=Rüzgar sesi;
+	}
+
+[Woodland Sound]
+	{
+	Turkish=Koru sesi;
+	}
+
+[Stalagmite]
+	{
+	Turkish=Dikit;
+	}
+
+[Chest of Gold]
+	{
+	Turkish=Altın sandığı;
+	}
+
+[Automaton Corpse]
+	{
+	Turkish=Otomat cesedi;
+	}
+
+[Beast Rider Corpse]
+	{
+	Turkish=Canavar binicisi cesedi;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Turkish=Baş mühendis cesedi;
+	}
+
+[Mechanic Corpse]
+	{
+	Turkish=Makinist cesedi;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Turkish=Deniz yılanı leşi;
+	}
+
+[Mummy Corpse]
+	{
+	Turkish=Mumya cesedi;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Turkish=Deniz Gölgesi'nin enkazı;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Turkish=Thesh'in ölü kalbi;
+	}
+
+[Helagrin Corpse]
+	{
+	Turkish=Heligrin'in cesedi;
+	}
+
+[Centaur Corpse]
+	{
+	Turkish=Sentor leşi;
+	}
+
+[Palace]
+	{
+	Turkish=Saray;
+	}
+
+[Damaged Palace]
+	{
+	Turkish=Hasarlı saray;
+	}
+
+[Destroyed Palace]
+	{
+	Turkish=Yıkık saray;
+	}
+
+[Great Hall]
+	{
+	Turkish=Büyük salon;
+	}
+
+[Damaged Great Hall]
+	{
+	Turkish=Hasarlı büyük salon;
+	}
+
+[Destroyed Great Hall]
+	{
+	Turkish=Yıkık büyük salon;
+	}
+
+[Senate]
+	{
+	Turkish=Senato;
+	}
+
+[Damaged Senate]
+	{
+	Turkish=Hasarlı senato;
+	}
+
+[Destroyed Senate]
+	{
+	Turkish=Yıkık senato;
+	}
+
+[Institute]
+	{
+	Turkish=Enstitü;
+	}
+
+[Damaged Institute]
+	{
+	Turkish=Hasarlı enstitü;
+	}
+
+[Destroyed Institute]
+	{
+	Turkish=Yıkık enstitü;
+	}
+
+[Coliseum]
+	{
+	Turkish=Kolezyum;
+	}
+
+[Damaged Coliseum]
+	{
+	Turkish=Hasarlı kolezyum;
+	}
+
+[Destroyed Coliseum]
+	{
+	Turkish=Yıkık kolezyum;
+	}
+
+[Observatory]
+	{
+	Turkish=Gözlemevi;
+	}
+
+[Hurt Observatory]
+	{
+	Turkish=Hasarlı gözlemevi;
+	}
+
+[Ruined Observatory]
+	{
+	Turkish=Harap gözlemevi;
+	}
+
+[Embassy]
+	{
+	Turkish=Elçilik;
+	}
+
+[Damaged Embassy]
+	{
+	Turkish=Hasarlı elçilik;
+	}
+
+[Destroyed Embassy]
+	{
+	Turkish=Yıkık elçilik;
+	}
+
+[Stable]
+	{
+	Turkish=Ahır;
+	}
+
+[Ruined Stable]
+	{
+	Turkish=Harap ahır;
+	}
+
+[Manor]
+	{
+	Turkish=Malikane;
+	}
+
+[Ruined Manor]
+	{
+	Turkish=Harap malikane;
+	}
+
+[Villa]
+	{
+	Turkish=Villa;
+	}
+
+[Destroyed Villa]
+	{
+	Turkish=Yıkık villa;
+	}
+
+[Destroyed House]
+	{
+	Turkish=Yıkık ev;
+	}
+
+[Distillery]
+	{
+	Turkish=Damıtımevi;
+	}
+
+[Ruined Distillery]
+	{
+	Turkish=Harap damıtımevi;
+	}
+
+[Extractor]
+	{
+	Turkish=Çıkarıcı;
+	}
+
+[Destroyed Extractor]
+	{
+	Turkish=Yıkık çıkarıcı;
+	}
+
+[Refinery]
+	{
+	Turkish=Arıtımevi;
+	}
+
+[Destroyed Refinery]
+	{
+	Turkish=Yıkık arıtımevi;
+	}
+
+[Argus Generator]
+	{
+	Turkish=Argus üreteci;
+	}
+
+[Destroyed Generator]
+	{
+	Turkish=Yıkık üreteç;
+	}
+
+[Ruined Cart]
+	{
+	Turkish=Harap araba;
+	}
+
+[Destroyed Fence]
+	{
+	Turkish=Yıkık çit;
+	}
+
+[Ruined Shed]
+	{
+	Turkish=Harap sundurma;
+	}
+
+[Tomb of Garacaius]
+	{
+	Turkish=Garacaius'un mezarı;
+	}
+
+[waves]
+	{
+	Turkish=dalgalar;
+	}
+
+[Kandran Altar]
+	{
+	Turkish=Kandran sunağı;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Turkish=Oyun adı;
+	}
+
+[BYName]
+	{
+	Turkish=Ad;
+	}
+
+[BYGame Continues]
+	{
+	Turkish=Oyun sürer;
+	}
+
+[BYGame Ends]
+	{
+	Turkish=Oyun biter;
+	}
+
+[BYPassword]
+	{
+	Turkish=Parola;
+	}
+
+[BYKills]
+	{
+	Turkish=Öldürme;
+	}
+
+[BYLosses]
+	{
+	Turkish=Kayıp;
+	}
+
+[BYPlayer]
+	{
+	Turkish=Oyuncu;
+	}
+
+[BYGame]
+	{
+	Turkish=Oyun;
+	}
+
+[BYStatus]
+	{
+	Turkish=Durum;
+	}
+
+[BYHouse]
+	{
+	Turkish=Hane;
+	}
+
+[BYPlayer Name]
+	{
+	Turkish=Oyuncu adı;
+	}
+
+[BYHost a Game]
+	{
+	Turkish=Oyun kur;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Turkish=Mplayer.com'da ücretsiz internet oyunu;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Turkish=Güncelleme denetimi başarısız.  Hata: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Turkish=Doğrulama başlatılamadı.;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Turkish=%3.1f MB boş yer gereken sürücü: %c:;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Turkish=Bir güncelleme var (%3.1f MB);
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Turkish=Güncelleme başlatılamadı.  Hata: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Turkish=Tam güncelleme başlatılamadı;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Turkish=ResetLocalVerifies başarısız.  Hata: %d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Turkish=İç hata.;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Turkish=Tam güncelleme gerekiyor;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Turkish=Otomatik yeniden başlatma hala sürüyor.;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Turkish=Ciddi güncelleme sorunları var.  Oyunu yeniden kurmak gerekebilir.  www.cavedog.com/boneyards/support adresine bak.;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Turkish="DLL YÜKLENEMEDİ";
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Turkish=sürüm %d arayüzü daha yeni: %s (sürüm %d);
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Turkish=Güncelleyici güncellenemedi (sürüm).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Turkish=Güncelleyici güncellenemedi (paket adı).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Turkish=Güncelleyici güncellenemedi (paket sürümü).;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Turkish=Eksik DLL: %s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Turkish=DLL yüklenemedi: %s (hata kodu = %xh);
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Turkish=Paket hatası %ld: %s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Turkish=Taşıma hatası %d: %s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Turkish=Aktarım hatası %d: %s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Turkish=Açma hatası %d: %s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Turkish=Doğrulama hatası %d: %s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Turkish=Kaynak açılamadı: %s;
+	}
+
+[READING_METAMAP...]
+	{
+	Turkish=Haçlı Seferleri haritası okunuyor...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Turkish=Aktarım sürüyor (boyut bilinmiyor);
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Turkish=Aktarılıyor (%ld bayt);
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Turkish=%s (%ld bayt);
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Turkish=%ld bayt işleniyor (%s);
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Turkish=tamamlanan: %ld%% (%s);
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Turkish=Yeterli disk alanı olmayan sürücü: %c.;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Turkish=Yeterli disk alanı yok;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Turkish=işleme hatası %d: %s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Turkish=UYARI (kod %d): %s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Turkish=Bağlanılıyor: %s:%ld;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Turkish=Bağlanılıyor: %s;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Turkish=İnternete bağlı görünmüyorsun.  Bağlı olduğunu biliyorsan devam etmek için "evet"e bas.;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Turkish=Kurucunun hazırlanması beklenirken süre doldu.;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Turkish=Geçersiz oyuncu adı (çok uzun): %s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Turkish=Çağrı gönderildi. Oyuncu: %s.;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Turkish=Çağrı gönderildi (kısaltıldı). Oyuncu: %s.;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Turkish=Oyuncu çağırmak için oyun Boneyards üzerinden başlatılmalı.;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Turkish=Çağrı komutunun yazılışı: +page <oyuncu> <metin>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Turkish=DirectPlay lobisine bağlanırken süre doldu!;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Turkish=Dış puan bildirimi başlatılamadı.  Hata %d.;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Turkish=İndirme başarısız olduğu için çıkılıyor;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Turkish=Direct Play yeni oyuncuyu ekleyemedi.  Önceki ekrana dön ve oyun oturumuna yeniden katıl.;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Turkish=Direct Play yeni oyuncuyu ekleyemedi.  Önceki ekrana dön ve oyun oturumunu yeniden kur.;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Turkish=Kurucu bekleniyor.\n\nBeklemeyi bırakmak için "OK"e bas.;
+	}
+
+[Accept All]
+	{
+	Turkish=Hepsini al;
+	}
+
+[Reject All]
+	{
+	Turkish=Hepsini reddet;
+	}
+
+[Game Type]
+	{
+	Turkish=Oyun türü;
+	}
+
+[Players Connected]
+	{
+	Turkish=Bağlanan oyuncular;
+	}
+
+[Number of Players]
+	{
+	Turkish=Oyuncu sayısı;
+	}
+
+[On Monarch Death]
+	{
+	Turkish=Hükümdar ölünce;
+	}
+
+[Novice]
+	{
+	Turkish=Çaylak;
+	}
+
+[Seasoned]
+	{
+	Turkish=Deneyimli;
+	}
+
+[Expert]
+	{
+	Turkish=Usta;
+	}
+
+[Password (optional)]
+	{
+	Turkish=Parola (isteğe bağlı);
+	}
+
+[Player Skill]
+	{
+	Turkish=Oyuncu düzeyi;
+	}
+
+[On Monarch Death:]
+	{
+	Turkish=Hükümdar ölünce:;
+	}
+
+[Public Chat]
+	{
+	Turkish=Genel sohbet;
+	}
+
+[In Gathering]
+	{
+	Turkish=Bulunduğu meclis;
+	}
+
+[Order of Honor]
+	{
+	Turkish=Onur Yoldaşlığı;
+	}
+
+[Council of Terror]
+	{
+	Turkish=Dehşet Konseyi;
+	}
+
+[Login Password]
+	{
+	Turkish=Giriş parolası;
+	}
+
+[Email Address]
+	{
+	Turkish=E-posta adresi;
+	}
+
+[Unfiltered]
+	{
+	Turkish=Filtresiz;
+	}
+
+[Houses of]
+	{
+	Turkish=Haneler:;
+	}
+
+[Less than]
+	{
+	Turkish=Şundan az;
+	}
+
+[Greater than]
+	{
+	Turkish=Şundan çok;
+	}
+
+[Members]
+	{
+	Turkish=Üyeler;
+	}
+
+[Win %]
+	{
+	Turkish=Zafer %;
+	}
+
+[Stability]
+	{
+	Turkish=İstikrar;
+	}
+
+[Wins]
+	{
+	Turkish=Zaferler;
+	}
+
+[Terror]
+	{
+	Turkish=Dehşet;
+	}
+
+[Honor]
+	{
+	Turkish=Onur;
+	}
+
+[Gathering Name]
+	{
+	Turkish=Meclisin adı;
+	}
+
+[Description of Gathering]
+	{
+	Turkish=Meclisin açıklaması;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Turkish=Özel meclisler en az bir oyuncu ister. Boşalan meclisin yeniden kurulması gerekir.;
+	}
+
+[House Creed]
+	{
+	Turkish=Hane düsturu;
+	}
+
+[Orders of the Day]
+	{
+	Turkish=Günün emirleri;
+	}
+
+[Creed]
+	{
+	Turkish=Düstur;
+	}
+
+[Optional]
+	{
+	Turkish=İsteğe bağlı;
+	}
+
+[House Description]
+	{
+	Turkish=Hane açıklaması;
+	}
+
+[Contact Information]
+	{
+	Turkish=İletişim bilgileri;
+	}
+
+[Find Closest Match]
+	{
+	Turkish=En yakını bul;
+	}
+
+[Previous]
+	{
+	Turkish=Önceki;
+	}
+
+[Next]
+	{
+	Turkish=Sonraki;
+	}
+
+[Icon]
+	{
+	Turkish=Simge;
+	}
+
+[Icon Color]
+	{
+	Turkish=Simge rengi;
+	}
+
+[Secondary Color]
+	{
+	Turkish=İkinci renk;
+	}
+
+[Primary Color]
+	{
+	Turkish=Ana renk;
+	}
+
+[Shield]
+	{
+	Turkish=Kalkan;
+	}
+
+[House Name]
+	{
+	Turkish=Hane adı;
+	}
+
+[Exit Boneyards]
+	{
+	Turkish=Boneyards'tan çık;
+	}
+
+[Darien Crusades]
+	{
+	Turkish=Darien Haçlı Seferleri;
+	}
+
+[War Room]
+	{
+	Turkish=Harekat odası;
+	}
+
+[News and Information]
+	{
+	Turkish=Haberler ve bilgiler;
+	}
+
+[Quickplay]
+	{
+	Turkish=Hızlı oyun;
+	}
+
+[Boneyards Help]
+	{
+	Turkish=Boneyards yardımı;
+	}
+
+[Search]
+	{
+	Turkish=Ara;
+	}
+
+[Help]
+	{
+	Turkish=Yardım;
+	}
+
+[Crusades War Room]
+	{
+	Turkish=Haçlı Seferleri harekat odası;
+	}
+
+[Member List]
+	{
+	Turkish=Üye listesi;
+	}
+
+[House Overview]
+	{
+	Turkish=Haneye bakış;
+	}
+
+[Members Online]
+	{
+	Turkish=Çevrimiçi üyeler;
+	}
+
+[Members Pending]
+	{
+	Turkish=Bekleyen üyeler;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Turkish=Bir hanenin üyesi değilsin. Hane bölümüne geçmek için var olan bir haneye katılmalı veya kendi haneni kurmalısın.;
+	}
+
+[Take me to:]
+	{
+	Turkish=Beni götür:;
+	}
+
+[Recruitment]
+	{
+	Turkish=Üye alımı;
+	}
+
+[Lists of Houses]
+	{
+	Turkish=Hane listeleri;
+	}
+
+[Help on Houses]
+	{
+	Turkish=Hane yardımı;
+	}
+
+[Create a House]
+	{
+	Turkish=Hane kur;
+	}
+
+[Search String]
+	{
+	Turkish=Aranacak metin;
+	}
+
+[Server]
+	{
+	Turkish=Sunucu;
+	}
+
+[Register]
+	{
+	Turkish=Kaydol;
+	}
+
+[Guest Login]
+	{
+	Turkish=Konuk girişi;
+	}
+
+[Allow Persistant Units]
+	{
+	Turkish=Kalıcı birimlere izin ver;
+	}
+
+[Public War Room]
+	{
+	Turkish=Genel harekat odası;
+	}
+
+[House Information]
+	{
+	Turkish=Hane bilgileri;
+	}
+
+[Territory Details]
+	{
+	Turkish=Bölge ayrıntıları;
+	}
+
+[Crusades Room]
+	{
+	Turkish=Haçlı Seferleri odası;
+	}
+
+[Crusades Overview]
+	{
+	Turkish=Haçlı Seferleri'ne bakış;
+	}
+
+[Checking Crusade Status...]
+	{
+	Turkish=Haçlı Seferleri'nin durumu denetleniyor...;
+	}
+
+[Territory Name]
+	{
+	Turkish=Bölge adı;
+	}
+
+[Players in Chat:]
+	{
+	Turkish=Sohbettekiler:;
+	}
+
+[Games Forming:]
+	{
+	Turkish=Kurulan oyunlar:;
+	}
+
+[Games in Progress:]
+	{
+	Turkish=Süren oyunlar:;
+	}
+
+[Map Type:]
+	{
+	Turkish=Harita:;
+	}
+
+[Darien History]
+	{
+	Turkish=Darien'in tarihi;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Turkish=Darien Haçlı Seferleri'nden çıkmak üzeresin.  Bunu gerçekten istiyor musun?;
+	}
+
+[Don't show me this again.]
+	{
+	Turkish=Bunu bir daha gösterme.;
+	}
+
+[Done]
+	{
+	Turkish=Bitti;
+	}
+
+[People]
+	{
+	Turkish=İnsanlar;
+	}
+
+[Gatherings]
+	{
+	Turkish=Meclisler;
+	}
+
+[Battles]
+	{
+	Turkish=Savaşlar;
+	}
+
+[Locator]
+	{
+	Turkish=Bulucu;
+	}
+
+[Find Player/Game]
+	{
+	Turkish=Oyuncu/oyun bul;
+	}
+
+[Create a Gathering]
+	{
+	Turkish=Meclis kur;
+	}
+
+[Page a Player]
+	{
+	Turkish=Oyuncu çağır;
+	}
+
+[Play]
+	{
+	Turkish=Oyna;
+	}
+
+[Pause]
+	{
+	Turkish=Duraklat;
+	}
+
+[News Article]
+	{
+	Turkish=Haber;
+	}
+
+[Ladders]
+	{
+	Turkish=Sıralamalar;
+	}
+
+[News]
+	{
+	Turkish=Haberler;
+	}
+
+[Profile]
+	{
+	Turkish=Profil;
+	}
+
+[Reply to Page]
+	{
+	Turkish=Çağrıyı yanıtla;
+	}
+
+[Contact Info]
+	{
+	Turkish=İletişim;
+	}
+
+[Biography]
+	{
+	Turkish=Özgeçmiş;
+	}
+
+[Edit Registration]
+	{
+	Turkish=Kaydı düzenle;
+	}
+
+[In Game Pages Ok]
+	{
+	Turkish=Oyunda çağrı alınır;
+	}
+
+[Obscenity Filter On]
+	{
+	Turkish=Küfür filtresi açık;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Turkish=Bu sitede toplanan bilgiler yalnızca iç kullanım içindir. Cavedog verdiğin bilgileri satmaz ve dağıtmaz.;
+	}
+
+[CD Key]
+	{
+	Turkish=CD anahtarı;
+	}
+
+[Boneyardian Update]
+	{
+	Turkish=Boneyards güncellemesi;
+	}
+
+[Cancel Update]
+	{
+	Turkish=Güncellemeyi iptal et;
+	}
+
+[Quick Play]
+	{
+	Turkish=Hızlı oyun;
+	}
+
+[Recipient]
+	{
+	Turkish=Alıcı;
+	}
+
+[Message]
+	{
+	Turkish=İleti;
+	}
+
+[Recipient of Message]
+	{
+	Turkish=İletinin alıcısı;
+	}
+
+[Message to Send]
+	{
+	Turkish=Gönderilecek ileti;
+	}
+
+[Page all House Members]
+	{
+	Turkish=Bütün haneyi çağır;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Turkish=Abnar'ın Terası;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Turkish=9 x 7, 4 oyuncu, 32 MB;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Turkish=9 x 7, 2-4 oyuncu, 32 MB;
+	}
+
+[adamantine gate]
+	{
+	Turkish=Adamantin Kapı;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Turkish=6 x 6, 2-4 oyuncu, 32 MB;
+	}
+
+[aibel's seaport]
+	{
+	Turkish=Aibel Limanı;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Turkish=9 x 9, 2-4 oyuncu, 32 MB;
+	}
+
+[alchemist glen]
+	{
+	Turkish=Simyacı Vadisi;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Turkish=5 x 5, 2 oyuncu, 32 MB;
+	}
+
+[arches of zhon]
+	{
+	Turkish=Zhon Kemerleri;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Turkish=12 x 10, 2-6 oyuncu, 32 MB;
+	}
+
+[barb coast]
+	{
+	Turkish=Diken Kıyısı;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Turkish=8 x 8, 2 oyuncu, 32 MB;
+	}
+
+[bay of mist]
+	{
+	Turkish=Sis Körfezi;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Turkish=14 x 14, 2-4 oyuncu, 32 MB;
+	}
+
+[bell toll]
+	{
+	Turkish=Çanlı Geçit;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Turkish=10 x 8, 2-4 oyuncu, 32 MB;
+	}
+
+[black forest]
+	{
+	Turkish=Kara Orman;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Turkish=8 x 8, 2-4 oyuncu, 32 MB;
+	}
+
+[blood feud]
+	{
+	Turkish=Kan Davası;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Turkish=12 x 12, 2-5 oyuncu, 32 MB;
+	}
+
+[brandon's woods]
+	{
+	Turkish=Brandon'ın Ormanı;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Turkish=7 x 7, 2-4 oyuncu, 32 MB;
+	}
+
+[burial mound]
+	{
+	Turkish=Höyük Mezar;
+	}
+
+[caer conlin]
+	{
+	Turkish=Caer Conlin;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Turkish=11 x 11, 2-4 oyuncu, 32 MB;
+	}
+
+[canal crossing]
+	{
+	Turkish=Kanal Geçidi;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Turkish=10 x 10, 2-4 oyuncu, 32 MB;
+	}
+
+[canal walls]
+	{
+	Turkish=Kanal Duvarları;
+	}
+
+[cauldron waters]
+	{
+	Turkish=Kazan Suları;
+	}
+
+[clan village]
+	{
+	Turkish=Klan Köyü;
+	}
+
+[crab cove]
+	{
+	Turkish=Yengeç Koyu;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Turkish=11 x 7, 2-4 oyuncu, 32 MB;
+	}
+
+[crash barrens]
+	{
+	Turkish=Batık Çorağı;
+	}
+
+[crossings]
+	{
+	Turkish=Kavşaklar;
+	}
+
+[cursed temple]
+	{
+	Turkish=Lanetli Tapınak;
+	}
+
+[dancing river]
+	{
+	Turkish=Dans Eden Nehir;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Turkish=9 x 7, 2 oyuncu, 32 MB;
+	}
+
+[dan'gel ravine]
+	{
+	Turkish=Dan'gel Boğazı;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Turkish=6 x 8, 2-4 oyuncu, 32 MB;
+	}
+
+[drake point]
+	{
+	Turkish=Ejder Burnu;
+	}
+
+[dreadrock canal]
+	{
+	Turkish=Dreadrock Kanalı;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Turkish=6 x 4, 2 oyuncu, 32 MB;
+	}
+
+[drialia's cliffs]
+	{
+	Turkish=Drialia'nın Uçurumları;
+	}
+
+[dry ring]
+	{
+	Turkish=Kuru Halka;
+	}
+
+[east kaluen]
+	{
+	Turkish=Doğu Kaluen;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Turkish=12 x 12, 2-4 oyuncu, 64 MB;
+	}
+
+[edmont's field]
+	{
+	Turkish=Edmont'un Kırı;
+	}
+
+[endocott isle]
+	{
+	Turkish=Endocott Adası;
+	}
+
+[ensign's lament]
+	{
+	Turkish=Teğmenin Ağıtı;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Turkish=12 x 10, 2-4 oyuncu, 32 MB;
+	}
+
+[evergreen ridge]
+	{
+	Turkish=Yaprak Dökmeyen Sırt;
+	}
+
+[extinct volcano]
+	{
+	Turkish=Sönmüş Yanardağ;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Turkish=9 x 8, 2-4 oyuncu, 32 MB;
+	}
+
+[fallow fields]
+	{
+	Turkish=Nadas Tarlaları;
+	}
+
+[fel doom]
+	{
+	Turkish=Fel'in Sonu;
+	}
+
+[fey citadel]
+	{
+	Turkish=Peri Kalesi;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Turkish=16 x 8, 2 oyuncu veya 2 takım, 64 MB;
+	}
+
+[field of dasanko]
+	{
+	Turkish=Dasanko Kırı;
+	}
+
+[fire ant field]
+	{
+	Turkish=Ateş Karıncası Ovası;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Turkish=9 x 9, 2-8 oyuncu, 32 MB;
+	}
+
+[fossil cleft]
+	{
+	Turkish=Fosil Yarığı;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Turkish=11 x 11, 2-8 oyuncu, 32 MB;
+	}
+
+[fountainhead]
+	{
+	Turkish=Pınar Başı;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Turkish=14 x 14, 2-4 oyuncu, 64 MB;
+	}
+
+[four barracks]
+	{
+	Turkish=Dört Kışla;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Turkish=15 x 16, 2-4 oyuncu, 32 MB;
+	}
+
+[gaerion wood]
+	{
+	Turkish=Gaerion Ormanı;
+	}
+
+[ghost shipping]
+	{
+	Turkish=Hayalet Gemiler Yolu;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Turkish=6 x 20, 2-4 oyuncu, 32 MB;
+	}
+
+[green island]
+	{
+	Turkish=Yeşil Ada;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Turkish=6 x 6, 2 oyuncu, 32 MB;
+	}
+
+[greenstone point]
+	{
+	Turkish=Yeşiltaş Burnu;
+	}
+
+[greenwater]
+	{
+	Turkish=Yeşilsu;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Turkish=5 x 4, 2-4 oyuncu, 32 MB;
+	}
+
+[grimm farms]
+	{
+	Turkish=Grimm Çiftlikleri;
+	}
+
+[hall of heroes]
+	{
+	Turkish=Kahramanlar Salonu;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Turkish=10 x 11, 2-4 oyuncu, 32 MB;
+	}
+
+[hallowed river]
+	{
+	Turkish=Kutsal Nehir;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Turkish=6 x 16, 2 oyuncu, 32 MB;
+	}
+
+[hanging gardens]
+	{
+	Turkish=Asma Bahçeler;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Turkish=8 x 12, 2-4 oyuncu, 32 MB;
+	}
+
+[harsh dunes]
+	{
+	Turkish=Çetin Kumullar;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Turkish=8 x 10, 2-4 oyuncu, 32 MB;
+	}
+
+[highland village]
+	{
+	Turkish=Yayla Köyü;
+	}
+
+[hedgemaze]
+	{
+	Turkish=Çit Labirenti;
+	}
+
+[hillspire vista]
+	{
+	Turkish=Tepe Kulesi Manzarası;
+	}
+
+[human menagerie]
+	{
+	Turkish=İnsan Hayvanat Bahçesi;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Turkish=7 x 9, 2-4 oyuncu, 32 MB;
+	}
+
+[Icy Peaks]
+	{
+	Turkish=Buzlu Zirveler;
+	}
+
+[ihom coast]
+	{
+	Turkish=Ihom Kıyısı;
+	}
+
+[ill fens]
+	{
+	Turkish=Hasta Bataklık;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Turkish=12 x 10, 2 oyuncu, 32 MB;
+	}
+
+[inclined forest]
+	{
+	Turkish=Eğik Orman;
+	}
+
+[into the woods]
+	{
+	Turkish=Ormanın İçine;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Turkish=10 x 10, 2-8 oyuncu, 32 MB;
+	}
+
+[invasion bluffs]
+	{
+	Turkish=İstila Yarları;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Turkish=9 x 12, 2 oyuncu, 32 MB;
+	}
+
+[inwaari temple]
+	{
+	Turkish=Inwaari Tapınağı;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Turkish=14 x 14, 2-7 oyuncu, 64 MB;
+	}
+
+[inzacata]
+	{
+	Turkish=Inzacata;
+	}
+
+[iobar's theatre]
+	{
+	Turkish=Iobar'ın Tiyatrosu;
+	}
+
+[irontaste lake]
+	{
+	Turkish=Demirtadı Gölü;
+	}
+
+[isle of sand]
+	{
+	Turkish=Kum Adası;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Turkish=9 x 6, 2-3 oyuncu, 32 MB;
+	}
+
+[ivy mountains]
+	{
+	Turkish=Sarmaşık Dağları;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Turkish=13 x 13, 2-4 oyuncu, 32 MB;
+	}
+
+[jungle adventure]
+	{
+	Turkish=Orman Macerası;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Turkish=15 x 15, 2-4 oyuncu, 64 MB;
+	}
+
+[jungle hunt]
+	{
+	Turkish=Orman Avı;
+	}
+
+[jungle island]
+	{
+	Turkish=Orman Adası;
+	}
+
+[kandran moat]
+	{
+	Turkish=Kandran Hendeği;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Turkish=12 x 12, 2-4 oyuncu, 32 MB;
+	}
+
+[kraken temple]
+	{
+	Turkish=Kraken Tapınağı;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Turkish=7 x 6, 2-4 oyuncu, 32 MB;
+	}
+
+[lantern district]
+	{
+	Turkish=Fener Mahallesi;
+	}
+
+[lieber's project]
+	{
+	Turkish=Lieber'in Projesi;
+	}
+
+[living wastes]
+	{
+	Turkish=Yaşayan Çorak;
+	}
+
+[lobster manor]
+	{
+	Turkish=Istakoz Malikanesi;
+	}
+
+[loch brynn]
+	{
+	Turkish=Brynn Gölü;
+	}
+
+[long canal]
+	{
+	Turkish=Uzun Kanal;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Turkish=7 x 18, 2-6 oyuncu, 32 MB;
+	}
+
+[lost river valley]
+	{
+	Turkish=Kayıp Nehir Vadisi;
+	}
+
+[mana quarry]
+	{
+	Turkish=Mana Ocağı;
+	}
+
+[manorhome]
+	{
+	Turkish=Malikane Yurdu;
+	}
+
+[marina largo]
+	{
+	Turkish=Marina Largo;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Turkish=16 x 9, 2-4 oyuncu, 32 MB;
+	}
+
+[marlok bay]
+	{
+	Turkish=Marlok Körfezi;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Turkish=15 x 15, 2-4 oyuncu, 32 MB;
+	}
+
+[mateo grasslands]
+	{
+	Turkish=Mateo Otlakları;
+	}
+
+[m'hari outskirts]
+	{
+	Turkish=M'hari Dış Mahalleleri;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Turkish=10 x 12, 2-4 oyuncu, 64 MB;
+	}
+
+[mithril run]
+	{
+	Turkish=Mithril Deresi;
+	}
+
+[mogrium mound]
+	{
+	Turkish=Mogrium Tepesi;
+	}
+
+[mountain madness]
+	{
+	Turkish=Dağ Çılgınlığı;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Turkish=14 x 14, 2-6 oyuncu, 32 MB;
+	}
+
+[mountain temple]
+	{
+	Turkish=Dağ Tapınağı;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Turkish=8 x 8, 2-8 oyuncu, 32 MB;
+	}
+
+[mud fern lakes]
+	{
+	Turkish=Çamurlu Eğrelti Gölleri;
+	}
+
+[mukiltrom valley]
+	{
+	Turkish=Mukiltrom Vadisi;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Turkish=6 x 10, 2-4 oyuncu, 32 MB;
+	}
+
+[narmer harbor]
+	{
+	Turkish=Narmer Limanı;
+	}
+
+[navigator island]
+	{
+	Turkish=Seyrüsefer Adası;
+	}
+
+[neegam's pass]
+	{
+	Turkish=Neegam Geçidi;
+	}
+
+[new hindigal]
+	{
+	Turkish=Yeni Hindigal;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Turkish=12 x 13, 2-4 oyuncu, 32 MB;
+	}
+
+[oggin landing]
+	{
+	Turkish=Oggin Çıkarması;
+	}
+
+[oldhenge]
+	{
+	Turkish=Oldhenge;
+	}
+
+[oracle at pentus]
+	{
+	Turkish=Pentus Kahini;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Turkish=11 x 11, 2-5 oyuncu, 32 MB;
+	}
+
+[orc rocks]
+	{
+	Turkish=Ork Kayaları;
+	}
+
+[overseer island]
+	{
+	Turkish=Gözcübaşı Adası;
+	}
+
+[overseer plateau]
+	{
+	Turkish=Gözcübaşı Yaylası;
+	}
+
+[parched sea]
+	{
+	Turkish=Kavruk Deniz;
+	}
+
+[path of pardu]
+	{
+	Turkish=Pardu'nun Yolu;
+	}
+
+[peasant grove]
+	{
+	Turkish=Köylü Korusu;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Turkish=10 x 10, 2-4 oyuncu, 64 MB;
+	}
+
+[peninsular vina]
+	{
+	Turkish=Vina Yarımadası;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Turkish=10 x 14, 2-6 oyuncu, 32 MB;
+	}
+
+[peream land]
+	{
+	Turkish=Peream Diyarı;
+	}
+
+[phantom crest]
+	{
+	Turkish=Hayalet Doruğu;
+	}
+
+[plateau aerinarr]
+	{
+	Turkish=Aerinarr Yaylası;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Turkish=10 x 8, 2-3 oyuncu, 32 MB;
+	}
+
+[precipices]
+	{
+	Turkish=Sarp Yarlar;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Turkish=8 x 6, 2-4 oyuncu, 32 MB;
+	}
+
+[qinzi plazas]
+	{
+	Turkish=Qinzi Meydanları;
+	}
+
+[quartz springs]
+	{
+	Turkish=Kuvars Pınarları;
+	}
+
+[red rivers]
+	{
+	Turkish=Kızıl Nehirler;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Turkish=12 x 12, 2-6 oyuncu, 32 MB;
+	}
+
+[riverfork wood]
+	{
+	Turkish=Nehir Çatalı Ormanı;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Turkish=7 x 7, 2 oyuncu, 32 MB;
+	}
+
+[riverlook]
+	{
+	Turkish=Nehir Manzarası;
+	}
+
+[robber road]
+	{
+	Turkish=Haydut Yolu;
+	}
+
+[rump's roost]
+	{
+	Turkish=Rump'ın Tüneği;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Turkish=11 x 8, 2-6 oyuncu, 32 MB;
+	}
+
+[rynn's valley]
+	{
+	Turkish=Rynn'in Vadisi;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Turkish=15 x 6, 2 oyuncu, 32 MB;
+	}
+
+[salt pillars]
+	{
+	Turkish=Tuz Sütunları;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Turkish=10 x 6, 2 oyuncu, 32 MB;
+	}
+
+[sandy shore]
+	{
+	Turkish=Kumlu Kıyı;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Turkish=8 x 5, 2 oyuncu, 32 MB;
+	}
+
+[sardonic isles]
+	{
+	Turkish=Alaycı Adalar;
+	}
+
+[savage isle]
+	{
+	Turkish=Vahşi Ada;
+	}
+
+[scribe's slough]
+	{
+	Turkish=Yazıcının Bataklığı;
+	}
+
+[sea castle]
+	{
+	Turkish=Deniz Şatosu;
+	}
+
+[sea snake]
+	{
+	Turkish=Su Yılanı;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Turkish=15 x 15, 2-6 oyuncu, 32 MB;
+	}
+
+[seas of flame]
+	{
+	Turkish=Alev Denizleri;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Turkish=9 x 10, 2-4 oyuncu, 32 MB;
+	}
+
+[seygon canal]
+	{
+	Turkish=Seygon Kanalı;
+	}
+
+[shiaugh lakes]
+	{
+	Turkish=Shiaugh Gölleri;
+	}
+
+[shifting sands]
+	{
+	Turkish=Kayan Kumlar;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Turkish=5 x 7, 2 oyuncu, 32 MB;
+	}
+
+[sinibad's cove]
+	{
+	Turkish=Sinibad'ın Koyu;
+	}
+
+[siren rocks]
+	{
+	Turkish=Siren Kayaları;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Turkish=14 x 12, 2-5 oyuncu, 32 MB;
+	}
+
+[slaver den]
+	{
+	Turkish=Köle Tüccarı İni;
+	}
+
+[soulspit]
+	{
+	Turkish=Ruh Tükürüğü;
+	}
+
+[sparkly bay]
+	{
+	Turkish=Işıltılı Körfez;
+	}
+
+[spectre keep]
+	{
+	Turkish=Hortlak Hisarı;
+	}
+
+[still lake]
+	{
+	Turkish=Durgun Göl;
+	}
+
+[stone baths]
+	{
+	Turkish=Taş Hamamlar;
+	}
+
+[streets of pain]
+	{
+	Turkish=Acı Sokakları;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Turkish=4 x 7, 2 oyuncu, 32 MB;
+	}
+
+[syphon channels]
+	{
+	Turkish=Sifon Kanalları;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Turkish=16 x 16, 2-6 oyuncu, 64 MB;
+	}
+
+[talgath's toll]
+	{
+	Turkish=Talgath'ın Haracı;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Turkish=9 x 8, 2-6 oyuncu, 32 MB;
+	}
+
+[tartaglia narrows]
+	{
+	Turkish=Tartaglia Boğazı;
+	}
+
+[tarza's river]
+	{
+	Turkish=Tarza'nın Nehri;
+	}
+
+[temple of blood]
+	{
+	Turkish=Kan Tapınağı;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Turkish=Yalnızca senaryolu çok oyunculu;
+	}
+
+[tenfinger road]
+	{
+	Turkish=Onparmak Yolu;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Turkish=12 x 9, 2-4 oyuncu, 32 MB;
+	}
+
+[terror hamlet]
+	{
+	Turkish=Dehşet Köyü;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Turkish=7 x 7, 2-4 oyuncu, 64 MB;
+	}
+
+[terror town]
+	{
+	Turkish=Dehşet Kasabası;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Turkish=9 x 9, 2-4 oyuncu, 96 MB;
+	}
+
+[the glavnos]
+	{
+	Turkish=Glavnos;
+	}
+
+[the lochs]
+	{
+	Turkish=Göller;
+	}
+
+[the magic knot]
+	{
+	Turkish=Büyülü Düğüm;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Turkish=5 x 5, 2-4 oyuncu, 32 MB;
+	}
+
+[the muldoons]
+	{
+	Turkish=Muldoonlar;
+	}
+
+[the quandary]
+	{
+	Turkish=İkilem;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Turkish=14 x 10, 2-3 oyuncu, 32 MB;
+	}
+
+[the sea wood]
+	{
+	Turkish=Deniz Ormanı;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Turkish=10 x 8, 2-5 oyuncu, 32 MB;
+	}
+
+[the vault]
+	{
+	Turkish=Mahzen;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Turkish=7 x 10, 2 oyuncu, 32 MB;
+	}
+
+[theatre of cruelty]
+	{
+	Turkish=Zulüm Tiyatrosu;
+	}
+
+[thorn boscage]
+	{
+	Turkish=Dikenli Çalılık;
+	}
+
+[three jewels]
+	{
+	Turkish=Üç Mücevher;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Turkish=20 x 20, 2-4 oyuncu, 32 MB;
+	}
+
+[toad river]
+	{
+	Turkish=Kurbağa Nehri;
+	}
+
+[treehenge]
+	{
+	Turkish=Ağaç Çemberi;
+	}
+
+[tribal shores]
+	{
+	Turkish=Kabile Kıyıları;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Turkish=10 x 12, 2-4 oyuncu, 32 MB;
+	}
+
+[tribelands]
+	{
+	Turkish=Kabile Toprakları;
+	}
+
+[troubled waters]
+	{
+	Turkish=Çalkantılı Sular;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Turkish=5 x 4, 2 oyuncu, 32 MB;
+	}
+
+[twisted grove]
+	{
+	Turkish=Çarpık Koru;
+	}
+
+[twitching rock]
+	{
+	Turkish=Seğiren Kaya;
+	}
+
+[two sins]
+	{
+	Turkish=İki Günah;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Turkish=9 x 13, 2 oyuncu, 32 MB;
+	}
+
+[ulasem]
+	{
+	Turkish=Ulasem;
+	}
+
+[unholy purpose]
+	{
+	Turkish=Kutsal Olmayan Amaç;
+	}
+
+[urban riverside]
+	{
+	Turkish=Kentin Nehir Yakası;
+	}
+
+[valysia city]
+	{
+	Turkish=Valysia Kenti;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Turkish=15 x 15, 2-8 oyuncu, 96 MB;
+	}
+
+[verdun cliffs]
+	{
+	Turkish=Verdun Uçurumları;
+	}
+
+[volcanic isles]
+	{
+	Turkish=Volkanik Adalar;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Turkish=16 x 16, 2 oyuncu, 32 MB;
+	}
+
+[volcanic stone]
+	{
+	Turkish=Volkanik Taş;
+	}
+
+[voyager isles]
+	{
+	Turkish=Gezgin Adaları;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Turkish=15 x 15, 2 oyuncu, 32 MB;
+	}
+
+[walls of carin vel]
+	{
+	Turkish=Carin Vel Surları;
+	}
+
+[walls of elam]
+	{
+	Turkish=Elam Surları;
+	}
+
+[waterworks]
+	{
+	Turkish=Su Tesisleri;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Turkish=18 x 4, 2 oyuncu, 32 MB;
+	}
+
+[whispering wood]
+	{
+	Turkish=Fısıldayan Orman;
+	}
+
+[windswept isle]
+	{
+	Turkish=Rüzgarlı Ada;
+	}
+
+[worm wood]
+	{
+	Turkish=Solucan Ormanı;
+	}
+
+[yew wood]
+	{
+	Turkish=Porsuk Ormanı;
+	}
+
+[zhon highlands]
+	{
+	Turkish=Zhon Yaylaları;
+	}
+
+[zhorl valley]
+	{
+	Turkish=Zhorl Vadisi;
+	}
+
+[zirra channel]
+	{
+	Turkish=Zirra Kanalı;
+	}
+
+[living dead]
+	{
+	Turkish=Yaşayan Ölüler;
+	}
+
+[trick or treat]
+	{
+	Turkish=Şeker mi Şaka mı;
+	}
+
+[home cookin']
+	{
+	Turkish=Ev Yemeği;
+	}
+
+[pilgrims' passage]
+	{
+	Turkish=Hacılar Geçidi;
+	}
+
+[black heart jungle]
+	{
+	Turkish=Kara Yürek Ormanı;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Turkish=10 x 10, 8 oyuncu, 32 MB;
+	}
+
+[blood and roses]
+	{
+	Turkish=Kan ve Güller;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Turkish=16 x 17, 4 oyuncu, 32 MB;
+	}
+
+[crusader's keep]
+	{
+	Turkish=Haçlı Hisarı;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Turkish=15 x 13, 6 oyuncu, 32 MB;
+	}
+
+[eye of belial]
+	{
+	Turkish=Belial'in Gözü;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Turkish=11 x 11, 4 oyuncu, 32 MB;
+	}
+
+[gemini run]
+	{
+	Turkish=İkizler Koşusu;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Turkish=10 x 10, 4 oyuncu, 32 MB;
+	}
+
+[haunted waterworks]
+	{
+	Turkish=Perili Su Tesisleri;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Turkish=12 x 12, 6 oyuncu, 32 MB;
+	}
+
+[islands of the mer warrior]
+	{
+	Turkish=Deniz Halkı Adaları;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Turkish=13 x 13, 5 oyuncu, 64 MB;
+	}
+
+[isle of palms]
+	{
+	Turkish=Palmiye Adası;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Turkish=10 x 10, 2 oyuncu, 32 MB;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Turkish=Chumoniwanakilya Gölü;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Turkish=15 x 15, 5 oyuncu, 64 MB;
+	}
+
+[lost lake]
+	{
+	Turkish=Kayıp Göl;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Turkish=10 x 10, 3 oyuncu, 32 MB;
+	}
+
+[no zhonian is an island]
+	{
+	Turkish=Hiçbir Zhonlu Ada Değildir;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Turkish=12 x 12, 4 oyuncu, 64 MB;
+	}
+
+[nobia's temple]
+	{
+	Turkish=Nobia Tapınağı;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Turkish=12 x 12, 4 oyuncu, 32 MB;
+	}
+
+[rival hill]
+	{
+	Turkish=Rakipler Tepesi;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Turkish=8 x 8, 2 oyuncu, 32 MB;
+	}
+
+[sand river plain]
+	{
+	Turkish=Kum Nehri Ovası;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Turkish=14 x 14, 8 oyuncu, 16 MB;
+	}
+
+[the gardens of atys]
+	{
+	Turkish=Atys Bahçeleri;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Turkish=11 x 11, 6 oyuncu, 16 MB;
+	}
+
+[ulasem arena]
+	{
+	Turkish=Ulasem Arenası;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Turkish=20 x 20, 8 oyuncu, 32 MB;
+	}
+
+[whisper hills pass]
+	{
+	Turkish=Fısıltı Tepeleri Geçidi;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Turkish=10 x 7, 4 oyuncu, 16 MB;
+	}
+
+[theion's island]
+	{
+	Turkish=Theion Adası;
+	}
+
+[yaviza]
+	{
+	Turkish=Yaviza;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Turkish=11 x 11, 3 oyuncu, 32 MB;
+	}
+
+[moka's fingers]
+	{
+	Turkish=Moka'nın Parmakları;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Turkish=14 x 14, 5 oyuncu, 32 MB;
+	}
+
+[alkhest quadrille]
+	{
+	Turkish=Alkhest Dörtlüsü;
+	}
+
+[dinfrost pass]
+	{
+	Turkish=Dinfrost Geçidi;
+	}
+
+[the drafis bridge]
+	{
+	Turkish=Drafis Köprüsü;
+	}
+
+[kaf's pit]
+	{
+	Turkish=Kaf'ın Çukuru;
+	}
+
+[rift of grief]
+	{
+	Turkish=Keder Yarığı;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Turkish=15 x 15, 4 oyuncu, 32 MB;
+	}
+
+[angvir's maze]
+	{
+	Turkish=Angvir'in Labirenti;
+	}
+
+[athri cay]
+	{
+	Turkish=Athri Adacığı;
+	}
+
+[cairbray coast landing]
+	{
+	Turkish=Cairbray Kıyısı Çıkarması;
+	}
+
+[castle]
+	{
+	Turkish=Şato;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Turkish=17 x 17, 8 oyuncu, 128 MB;
+	}
+
+[fortresses of laingen]
+	{
+	Turkish=Laingen Kaleleri;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Turkish=12 x 12, 3 oyuncu, 64 MB;
+	}
+
+[frey river plain]
+	{
+	Turkish=Frey Nehri Ovası;
+	}
+
+[ground war]
+	{
+	Turkish=Kara Savaşı;
+	}
+
+[iapur narrows]
+	{
+	Turkish=Iapur Boğazı;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Turkish=16 x 4, 3 oyuncu, 32 MB;
+	}
+
+[increasing strength]
+	{
+	Turkish=Artan Güç;
+	}
+
+[inner circle]
+	{
+	Turkish=İç Çember;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Turkish=6 x 6, 4 oyuncu, 32 MB;
+	}
+
+[king of the hill]
+	{
+	Turkish=Tepenin Kralı;
+	}
+
+[Multiplayer scripted map]
+	{
+	Turkish=Yalnızca senaryolu çok oyunculu;
+	}
+
+[lake ferrix_jm]
+	{
+	Turkish=Ferrix Gölü;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Turkish=15 x 12, 8 oyuncu, 64 MB;
+	}
+
+[lake lokken]
+	{
+	Turkish=Lokken Gölü;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Turkish=15 x 15, 4 oyuncu, 64 MB;
+	}
+
+[ladron's tarn]
+	{
+	Turkish=Ladron'un Dağ Gölü;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Turkish=14 x 10, 8 oyuncu, 64 MB;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Turkish=Lern Ormanı Gölleri;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Turkish=12 x 8, 6 oyuncu, 32 MB;
+	}
+
+[meredoc keys_jm]
+	{
+	Turkish=Meredoc Adacıkları;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Turkish=6 x 13, 5 oyuncu, 32 MB;
+	}
+
+[muntil's ford guard]
+	{
+	Turkish=Muntil Geçidi Nöbeti;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Turkish=11 x 7, 6 oyuncu, 32 MB;
+	}
+
+[per mare per terras]
+	{
+	Turkish=Per Mare Per Terras;
+	}
+
+[riparian conflict]
+	{
+	Turkish=Nehir Kıyısı Çatışması;
+	}
+
+[savannah hunt]
+	{
+	Turkish=Savan Avı;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Turkish=Yalnızca senaryolu çok oyunculu;
+	}
+
+[sea dragon spine]
+	{
+	Turkish=Deniz Ejderhası Sırtı;
+	}
+
+[sewers of elam]
+	{
+	Turkish=Elam Lağımları;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Turkish=8 x 8, 8 oyuncu, 32 MB;
+	}
+
+[tarosian plain]
+	{
+	Turkish=Taros Ovası;
+	}
+
+[the old riverbed]
+	{
+	Turkish=Eski Nehir Yatağı;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Turkish=6 x 6, 3 oyuncu, 32 MB;
+	}
+
+[threesacharm]
+	{
+	Turkish=Üçüncüsü Uğurludur;
+	}
+
+[two castles]
+	{
+	Turkish=İki Şato;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Turkish=12 x 12, 2 oyuncu, 32 MB;
+	}
+
+[ulin's folly]
+	{
+	Turkish=Ulin'in Çılgınlığı;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Turkish=12 x 10, 3 oyuncu, 64 MB;
+	}
+
+[varro passage]
+	{
+	Turkish=Varro Geçidi;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Turkish=Yalnızca senaryolu çok oyunculu;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Turkish=10 x 10, 4 oyuncu, 32 MB;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Turkish=10 x 10, 4 oyuncu, 32 MB;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Turkish=10 x 10, 8 oyuncu, 32 MB;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Turkish=16 x 17, 4 oyuncu, 32 MB;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Turkish=15 x 13, 6 oyuncu, 32 MB;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Turkish=11 x 11, 4 oyuncu, 32 MB;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Turkish=10 x 10, 2-4 oyuncu, 32 MB;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Turkish=12 x 12, 2-6 oyuncu, 32 MB;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Turkish=13 x 13, 4 oyuncu, 64 MB;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Turkish=10 x 10, 2 oyuncu, 32 MB;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Turkish=15 x 15, 4 oyuncu, 32 MB;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Turkish=10 x 10, 3 oyuncu, 32 MB;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Turkish=12 x 12, 2-4 oyuncu, 64 MB;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Turkish=12 x 12, 4 oyuncu, 32 MB;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Turkish=15 x 15, 4 oyuncu, 32 MB;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Turkish=8 x 8, 2 oyuncu, 32 MB;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Turkish=14 x 14, 2-8 oyuncu, 16 MB;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Turkish=11 x 11, 6 oyuncu, 16 MB;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Turkish=20 x 20, 8 oyuncu, 128 MB;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Turkish=10 x 7, 2-4 oyuncu, 16 MB;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Turkish=8 x 9, 2-4 oyuncu, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Turkish=14 x 14, 2-8 oyuncu, 64 MB;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Turkish=12 x 16, 2-7 oyuncu, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Turkish=14 x 14, 2-8 oyuncu, 32 MB;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Turkish=12 x 14, 2-4 oyuncu, 32 MB;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Turkish=14 x 12, 2-5 oyuncu, 32 MB;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Turkish=6 x 10, 2 oyuncu, 32 MB;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Turkish=18 x 4, 2 oyuncu, 32 MB;
+	}

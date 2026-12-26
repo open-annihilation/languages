@@ -1,0 +1,5 @@
+Aramon'la oynanan üç oyunculu senaryo.  Aşağıdaki görevlerden birini ilk bitiren kazanır:
+1) Üç köprünün her birinde bir gözcü kulesi yarat.
+2) Ortadaki dağda üç gözcü kulesi yarat.
+3) Rakibinin dört çiftçisini öldür.
+4) Oyunun 45. dakikasında en çok kılıçlı askere sen sahip ol.
