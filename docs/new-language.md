@@ -467,8 +467,10 @@ at the same time or later, by somebody else.
 
    An item gives the string id (`ID`), the English, the game's four other
    languages, what the pack already says for the same English (`OURS`), and,
-   where they are known, the caption's box (`BOX`) and the bytes the game
-   keeps (`BYTES`). `--references` adds packs that already have Kingdoms.
+   where they are known, the caption's box (`BOX`), the characters of its line
+   (`COLUMNS`), its place in a text of several lines (`LINE`) and the table it
+   goes to when that is not `text.tdf` (`TABLE`). `--references` adds packs
+   that already have Kingdoms.
 4. Translate the chunks and the files as in step 5, with the same rules. `\n`
    and `\%` are the game's own marks and stay as many as in the English. A
    file keeps its number of lines, its blank lines and its numbers.
@@ -480,5 +482,62 @@ at the same time or later, by somebody else.
    python3 tools/coverage.py ru --kingdoms local/kingdoms.json
    ```
 
-   `--strict` fails on a text or a file the pack misses. A unit's name longer
-   than the game keeps is noted.
+   `--strict` fails on a text or a file the pack misses.
+
+### The texts that no table of the game holds
+
+The War Room, the messages about a network game and some of Open Annihilation's
+own words have no string id, so the English is the id. No installation lists
+them all: `tools/kingdoms-words.txt` does, and names the engine's commit it was
+taken from. Every tool adds it to the listing by itself. The tips over the War
+Room, the ladders' titles, the weapons' names and the names of all maps come
+from the installation, so a listing made before those were read must be made
+again.
+
+To fill them in a pack that has the rest of Kingdoms:
+
+1. See what the pack lacks. A name in parentheses is the table, when it is not
+   `text.tdf`:
+
+   ```sh
+   python3 tools/coverage.py ru --kingdoms local/kingdoms.json
+   ```
+
+2. Prepare those alone, translate, and merge as above. `merge` puts each into
+   its table:
+
+   ```sh
+   python3 tools/translate.py prepare ru --work local/work/ru-words \
+     --kingdoms local/kingdoms.json --missing
+   ```
+
+3. Check with `--strict` as above. It fails on a word in braces that is lost,
+   a line with too many characters, and a text of several lines given in part.
+
+| Texts | Table | Key of the value |
+| --- | --- | --- |
+| The War Room, messages, tips, names, "Desktop", "Custom" | `text.tdf` | the language's word (`Russian=`) |
+| "Restore defaults", "More maps…", "Sound", "Left-click orders", "Open Annihilation settings" | `interface.tdf` | the tag (`ru=`) |
+
+- A word in braces, such as `{player}`, stays as it is and may move. The game
+  puts a name or a number there.
+- Each line of a text of several lines has an id of its own (`LINE: 2 of 5`).
+  Read them together and divide the translation where it reads well. A line
+  that is not needed is a single space.
+- `COLUMNS` is the most characters of a line: 30 in the login console, and in
+  the hints on the map of Darien those of the longest English line. A Chinese,
+  Japanese or Korean character counts as two.
+- `MESG_BOX_NO` is not shown. Its first letter is the key that answers No, as
+  those of `MESG_BOX_YES`, `MESG_BOX_CANCEL` and `MESG_BOX_OK` are for their
+  answers: a capital letter from A to Z, so `N` as a rule. The word on the
+  button has the id `No`.
+- A typed command (`+w`) and the signs `<` and `>` stay.
+- "Restore defaults" was `[RESTORE DEFAULTS]` in engines before the commit
+  44b0c3475c. A pack has both, with the same wording: `[Restore defaults]`
+  beside `[RESTORE DEFAULTS]` in `interface.tdf`. `[Restore Defaults]`, of the
+  key editor, is a third id.
+- "More maps…" ends in the one character `…`, not in three dots.
+
+Left in English on purpose, as Total Annihilation's packs leave them too: the
+list and the pages of the Boneyards' help, the pages about a territory, and the
+Atlas. The territories' names stay as they are.

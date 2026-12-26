@@ -73,6 +73,7 @@ descriptions.
 - `X Corpse`, `X Carcass`, `Stone X` and `Frozen X` are what a unit leaves.
   Make them from the unit's name in one pattern, with the language's case and
   gender.
-- The game keeps 31 bytes of a unit's name in UTF-8: about fifteen Cyrillic
-  letters or ten Chinese characters. The chunk says `BYTES: 31` and
-  `validate` notes a longer one.
+- A pack's name of a unit is drawn whole. Engines before the commit 0e305f28ee
+  keep 31 bytes of it in UTF-8, so a short name is still the better one.
+- "Map:" and "Map type:" stand together on the Crusades' map: use two different
+  words.

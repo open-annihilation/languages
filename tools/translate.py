@@ -208,8 +208,12 @@ def room(item: dict) -> list[str]:
     lines = []
     if item.get("box"):
         lines.append(f"BOX: {item['box'][0]}x{item['box'][1]} pixels")
-    if item.get("bytes"):
-        lines.append(f"BYTES: {item['bytes']}")
+    if item.get("line"):
+        lines.append(f"LINE: {item['line'][0]} of {item['line'][1]}")
+    if item.get("columns"):
+        lines.append(f"COLUMNS: {item['columns']}")
+    if item.get("table"):
+        lines.append(f"TABLE: {item['table']}")
     return lines
 
 
@@ -284,10 +288,39 @@ def kingdoms_values(pack: Pack) -> dict[str, str]:
         if not path.is_file():
             continue
         for name, fields, _children in check.parse_tdf(path.read_text(encoding="utf-8")):
-            value = fields.get(pack.word.lower()) or fields.get(pack.tag.lower())
-            if value:
-                values["" if table == "speech.tdf" else name] = value
+            value = fields.get(pack.word.lower(), fields.get(pack.tag.lower()))
+            if value is not None:
+                # The game keeps a line that is no more than a space.
+                values["" if table == "speech.tdf" else name] = value or " "
     return values
+
+
+def interface_values(pack: Pack) -> dict[str, str]:
+    """A pack's translations of Open Annihilation's own words, by their English."""
+    path = pack.folder / "interface.tdf"
+    if not path.is_file():
+        return {}
+    sections = check.parse_tdf(path.read_text(encoding="utf-8"))
+    return {name: fields[pack.tag.lower()] for name, fields, _children in sections if fields.get(pack.tag.lower())}
+
+
+def put_interface(pack: Pack, words: dict[str, str]) -> None:
+    """Write words into a pack's interface.tdf: a known one in its place, a new one at the end."""
+    path = pack.folder / "interface.tdf"
+    text = path.read_text(encoding="utf-8") if path.is_file() else (
+        "// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT\n"
+        "// SPDX-License-Identifier: GPL-3.0-only\n")
+    known = interface_values(pack)
+    added = []
+    for name, value in words.items():
+        entry = f"[{name}]\n\t{{\n\t{pack.tag}={value};\n\t}}\n"
+        if name in known:
+            text = re.sub(r"(?m)^\[" + re.escape(name) + r"\]\s*\{[^{}]*\}\n", lambda _match, e=entry: e, text)
+        else:
+            added.append(entry)
+    if added:
+        text = text.rstrip("\n") + "\n\n// Words that Kingdoms shows too.\n\n" + "\n".join(added)
+    path.write_text(text, encoding="utf-8")
 
 
 def prepare_kingdoms(args) -> int:
@@ -299,7 +332,7 @@ def prepare_kingdoms(args) -> int:
     work = Path(args.work).resolve()
     for sub in ("in", "out", "out/briefs", "en-briefs"):
         (work / sub).mkdir(parents=True, exist_ok=True)
-    own = kingdoms_values(pack)
+    own, own_words = kingdoms_values(pack), interface_values(pack)
     shared = {}
     for table in ("interface.tdf", "translate.tdf"):
         shared.update(reference_values(table, pack))
@@ -312,10 +345,10 @@ def prepare_kingdoms(args) -> int:
             refs["OURS"] = shared[text["en"]]
         items.append({
             "id": f"K{number:04d}", "name": text["id"], "en": text["en"], "refs": refs,
-            "heading": kingdoms.HEADINGS[text["group"]], "box": text.get("box"),
-            "bytes": text.get("bytes"),
+            "heading": kingdoms.heading_of(text), "box": text.get("box"), "line": text.get("line"),
+            "columns": text.get("columns"), "table": text.get("table"),
         })
-    asked = [i for i in items if not (args.missing and i["name"] in own)]
+    asked = [i for i in items if not (args.missing and i["name"] in (own_words if i["table"] else own))]
     if asked:
         for number, chunk in enumerate(
                 balanced(asked, KINGDOMS_PARTS, lambda i: len(i["en"]) + 25), 1):
@@ -449,8 +482,12 @@ def read_chunk(path: Path) -> collections.OrderedDict:
             items[current] = {}
         elif current and line.startswith("EN: "):
             items[current]["EN"] = line[4:]
-        elif current and line.startswith("BYTES: "):
-            items[current]["BYTES"] = int(line[7:])
+        elif current and line.startswith("ID: "):
+            items[current]["ID"] = line[4:]
+        elif current and line.startswith("COLUMNS: "):
+            items[current]["COLUMNS"] = int(line[9:])
+        elif current and line.startswith("LINE: "):
+            items[current]["LINE"] = line[6:]
     return items
 
 
@@ -498,6 +535,7 @@ def check_value(key: str, english: str, value: str, pack: Pack) -> list[str]:
 
 
 def validate_tsv(work: Path, name: str, pack: Pack) -> tuple[list[str], int]:
+    kingdoms_work = work_pack(work)[0].get("game") == "kingdoms"
     items = read_chunk(work / "in" / f"{name}.txt")
     path = work / "out" / f"{name}.tsv"
     if not path.is_file():
@@ -508,10 +546,14 @@ def validate_tsv(work: Path, name: str, pack: Pack) -> tuple[list[str], int]:
         if key not in got:
             problems.append(f"{key}: missing ({item.get('EN', '')[:50]!r})")
             continue
+        if "LINE" in item and got[key] == " ":
+            continue  # a line left empty on purpose
         problems.extend(check_value(key, item.get("EN", ""), got[key], pack))
-        size = len(got[key].encode("utf-8"))
-        if size > item.get("BYTES", size):
-            print(f"NOTE {key}: {size} bytes, of which the game keeps {item['BYTES']}: {got[key]}")
+        if kingdoms_work:
+            text = {"id": item.get("ID", item.get("EN", "")), "en": item.get("EN", "")}
+            if "COLUMNS" in item:
+                text["columns"] = item["COLUMNS"]
+            problems.extend(f"{key}: {problem}" for problem in kingdoms.problems(text, got[key]) if got[key].strip())
     for key in got:
         if key not in items:
             problems.append(f"{key}: not an id of this chunk")
@@ -600,7 +642,7 @@ def chunk_values(work: Path) -> dict[str, str]:
 def merge_kingdoms(args, work: Path, pack: Pack, values: dict[str, str]) -> int:
     """Write text.tdf, speech.tdf and the files of Kingdoms, keeping what was not in a chunk."""
     manifest = json.loads((work / "in" / "manifest.json").read_text(encoding="utf-8"))
-    own = kingdoms_values(pack)
+    own, own_words = kingdoms_values(pack), interface_values(pack)
     missing = []
     head = ("// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT\n"
             "// SPDX-License-Identifier: GPL-3.0-only\n//\n")
@@ -611,16 +653,22 @@ def merge_kingdoms(args, work: Path, pack: Pack, values: dict[str, str]) -> int:
                        f"named in {pack.english_name}.\n"],
     }
     heading = None
+    interface: dict[str, str] = {}
     for item in manifest["kingdoms"]:
-        value = values.get(item["id"]) or own.get(item["name"])
+        value = values.get(item["id"]) or (own_words if item.get("table") else own).get(item["name"])
         if not value:
             missing.append(item["name"] or "the Speech row")
+            continue
+        if item.get("table"):
+            interface[item["name"]] = value
             continue
         table = "text.tdf" if item["name"] else "speech.tdf"
         if table == "text.tdf" and item["heading"] != heading:
             heading = item["heading"]
             tables[table].append(f"// {heading}.\n")
         tables[table].append(f"[{item['name'] or 'line'}]\n\t{{\n\t{pack.word}={value};\n\t}}\n")
+    if interface:
+        put_interface(pack, interface)
     for table, sections in tables.items():
         if len(sections) > 1:
             (pack.folder / table).write_text("\n".join(sections), encoding="utf-8")

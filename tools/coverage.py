@@ -29,8 +29,8 @@ line break or tab in a word is printed as \\n or \\t. The last line counts
 them all.
 
 --kingdoms measures Total Annihilation: Kingdoms' texts the same way, from a
-listing of tools/kingdoms.py: the string ids text.tdf translates, and the
-briefings and map descriptions under files/.
+listing of tools/kingdoms.py: the string ids text.tdf translates, the words
+interface.tdf does, and the briefings and map descriptions under files/.
 
 The status is 0 when every word is translated and no section is left over,
 1 when something is missing, left over or cannot be a section, 2 when the
@@ -166,19 +166,26 @@ def report(words: list[str], tag: str, translations: dict[str, str]) -> int:
 def report_kingdoms(pack: Path, listing: dict) -> int:
     """Print what of Kingdoms' texts and files the pack misses or has left over."""
     tag, translations = pack_translations(pack, "text.tdf")
-    known = [item["id"] for item in listing["texts"]]
+    _tag, own_words = pack_translations(pack)
+    texts = listing["texts"]
     files = [item["path"] for item in listing["files"]]
-    missing = [name for name in known if not translations.get(name)]
-    left_over = [name for name in translations if name not in set(known)]
+    known = {item["id"] for item in texts if "table" not in item}
+    missing = []
+    for item in texts:
+        have = own_words if "table" in item else translations
+        # An entry with no more than a space is a line left empty on purpose.
+        if not have.get(item["id"]) and not ("line" in item and item["id"] in have):
+            missing.append((item["id"], item.get("table")))
+    left_over = [name for name in translations if name not in known]
     absent = [path for path in files if not (pack / "files" / path).is_file()]
-    for name in missing:
-        print(f"missing: {shown(name)}")
+    for name, table in missing:
+        print(f"missing: {shown(name)}" + (f" ({table})" if table else ""))
     for path in absent:
         print(f"missing file: {path}")
     for name in left_over:
         print(f"not in the game: {shown(name)}")
     print(
-        f"coverage: {tag} translates {len(known) - len(missing)} of Kingdoms' {len(known)} texts "
+        f"coverage: {tag} translates {len(texts) - len(missing)} of Kingdoms' {len(texts)} texts "
         f"and {len(files) - len(absent)} of its {len(files)} briefings and map descriptions; "
         f"{len(missing) + len(absent)} missing, {len(left_over)} not in the game"
     )

@@ -54,9 +54,9 @@ text.tdf and speech.tdf hold the texts of Total Annihilation: Kingdoms. Each
 section of theirs must give the manifest's word or tag a value and nothing
 else, and a translation of an id that is itself the English keeps its places.
 With --kingdoms, a listing of tools/kingdoms.py, each translation is held
-against its English (places, numbers and line marks), and the texts, the
-briefings and the map descriptions the pack misses are told, which --strict
-makes a failure.
+against its English (places, numbers and line marks) and the room of its line,
+a text of several lines must be given whole, and the texts, the briefings and
+the map descriptions the pack misses are told, which --strict makes a failure.
 
 With --game-dir and --oa-tool, the player's game data is read through the
 tool's archive listing: the pack's translate.tdf is compared with the game
@@ -410,6 +410,11 @@ def pattern_problems(english: str, text: str) -> list[str]:
     return problems
 
 
+def conversions(text: str) -> list[str]:
+    """The printf conversions of a text, which are filled in their order."""
+    return [place for place in PLACE.findall(text) if place.startswith("%")]
+
+
 def escapes(text: str) -> list[str]:
     """The marks a text writes with a backslash, such as the \\n of a line break."""
     return sorted(re.findall(r"\\.", text))
@@ -418,6 +423,7 @@ def escapes(text: str) -> list[str]:
 def kingdoms_values(tables: dict, values: dict, report: Report) -> dict[str, dict[str, str]]:
     """The pack's Kingdoms texts by table and id, each under the manifest's word or tag."""
     keys = [str(values.get(key, "")).lower() for key in ("word", "tag")]
+    lines = {item["id"] for item in kingdoms.words(kingdoms.WORDS.read_text(encoding="utf-8")) if "line" in item}
     found: dict[str, dict[str, str]] = {}
     for name in KINGDOMS_TABLES:
         texts = found.setdefault(name, {})
@@ -425,43 +431,57 @@ def kingdoms_values(tables: dict, values: dict, report: Report) -> dict[str, dic
             for key in fields:
                 if key not in keys:
                     report.fail(f"{name} [{section}] gives {key}, not the pack's word")
-            texts[section] = next((fields[key] for key in keys if fields.get(key)), "")
-            if not any(key in fields for key in keys):
+            # A line of a text of several lines may be a space, which is a value too.
+            texts[section] = next((fields[key] or " " for key in keys if key in fields), "")
+            if not texts[section] or not texts[section].strip() and section not in lines:
                 report.fail(f"{name} [{section}] gives the pack's word no value")
         if name == "speech.tdf" and set(texts) - {"line"}:
             report.fail("speech.tdf holds a section that is not [line]")
     for name, text in found["text.tdf"].items():
         # An id of capitals only names a text whose English is not here.
         if text and re.search(r"[a-z]{2}", PLACE.sub("", name)):
-            if PLACE.findall(name) != PLACE.findall(text) or escapes(name) != escapes(text):
+            if (Counter(PLACE.findall(name)) != Counter(PLACE.findall(text)) or conversions(name) != conversions(text)
+                    or escapes(name) != escapes(text)):
                 report.fail(f"text.tdf [{name}] does not keep its places")
     return found
 
 
-def check_kingdoms(pack: Path, texts: dict[str, str], listing: dict, report: Report) -> None:
-    """Compare text.tdf and the files of Kingdoms with a listing of the game's own."""
-    known = {item["id"]: item for item in listing["texts"]}
-    missing = [name for name in known if not texts.get(name)]
-    report.note(f"text.tdf covers {len(known) - len(missing)} of Kingdoms' {len(known)} texts")
-    for name in missing:
-        report.stale.append(f"missing Kingdoms text: {name}")
-        report.note(f"  missing text: {name}")
-    for name, text in texts.items():
-        item = known.get(name)
-        if item is None:
-            report.note(f"  not in the game data: {name}")
+def check_kingdoms(pack: Path, texts: dict[str, str], own_words: dict[str, str], listing: dict,
+                   report: Report) -> None:
+    """Compare text.tdf, Kingdoms' part of interface.tdf and its files with a listing.
+
+    texts and own_words are the pack's translations of the two tables by id.
+    """
+    known = {}
+    missing = []
+    given: dict[str, list[bool]] = {}
+    for item in listing["texts"]:
+        name, table = item["id"], item.get("table", "text.tdf")
+        text = (own_words if "table" in item else texts).get(name, "")
+        if "table" not in item:
+            known[name] = item
+        if "line" in item:
+            given.setdefault(item["line"][2], []).append(bool(text))
+        if not text or not text.strip() and "line" not in item:
+            missing.append((table, name))
             continue
-        if not text:
-            continue
-        for problem in pattern_problems(item["en"], text):
-            report.fail(f"text.tdf [{name}] {problem}")
-        if PLACE.findall(item["en"]) != PLACE.findall(text):
-            report.fail(f"text.tdf [{name}] does not keep the order of its places")
+        for problem in [*pattern_problems(item["en"], text), *kingdoms.problems(item, text)]:
+            report.fail(f"{table} [{name}] {problem}")
+        if conversions(item["en"]) != conversions(text):
+            report.fail(f"{table} [{name}] does not keep the order of its places")
         if escapes(item["en"]) != escapes(text):
-            report.fail(f"text.tdf [{name}] does not keep the English's line marks")
-        size = len(text.encode("utf-8"))
-        if size > item.get("bytes", size):
-            report.note(f"  longer than the {item['bytes']} bytes kept of a unit's name: {text}")
+            report.fail(f"{table} [{name}] does not keep the English's line marks")
+    count = len(listing["texts"])
+    report.note(f"{count - len(missing)} of Kingdoms' {count} texts are translated")
+    for table, name in missing:
+        report.stale.append(f"missing Kingdoms text: {name}")
+        report.note(f"  missing text: {name}" + ("" if table == "text.tdf" else f" ({table})"))
+    for name, lines in given.items():
+        if any(lines) and not all(lines):
+            report.fail(f"text.tdf gives {sum(lines)} of the {len(lines)} lines of the text that begins: {name}")
+    for name in texts:
+        if name not in known:
+            report.note(f"  not in the game data: {name}")
     files = [item["path"] for item in listing["files"]]
     absent = [path for path in files if not (pack / "files" / path).is_file()]
     report.note(f"files/ covers {len(files) - len(absent)} of Kingdoms' {len(files)} "
@@ -948,7 +968,9 @@ def main(argv: list[str]) -> int:
         check_patterns(tables, report)
         texts = kingdoms_values(tables, values, report)
         if listing is not None:
-            check_kingdoms(pack, texts["text.tdf"], listing, report)
+            tag = str(values.get("tag", "")).lower()
+            own_words = {name: fields.get(tag, "") for name, fields, _children in tables.get("interface.tdf", [])}
+            check_kingdoms(pack, texts["text.tdf"], own_words, listing, report)
         if options.game_dir is not None and options.oa_tool is not None:
             if options.game_dir.is_dir() and os.access(options.oa_tool, os.X_OK):
                 check_game_data(tables, options.game_dir, options.oa_tool, report)

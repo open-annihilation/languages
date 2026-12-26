@@ -38,7 +38,7 @@ LISTING = {
         {"id": "GREETING", "en": "%s greets %d friends.", "group": "messages",
          "refs": {"FR": "%s salue %d amis."}},
         {"id": "Save the Pie", "en": "Save the Pie", "group": "menu", "refs": {}, "box": [60, 20]},
-        {"id": "Pie Keeper", "en": "Pie Keeper", "group": "units", "refs": {}, "bytes": 31},
+        {"id": "Pie Keeper", "en": "Pie Keeper", "group": "units", "refs": {}},
         {"id": "TWO_LINES", "en": "One\\nTwo", "group": "messages", "refs": {}},
     ],
     "files": [
@@ -47,7 +47,33 @@ LISTING = {
     ],
 }
 
+WORDS = """# Made-up texts without an id.
+
+## Entering the bakery
+
+@ lines
+@ columns 12
+Welcome to
+the bakery.
+
+{baker} sells {count} pies
+<Pies for {baker}>
+
+# Its first letter is the key.
+@ english N
+MESG_BOX_NO
+
+@ table interface.tdf
+More pies…
+"""
+
 RUSSIAN = {
+    "Welcome to": "Добро",
+    "the bakery.": "пожаловать.",
+    "{baker} sells {count} pies": "Пирогов: {count}, продаёт {baker}",
+    "<Pies for {baker}>": "<Пироги для {baker}>",
+    "MESG_BOX_NO": "N",
+    "More pies…": "Ещё пироги…",
     "GREETING": "%s приветствует друзей: %d.",
     "Save the Pie": "Спасти пирог",
     "Pie Keeper": "Хранитель пирога",
@@ -117,17 +143,55 @@ class ReadingTests(unittest.TestCase):
             entry("units/keeper.fbi", "[UNITINFO] { Name=Pie Keeper; [WEAPON1] { name=Rolling Pin; } }"),
             entry("features/oven.tdf", "[Oven] { description=Old Oven; }"),
             entry("guis/pies.gui", panel("Bake", "#hidden", 50, 20)),
+            entry("weapons/pin.tdf", "[PIN] { name=Flying Pin; }"),
+            entry("Boneyards/Ladders/Pies.def", "{[Ladder<S:command=headline><S:headline=Best Bakers>]}"),
+            entry("KINGDOMS.icd", "code\0MarquiCorners\0\1\1Eat pie\0Bake more\0\0\0\0"),
+            entry("kmap/Pie Isle.ota", "[GlobalHeader] { missiondescription=4 x 4; }"),
             entry("camps/pies.tdf", "[MISSION0] { missionfile=Pie01.ota; }"),
             entry("missions/pie01.txt", "Bake."),
             entry("missions/unused.txt", "Nothing."),
         ]))
         texts = {item["id"]: item for item in listing["texts"]}
-        self.assertEqual(set(texts), {"GREETING", "KEY", "Pie Keeper", "Rolling Pin", "Old Oven", "Bake"})
+        self.assertEqual(set(texts), {"GREETING", "KEY", "Pie Keeper", "Rolling Pin", "Old Oven", "Bake",
+                                      "Flying Pin", "Best Bakers", "Eat pie", "Bake more", "pie isle"})
         self.assertEqual(texts["GREETING"]["en"], "Hello, %s")
         self.assertEqual(texts["GREETING"]["refs"], {"FR": "Salut, %s"})
-        self.assertEqual(texts["Pie Keeper"]["bytes"], 31)
         self.assertEqual(texts["Bake"]["box"], [50, 20])
         self.assertEqual([item["path"] for item in listing["files"]], ["missions/Pie01.txt"])
+
+    def test_the_loose_files_with_texts_are_read(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            game = Path(folder)
+            for name in ("Boneyards/Ladders/Ladders.def", "Boneyards/Help/Help.def",
+                         "Boneyards/Metagame/Darien.def", "KINGDOMS.icd", "Other.icd"):
+                (game / name).parent.mkdir(parents=True, exist_ok=True)
+                (game / name).write_bytes(b"pie")
+            self.assertEqual(set(kingdoms.loose_files(game)), {"boneyards/ladders/ladders.def", "kingdoms.icd"})
+
+    def test_the_words_file_says_what_a_text_needs(self) -> None:
+        items = {item["id"]: item for item in kingdoms.words(WORDS)}
+        self.assertEqual(items["the bakery."]["line"], [2, 2, "Welcome to"])
+        self.assertEqual(items["the bakery."]["columns"], 12)
+        self.assertNotIn("line", items["<Pies for {baker}>"])
+        self.assertEqual(items["MESG_BOX_NO"]["en"], "N")
+        self.assertEqual(items["More pies…"]["table"], "interface.tdf")
+        with self.assertRaises(kingdoms.KingdomsError):
+            kingdoms.words("@ rows 3\nPie")
+
+    def test_the_words_file_of_this_repository_is_whole(self) -> None:
+        items = kingdoms.words(kingdoms.WORDS.read_text(encoding="utf-8"))
+        names = [item["id"] for item in items]
+        self.assertGreater(len(names), 400)
+        self.assertEqual(len(names), len(set(names)))
+        for item in items:
+            # The game itself breaks this one line, as it is longer than its row.
+            if item["id"] != "registrations from the game yet.":
+                self.assertEqual(kingdoms.problems(item, item["en"]), [], item["id"])
+            self.assertTrue(item["heading"])
+            self.assertFalse(any(mark in item["id"] for mark in ("[", "]", "//", ";")), item["id"])
+
+    def test_a_wide_character_takes_two_columns(self) -> None:
+        self.assertEqual(kingdoms.columns("パイ pie"), 8)
 
     def test_a_file_that_is_not_a_listing_is_refused(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
@@ -150,9 +214,12 @@ class PackTests(unittest.TestCase):
         self.listing = self.root / "kingdoms.json"
         self.listing.write_text(json.dumps(LISTING), encoding="utf-8")
         self.work = self.root / "work"
-        patch = mock.patch.object(translate, "ROOT", self.root)
-        patch.start()
-        self.addCleanup(patch.stop)
+        words = self.root / "words.txt"
+        words.write_text(WORDS, encoding="utf-8")
+        for patch in (mock.patch.object(translate, "ROOT", self.root),
+                      mock.patch.object(translate.kingdoms, "WORDS", words)):
+            patch.start()
+            self.addCleanup(patch.stop)
 
     def prepare(self, *more: str) -> dict[str, str]:
         code, output = run(translate, ["prepare", "ru", "--work", str(self.work),
@@ -188,7 +255,8 @@ class PackTests(unittest.TestCase):
         self.prepare()
         text = self.chunks()
         for line in ("ID: GREETING", "EN: %s greets %d friends.", "FR: %s salue %d amis.",
-                     "BOX: 60x20 pixels", "BYTES: 31", "OURS: Сберечь пирог"):
+                     "BOX: 60x20 pixels", "LINE: 2 of 2", "COLUMNS: 12", "TABLE: interface.tdf",
+                     "OURS: Сберечь пирог"):
             self.assertIn(line, text.splitlines())
 
     def test_a_pack_goes_from_chunks_to_clean_and_whole(self) -> None:
@@ -196,15 +264,18 @@ class PackTests(unittest.TestCase):
         code, output = run(translate, ["status", "--work", str(self.work)])
         self.assertEqual(code, 0, output)
         self.merged()
+        words = (self.pack / "interface.tdf").read_text(encoding="utf-8")
+        self.assertIn("[More pies…]\n\t{\n\tru=Ещё пироги…;", words)
+        self.assertNotIn("More pies", (self.pack / "text.tdf").read_text(encoding="utf-8"))
         self.assertIn("[line]\n\t{\n\tRussian=Английский;", (self.pack / "speech.tdf").read_text(encoding="utf-8"))
         self.assertEqual((self.pack / "files" / "missions" / "pie01.txt").read_bytes(),
                          "Найдите 3 пирога.\r\n\r\nСъешьте их.\r\n".encode())
         code, output = self.check("--strict")
         self.assertEqual(code, 0, output)
-        self.assertIn("covers 4 of Kingdoms' 4 texts", output)
+        self.assertIn("10 of Kingdoms' 10 texts are translated", output)
         code, output = run(coverage, [str(self.pack), "--kingdoms", str(self.listing)])
         self.assertEqual(code, 0, output)
-        self.assertIn("4 of Kingdoms' 4 texts and 2 of its 2", output)
+        self.assertIn("10 of Kingdoms' 10 texts and 2 of its 2", output)
 
     def test_only_what_is_missing_is_asked_for_again(self) -> None:
         self.merged()
@@ -259,11 +330,44 @@ class PackTests(unittest.TestCase):
         (self.pack / "text.tdf").write_text(table(("Pie", "Пирог"), ("PIE", "ПИРОГ")), encoding="utf-8")
         self.assertEqual(self.check()[0], 0)
 
-    def test_a_unit_name_the_game_would_cut_is_noted(self) -> None:
-        (self.pack / "text.tdf").write_text(table(("Pie Keeper", "Верховный хранитель пирогов")), encoding="utf-8")
+    def test_a_word_in_braces_may_move_and_not_go(self) -> None:
+        self.failing("{baker} sells {count} pies", "Пироги продаёт {baker}", "drops {count}")
+
+    def test_angle_brackets_stay(self) -> None:
+        self.failing("<Pies for {baker}>", "Пироги для {baker}", "does not stand in < and >")
+
+    def test_the_key_of_an_answer_is_a_latin_letter(self) -> None:
+        self.failing("MESG_BOX_NO", "Нет", "its first letter is the key that answers")
+
+    def test_a_text_of_several_lines_is_given_whole_and_fits(self) -> None:
+        self.failing("Welcome to", "Добро", "gives 1 of the 2 lines of the text that begins: Welcome to")
+        self.failing("Welcome to", "Добро пожаловать", "has 16 characters, and its line 12")
+        texts = table(("Welcome to", "Привет!"), ("the bakery.", " "))
+        (self.pack / "text.tdf").write_text(texts, encoding="utf-8")
         code, output = self.check()
         self.assertEqual(code, 0, output)
-        self.assertIn("longer than the 31 bytes", output)
+        self.assertNotIn("missing text: the bakery.", output)
+        output = run(coverage, [str(self.pack), "--kingdoms", str(self.listing)])[1]
+        self.assertNotIn("missing: the bakery.", output)
+
+    def test_a_blank_value_is_only_for_a_line(self) -> None:
+        self.failing("GREETING", " ", "gives the pack's word no value")
+
+    def test_a_translators_mistakes_are_told_in_the_chunk(self) -> None:
+        self.translate_all({**RUSSIAN, "Welcome to": "Добро пожаловать", "the bakery.": " ", "MESG_BOX_NO": "Нет"})
+        output = "".join(run(translate, ["validate", "--work", str(self.work), path.stem])[1]
+                         for path in sorted((self.work / "in").glob("text-*.txt")))
+        self.assertIn("its line 12", output)
+        self.assertIn("the key that answers", output)
+        self.assertEqual(output.count("PROBLEM"), 2, output)
+
+    def test_a_word_of_the_interface_keeps_its_place(self) -> None:
+        path = self.pack / "interface.tdf"
+        path.write_text(table(("More pies…", "Пироги"), ("Pie", "Пирог"), word="ru"), encoding="utf-8")
+        self.merged()
+        text = path.read_text(encoding="utf-8")
+        self.assertEqual(text.count("[More pies…]"), 1)
+        self.assertLess(text.index("ru=Ещё пироги…;"), text.index("[Pie]"))
 
 
 if __name__ == "__main__":

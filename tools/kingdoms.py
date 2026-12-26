@@ -18,15 +18,23 @@ file by its path under files/. The ids come from:
                     wins, read in name order: a later wording replaces an
                     earlier one
   units, features,  names and descriptions no table holds, whose English is
-  weapons, maps,    then the id itself, as the game looks them up
-  sides, guis
+  weapons, maps,    then the id itself, as the game looks them up; a map's
+  sides, guis       name is its file's, in small letters
+  Boneyards/        the titles of the lists of ladders and of a profile
+  KINGDOMS.icd      the tips of the strip over the War Room
 
 and the files are the campaigns' briefings (missions/*.txt) and the maps'
 descriptions (maps/*.txt, and kmap/*.txt in the map packages).
 
-The names of the keys and of the commands they give (customkeys.tdf) are left
-out, as is a text that is only a number, a letter or a sign and that no
-shipped language words differently.
+To the listing every reader adds the texts no installation holds:
+kingdoms-words.txt, beside this file.
+
+Left out are the texts that Total Annihilation's packs leave out too: the list
+and the pages of the Boneyards' help, the pages about a territory, and the
+Atlas. The territories keep their names. The names of the keys and of the
+commands they give (customkeys.tdf) are left out as well, and a text that is
+only a number, a letter or a sign and that no shipped language words
+differently.
 """
 
 from __future__ import annotations
@@ -38,17 +46,21 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 from pathlib import Path
 
 LANGUAGES = {"french": "FR", "german": "DE", "italian": "IT", "spanish": "ES"}
 """The languages the game's tables translate into, by their field."""
 
-UNIT_NAME_BYTES = 31
-"""The bytes of UTF-8 the game keeps of a unit's name: a longer one is cut."""
+WORDS = Path(__file__).resolve().with_name("kingdoms-words.txt")
+"""The texts that no table of the game holds, in the form its head describes."""
+
+TIPS = 21
+"""How many tips the installed program holds."""
 
 TEXT_FOLDERS = {
     "translate": ".tdf", "units": ".fbi", "features": ".tdf", "guis": ".gui",
-    "camps": ".tdf", "gamedata": "sidedata.tdf", "missions": ".txt", "maps": "", "kmap": "",
+    "weapons": ".tdf", "camps": ".tdf", "gamedata": "sidedata.tdf", "missions": ".txt", "maps": "", "kmap": "",
 }
 """The folders that hold text, each with the ending of the files read."""
 
@@ -78,6 +90,7 @@ HEADINGS = {
     "features": "Things on a map",
     "boneyards": "The Boneyards",
     "maps": "Maps and their sizes",
+    "lists": "The War Room's lists and tips",
     "speech": "The Speech row",
 }
 """What each group holds, as the chunks and text.tdf head it."""
@@ -87,6 +100,15 @@ PLACEHOLDER = re.compile(
     r"|file name template|percent|map info|chat:.*|player name can be.*|message from .*"
     r"|house name goes here|function|attribute|key|version|null)$", re.S)
 """Captions the screens fill in before they are seen, and names of units no player meets."""
+
+PROGRAM = "kingdoms.icd"
+"""The installed program, which holds the War Room's tips."""
+
+LISTS = re.compile(r"boneyards/(?:ladders|profile)/[^/]*\.def$")
+"""The installed files that name the War Room's ladders and a profile's pages."""
+
+TITLE = re.compile(r"<S:(?:name|headline)=([^<>]+)>")
+"""A title in one of those files."""
 
 
 class KingdomsError(RuntimeError):
@@ -313,6 +335,31 @@ def read_files(game_dir: Path, tool: Path) -> dict[str, tuple[str, bytes]]:
     return files
 
 
+def loose_files(game_dir: Path) -> dict[str, tuple[str, bytes]]:
+    """The files outside the archives that hold text, as read_files gives an archive's."""
+    files = {}
+    folders = [p for p in game_dir.iterdir() if p.is_dir() and p.name.lower() == "boneyards"]
+    for path in [*game_dir.iterdir(), *(p for folder in folders for p in folder.rglob("*"))]:
+        written = path.relative_to(game_dir).as_posix()
+        if path.is_file() and (written.lower() == PROGRAM or LISTS.match(written.lower())):
+            files[written.lower()] = (written, path.read_bytes())
+    return files
+
+
+def program_tips(data: bytes) -> list[str]:
+    """The tips the installed program holds: after its MarquiCorners, each to a multiple of four bytes."""
+    data = data.partition(b"MarquiCorners\0")[2]
+    tips: list[str] = []
+    position = 2
+    while len(tips) < TIPS:
+        end = data.find(b"\0", position)
+        if end < 0:
+            break
+        tips.append(decoded(data[position:end]))
+        position += (end + 1 - position + 3) // 4 * 4
+    return [tip for tip in tips if worded(tip)]
+
+
 def decoded(data: bytes) -> str:
     return data.decode("cp1252", errors="replace")
 
@@ -383,10 +430,12 @@ def gather(files: dict[str, tuple[str, bytes]]) -> dict:
             if not fields.get("name"):
                 continue
             if name.lower() == "unitinfo":
-                item = listing.found(fields["name"], "units")
-                if item is not None:
-                    item["bytes"] = UNIT_NAME_BYTES
+                listing.found(fields["name"], "units")
             elif name.lower().startswith("weapon"):
+                listing.found(fields["name"], "units")
+    for _path, (_written, data) in folder("weapons"):
+        for _name, fields, _children in every_section(parse_tables(decoded(data))):
+            if fields.get("name"):
                 listing.found(fields["name"], "units")
     for _path, (_written, data) in folder("features"):
         for _name, fields, _children in every_section(parse_tables(decoded(data))):
@@ -420,6 +469,8 @@ def gather(files: dict[str, tuple[str, bytes]]) -> dict:
     for place in ("maps", "kmap"):
         for path, (written, data) in folder(place):
             if path.endswith(".ota"):
+                # The game asks for a map's name by its file's, in small letters.
+                listing.found(path[len(place) + 1:-len(".ota")], "maps")
                 for _name, fields, _children in every_section(parse_tables(decoded(data))):
                     if fields.get("missiondescription"):
                         listing.found(fields["missiondescription"], "maps")
@@ -428,7 +479,13 @@ def gather(files: dict[str, tuple[str, bytes]]) -> dict:
                     # The game asks for a map of its archives by its title.
                     written = "maps/" + titled(path[len("maps/"):-len(".txt")]) + ".txt"
                 listing.files.append({"path": written, "en": decoded(data)})
-    order = [group for group, _tables in GROUPS]
+    for _path, (_written, data) in folder("boneyards"):
+        for title in TITLE.findall(decoded(data)):
+            listing.found(title, "lists")
+    if PROGRAM in files:
+        for tip in program_tips(files[PROGRAM][1]):
+            listing.add(tip, "lists")
+    order = [group for group, _tables in GROUPS] + ["lists"]
     texts = sorted(listing.texts.values(), key=lambda item: order.index(item["group"]))
     return {"texts": texts, "files": listing.files}
 
@@ -438,14 +495,84 @@ def file_text(english: str) -> str:
     return english.replace("\r\n", "\n").replace("\r", "\n").rstrip()
 
 
+def words(text: str) -> list[dict]:
+    """The items of kingdoms-words.txt, or of a text of its form."""
+    items: list[dict] = []
+    heading = ""
+    for paragraph in re.split(r"\n\s*\n", text):
+        about: dict = {}
+        lines = [line for line in paragraph.split("\n") if line and not re.match(r"#(?!#)", line)]
+        names = [line for line in lines if not line.startswith(("##", "@"))]
+        for line in lines:
+            if line.startswith("##"):
+                heading = line[2:].strip()
+            elif line.startswith("@"):
+                key, _, value = line[1:].strip().partition(" ")
+                if key not in ("lines", "columns", "table", "english"):
+                    raise KingdomsError(f"kingdoms-words.txt: no mark is named {key}")
+                about[key] = value
+        for number, name in enumerate(names, 1):
+            item = {"id": name, "en": about.get("english", name), "heading": heading, "refs": {}}
+            if "lines" in about:
+                item["line"] = [number, len(names), names[0]]
+            if "columns" in about:
+                item["columns"] = int(about["columns"])
+            if "table" in about:
+                item["table"] = about["table"]
+            items.append(item)
+    return items
+
+
+def with_words(texts: list[dict], added: list[dict]) -> list[dict]:
+    """A listing's texts, and after them those of kingdoms-words.txt it does not have.
+
+    A text of both keeps the listing's place and takes what the other says of
+    its room. One of another table is a text of its own, whatever its id.
+    """
+    known = {(item.get("table"), item["id"]): dict(item) for item in texts}
+    for item in added:
+        have = known.setdefault((item.get("table"), item["id"]), item)
+        have.update({key: item[key] for key in ("line", "columns") if key in item})
+    return list(known.values())
+
+
+def heading_of(item: dict) -> str:
+    """What a text belongs to, as a chunk and text.tdf head it."""
+    return item.get("heading") or HEADINGS[item["group"]]
+
+
+def columns(text: str) -> int:
+    """The characters of a text as the game counts them: a wide one is two."""
+    return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in text)
+
+
+def problems(item: dict, text: str) -> list[str]:
+    """What a translation breaks of the rules of its own text."""
+    found = []
+    english = item["en"]
+    if columns(text) > item.get("columns", columns(text)):
+        found.append(f"has {columns(text)} characters, and its line {item['columns']}")
+    if "line" not in item and not text.strip():
+        found.append("is empty")
+    if english.startswith("<") and english.find(">") > 0 and not (text.startswith("<") and ">" in text):
+        found.append("does not stand in < and > as the English does")
+    command = re.compile(r"(?<!\w)\+[a-z]+")
+    if sorted(command.findall(english)) != sorted(command.findall(text)):
+        found.append("does not keep the typed command")
+    if item["id"].startswith("MESG_BOX_") and not re.match("[A-Z]", text):
+        found.append("begins with no capital letter from A to Z, and its first letter is the key that answers")
+    return found
+
+
 def load(path: Path) -> dict:
-    """A listing written by this tool."""
+    """A listing written by this tool, with the texts of kingdoms-words.txt."""
     try:
         listing = json.loads(path.read_text(encoding="utf-8"))
         ids = [item["id"] + item["en"] for item in listing["texts"]]
         ids += [item["path"] + item["en"] for item in listing["files"]]
     except (OSError, ValueError, KeyError, TypeError) as error:
         raise KingdomsError(f"{path} is not a listing of tools/kingdoms.py: {error}") from error
+    listing["texts"] = with_words(listing["texts"], words(WORDS.read_text(encoding="utf-8")))
     return listing
 
 
@@ -457,15 +584,16 @@ def main(argv: list[str] | None = None) -> int:
     options = parser.parse_args(argv)
     tool = Path(shutil.which(options.oa_tool) or options.oa_tool).resolve()
     try:
-        listing = gather(read_files(options.game_dir.expanduser(), tool))
+        game_dir = options.game_dir.expanduser()
+        listing = gather({**read_files(game_dir, tool), **loose_files(game_dir)})
     except (KingdomsError, OSError) as error:
         print(f"kingdoms: {error}", file=sys.stderr)
         return 2
     options.out.parent.mkdir(parents=True, exist_ok=True)
     options.out.write_text(json.dumps(listing, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    words = sum(len(item["en"].split()) for item in listing["texts"])
+    text_words = sum(len(item["en"].split()) for item in listing["texts"])
     file_words = sum(len(item["en"].split()) for item in listing["files"])
-    print(f"{options.out}: {len(listing['texts'])} texts of {words} words, "
+    print(f"{options.out}: {len(listing['texts'])} texts of {text_words} words, "
           f"{len(listing['files'])} files of {file_words} words")
     return 0
 
