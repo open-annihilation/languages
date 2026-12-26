@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Japanese, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Japanese=%sが倒れた。;
+	}
+
+[DEATH2]
+	{
+	Japanese=%sは打ち破られた。;
+	}
+
+[DEATH3]
+	{
+	Japanese=%sはもういない。;
+	}
+
+[DEATH4]
+	{
+	Japanese=%sは敗北した。;
+	}
+
+[Activate]
+	{
+	Japanese=起動;
+	}
+
+[Attack]
+	{
+	Japanese=攻撃;
+	}
+
+[Clear]
+	{
+	Japanese=撤去;
+	}
+
+[Cloak]
+	{
+	Japanese=クローク;
+	}
+
+[Closed]
+	{
+	Japanese=閉門;
+	}
+
+[Deactivate]
+	{
+	Japanese=作動停止;
+	}
+
+[Defensive]
+	{
+	Japanese=守勢;
+	}
+
+[Game Speed Normal]
+	{
+	Japanese=ゲーム速度：標準;
+	}
+
+[Game Time]
+	{
+	Japanese=ゲーム時間;
+	}
+
+[Guard]
+	{
+	Japanese=護衛;
+	}
+
+[Heal]
+	{
+	Japanese=回復;
+	}
+
+[Load]
+	{
+	Japanese=搭載;
+	}
+
+[Move]
+	{
+	Japanese=移動;
+	}
+
+[Offensive]
+	{
+	Japanese=攻勢;
+	}
+
+[Open]
+	{
+	Japanese=開門;
+	}
+
+[Passive]
+	{
+	Japanese=静観;
+	}
+
+[Patrol]
+	{
+	Japanese=巡回;
+	}
+
+[Stop]
+	{
+	Japanese=停止;
+	}
+
+[UnCloak]
+	{
+	Japanese=クローク解除;
+	}
+
+[Unload]
+	{
+	Japanese=降車;
+	}
+
+[Adjust maximum number of units]
+	{
+	Japanese=ユニット数の上限を調整;
+	}
+
+[Allow non-playing observers]
+	{
+	Japanese=プレイしない観戦者を許可;
+	}
+
+[Blocked]
+	{
+	Japanese=使用不可;
+	}
+
+[Click to create teams]
+	{
+	Japanese=クリックしてチームを編成;
+	}
+
+[Click to select color]
+	{
+	Japanese=クリックして色を選択;
+	}
+
+[Click to select side]
+	{
+	Japanese=クリックして陣営を選択;
+	}
+
+[Click when ready to play]
+	{
+	Japanese=準備ができたらクリック;
+	}
+
+[Color]
+	{
+	Japanese=色;
+	}
+
+[_MPColor_]
+	{
+	Japanese=色;
+	}
+
+[Empty]
+	{
+	Japanese=空き;
+	}
+
+[Fog of War]
+	{
+	Japanese=戦場の霧;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Japanese=君主が倒れてもゲームを続行;
+	}
+
+[Game Information]
+	{
+	Japanese=ゲーム情報;
+	}
+
+[Go]
+	{
+	Japanese=済;
+	}
+
+[_MPGo_]
+	{
+	Japanese=済;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Japanese=ローカルAI;
+	}
+
+[Line of Sight]
+	{
+	Japanese=視界;
+	}
+
+[Map Revealed]
+	{
+	Japanese=マップ公開;
+	}
+
+[Maximum number of units]
+	{
+	Japanese=ユニット数の上限;
+	}
+
+[Monarch Expendable]
+	{
+	Japanese=君主なしで続行;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Japanese=君主をランダムな場所に配置;
+	}
+
+[Name]
+	{
+	Japanese=名前;
+	}
+
+[_MPName_]
+	{
+	Japanese=名前;
+	}
+
+[Network latency]
+	{
+	Japanese=ネットワーク遅延;
+	}
+
+[Options]
+	{
+	Japanese=オプション;
+	}
+
+[Permanent alliances]
+	{
+	Japanese=解消できない同盟;
+	}
+
+[Ping]
+	{
+	Japanese=Ping;
+	}
+
+[_MPPing_]
+	{
+	Japanese=Ping;
+	}
+
+[Play custom scenario]
+	{
+	Japanese=マップ専用のシナリオでプレイ;
+	}
+
+[Player]
+	{
+	Japanese=プレイヤー;
+	}
+
+[Previous Screen]
+	{
+	Japanese=前の画面;
+	}
+
+[Random Start Locations]
+	{
+	Japanese=ランダム開始位置;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Japanese=リモートAI;
+	}
+
+[Select Map]
+	{
+	Japanese=マップ選択;
+	}
+
+[Select map]
+	{
+	Japanese=マップを選択;
+	}
+
+[Selected map]
+	{
+	Japanese=選択中のマップ;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Japanese=プレイヤーかAIを選択;
+	}
+
+[Select player or AI]
+	{
+	Japanese=プレイヤーかAIを選択;
+	}
+
+[Side]
+	{
+	Japanese=陣営;
+	}
+
+[_MPSide_]
+	{
+	Japanese=陣営;
+	}
+
+[Start Game]
+	{
+	Japanese=ゲーム開始;
+	}
+
+[Team]
+	{
+	Japanese=チーム;
+	}
+
+[Team 1]
+	{
+	Japanese=チーム1;
+	}
+
+[Team 2]
+	{
+	Japanese=チーム2;
+	}
+
+[Team 3]
+	{
+	Japanese=チーム3;
+	}
+
+[Team 4]
+	{
+	Japanese=チーム4;
+	}
+
+[_MPTeam_]
+	{
+	Japanese=チーム;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Japanese=ゲーム開始時から地形が見える;
+	}
+
+[Unbreakable Teams]
+	{
+	Japanese=チーム固定;
+	}
+
+[Unit los reveals map]
+	{
+	Japanese=ユニットの視界でマップが明らかになる;
+	}
+
+[Units]
+	{
+	Japanese=ユニット;
+	}
+
+[_MPUnits_]
+	{
+	Japanese=ユニット;
+	}
+
+[Use Map Script]
+	{
+	Japanese=マップのシナリオ;
+	}
+
+[View Map]
+	{
+	Japanese=マップを見る;
+	}
+
+[Watching]
+	{
+	Japanese=観戦;
+	}
+
+[_SPColor_]
+	{
+	Japanese=色;
+	}
+
+[Map description]
+	{
+	Japanese=マップの説明;
+	}
+
+[Map Name]
+	{
+	Japanese=マップ名;
+	}
+
+[Map view]
+	{
+	Japanese=マップの表示;
+	}
+
+[_SPName_]
+	{
+	Japanese=名前;
+	}
+
+[Power Codes]
+	{
+	Japanese=チートコード;
+	}
+
+[Power codes are allowed]
+	{
+	Japanese=チートコードを使用可能;
+	}
+
+[_SPSide_]
+	{
+	Japanese=陣営;
+	}
+
+[_SPTeam_]
+	{
+	Japanese=チーム;
+	}
+
+[Book of]
+	{
+	Japanese=冒険の書;
+	}
+
+[C]
+	{
+	Japanese=チ;
+	}
+
+[HAPTER]
+	{
+	Japanese=ャプター;
+	}
+
+[Change User Name]
+	{
+	Japanese=プレイヤー名を変更;
+	}
+
+[Load Game]
+	{
+	Japanese=ロード;
+	}
+
+[Next Chapter]
+	{
+	Japanese=次のチャプター;
+	}
+
+[Player Name]
+	{
+	Japanese=プレイヤー名;
+	}
+
+[Previous Chapter]
+	{
+	Japanese=前のチャプター;
+	}
+
+[Map]
+	{
+	Japanese=マップ;
+	}
+
+[Kills]
+	{
+	Japanese=撃破;
+	}
+
+[Losses]
+	{
+	Japanese=損失;
+	}
+
+[Main Menu]
+	{
+	Japanese=メインメニュー;
+	}
+
+[Score]
+	{
+	Japanese=スコア;
+	}
+
+[Time]
+	{
+	Japanese=時間;
+	}
+
+[Defeat]
+	{
+	Japanese=敗北;
+	}
+
+[Paused]
+	{
+	Japanese=一時停止中;
+	}
+
+[Reject]
+	{
+	Japanese=除外;
+	}
+
+[Victory]
+	{
+	Japanese=勝利;
+	}
+
+[Chat]
+	{
+	Japanese=チャット;
+	}
+
+[Mana]
+	{
+	Japanese=マナ;
+	}
+
+[None]
+	{
+	Japanese=なし;
+	}
+
+[Share]
+	{
+	Japanese=共有;
+	}
+
+[Team Victory]
+	{
+	Japanese=チームの勝利;
+	}
+
+[_DIPUnits_]
+	{
+	Japanese=ユニット;
+	}
+
+[Vision]
+	{
+	Japanese=視界;
+	}
+
+[Cancel]
+	{
+	Japanese=キャンセル;
+	}
+
+[Enter Password]
+	{
+	Japanese=パスワードを入力;
+	}
+
+[OK]
+	{
+	Japanese=OK;
+	}
+
+[Enter IP Address]
+	{
+	Japanese=IPアドレスを入力;
+	}
+
+[Leave blank to search subnet]
+	{
+	Japanese=空欄でLAN内を検索;
+	}
+
+[Control]
+	{
+	Japanese=操作;
+	}
+
+[Diplomacy]
+	{
+	Japanese=外交;
+	}
+
+[Quit Game]
+	{
+	Japanese=ゲームを終了;
+	}
+
+[Resume Game]
+	{
+	Japanese=ゲームを再開;
+	}
+
+[Exit]
+	{
+	Japanese=終了;
+	}
+
+[Exit/Restart Game]
+	{
+	Japanese=ゲームを終了・やり直す;
+	}
+
+[Save Game]
+	{
+	Japanese=セーブ;
+	}
+
+[Briefing]
+	{
+	Japanese=ブリーフィング;
+	}
+
+[Fixed]
+	{
+	Japanese=固定;
+	}
+
+[Game Attribute]
+	{
+	Japanese=ゲームの項目;
+	}
+
+[Game Settings]
+	{
+	Japanese=ゲーム設定;
+	}
+
+[Line of Sight:]
+	{
+	Japanese=視界：;
+	}
+
+[Map Revealed:]
+	{
+	Japanese=マップ公開：;
+	}
+
+[Max Units:]
+	{
+	Japanese=最大ユニット数：;
+	}
+
+[Monarch Expendable:]
+	{
+	Japanese=君主なしで続行：;
+	}
+
+[Random]
+	{
+	Japanese=ランダム;
+	}
+
+[Setting]
+	{
+	Japanese=設定;
+	}
+
+[Start Locations:]
+	{
+	Japanese=開始位置：;
+	}
+
+[Game Name]
+	{
+	Japanese=ゲーム名;
+	}
+
+[Password]
+	{
+	Japanese=パスワード;
+	}
+
+[Default Settings]
+	{
+	Japanese=初期設定;
+	}
+
+[Game Speed]
+	{
+	Japanese=ゲーム速度;
+	}
+
+[Right-Click Interface]
+	{
+	Japanese=右クリック操作;
+	}
+
+[Scroll Speed]
+	{
+	Japanese=スクロール速度;
+	}
+
+[Text Delay]
+	{
+	Japanese=文字の表示時間;
+	}
+
+[Text Lines]
+	{
+	Japanese=テキスト行数;
+	}
+
+[Unit Chat On]
+	{
+	Japanese=ユニットの報告;
+	}
+
+[Delete selected game]
+	{
+	Japanese=選択中のゲームを削除;
+	}
+
+[Game Time:]
+	{
+	Japanese=ゲーム時間：;
+	}
+
+[Map:]
+	{
+	Japanese=マップ：;
+	}
+
+[Side:]
+	{
+	Japanese=陣営：;
+	}
+
+[Exit to Windows]
+	{
+	Japanese=システムに戻る;
+	}
+
+[Play an Opponent]
+	{
+	Japanese=ほかのプレイヤーと対戦;
+	}
+
+[Play the Adventure]
+	{
+	Japanese=冒険を始める;
+	}
+
+[Play the Machine]
+	{
+	Japanese=コンピューターと対戦;
+	}
+
+[v]
+	{
+	Japanese=v;
+	}
+
+[Allow Watching]
+	{
+	Japanese=観戦を許可;
+	}
+
+[Boot]
+	{
+	Japanese=追放;
+	}
+
+[Exit Battle]
+	{
+	Japanese=戦闘から退出;
+	}
+
+[Exit Program]
+	{
+	Japanese=プログラムを終了;
+	}
+
+[Music On]
+	{
+	Japanese=音楽オン;
+	}
+
+[Music Volume]
+	{
+	Japanese=音楽の音量;
+	}
+
+[Interface]
+	{
+	Japanese=操作方式;
+	}
+
+[Music]
+	{
+	Japanese=音楽;
+	}
+
+[Sound]
+	{
+	Japanese=サウンド;
+	}
+
+[Visual]
+	{
+	Japanese=画面;
+	}
+
+[Chapter]
+	{
+	Japanese=チャプター;
+	}
+
+[Delete user name]
+	{
+	Japanese=プレイヤー名を削除;
+	}
+
+[Enter Your Name]
+	{
+	Japanese=名前を入力;
+	}
+
+[List of user names]
+	{
+	Japanese=プレイヤー名の一覧;
+	}
+
+[Game Name:]
+	{
+	Japanese=ゲーム名：;
+	}
+
+[Connect to Boneyards]
+	{
+	Japanese=Cavedogの無料インターネット対戦;
+	}
+
+[Death:]
+	{
+	Japanese=君主の死：;
+	}
+
+[Find Game Using IP Address]
+	{
+	Japanese=IPアドレスでゲームを検索;
+	}
+
+[Game:]
+	{
+	Japanese=ゲーム：;
+	}
+
+[Game Continues]
+	{
+	Japanese=ゲーム続行;
+	}
+
+[Game Ends]
+	{
+	Japanese=ゲーム終了;
+	}
+
+[Host]
+	{
+	Japanese=ホスト;
+	}
+
+[Host:]
+	{
+	Japanese=ホスト：;
+	}
+
+[Host a Game]
+	{
+	Japanese=ゲームをホスト;
+	}
+
+[Join Selected Game]
+	{
+	Japanese=選択中のゲームに参加;
+	}
+
+[LoS:]
+	{
+	Japanese=視界：;
+	}
+
+[Mapping:]
+	{
+	Japanese=地形：;
+	}
+
+[Mplayer.com]
+	{
+	Japanese=Mplayer.comの無料インターネット対戦;
+	}
+
+[Off]
+	{
+	Japanese=オフ;
+	}
+
+[On]
+	{
+	Japanese=オン;
+	}
+
+[Players:]
+	{
+	Japanese=人数：;
+	}
+
+[Scripted:]
+	{
+	Japanese=シナリオ：;
+	}
+
+[Status:]
+	{
+	Japanese=状態：;
+	}
+
+[Update List]
+	{
+	Japanese=一覧を更新;
+	}
+
+[Restart]
+	{
+	Japanese=やり直す;
+	}
+
+[Sound On]
+	{
+	Japanese=サウンドオン;
+	}
+
+[Master Volume]
+	{
+	Japanese=全体の音量;
+	}
+
+[Unit Sounds]
+	{
+	Japanese=ユニット効果音;
+	}
+
+[Anti-Aliasing]
+	{
+	Japanese=アンチエイリアス;
+	}
+
+[Hardware Cursor]
+	{
+	Japanese=ハードウェアカーソル;
+	}
+
+[Health Bars]
+	{
+	Japanese=体力バー;
+	}
+
+[Screen Size]
+	{
+	Japanese=画面サイズ;
+	}
+
+[Shading]
+	{
+	Japanese=陰影;
+	}
+
+[Shadows]
+	{
+	Japanese=影;
+	}
+
+[Show Blood]
+	{
+	Japanese=流血表現;
+	}
+
+[No]
+	{
+	Japanese=いいえ;
+	}
+
+[Yes]
+	{
+	Japanese=はい;
+	}
+
+[Campaign]
+	{
+	Japanese=キャンペーン;
+	}
+
+[List of campaign names]
+	{
+	Japanese=キャンペーン名の一覧;
+	}
+
+[List of campaigns]
+	{
+	Japanese=キャンペーンの一覧;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Japanese=プレイヤー名・キャンペーンを変更;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Japanese=「鉄の疫病」のCD-ROMを挿入して、もう一度試してください。;
+	}
+
+[book of darien.tdf]
+	{
+	Japanese=ダリエンの書;
+	}
+
+[the iron plague.tdf]
+	{
+	Japanese=鉄の疫病;
+	}
+
+[Creon:]
+	{
+	Japanese=クレオン：;
+	}
+
+[Allow Creon]
+	{
+	Japanese=クレオンを許可;
+	}
+
+[Allowed]
+	{
+	Japanese=許可;
+	}
+
+[Not Allowed]
+	{
+	Japanese=不許可;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Japanese=クレオンを許可しているゲームに参加するには、拡張パック「鉄の疫病」をインストールする必要があります。;
+	}
+
+[Crusades Balance]
+	{
+	Japanese=聖戦バランス;
+	}
+
+[Use Crusades Units]
+	{
+	Japanese=聖戦のユニットを使用;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Japanese=名前;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Japanese=スコア;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Japanese=撃破;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Japanese=損失;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Japanese=ユニット;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Japanese=がトップに立った;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Japanese=ユニット一覧を取得中;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Japanese=マップをダウンロード中;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Japanese=テクスチャ;
+	}
+
+[LOAD_POCKY]
+	{
+	Japanese=ゲームデータ;
+	}
+
+[LOAD_MAP]
+	{
+	Japanese=マップ;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Japanese=地形;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Japanese=マップデータ;
+	}
+
+[LOAD_UNITS]
+	{
+	Japanese=ユニット;
+	}
+
+[LOAD_FEATURES]
+	{
+	Japanese=地形物;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Japanese=移動データ;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Japanese=応答待ち：;
+	}
+
+[SLOWING DOWN]
+	{
+	Japanese=速度を落として待機中：;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Japanese=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Japanese=不明なホスト;
+	}
+
+[MESG_BOX_YES]
+	{
+	Japanese=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Japanese=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Japanese=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Japanese=Kingdomsをプレイするには、正しいバージョンのDirectXが必要です。DX 6.1をインストールしてください。;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Japanese=インストールエラー;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Japanese=TA: KingdomsのゲームCDが見つかりません。CD-ROMドライブに挿入してください。;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Japanese=ゲームデータがありません;
+	}
+
+[Slow Game]
+	{
+	Japanese=ゲーム速度の低下;
+	}
+
+[Degrade Performance]
+	{
+	Japanese=動作が重くなります;
+	}
+
+[Map Description]
+	{
+	Japanese=マップの説明;
+	}
+
+[Unit LOS reveals map]
+	{
+	Japanese=ユニットの視界でマップが明らかになる;
+	}
+
+[Select Map to Play]
+	{
+	Japanese=プレイするマップを選択;
+	}
+
+[Game]
+	{
+	Japanese=ゲーム;
+	}
+
+[Searching for games...]
+	{
+	Japanese=ゲームを検索中...;
+	}
+
+[Host Name]
+	{
+	Japanese=ホスト名;
+	}
+
+[Max Velocity]
+	{
+	Japanese=最高速度;
+	}
+
+[Acceleration]
+	{
+	Japanese=加速度;
+	}
+
+[Turn Rate]
+	{
+	Japanese=旋回速度;
+	}
+
+[Unit Info]
+	{
+	Japanese=ユニット情報;
+	}
+
+[Bilinear Filter]
+	{
+	Japanese=バイリニア補間;
+	}
+
+[Bilinear Filtering]
+	{
+	Japanese=バイリニアフィルタリング;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Japanese=%sは%d秒後に除外されます;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Japanese=このマップのバージョンが一致しないプレイヤーがいます;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Japanese=ホストによってゲームから除外されました。;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Japanese=このマップでプレイできるのは%d人までです。;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Japanese=対戦ルームに人間のプレイヤーがいません。;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Japanese=対戦ルームに対戦相手がいません。;
+	}
+
+[INSERT_CD]
+	{
+	Japanese=TA: KingdomsのCD-ROMを挿入して、もう一度試してください。;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Japanese=オフ;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Japanese=入力したファイル名は正しくありません。;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Japanese=ハードウェアカーソルに切り替えました。カーソルが見えない場合や動きがおかしい場合は、ESCを押すと元に戻ります。問題がなければOKをクリックしてください。;
+	}
+
+[AI_NAME]
+	{
+	Japanese=AI %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Japanese=設定ファイルに不明なマップが指定されています。標準のマップを選択しました。;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Japanese=プレイヤー「%s」を削除しますか？;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Japanese=全プレイヤーが同じチームのため、ゲームを開始できません。;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Japanese=マルチプレイゲームの選択;
+	}
+
+[GAME_LAUNCH]
+	{
+	Japanese=ゲーム起動システム;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Japanese=スカーミッシュ対戦ルーム;
+	}
+
+[REPLAY_MISSION]
+	{
+	Japanese=ミッションをやり直す;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Japanese=次のミッションへ;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Japanese=勝利ムービーを再生;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Japanese=プレイヤー数が変わったため、「操作」メニューをリセットしました。;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Japanese=プレイヤー数が変わったため、「外交」メニューをリセットしました。;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Japanese=条件に合うマップがありません。;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Japanese=ゲームを検索中...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Japanese=TCP/IPアドレス%sでゲームを検索中...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Japanese=敗北しました！ゲームを観戦しますか？;
+	}
+
+[WATCH_MODE]
+	{
+	Japanese=ホストしているAIプレイヤーがまだ生き残っているため、観戦モードになりました。退出すると、AIプレイヤーは消滅します。;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Japanese=この戦闘を放棄してメインメニューに戻りますか？;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Japanese=戦闘から退出しますか？;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Japanese=この戦闘を放棄してシステムに戻りますか？;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Japanese=古いTED形式はサポートされていません！;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Japanese=セーブデータがありません。;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Japanese=セーブデータが壊れています。;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Japanese=プレイする前に、新しい冒険の書を作成してください。;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Japanese=選択できるマップがありません。;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Japanese=選択できるキャンペーンがありません。;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Japanese=ミッション%sは存在しません。;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Japanese=Quickstart.tdfファイルを開けませんでした。申し訳ありません！;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Japanese=このプレイヤーを除外しますか？;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Japanese=ゲーム名を入力してください。;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Japanese=名前を入力してください。;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Japanese=自分の名前を入力してください。;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Japanese=ゲームに参加できませんでした。;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Japanese=このゲームと互換性のないバージョンです。\n自分のバージョン = %s (%i)\nホストのバージョン = %s (%i);
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Japanese=マップ%sは存在しません。;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Japanese=マップ%sを持っていません。;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Japanese=プレイヤー%dはこのマップを持っていません。;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Japanese=指定されたキャンペーンファイル%sが存在しません。;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Japanese=指定されたミッションファイル%sが存在しません。;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Japanese=ミッション%sの定義がありません。;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Japanese=ミッションファイル%sが壊れています（ヘッダーがありません）。;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Japanese=これは、外国語の大きくて長いメッセージをテストするための、イングリッドの空想の文字列です。;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Japanese=ホストがゲームから退出しました。選択画面に戻ります。;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Japanese=ホストからの応答がなく、タイムアウトしました。選択画面に戻ります。;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Japanese=ゲームのホストの応答を待っています。;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Japanese=TCP/IPアドレスの形式が正しくありません。;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Japanese=このTCP/IPアドレスは予約済みのようです。;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Japanese=TCP/IPアドレスは有効です。;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Japanese=このゲームは締め切られているか、すでに進行中です。;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Japanese=入力したパスワードが正しくありません。;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Japanese=コスト;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Japanese=輸送中;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Japanese=マナ;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Japanese=サウンドシステムを初期化できなかったため、サウンドを無効にします。ほかのアプリケーションをすべて終了してから、ゲームを起動し直してください。エラーコード：;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Japanese=TA: Kingdomsエラー;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Japanese=消費 %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Japanese=効率 %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Japanese=%sを除外しますか？この操作は取り消せません。;
+	}
+
+[ZON]
+	{
+	Japanese=ゾン;
+	}
+
+[Zon]
+	{
+	Japanese=ゾン;
+	}
+
+[No Narration]
+	{
+	Japanese=音声なし;
+	}
+
+[Narration]
+	{
+	Japanese=音声あり;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Japanese=は%d秒後に除外されます;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Japanese=このゲームと互換性のあるバージョンがありません。;
+	}
+
+[is not responding]
+	{
+	Japanese=が応答していません;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Japanese=DirectPlayロビーへの接続がタイムアウトしました！;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Japanese=ボタンの操作の実行中にエラーが発生しました。;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Japanese=「%s」サービスでエラーが発生したか、%s時間がかかりすぎました。詳しくは%sreadmeファイルを参照してください。;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Japanese=DirectPlayロビーに接続できません。;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Japanese=URLを開けません：%s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Japanese=DLLを呼び出せません：%s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Japanese=コマンドを実行できません：%s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Japanese=同期用の武器タイプ「%s」が一致しません！;
+	}
+
+[Updating...]
+	{
+	Japanese=更新中...;
+	}
+
+[You must enter a game name]
+	{
+	Japanese=ゲーム名を入力してください;
+	}
+
+[You must enter your name]
+	{
+	Japanese=名前を入力してください;
+	}
+
+[You were rejected from the game]
+	{
+	Japanese=ゲームから除外されました;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Japanese=%sサービスでエラーが発生したか、%s時間がかかりすぎました。詳しくは%sreadmeファイルを参照してください。;
+	}
+
+[Direct Connections]
+	{
+	Japanese=直接接続;
+	}
+
+[Internet Access]
+	{
+	Japanese=インターネット接続;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Japanese=マルチプレイゲームがありません;
+	}
+
+[Player has left the game]
+	{
+	Japanese=プレイヤーがゲームから退出しました;
+	}
+
+[Player is joining the game]
+	{
+	Japanese=プレイヤーがゲームに参加しています;
+	}
+
+[Player has disconnected]
+	{
+	Japanese=プレイヤーの接続が切れました;
+	}
+
+[Player %s has disconnected]
+	{
+	Japanese=プレイヤー%sの接続が切れました;
+	}
+
+[You did not have the correct password]
+	{
+	Japanese=パスワードが正しくありません;
+	}
+
+[Waiting for other players]
+	{
+	Japanese=ほかのプレイヤーを待っています;
+	}
+
+[10 seconds]
+	{
+	Japanese=10秒;
+	}
+
+[Please Select Provider]
+	{
+	Japanese=接続方法を選んでください;
+	}
+
+[Select Provider]
+	{
+	Japanese=接続方法を選択;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Japanese=警告！\n\nDirectPlayに%1を登録できません。;
+	}
+
+[Unidentified object]
+	{
+	Japanese=正体不明の物体;
+	}
+
+[Error]
+	{
+	Japanese=エラー;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Japanese=このマップには有効なプレイヤーが多すぎます;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Japanese=人間のプレイヤーとAIの対戦相手が少なくとも1人ずつ必要です;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Japanese=プレイヤーとコンピューターの対戦相手が少なくとも1人ずつ必要です;
+	}
+
+[You have lost connection with the game]
+	{
+	Japanese=ゲームとの接続が切れました;
+	}
+
+[Lost connection with game]
+	{
+	Japanese=ゲームとの接続切断;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Japanese=このゲームには、持っていないユニットが必要です;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Japanese=参加するには新しいバージョンのゲームが必要です;
+	}
+
+[No watching is allowed for this game]
+	{
+	Japanese=このゲームは観戦できません;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Japanese=メモリ不足です！ハードディスクがいっぱいになっている可能性があります。;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Japanese=指定されたキャンペーンファイル%sが存在しません。;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Japanese=エラー -- 名前のないミッション;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Japanese=指定されたミッションファイル%sが存在しません。;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Japanese=ミッションファイルにGlobalHeaderブロックがありません！;
+	}
+
+[No description available]
+	{
+	Japanese=説明はありません;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Japanese=ミッションファイルに適切なスキーマの種類がありません！;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Japanese=非常にまずい！MSGがない！;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Japanese=おい、まぬけ！デフォルトの流星雨データがでたらめだぞ！;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Japanese=ムービーファイルを開けませんでした。INIのファイル名を確認してください。;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Japanese=ムービー再生用のDirect Drawを設定できませんでした。;
+	}
+
+[Unsupported pixel format.]
+	{
+	Japanese=対応していないピクセル形式です。;
+	}
+
+[Smacker Error]
+	{
+	Japanese=Smackerエラー;
+	}
+
+[Summary]
+	{
+	Japanese=概要;
+	}
+
+[getbuilt]
+	{
+	Japanese=建造中;
+	}
+
+[TransportDrop]
+	{
+	Japanese=輸送投下;
+	}
+
+[QueryTransport]
+	{
+	Japanese=輸送要請;
+	}
+
+[EndTransport]
+	{
+	Japanese=輸送終了;
+	}
+
+[QueryLandingPad]
+	{
+	Japanese=着陸パッド要請;
+	}
+
+[Landing aborted]
+	{
+	Japanese=着陸中止;
+	}
+
+[Invalid logo setting]
+	{
+	Japanese=無効なロゴ設定;
+	}
+
+[Unable to start the thread!]
+	{
+	Japanese=スレッドを開始できません！;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Japanese=地形物ファイルにレコード「%s」がありません;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Japanese=このサービスの使用中にエラーが発生しました;
+	}
+
+[expecting int]
+	{
+	Japanese=整数が必要です;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Japanese=AIプロファイル%sの読み込み中に解析エラー\n%s\n最後の文字列 =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Japanese=互換性のないユニットが見つかりました。これらは無視されます。最新版のゲームをダウンロードしてください。;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Japanese=MOVEINFO.TDFを読み込めません;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Japanese=GAMEDATA.TDFを読み込めません;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Japanese=接続中（ESCで中止）;
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Japanese=プレイに必要な数のゲームCDがありません;
+	}
+
+[You must select a map before starting]
+	{
+	Japanese=開始する前にマップを選んでください;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Japanese=\n開始する前にマップを選んでください\n\n;
+	}
+
+[n/a]
+	{
+	Japanese=なし;
+	}
+
+[N/A]
+	{
+	Japanese=なし;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Japanese=マルチプレイ用のマップが見つかりません！！;
+	}
+
+[does not have this map]
+	{
+	Japanese=はこのマップを持っていない;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Japanese=セーブ済みのリストがありません;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Japanese=TIMEOUT_SECSによりプレイヤーを切断;
+	}
+
+[%s is joining the game...]
+	{
+	Japanese=%sがゲームに参加しています...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Japanese=DPSYS_によりプレイヤーを切断;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Japanese=プレイヤー「%s」の開始位置を%dに設定\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Japanese=敗退しました！観戦を続けますか？;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Japanese=スカーミッシュ用のマップがありません;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Japanese=マルチプレイ用のマップがありません;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Japanese=選択したマップの地形が存在しません。;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Japanese=全プレイヤーを同じ同盟グループにすることはできません。;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Japanese=エラー：サウンドシステムを初期化できませんでした。;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Japanese=%sが%d撃破でトップに立った;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Japanese=が%d撃破でトップに立った;
+	}
+
+[has taken the lead with]
+	{
+	Japanese=がトップに立った：;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Japanese=プレイヤー番号%dはユニット%sに対して無効です;
+	}
+
+[deg/s]
+	{
+	Japanese=度/秒;
+	}
+
+[Invalid savegame file]
+	{
+	Japanese=無効なセーブファイル;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Japanese=読み込みスレッドを開始できません！;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Japanese=DirectPlayの登録に失敗しました。;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Japanese=警告！Revision.GPFのバージョンがこの実行ファイルと合っていません。このままプレイを続けると問題が起きる可能性があります。www.cavedog.comから最新のTAパッチをダウンロードして、インストールし直してください。;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Japanese=ゲームが締め切られているため、プレイヤーを追加できません。;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Japanese=Direct Playが新しいプレイヤーを追加できませんでした。\n\n前の画面に戻ってゲームセッションを作り直すことをおすすめします。\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Japanese=Direct Playが新しいプレイヤーを追加できませんでした。\n\n前の画面に戻ってゲームセッションに参加し直すことをおすすめします。\n;
+	}
+
+[has joined the]
+	{
+	Japanese=が次の同盟に加入：;
+	}
+
+[has left the]
+	{
+	Japanese=が次の同盟から離脱：;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Japanese=ホストしているAIプレイヤーがまだ生き残っているため、観戦モードになりました。退出すると、AIプレイヤーは消滅します。;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Japanese=スコア報告を初期化できません。;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Japanese=使用できるサウンドドライバーがありません。\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Japanese=デバッグ：ムービーを再生するにはフルスクリーンモードにする必要があります。;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Japanese=古いTED形式はサポートされていません！;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Japanese=全プレイヤーが同じチームではゲームを開始できません。;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Japanese=修理中断;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Japanese=修理失敗;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Japanese=修理任務失敗;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Japanese=創造中断;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Japanese=創造中止;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Japanese=ユニット数が上限に達し、これ以上は創造できない;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Japanese=創造する場所に到達できない;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Japanese=目標地点が空くのを待機中;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Japanese=目標地点がふさがっている;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Japanese=そこへは行けない;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Japanese=撤去失敗;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Japanese=蘇生失敗;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Japanese=輸送任務失敗;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Japanese=目標を輸送できない;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Japanese=待機;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Japanese=徘徊;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Japanese=隊列を組んで移動中;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Japanese=移動中;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Japanese=輸送ユニットを捜索中;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Japanese=護衛中;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Japanese=制圧射撃;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Japanese=攻撃中;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Japanese=着陸中;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Japanese=巡回中;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Japanese=搭載中;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Japanese=降車中;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Japanese=創造中;
+	}
+
+[Being Conjured]
+	{
+	Japanese=創造されている;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Japanese=修理中;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Japanese=死者を蘇生中;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Japanese=撤去中;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Japanese=一帯を撤去中;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Japanese=方向転換中;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Japanese=停止中;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Japanese=起動;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Japanese=作動停止;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Japanese=クローク中;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Japanese=クローク解除中;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Japanese=了解;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Japanese=指揮下を離れる;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Japanese=指揮下を離れる;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Japanese=麻痺;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Japanese=無形の塊;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Japanese=輸送中;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Japanese=ユニット使用可能;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Japanese=待機中;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Japanese=攻撃待機中;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Japanese=準備完了;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Japanese=命令待機中;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Japanese=空襲;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Japanese=目標と交戦中;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Japanese=回避中;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Japanese=攻撃目標を捜索中;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Japanese=護衛目標を捜索中;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Japanese=着陸地点を捜索中;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Japanese=ほかの飛行ユニットを回避中;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Japanese=チャプター;
+	}
+
+[takx01_dh]
+	{
+	Japanese=血と黄金;
+	}
+
+[takx02_ph]
+	{
+	Japanese=黒き船影;
+	}
+
+[takx03_ph]
+	{
+	Japanese=我らに加われ;
+	}
+
+[takx04_ph]
+	{
+	Japanese=国家の罪;
+	}
+
+[takx05_ph]
+	{
+	Japanese=偽りの神々;
+	}
+
+[takx06_dh]
+	{
+	Japanese=敵の手に;
+	}
+
+[takx07_ph]
+	{
+	Japanese=隊列を固めよ;
+	}
+
+[takx08_ph]
+	{
+	Japanese=闇の嵐;
+	}
+
+[takx09_mt]
+	{
+	Japanese=試練;
+	}
+
+[takx10_mt]
+	{
+	Japanese=戦の玩具;
+	}
+
+[takx11_mt]
+	{
+	Japanese=キングズバローの丘;
+	}
+
+[takx12_mt]
+	{
+	Japanese=明かされた秘密;
+	}
+
+[takx13_mt]
+	{
+	Japanese=大胆にして危うい策;
+	}
+
+[takx14_mt]
+	{
+	Japanese=スズメバチの群れ;
+	}
+
+[takx15_dh]
+	{
+	Japanese=同盟;
+	}
+
+[takx16_mt]
+	{
+	Japanese=夜の恐怖;
+	}
+
+[takx17_ph]
+	{
+	Japanese=魔術に勝る科学;
+	}
+
+[takx18_ph]
+	{
+	Japanese=輝く希望;
+	}
+
+[takx19_dh]
+	{
+	Japanese=牙をむく上昇気流;
+	}
+
+[takx20_dh]
+	{
+	Japanese=おぞましき冒涜;
+	}
+
+[takx21_dh]
+	{
+	Japanese=死霊術師の帰還;
+	}
+
+[takx22_mt]
+	{
+	Japanese=ガラカイウスの息子;
+	}
+
+[takx23_ph]
+	{
+	Japanese=夜明けの進軍;
+	}
+
+[takx24_mt]
+	{
+	Japanese=賢者の決意;
+	}
+
+[takx25_dh]
+	{
+	Japanese=危うい均衡;
+	}
+
+[takx26_dh]
+	{
+	Japanese=父の日;
+	}
+
+[takmission01_mt]
+	{
+	Japanese=地獄の釜の蓋が開く;
+	}
+
+[takmission02_mt]
+	{
+	Japanese=勝者なき犠牲;
+	}
+
+[takmission03_mt]
+	{
+	Japanese=覆された秩序;
+	}
+
+[takmission04_ph]
+	{
+	Japanese=楔;
+	}
+
+[takmission05_dh]
+	{
+	Japanese=黒き平和;
+	}
+
+[takmission06_ph]
+	{
+	Japanese=密林の悲鳴;
+	}
+
+[takmission07_ph]
+	{
+	Japanese=浄化;
+	}
+
+[takmission08_dh]
+	{
+	Japanese=容赦なく;
+	}
+
+[takmission09_dh]
+	{
+	Japanese=見えざる手;
+	}
+
+[takmission10_dh]
+	{
+	Japanese=悪夢の軍団;
+	}
+
+[takmission11_dh]
+	{
+	Japanese=不浄なる探求;
+	}
+
+[takmission12_mt]
+	{
+	Japanese=天空の怒り;
+	}
+
+[takmission13_ph]
+	{
+	Japanese=狂気と病;
+	}
+
+[takmission14_ph]
+	{
+	Japanese=招かれざる客;
+	}
+
+[takmission15_ph]
+	{
+	Japanese=荒れ狂う海;
+	}
+
+[takmission16_mt]
+	{
+	Japanese=新たなる艦隊;
+	}
+
+[takmission17_mt]
+	{
+	Japanese=歩く塔;
+	}
+
+[takmission18_ph]
+	{
+	Japanese=戦争;
+	}
+
+[takmission19_ph]
+	{
+	Japanese=ひとつの剣;
+	}
+
+[takmission20_ph]
+	{
+	Japanese=上陸;
+	}
+
+[takmission21_ph]
+	{
+	Japanese=破滅の船団;
+	}
+
+[takmission22_ph]
+	{
+	Japanese=射撃訓練;
+	}
+
+[takmission23_ph]
+	{
+	Japanese=ザクムの屠殺者;
+	}
+
+[takmission24_mt]
+	{
+	Japanese=恐るべき発見;
+	}
+
+[takmission25_dh]
+	{
+	Japanese=裏切り;
+	}
+
+[takmission26_dh]
+	{
+	Japanese=我らこそ未来;
+	}
+
+[takmission27_mt]
+	{
+	Japanese=人の住めぬ地;
+	}
+
+[takmission28_dh]
+	{
+	Japanese=死者を葬れ;
+	}
+
+[takmission29_dh]
+	{
+	Japanese=無人の街路;
+	}
+
+[takmission30_dh]
+	{
+	Japanese=死の部隊;
+	}
+
+[takmission31_dh]
+	{
+	Japanese=シェケレシュの虐殺;
+	}
+
+[takmission32_mt]
+	{
+	Japanese=囮;
+	}
+
+[takmission33_mt]
+	{
+	Japanese=ひとりの静かな男;
+	}
+
+[takmission34_mt]
+	{
+	Japanese=復讐;
+	}
+
+[takmission35_mt]
+	{
+	Japanese=エメンの伝言;
+	}
+
+[takmission36_mt]
+	{
+	Japanese=名もなき民;
+	}
+
+[takmission37_mt]
+	{
+	Japanese=テシュの心臓;
+	}
+
+[takmission38_mt]
+	{
+	Japanese=力の結集;
+	}
+
+[takmission39a_mt]
+	{
+	Japanese=歴史に刻む炎;
+	}
+
+[takmission39_mt]
+	{
+	Japanese=輝ける翼;
+	}
+
+[takmission40_dh]
+	{
+	Japanese=崩壊;
+	}
+
+[takmission41_dh]
+	{
+	Japanese=脱出;
+	}
+
+[takmission42_dh]
+	{
+	Japanese=貴重な積み荷;
+	}
+
+[takmission43_ph]
+	{
+	Japanese=狭まる包囲網;
+	}
+
+[takmission44_dh]
+	{
+	Japanese=迫りくる危険;
+	}
+
+[takmission45_ph]
+	{
+	Japanese=エラムの中心;
+	}
+
+[takmission46_dh]
+	{
+	Japanese=シーシャドウ号;
+	}
+
+[takmission47_ph]
+	{
+	Japanese=天は震える;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Japanese=空飛ぶ建築者;
+	}
+
+[Builder Corpse]
+	{
+	Japanese=建築者の死体;
+	}
+
+[Stone Builder]
+	{
+	Japanese=石化した建築者;
+	}
+
+[Grenadier]
+	{
+	Japanese=擲弾兵;
+	}
+
+[Grenadier Corpse]
+	{
+	Japanese=擲弾兵の死体;
+	}
+
+[Stone Grenadier]
+	{
+	Japanese=石化した擲弾兵;
+	}
+
+[Explosive]
+	{
+	Japanese=爆発;
+	}
+
+[Incendiary]
+	{
+	Japanese=焼夷;
+	}
+
+[Stun]
+	{
+	Japanese=気絶;
+	}
+
+[Rolling Tower]
+	{
+	Japanese=攻城塔;
+	}
+
+[Ark]
+	{
+	Japanese=方舟;
+	}
+
+[Alchemist]
+	{
+	Japanese=錬金術師;
+	}
+
+[Alchemist Corpse]
+	{
+	Japanese=錬金術師の死体;
+	}
+
+[Stone Alchemist]
+	{
+	Japanese=石化した錬金術師;
+	}
+
+[Ayla]
+	{
+	Japanese=アイラ;
+	}
+
+[Ayla Corpse]
+	{
+	Japanese=アイラの死体;
+	}
+
+[Stone Ayla]
+	{
+	Japanese=石化したアイラ;
+	}
+
+[Basic Demon]
+	{
+	Japanese=下級の悪魔;
+	}
+
+[Demon Carcass]
+	{
+	Japanese=悪魔の死骸;
+	}
+
+[Stone Demon]
+	{
+	Japanese=石化した悪魔;
+	}
+
+[Beggar]
+	{
+	Japanese=物乞い;
+	}
+
+[Beggar Corpse]
+	{
+	Japanese=物乞いの死体;
+	}
+
+[Stone Beggar]
+	{
+	Japanese=石化した物乞い;
+	}
+
+[Bird]
+	{
+	Japanese=鳥;
+	}
+
+[Bird Carcass]
+	{
+	Japanese=鳥の死骸;
+	}
+
+[Stone Bird]
+	{
+	Japanese=石化した鳥;
+	}
+
+[Bottle Wagon]
+	{
+	Japanese=瓶の荷馬車;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Japanese=石化した瓶の荷馬車;
+	}
+
+[Buck]
+	{
+	Japanese=雄鹿;
+	}
+
+[Buck Carcass]
+	{
+	Japanese=雄鹿の死骸;
+	}
+
+[Stone Buck]
+	{
+	Japanese=石化した雄鹿;
+	}
+
+[Cow]
+	{
+	Japanese=牛;
+	}
+
+[Cow Carcass]
+	{
+	Japanese=牛の死骸;
+	}
+
+[Stone Cow]
+	{
+	Japanese=石化した牛;
+	}
+
+[Crow]
+	{
+	Japanese=カラス;
+	}
+
+[Crow Carcass]
+	{
+	Japanese=カラスの死骸;
+	}
+
+[Stone Crow]
+	{
+	Japanese=石化したカラス;
+	}
+
+[Deer]
+	{
+	Japanese=鹿;
+	}
+
+[Deer Carcass]
+	{
+	Japanese=鹿の死骸;
+	}
+
+[Stone Deer]
+	{
+	Japanese=石化した鹿;
+	}
+
+[Devourer]
+	{
+	Japanese=貪食獣;
+	}
+
+[Devourer Carcass]
+	{
+	Japanese=貪食獣の死骸;
+	}
+
+[Stone Devourer]
+	{
+	Japanese=石化した貪食獣;
+	}
+
+[Duma Goh]
+	{
+	Japanese=ドゥマ・ゴー;
+	}
+
+[Duma Goh Corpse]
+	{
+	Japanese=ドゥマ・ゴーの死体;
+	}
+
+[Stone Duma Goh]
+	{
+	Japanese=石化したドゥマ・ゴー;
+	}
+
+[Emen the Messenger]
+	{
+	Japanese=使者エメン;
+	}
+
+[Emen Corpse]
+	{
+	Japanese=エメンの死体;
+	}
+
+[Stone Emen]
+	{
+	Japanese=石化したエメン;
+	}
+
+[Farmer]
+	{
+	Japanese=農夫;
+	}
+
+[Farmer Corpse]
+	{
+	Japanese=農夫の死体;
+	}
+
+[Stone Farmer]
+	{
+	Japanese=石化した農夫;
+	}
+
+[Feral Kandran]
+	{
+	Japanese=野生のカンドラン;
+	}
+
+[Kandran Carcass]
+	{
+	Japanese=カンドランの死骸;
+	}
+
+[Stone Kandran]
+	{
+	Japanese=石化したカンドラン;
+	}
+
+[Field Hand]
+	{
+	Japanese=農場労働者;
+	}
+
+[Field Hand Corpse]
+	{
+	Japanese=農場労働者の死体;
+	}
+
+[Stone Field Hand]
+	{
+	Japanese=石化した農場労働者;
+	}
+
+[Flag]
+	{
+	Japanese=旗;
+	}
+
+[Flag Corpse]
+	{
+	Japanese=倒れた旗;
+	}
+
+[Ghoul]
+	{
+	Japanese=グール;
+	}
+
+[Ghoul Carcass]
+	{
+	Japanese=グールの死骸;
+	}
+
+[Stone Ghoul]
+	{
+	Japanese=石化したグール;
+	}
+
+[Giant Boar]
+	{
+	Japanese=大イノシシ;
+	}
+
+[Boar Carcass]
+	{
+	Japanese=イノシシの死骸;
+	}
+
+[Stone Boar]
+	{
+	Japanese=石化したイノシシ;
+	}
+
+[Gryphon]
+	{
+	Japanese=グリフォン;
+	}
+
+[Gryphon Carcass]
+	{
+	Japanese=グリフォンの死骸;
+	}
+
+[Stone Gryphon]
+	{
+	Japanese=石化したグリフォン;
+	}
+
+[Heart of Thesh]
+	{
+	Japanese=テシュの心臓;
+	}
+
+[Joreth of Heldain]
+	{
+	Japanese=ヘルダインのジョレス;
+	}
+
+[Joreth]
+	{
+	Japanese=ジョレス;
+	}
+
+[Joreth Corpse]
+	{
+	Japanese=ジョレスの死体;
+	}
+
+[Stone Joreth]
+	{
+	Japanese=石化したジョレス;
+	}
+
+[Baron Leimar]
+	{
+	Japanese=レイマー男爵;
+	}
+
+[Leim Corpse]
+	{
+	Japanese=レイマーの死体;
+	}
+
+[Stone Leim]
+	{
+	Japanese=石化したレイマー;
+	}
+
+[Lord Buriash]
+	{
+	Japanese=ブリアシュ卿;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Japanese=ブリアシュ卿の死体;
+	}
+
+[Stone Buriash]
+	{
+	Japanese=石化したブリアシュ;
+	}
+
+[Lordling Dernhest]
+	{
+	Japanese=若君ダーンヘスト;
+	}
+
+[Dernhest Corpse]
+	{
+	Japanese=ダーンヘストの死体;
+	}
+
+[Stone Dernhest]
+	{
+	Japanese=石化したダーンヘスト;
+	}
+
+[Merchant]
+	{
+	Japanese=商人;
+	}
+
+[Merchant Corpse]
+	{
+	Japanese=商人の死体;
+	}
+
+[Stone Merchant]
+	{
+	Japanese=石化した商人;
+	}
+
+[Mirazi Heket]
+	{
+	Japanese=ミラジ・ヘケト;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Japanese=ミラジ・ヘケトの死体;
+	}
+
+[Stone Heket]
+	{
+	Japanese=石化したヘケト;
+	}
+
+[Non-human Farmer]
+	{
+	Japanese=亜人の農夫;
+	}
+
+[Non-human Corpse]
+	{
+	Japanese=亜人の死体;
+	}
+
+[Nyrian Hunter]
+	{
+	Japanese=ニリアの狩人;
+	}
+
+[Nyrian Corpse]
+	{
+	Japanese=ニリア人の死体;
+	}
+
+[Stone Hunter]
+	{
+	Japanese=石化した狩人;
+	}
+
+[Peasant]
+	{
+	Japanese=農民;
+	}
+
+[Peasant Corpse]
+	{
+	Japanese=農民の死体;
+	}
+
+[Stone Peasant]
+	{
+	Japanese=石化した農民;
+	}
+
+[Piranha]
+	{
+	Japanese=ピラニア;
+	}
+
+[Piranha Carcass]
+	{
+	Japanese=ピラニアの死骸;
+	}
+
+[Stone Piranha]
+	{
+	Japanese=石化したピラニア;
+	}
+
+[Prisoner I]
+	{
+	Japanese=囚人I;
+	}
+
+[Prisoner Corpse]
+	{
+	Japanese=囚人の死体;
+	}
+
+[Stone Prisoner]
+	{
+	Japanese=石化した囚人;
+	}
+
+[Prisoner]
+	{
+	Japanese=囚人;
+	}
+
+[Refugee]
+	{
+	Japanese=難民;
+	}
+
+[Refugee Corpse]
+	{
+	Japanese=難民の死体;
+	}
+
+[Stone Refugee]
+	{
+	Japanese=石化した難民;
+	}
+
+[Restless Spirit]
+	{
+	Japanese=さまよう霊;
+	}
+
+[Dead Spirit]
+	{
+	Japanese=消えた霊;
+	}
+
+[Stone Spirit]
+	{
+	Japanese=石化した霊;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Japanese=サーベルタイガー;
+	}
+
+[Tiger Carcass]
+	{
+	Japanese=トラの死骸;
+	}
+
+[Stone Tiger]
+	{
+	Japanese=石化したトラ;
+	}
+
+[Sailor]
+	{
+	Japanese=水兵;
+	}
+
+[Sailor Corpse]
+	{
+	Japanese=水兵の死体;
+	}
+
+[Stone Sailor]
+	{
+	Japanese=石化した水兵;
+	}
+
+[Satyr]
+	{
+	Japanese=サテュロス;
+	}
+
+[Satyr Carcass]
+	{
+	Japanese=サテュロスの死骸;
+	}
+
+[Stone Satyr]
+	{
+	Japanese=石化したサテュロス;
+	}
+
+[Seagull]
+	{
+	Japanese=カモメ;
+	}
+
+[Seagull Carcass]
+	{
+	Japanese=カモメの死骸;
+	}
+
+[Stone Seagull]
+	{
+	Japanese=石化したカモメ;
+	}
+
+[Sea Shadow]
+	{
+	Japanese=シーシャドウ号;
+	}
+
+[Serf]
+	{
+	Japanese=農奴;
+	}
+
+[Serf Corpse]
+	{
+	Japanese=農奴の死体;
+	}
+
+[Stone Serf]
+	{
+	Japanese=石化した農奴;
+	}
+
+[Ship Eater]
+	{
+	Japanese=船喰い;
+	}
+
+[Ship Eater Carcass]
+	{
+	Japanese=船喰いの死骸;
+	}
+
+[Stone Ship Eater]
+	{
+	Japanese=石化した船喰い;
+	}
+
+[Shopkeeper]
+	{
+	Japanese=店主;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Japanese=店主の死体;
+	}
+
+[Stone Shopkeeper]
+	{
+	Japanese=石化した店主;
+	}
+
+[Small Livestock]
+	{
+	Japanese=小さな家畜;
+	}
+
+[Dead Livestock]
+	{
+	Japanese=家畜の死骸;
+	}
+
+[Stone Livestock]
+	{
+	Japanese=石化した家畜;
+	}
+
+[Smuggler Ship]
+	{
+	Japanese=密輸船;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Japanese=ソラン・リックス旗艦;
+	}
+
+[Stone Solan Rixx]
+	{
+	Japanese=石化したソラン・リックス;
+	}
+
+[Temple]
+	{
+	Japanese=神殿;
+	}
+
+[Vagrant]
+	{
+	Japanese=浮浪者;
+	}
+
+[Vagrant Corpse]
+	{
+	Japanese=浮浪者の死体;
+	}
+
+[Stone Vagrant]
+	{
+	Japanese=石化した浮浪者;
+	}
+
+[Wolf]
+	{
+	Japanese=狼;
+	}
+
+[Wolf Carcass]
+	{
+	Japanese=狼の死骸;
+	}
+
+[Stone Wolf]
+	{
+	Japanese=石化した狼;
+	}
+
+[Wreckage]
+	{
+	Japanese=残骸;
+	}
+
+[Zhonian Tribesman]
+	{
+	Japanese=ゾンの部族民;
+	}
+
+[Zhonian Corpse]
+	{
+	Japanese=ゾン人の死体;
+	}
+
+[Stone Tribesman]
+	{
+	Japanese=石化した部族民;
+	}
+
+[Rictus]
+	{
+	Japanese=リクタス;
+	}
+
+[Stone Rictus]
+	{
+	Japanese=石化したリクタス;
+	}
+
+[Dark Hand]
+	{
+	Japanese=闇の手;
+	}
+
+[Dark Hand Corpse]
+	{
+	Japanese=闇の手の死体;
+	}
+
+[Archer]
+	{
+	Japanese=弓兵;
+	}
+
+[Archer Corpse]
+	{
+	Japanese=弓兵の死体;
+	}
+
+[Stone Archer]
+	{
+	Japanese=石化した弓兵;
+	}
+
+[Watch Tower]
+	{
+	Japanese=監視塔;
+	}
+
+[Mage Archer]
+	{
+	Japanese=弓の魔術師;
+	}
+
+[Mage Archer Corpse]
+	{
+	Japanese=弓の魔術師の死体;
+	}
+
+[Stone Mage Archer]
+	{
+	Japanese=石化した弓の魔術師;
+	}
+
+[Barbarian]
+	{
+	Japanese=蛮族;
+	}
+
+[Barbarian Corpse]
+	{
+	Japanese=蛮族の死体;
+	}
+
+[Stone Barbarian]
+	{
+	Japanese=石化した蛮族;
+	}
+
+[Mage Builder]
+	{
+	Japanese=建築の魔術師;
+	}
+
+[Mage Builder Corpse]
+	{
+	Japanese=建築の魔術師の死体;
+	}
+
+[Cannoneer]
+	{
+	Japanese=砲兵;
+	}
+
+[Stone Cannoneer]
+	{
+	Japanese=石化した砲兵;
+	}
+
+[Keep]
+	{
+	Japanese=砦;
+	}
+
+[Gold Dragon]
+	{
+	Japanese=黄金竜;
+	}
+
+[Dragon Carcass]
+	{
+	Japanese=竜の死骸;
+	}
+
+[Stone Gold Dragon]
+	{
+	Japanese=石化した黄金竜;
+	}
+
+[Spyhawk]
+	{
+	Japanese=偵察鷹;
+	}
+
+[Spyhawk Carcass]
+	{
+	Japanese=偵察鷹の死骸;
+	}
+
+[Stone Spyhawk]
+	{
+	Japanese=石化した偵察鷹;
+	}
+
+[Avatar of Anu]
+	{
+	Japanese=アヌの化身;
+	}
+
+[Avatar Corpse]
+	{
+	Japanese=アヌの化身の死体;
+	}
+
+[Barracks]
+	{
+	Japanese=兵舎;
+	}
+
+[Elsin]
+	{
+	Japanese=エルシン;
+	}
+
+[Elsin Corpse]
+	{
+	Japanese=エルシンの死体;
+	}
+
+[Horseman]
+	{
+	Japanese=騎兵;
+	}
+
+[Horseman Corpse]
+	{
+	Japanese=騎兵の死体;
+	}
+
+[Stone Horseman]
+	{
+	Japanese=石化した騎兵;
+	}
+
+[Lodestone]
+	{
+	Japanese=マナ石;
+	}
+
+[Divine Lodestone]
+	{
+	Japanese=聖なるマナ石;
+	}
+
+[Gate]
+	{
+	Japanese=城門;
+	}
+
+[Knight]
+	{
+	Japanese=騎士;
+	}
+
+[Knight Corpse]
+	{
+	Japanese=騎士の死体;
+	}
+
+[Stone Knight]
+	{
+	Japanese=石化した騎士;
+	}
+
+[Acolyte]
+	{
+	Japanese=侍祭;
+	}
+
+[Acolyte Corpse]
+	{
+	Japanese=侍祭の死体;
+	}
+
+[Stone Acolyte]
+	{
+	Japanese=石化した侍祭;
+	}
+
+[Acolyte of Anu]
+	{
+	Japanese=アヌの侍祭;
+	}
+
+[Catapult]
+	{
+	Japanese=カタパルト;
+	}
+
+[Stone Catapult]
+	{
+	Japanese=石化したカタパルト;
+	}
+
+[Titan]
+	{
+	Japanese=タイタン;
+	}
+
+[Titan Corpse]
+	{
+	Japanese=タイタンの死体;
+	}
+
+[Stone Titan]
+	{
+	Japanese=石化したタイタン;
+	}
+
+[Assassin]
+	{
+	Japanese=暗殺者;
+	}
+
+[Assassin Corpse]
+	{
+	Japanese=暗殺者の死体;
+	}
+
+[Stone Assassin]
+	{
+	Japanese=石化した暗殺者;
+	}
+
+[Stronghold]
+	{
+	Japanese=要塞;
+	}
+
+[Swordsman]
+	{
+	Japanese=剣士;
+	}
+
+[Swordsman Corpse]
+	{
+	Japanese=剣士の死体;
+	}
+
+[Stone Swordsman]
+	{
+	Japanese=石化した剣士;
+	}
+
+[Trebuchet]
+	{
+	Japanese=トレビュシェット;
+	}
+
+[Stone Trebuchet]
+	{
+	Japanese=石化したトレビュシェット;
+	}
+
+[Stone Wall]
+	{
+	Japanese=石壁;
+	}
+
+[War Galley]
+	{
+	Japanese=ガレー軍船;
+	}
+
+[Skeleton Archer]
+	{
+	Japanese=スケルトン弓兵;
+	}
+
+[Bones]
+	{
+	Japanese=骨;
+	}
+
+[Stone Skeleton]
+	{
+	Japanese=石化したスケルトン;
+	}
+
+[Iron Beak]
+	{
+	Japanese=アイアンビーク;
+	}
+
+[Iron Beak Carcass]
+	{
+	Japanese=アイアンビークの死骸;
+	}
+
+[Stone Iron Beak]
+	{
+	Japanese=石化したアイアンビーク;
+	}
+
+[Black Knight]
+	{
+	Japanese=黒騎士;
+	}
+
+[Black Knight Corpse]
+	{
+	Japanese=黒騎士の死体;
+	}
+
+[Stone Black Knight]
+	{
+	Japanese=石化した黒騎士;
+	}
+
+[Caged Demon]
+	{
+	Japanese=檻の悪魔;
+	}
+
+[Cabal]
+	{
+	Japanese=邪教の館;
+	}
+
+[Blade Demon]
+	{
+	Japanese=刃の悪魔;
+	}
+
+[Stone Blade Demon]
+	{
+	Japanese=石化した刃の悪魔;
+	}
+
+[Black Dragon]
+	{
+	Japanese=黒竜;
+	}
+
+[Stone Black Dragon]
+	{
+	Japanese=石化した黒竜;
+	}
+
+[Abyss]
+	{
+	Japanese=奈落;
+	}
+
+[Fire Demon]
+	{
+	Japanese=炎の悪魔;
+	}
+
+[Fire Demon Carcass]
+	{
+	Japanese=炎の悪魔の死骸;
+	}
+
+[Stone Fire Demon]
+	{
+	Japanese=石化した炎の悪魔;
+	}
+
+[Gargoyle]
+	{
+	Japanese=ガーゴイル;
+	}
+
+[Gargoyle Carcass]
+	{
+	Japanese=ガーゴイルの死骸;
+	}
+
+[Stone Gargoyle]
+	{
+	Japanese=石化したガーゴイル;
+	}
+
+[Spawn of Belial]
+	{
+	Japanese=ベリアルの落とし子;
+	}
+
+[Spawn Corpse]
+	{
+	Japanese=落とし子の死体;
+	}
+
+[Sky Knight]
+	{
+	Japanese=天空騎士;
+	}
+
+[Sky Knight Corpse]
+	{
+	Japanese=天空騎士の死体;
+	}
+
+[Stone Sky Knight]
+	{
+	Japanese=石化した天空騎士;
+	}
+
+[Lich]
+	{
+	Japanese=リッチ;
+	}
+
+[Lich Carcass]
+	{
+	Japanese=リッチの死骸;
+	}
+
+[Stone Lich]
+	{
+	Japanese=石化したリッチ;
+	}
+
+[Fire Mage]
+	{
+	Japanese=炎の魔術師;
+	}
+
+[Mage Carcass]
+	{
+	Japanese=魔術師の死骸;
+	}
+
+[Stone Fire Mage]
+	{
+	Japanese=石化した炎の魔術師;
+	}
+
+[Mind Mage]
+	{
+	Japanese=心の魔術師;
+	}
+
+[Mind Mage Carcass]
+	{
+	Japanese=心の魔術師の死骸;
+	}
+
+[Stone Mind Mage]
+	{
+	Japanese=石化した心の魔術師;
+	}
+
+[Lokken]
+	{
+	Japanese=ロッケン;
+	}
+
+[Lokken Corpse]
+	{
+	Japanese=ロッケンの死体;
+	}
+
+[Dark Priest]
+	{
+	Japanese=闇の司祭;
+	}
+
+[Dark Priest Carcass]
+	{
+	Japanese=闇の司祭の死骸;
+	}
+
+[Stone Dark Priest]
+	{
+	Japanese=石化した闇の司祭;
+	}
+
+[Darkest Priest]
+	{
+	Japanese=漆黒の司祭;
+	}
+
+[Mage Tower]
+	{
+	Japanese=魔術師の塔;
+	}
+
+[Ghost Ship]
+	{
+	Japanese=幽霊船;
+	}
+
+[Fire Spout]
+	{
+	Japanese=火吹き獣;
+	}
+
+[Fire Spout Carcass]
+	{
+	Japanese=火吹き獣の死骸;
+	}
+
+[Stone Fire Spout]
+	{
+	Japanese=石化した火吹き獣;
+	}
+
+[Dark Mason]
+	{
+	Japanese=闇の石工;
+	}
+
+[Dark Mason Corpse]
+	{
+	Japanese=闇の石工の死体;
+	}
+
+[Stone Dark Mason]
+	{
+	Japanese=石化した闇の石工;
+	}
+
+[Executioner]
+	{
+	Japanese=処刑人;
+	}
+
+[Executioner Corpse]
+	{
+	Japanese=処刑人の死体;
+	}
+
+[Stone Executioner]
+	{
+	Japanese=石化した処刑人;
+	}
+
+[Weather Witch]
+	{
+	Japanese=天候の魔女;
+	}
+
+[Witch Corpse]
+	{
+	Japanese=魔女の死体;
+	}
+
+[Stone Witch]
+	{
+	Japanese=石化した魔女;
+	}
+
+[Zombie]
+	{
+	Japanese=ゾンビ;
+	}
+
+[Zombie Carcass]
+	{
+	Japanese=ゾンビの死骸;
+	}
+
+[Stone Zombie]
+	{
+	Japanese=石化したゾンビ;
+	}
+
+[Crossbowman]
+	{
+	Japanese=弩兵;
+	}
+
+[Crossbowman Corpse]
+	{
+	Japanese=弩兵の死体;
+	}
+
+[Stone Crossbowman]
+	{
+	Japanese=石化した弩兵;
+	}
+
+[Sea Fort]
+	{
+	Japanese=海堡;
+	}
+
+[Guard Tower]
+	{
+	Japanese=防衛塔;
+	}
+
+[Dirigible]
+	{
+	Japanese=飛行船;
+	}
+
+[Stone Dirigible]
+	{
+	Japanese=石化した飛行船;
+	}
+
+[Berserker]
+	{
+	Japanese=狂戦士;
+	}
+
+[Berserker Corpse]
+	{
+	Japanese=狂戦士の死体;
+	}
+
+[Stone Berserker]
+	{
+	Japanese=石化した狂戦士;
+	}
+
+[Citadel]
+	{
+	Japanese=城塞;
+	}
+
+[Crusader]
+	{
+	Japanese=聖戦士;
+	}
+
+[Crusader Corpse]
+	{
+	Japanese=聖戦士の死体;
+	}
+
+[Stone Crusader]
+	{
+	Japanese=石化した聖戦士;
+	}
+
+[Sea Dragon]
+	{
+	Japanese=海竜;
+	}
+
+[Stone Dragon]
+	{
+	Japanese=石化した竜;
+	}
+
+[Flagship]
+	{
+	Japanese=旗艦;
+	}
+
+[Floating Tower]
+	{
+	Japanese=水上塔;
+	}
+
+[Angel of Lihr]
+	{
+	Japanese=リールの天使;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Japanese=リールの天使の死体;
+	}
+
+[Harpoon Ship]
+	{
+	Japanese=銛撃ち船;
+	}
+
+[Enclave]
+	{
+	Japanese=神域;
+	}
+
+[Amazon Knight]
+	{
+	Japanese=アマゾン騎士;
+	}
+
+[Amazon Corpse]
+	{
+	Japanese=アマゾンの死体;
+	}
+
+[Stone Amazon]
+	{
+	Japanese=石化したアマゾン;
+	}
+
+[Priestess]
+	{
+	Japanese=女司祭;
+	}
+
+[Priestess Corpse]
+	{
+	Japanese=女司祭の死体;
+	}
+
+[Stone Priestess]
+	{
+	Japanese=石化した女司祭;
+	}
+
+[Priest of Lihr]
+	{
+	Japanese=リールの司祭;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Japanese=リールの司祭の死体;
+	}
+
+[Stone Priest]
+	{
+	Japanese=石化した司祭;
+	}
+
+[Kirenna]
+	{
+	Japanese=キレンナ;
+	}
+
+[Kirenna Corpse]
+	{
+	Japanese=キレンナの死体;
+	}
+
+[Man of War]
+	{
+	Japanese=戦列艦;
+	}
+
+[Mortar]
+	{
+	Japanese=臼砲;
+	}
+
+[Stone Mortar]
+	{
+	Japanese=石化した臼砲;
+	}
+
+[Musketeer]
+	{
+	Japanese=銃士;
+	}
+
+[Musketeer Corpse]
+	{
+	Japanese=銃士の死体;
+	}
+
+[Stone Musketeer]
+	{
+	Japanese=石化した銃士;
+	}
+
+[Parrot]
+	{
+	Japanese=オウム;
+	}
+
+[Parrot Carcass]
+	{
+	Japanese=オウムの死骸;
+	}
+
+[Stone Parrot]
+	{
+	Japanese=石化したオウム;
+	}
+
+[Pillar of Light]
+	{
+	Japanese=光の柱;
+	}
+
+[Skiff]
+	{
+	Japanese=小舟;
+	}
+
+[Warrior]
+	{
+	Japanese=戦士;
+	}
+
+[Warrior Corpse]
+	{
+	Japanese=戦士の死体;
+	}
+
+[Stone Warrior]
+	{
+	Japanese=石化した戦士;
+	}
+
+[Bastion]
+	{
+	Japanese=稜堡;
+	}
+
+[Transport Ship]
+	{
+	Japanese=輸送船;
+	}
+
+[Trebuchet Ship]
+	{
+	Japanese=投石船;
+	}
+
+[Basilisk]
+	{
+	Japanese=バジリスク;
+	}
+
+[Basilisk Carcass]
+	{
+	Japanese=バジリスクの死骸;
+	}
+
+[Bat]
+	{
+	Japanese=コウモリ;
+	}
+
+[Bat Carcass]
+	{
+	Japanese=コウモリの死骸;
+	}
+
+[Stone Bat]
+	{
+	Japanese=石化したコウモリ;
+	}
+
+[Ancient Dragon]
+	{
+	Japanese=古竜;
+	}
+
+[Drake]
+	{
+	Japanese=ドレイク;
+	}
+
+[Drake Carcass]
+	{
+	Japanese=ドレイクの死骸;
+	}
+
+[Stone Drake]
+	{
+	Japanese=石化したドレイク;
+	}
+
+[Sacred Fire]
+	{
+	Japanese=聖なる炎;
+	}
+
+[Wisp]
+	{
+	Japanese=ウィスプ;
+	}
+
+[Wisp Carcass]
+	{
+	Japanese=ウィスプの死骸;
+	}
+
+[Stone Wisp]
+	{
+	Japanese=石化したウィスプ;
+	}
+
+[Stone Giant]
+	{
+	Japanese=岩の巨人;
+	}
+
+[Stone Giant Carcass]
+	{
+	Japanese=岩の巨人の死骸;
+	}
+
+[Death Totem]
+	{
+	Japanese=死のトーテム;
+	}
+
+[Goblin]
+	{
+	Japanese=ゴブリン;
+	}
+
+[Goblin Carcass]
+	{
+	Japanese=ゴブリンの死骸;
+	}
+
+[Stone Goblin]
+	{
+	Japanese=石化したゴブリン;
+	}
+
+[Wrath of Tammuz]
+	{
+	Japanese=タンムズの怒り;
+	}
+
+[Wrath Corpse]
+	{
+	Japanese=タンムズの怒りの死体;
+	}
+
+[Beast Handler]
+	{
+	Japanese=獣使い;
+	}
+
+[Handler Corpse]
+	{
+	Japanese=獣使いの死体;
+	}
+
+[Stone Handler]
+	{
+	Japanese=石化した獣使い;
+	}
+
+[Harpy]
+	{
+	Japanese=ハーピー;
+	}
+
+[Harpy Carcass]
+	{
+	Japanese=ハーピーの死骸;
+	}
+
+[Stone Harpy]
+	{
+	Japanese=石化したハーピー;
+	}
+
+[Thirsha]
+	{
+	Japanese=ティルシャ;
+	}
+
+[Thirsha Corpse]
+	{
+	Japanese=ティルシャの死体;
+	}
+
+[Injured Thirsha]
+	{
+	Japanese=傷ついたティルシャ;
+	}
+
+[Kraken]
+	{
+	Japanese=クラーケン;
+	}
+
+[Kraken Carcass]
+	{
+	Japanese=クラーケンの死骸;
+	}
+
+[Stone Kraken]
+	{
+	Japanese=石化したクラーケン;
+	}
+
+[Beast Lord]
+	{
+	Japanese=獣王;
+	}
+
+[Beast Lord Corpse]
+	{
+	Japanese=獣王の死体;
+	}
+
+[Stone Beast Lord]
+	{
+	Japanese=石化した獣王;
+	}
+
+[Jungle Orc]
+	{
+	Japanese=密林のオーク;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Japanese=密林のオークの死骸;
+	}
+
+[Stone Orc]
+	{
+	Japanese=石化したオーク;
+	}
+
+[Roc]
+	{
+	Japanese=ロック鳥;
+	}
+
+[Roc Carcass]
+	{
+	Japanese=ロック鳥の死骸;
+	}
+
+[Stone Roc]
+	{
+	Japanese=石化したロック鳥;
+	}
+
+[Shaman]
+	{
+	Japanese=シャーマン;
+	}
+
+[Shaman Corpse]
+	{
+	Japanese=シャーマンの死体;
+	}
+
+[Stone Shaman]
+	{
+	Japanese=石化したシャーマン;
+	}
+
+[Hunter]
+	{
+	Japanese=狩人;
+	}
+
+[Hunter Corpse]
+	{
+	Japanese=狩人の死体;
+	}
+
+[Beast Tamer]
+	{
+	Japanese=獣の調教師;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Japanese=獣の調教師の死体;
+	}
+
+[Stone Beast Tamer]
+	{
+	Japanese=石化した獣の調教師;
+	}
+
+[Troll]
+	{
+	Japanese=トロール;
+	}
+
+[Troll Carcass]
+	{
+	Japanese=トロールの死骸;
+	}
+
+[Stone Troll]
+	{
+	Japanese=石化したトロール;
+	}
+
+[Standard Arrow]
+	{
+	Japanese=普通の矢;
+	}
+
+[Tracking Arrow]
+	{
+	Japanese=追尾の矢;
+	}
+
+[Paralyze Arrow]
+	{
+	Japanese=麻痺の矢;
+	}
+
+[Fire Breath]
+	{
+	Japanese=炎の息;
+	}
+
+[Fire Ball]
+	{
+	Japanese=火の玉;
+	}
+
+[Earthquake]
+	{
+	Japanese=地震;
+	}
+
+[Lightning]
+	{
+	Japanese=稲妻;
+	}
+
+[Meteor]
+	{
+	Japanese=隕石;
+	}
+
+[Earthen Wave]
+	{
+	Japanese=大地の波;
+	}
+
+[Hail Shower]
+	{
+	Japanese=雹の雨;
+	}
+
+[Turn To Stone]
+	{
+	Japanese=石化;
+	}
+
+[Ring of Fire]
+	{
+	Japanese=炎の輪;
+	}
+
+[Death Breath]
+	{
+	Japanese=死の息;
+	}
+
+[Fire Swirl]
+	{
+	Japanese=炎の渦;
+	}
+
+[Fire Storm]
+	{
+	Japanese=炎の嵐;
+	}
+
+[Area Mind Control]
+	{
+	Japanese=集団精神支配;
+	}
+
+[Individual Mind Control]
+	{
+	Japanese=精神支配;
+	}
+
+[Guided Fire Ball]
+	{
+	Japanese=誘導火球;
+	}
+
+[Fire Wave]
+	{
+	Japanese=炎の波;
+	}
+
+[Ball Lightning]
+	{
+	Japanese=球電;
+	}
+
+[Fire Bomb]
+	{
+	Japanese=炎の爆弾;
+	}
+
+[Tornado]
+	{
+	Japanese=竜巻;
+	}
+
+[Thunderbolt]
+	{
+	Japanese=雷撃;
+	}
+
+[Ice Storm]
+	{
+	Japanese=氷の嵐;
+	}
+
+[Water Ball]
+	{
+	Japanese=水の玉;
+	}
+
+[Tsunami]
+	{
+	Japanese=津波;
+	}
+
+[Water Burst]
+	{
+	Japanese=水の炸裂;
+	}
+
+[Water Blast]
+	{
+	Japanese=水撃;
+	}
+
+[Lightning Ball]
+	{
+	Japanese=稲妻の玉;
+	}
+
+[Shockring]
+	{
+	Japanese=衝撃の輪;
+	}
+
+[Wind Wave]
+	{
+	Japanese=風の波;
+	}
+
+[Ballista]
+	{
+	Japanese=バリスタ;
+	}
+
+[Stone Ballista]
+	{
+	Japanese=石化したバリスタ;
+	}
+
+[Centaur]
+	{
+	Japanese=ケンタウロス;
+	}
+
+[Centaur Carcass]
+	{
+	Japanese=ケンタウロスの死骸;
+	}
+
+[Stone Centaur]
+	{
+	Japanese=石化したケンタウロス;
+	}
+
+[Lighthouse]
+	{
+	Japanese=灯台;
+	}
+
+[Flame Beam]
+	{
+	Japanese=炎の光線;
+	}
+
+[Paralyze Beam]
+	{
+	Japanese=麻痺の光線;
+	}
+
+[Mer Warrior]
+	{
+	Japanese=人魚の戦士;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Japanese=人魚の戦士の死体;
+	}
+
+[Stone Mer Warrior]
+	{
+	Japanese=石化した人魚の戦士;
+	}
+
+[Giant Orm]
+	{
+	Japanese=巨大オルム;
+	}
+
+[Orm Carcass]
+	{
+	Japanese=オルムの死骸;
+	}
+
+[Stone Orm]
+	{
+	Japanese=石化したオルム;
+	}
+
+[Giant Barracuda]
+	{
+	Japanese=巨大バラクーダ;
+	}
+
+[Barracuda Carcass]
+	{
+	Japanese=バラクーダの死骸;
+	}
+
+[Stone Barracuda]
+	{
+	Japanese=石化したバラクーダ;
+	}
+
+[Trapdoor Spider]
+	{
+	Japanese=トタテグモ;
+	}
+
+[Spider Carcass]
+	{
+	Japanese=クモの死骸;
+	}
+
+[Swamp Beast]
+	{
+	Japanese=沼の獣;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Japanese=沼の獣の死骸;
+	}
+
+[Stone Swamp Beast]
+	{
+	Japanese=石化した沼の獣;
+	}
+
+[Spirit Wolf]
+	{
+	Japanese=霊狼;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Japanese=石化した霊狼;
+	}
+
+[Risen Wolf]
+	{
+	Japanese=よみがえった狼;
+	}
+
+[Bow and Arrows]
+	{
+	Japanese=弓矢;
+	}
+
+[Arrow]
+	{
+	Japanese=矢;
+	}
+
+[Sword]
+	{
+	Japanese=剣;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Japanese=石工神殿の槌;
+	}
+
+[Cannon]
+	{
+	Japanese=大砲;
+	}
+
+[Magical Sword]
+	{
+	Japanese=魔法の剣;
+	}
+
+[Flail]
+	{
+	Japanese=フレイル;
+	}
+
+[Cannonball]
+	{
+	Japanese=砲弾;
+	}
+
+[Mounted Ballista]
+	{
+	Japanese=据え付けバリスタ;
+	}
+
+[Anti-Air Arrows]
+	{
+	Japanese=対空の矢;
+	}
+
+[Hammer]
+	{
+	Japanese=槌;
+	}
+
+[Deadly Dagger]
+	{
+	Japanese=必殺の短剣;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Japanese=ARASSHの砲弾;
+	}
+
+[cannon]
+	{
+	Japanese=大砲;
+	}
+
+[Academy]
+	{
+	Japanese=学院;
+	}
+
+[Aerial Juggernaut]
+	{
+	Japanese=天空の巨艦;
+	}
+
+[anti-air arrows]
+	{
+	Japanese=対空の矢;
+	}
+
+[Automaton]
+	{
+	Japanese=オートマトン;
+	}
+
+[Barnstormer]
+	{
+	Japanese=曲芸飛行機;
+	}
+
+[Beast Rider]
+	{
+	Japanese=獣騎兵;
+	}
+
+[Beast Claws]
+	{
+	Japanese=獣の爪;
+	}
+
+[Bomb Sprinkler]
+	{
+	Japanese=爆弾散布機;
+	}
+
+[Chief Engineer]
+	{
+	Japanese=主任技師;
+	}
+
+[Taser]
+	{
+	Japanese=電撃銃;
+	}
+
+[Freeze Blast]
+	{
+	Japanese=凍結の一撃;
+	}
+
+[Long Term Stun]
+	{
+	Japanese=長時間の気絶;
+	}
+
+[Neo Dragon]
+	{
+	Japanese=ネオドラゴン;
+	}
+
+[Blue Flame]
+	{
+	Japanese=青い炎;
+	}
+
+[Freezing Breath]
+	{
+	Japanese=凍てつく息;
+	}
+
+[Freezing Storm]
+	{
+	Japanese=凍てつく嵐;
+	}
+
+[Fire Wagon]
+	{
+	Japanese=火炎車;
+	}
+
+[Real fire]
+	{
+	Japanese=本物の火;
+	}
+
+[Gatling Crossbow]
+	{
+	Japanese=ガトリング弩;
+	}
+
+[Ghost of Garacaius]
+	{
+	Japanese=ガラカイウスの亡霊;
+	}
+
+[Supernatural Staff]
+	{
+	Japanese=超常の杖;
+	}
+
+[Earthquakes]
+	{
+	Japanese=地震;
+	}
+
+[Ice Storms]
+	{
+	Japanese=氷の嵐;
+	}
+
+[Iron Clad]
+	{
+	Japanese=装甲艦;
+	}
+
+[Mana Refinery]
+	{
+	Japanese=マナ精錬所;
+	}
+
+[Mana Amplifier]
+	{
+	Japanese=マナ増幅器;
+	}
+
+[Mechanic]
+	{
+	Japanese=機械工;
+	}
+
+[Freeze Beam]
+	{
+	Japanese=凍結の光線;
+	}
+
+[Navy Yard]
+	{
+	Japanese=海軍工廠;
+	}
+
+[Prismatic Mirror]
+	{
+	Japanese=プリズムの鏡;
+	}
+
+[Lightbeam]
+	{
+	Japanese=光線;
+	}
+
+[Sage]
+	{
+	Japanese=賢者;
+	}
+
+[Energy Blast]
+	{
+	Japanese=力の一撃;
+	}
+
+[Shock Trooper]
+	{
+	Japanese=突撃兵;
+	}
+
+[Smithy]
+	{
+	Japanese=鍛冶場;
+	}
+
+[Stern Wheeler]
+	{
+	Japanese=外輪船;
+	}
+
+[Submersible]
+	{
+	Japanese=潜水艇;
+	}
+
+[Marine Mortar]
+	{
+	Japanese=海の臼砲;
+	}
+
+[Tortoise]
+	{
+	Japanese=陸亀;
+	}
+
+[Claws]
+	{
+	Japanese=爪;
+	}
+
+[Tusks]
+	{
+	Japanese=牙;
+	}
+
+[Arms]
+	{
+	Japanese=腕;
+	}
+
+[Sea Serpent]
+	{
+	Japanese=シーサーペント;
+	}
+
+[Mummy]
+	{
+	Japanese=ミイラ;
+	}
+
+[Fist]
+	{
+	Japanese=拳;
+	}
+
+[Teeth]
+	{
+	Japanese=歯;
+	}
+
+[Staff]
+	{
+	Japanese=杖;
+	}
+
+[Dagger]
+	{
+	Japanese=短剣;
+	}
+
+[Hoe]
+	{
+	Japanese=鍬;
+	}
+
+[Chains]
+	{
+	Japanese=鎖;
+	}
+
+[Gibberish]
+	{
+	Japanese=たわごと;
+	}
+
+[Axe]
+	{
+	Japanese=斧;
+	}
+
+[Fallen Angel]
+	{
+	Japanese=堕天使;
+	}
+
+[Death Sword]
+	{
+	Japanese=死の剣;
+	}
+
+[Wrath]
+	{
+	Japanese=怒り;
+	}
+
+[Flame Arrow]
+	{
+	Japanese=炎の矢;
+	}
+
+[Egg Bomb]
+	{
+	Japanese=卵爆弾;
+	}
+
+[fireball]
+	{
+	Japanese=火の玉;
+	}
+
+[Fireball]
+	{
+	Japanese=火の玉;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Japanese=ロッケン教団の船;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Japanese=闇の火の玉;
+	}
+
+[Claws of Belial]
+	{
+	Japanese=ベリアルの爪;
+	}
+
+[Fire Vortex]
+	{
+	Japanese=炎の大渦;
+	}
+
+[Swinging Melee]
+	{
+	Japanese=なぎ払い;
+	}
+
+[Heligrin]
+	{
+	Japanese=ヘラグリン;
+	}
+
+[Kamikaze Rat]
+	{
+	Japanese=特攻ネズミ;
+	}
+
+[Bite]
+	{
+	Japanese=噛みつき;
+	}
+
+[fire_breath]
+	{
+	Japanese=炎の息;
+	}
+
+[Death Aura]
+	{
+	Japanese=死のオーラ;
+	}
+
+[lightning]
+	{
+	Japanese=稲妻;
+	}
+
+[Ghost Cannon]
+	{
+	Japanese=亡霊の大砲;
+	}
+
+[Mean Swordy]
+	{
+	Japanese=凶悪な剣;
+	}
+
+[Knuckle Samwich]
+	{
+	Japanese=げんこつサンド;
+	}
+
+[Bolt]
+	{
+	Japanese=太矢;
+	}
+
+[dropped cannonball of love]
+	{
+	Japanese=愛をこめて落とす砲弾;
+	}
+
+[Axe/Sword]
+	{
+	Japanese=斧と剣;
+	}
+
+[harpoon]
+	{
+	Japanese=銛;
+	}
+
+[Trident of the Angel]
+	{
+	Japanese=天使の三叉槍;
+	}
+
+[Water Vortex]
+	{
+	Japanese=水の大渦;
+	}
+
+[Spear]
+	{
+	Japanese=槍;
+	}
+
+[Trident]
+	{
+	Japanese=三叉槍;
+	}
+
+[Musket]
+	{
+	Japanese=マスケット銃;
+	}
+
+[Rocky in the Sky]
+	{
+	Japanese=空飛ぶロッキー;
+	}
+
+[arrow]
+	{
+	Japanese=矢;
+	}
+
+[trebuchet]
+	{
+	Japanese=トレビュシェット;
+	}
+
+[Individual Turn To Stone]
+	{
+	Japanese=単体石化;
+	}
+
+[Flying Stones]
+	{
+	Japanese=飛ぶ石;
+	}
+
+[Dead Guy Bone]
+	{
+	Japanese=死人の骨;
+	}
+
+[Hurricane]
+	{
+	Japanese=ハリケーン;
+	}
+
+[Throwing spear]
+	{
+	Japanese=投げ槍;
+	}
+
+[Whip]
+	{
+	Japanese=鞭;
+	}
+
+[bolo]
+	{
+	Japanese=ボーラ;
+	}
+
+[South Paw Sally]
+	{
+	Japanese=サウスポーのサリー;
+	}
+
+[spear]
+	{
+	Japanese=槍;
+	}
+
+[Axe Thingy]
+	{
+	Japanese=斧みたいなもの;
+	}
+
+[Blade]
+	{
+	Japanese=刃;
+	}
+
+[Aramon]
+	{
+	Japanese=アラモン;
+	}
+
+[Taros]
+	{
+	Japanese=タロス;
+	}
+
+[Veruna]
+	{
+	Japanese=ヴェルナ;
+	}
+
+[Zhon]
+	{
+	Japanese=ゾン;
+	}
+
+[Creon]
+	{
+	Japanese=クレオン;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Japanese=捨てられた荷車;
+	}
+
+[Ancient Temple]
+	{
+	Japanese=古代の神殿;
+	}
+
+[Bonfire]
+	{
+	Japanese=かがり火;
+	}
+
+[Building]
+	{
+	Japanese=建物;
+	}
+
+[Cart]
+	{
+	Japanese=荷車;
+	}
+
+[Cheese Factory]
+	{
+	Japanese=チーズ工場;
+	}
+
+[Corn Stalks]
+	{
+	Japanese=トウモロコシ;
+	}
+
+[Damaged Building]
+	{
+	Japanese=傷んだ建物;
+	}
+
+[Damaged Factory]
+	{
+	Japanese=傷んだ工場;
+	}
+
+[Damaged Impaler]
+	{
+	Japanese=傷んだ串刺し台;
+	}
+
+[Damaged Prison]
+	{
+	Japanese=傷んだ牢獄;
+	}
+
+[Damaged Temple]
+	{
+	Japanese=傷んだ神殿;
+	}
+
+[Damaged Tent]
+	{
+	Japanese=傷んだテント;
+	}
+
+[Damaged Tower]
+	{
+	Japanese=傷んだ塔;
+	}
+
+[Damaged Wall]
+	{
+	Japanese=傷んだ壁;
+	}
+
+[Dead Fern]
+	{
+	Japanese=枯れたシダ;
+	}
+
+[Dead Groundcover]
+	{
+	Japanese=枯れた下草;
+	}
+
+[Dead Ivy]
+	{
+	Japanese=枯れたツタ;
+	}
+
+[Dead Lettuce]
+	{
+	Japanese=枯れたレタス;
+	}
+
+[Dead Plant]
+	{
+	Japanese=枯れた植物;
+	}
+
+[Dead Tree]
+	{
+	Japanese=枯れ木;
+	}
+
+[Debris]
+	{
+	Japanese=残骸;
+	}
+
+[Desert Fern]
+	{
+	Japanese=砂漠のシダ;
+	}
+
+[Destroyed Building]
+	{
+	Japanese=破壊された建物;
+	}
+
+[Destroyed Cart]
+	{
+	Japanese=破壊された荷車;
+	}
+
+[Destroyed Crops]
+	{
+	Japanese=荒らされた作物;
+	}
+
+[Destroyed Gibbet]
+	{
+	Japanese=破壊された晒し台;
+	}
+
+[Destroyed Hovel]
+	{
+	Japanese=破壊されたあばら家;
+	}
+
+[Destroyed Hut]
+	{
+	Japanese=破壊された小屋;
+	}
+
+[Destroyed Impaler]
+	{
+	Japanese=破壊された串刺し台;
+	}
+
+[Destroyed Lamp]
+	{
+	Japanese=壊れたランプ;
+	}
+
+[Destroyed Plant]
+	{
+	Japanese=つぶれた植物;
+	}
+
+[Destroyed Shed]
+	{
+	Japanese=破壊された納屋;
+	}
+
+[Destroyed Stocks]
+	{
+	Japanese=破壊されたさらし枷;
+	}
+
+[Destroyed Tent]
+	{
+	Japanese=破壊されたテント;
+	}
+
+[Destroyed Tomb]
+	{
+	Japanese=破壊された墓;
+	}
+
+[Dock]
+	{
+	Japanese=桟橋;
+	}
+
+[Fence]
+	{
+	Japanese=柵;
+	}
+
+[Fir Tree]
+	{
+	Japanese=モミの木;
+	}
+
+[Fire Ring]
+	{
+	Japanese=焚き火跡;
+	}
+
+[Fountain]
+	{
+	Japanese=泉水;
+	}
+
+[Gibbet]
+	{
+	Japanese=晒し台;
+	}
+
+[Granary]
+	{
+	Japanese=穀物庫;
+	}
+
+[Grass]
+	{
+	Japanese=草;
+	}
+
+[Groundcover]
+	{
+	Japanese=下草;
+	}
+
+[Guillotine]
+	{
+	Japanese=断頭台;
+	}
+
+[Haystack]
+	{
+	Japanese=干し草の山;
+	}
+
+[House]
+	{
+	Japanese=家;
+	}
+
+[Hovel]
+	{
+	Japanese=あばら家;
+	}
+
+[Hut]
+	{
+	Japanese=小屋;
+	}
+
+[Impaler]
+	{
+	Japanese=串刺し台;
+	}
+
+[Ivy]
+	{
+	Japanese=ツタ;
+	}
+
+[Kandran Ruins]
+	{
+	Japanese=カンドランの遺跡;
+	}
+
+[Kandran Tomb]
+	{
+	Japanese=カンドランの墓;
+	}
+
+[Lamp]
+	{
+	Japanese=ランプ;
+	}
+
+[Lettuce]
+	{
+	Japanese=レタス;
+	}
+
+[Pillaged House]
+	{
+	Japanese=荒らされた家;
+	}
+
+[Plant]
+	{
+	Japanese=植物;
+	}
+
+[Plundered Building]
+	{
+	Japanese=略奪された建物;
+	}
+
+[Plundered Factory]
+	{
+	Japanese=略奪された工場;
+	}
+
+[Prison]
+	{
+	Japanese=牢獄;
+	}
+
+[Pumpkin Patch]
+	{
+	Japanese=カボチャ畑;
+	}
+
+[Pumpkins]
+	{
+	Japanese=カボチャ;
+	}
+
+[Ransacked Building]
+	{
+	Japanese=荒らされた建物;
+	}
+
+[Rock]
+	{
+	Japanese=岩;
+	}
+
+[Rubble]
+	{
+	Japanese=瓦礫;
+	}
+
+[Ruined Building]
+	{
+	Japanese=廃墟の建物;
+	}
+
+[Ruined Fence]
+	{
+	Japanese=朽ちた柵;
+	}
+
+[Ruined Fountain]
+	{
+	Japanese=廃墟の泉水;
+	}
+
+[Ruined Granary]
+	{
+	Japanese=廃墟の穀物庫;
+	}
+
+[Ruined Guillotine]
+	{
+	Japanese=朽ちた断頭台;
+	}
+
+[Ruined Haystack]
+	{
+	Japanese=崩れた干し草の山;
+	}
+
+[Ruined House]
+	{
+	Japanese=廃屋;
+	}
+
+[Ruined Hovel]
+	{
+	Japanese=廃墟のあばら家;
+	}
+
+[Ruined Temple]
+	{
+	Japanese=廃墟の神殿;
+	}
+
+[Ruined Well]
+	{
+	Japanese=涸れ井戸;
+	}
+
+[Sacked Dock]
+	{
+	Japanese=略奪された桟橋;
+	}
+
+[Sacked Granary]
+	{
+	Japanese=略奪された穀物庫;
+	}
+
+[Sacked House]
+	{
+	Japanese=略奪された家;
+	}
+
+[Sacred Stone]
+	{
+	Japanese=聖地の石;
+	}
+
+[Sand]
+	{
+	Japanese=砂;
+	}
+
+[Shed]
+	{
+	Japanese=納屋;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Japanese=つぶれたカボチャ;
+	}
+
+[Spire]
+	{
+	Japanese=尖塔;
+	}
+
+[Standing Stones]
+	{
+	Japanese=立石;
+	}
+
+[Stocks]
+	{
+	Japanese=さらし枷;
+	}
+
+[Temple of Anu]
+	{
+	Japanese=アヌの神殿;
+	}
+
+[Temple of Belial]
+	{
+	Japanese=ベリアルの神殿;
+	}
+
+[Tent]
+	{
+	Japanese=テント;
+	}
+
+[Termite Mound]
+	{
+	Japanese=シロアリの塚;
+	}
+
+[Tower]
+	{
+	Japanese=塔;
+	}
+
+[Tree]
+	{
+	Japanese=木;
+	}
+
+[Wall]
+	{
+	Japanese=壁;
+	}
+
+[Waves]
+	{
+	Japanese=波;
+	}
+
+[Well]
+	{
+	Japanese=井戸;
+	}
+
+[Wretched Hovel]
+	{
+	Japanese=みすぼらしいあばら家;
+	}
+
+[Frozen Archer]
+	{
+	Japanese=凍りついた弓兵;
+	}
+
+[Frozen Mage Archer]
+	{
+	Japanese=凍りついた弓の魔術師;
+	}
+
+[Frozen Barbarian]
+	{
+	Japanese=凍りついた蛮族;
+	}
+
+[Frozen Builder]
+	{
+	Japanese=凍りついた建築者;
+	}
+
+[Frozen Grenadier]
+	{
+	Japanese=凍りついた擲弾兵;
+	}
+
+[Frozen Acolyte]
+	{
+	Japanese=凍りついた侍祭;
+	}
+
+[Frozen Catapult]
+	{
+	Japanese=凍りついたカタパルト;
+	}
+
+[Frozen Titan]
+	{
+	Japanese=凍りついたタイタン;
+	}
+
+[Frozen Assassin]
+	{
+	Japanese=凍りついた暗殺者;
+	}
+
+[Frozen Beast Rider]
+	{
+	Japanese=凍りついた獣騎兵;
+	}
+
+[Stone Beast Rider]
+	{
+	Japanese=石化した獣騎兵;
+	}
+
+[Frozen Engineer]
+	{
+	Japanese=凍りついた技師;
+	}
+
+[Stone Chief Engineer]
+	{
+	Japanese=石化した主任技師;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Japanese=凍りついた火炎車;
+	}
+
+[Stone Fire Wagon]
+	{
+	Japanese=石化した火炎車;
+	}
+
+[Frozen Mechanic]
+	{
+	Japanese=凍りついた機械工;
+	}
+
+[Stone Mechanic]
+	{
+	Japanese=石化した機械工;
+	}
+
+[Frozen Trooper]
+	{
+	Japanese=凍りついた突撃兵;
+	}
+
+[Stone Shock Trooper]
+	{
+	Japanese=石化した突撃兵;
+	}
+
+[Frozen Cow]
+	{
+	Japanese=凍りついた牛;
+	}
+
+[Frozen Deer]
+	{
+	Japanese=凍りついた鹿;
+	}
+
+[Frozen Tiger]
+	{
+	Japanese=凍りついたトラ;
+	}
+
+[Frozen Wolf]
+	{
+	Japanese=凍りついた狼;
+	}
+
+[Frozen Boar]
+	{
+	Japanese=凍りついたイノシシ;
+	}
+
+[Frozen Devourer]
+	{
+	Japanese=凍りついた貪食獣;
+	}
+
+[Frozen Ghoul]
+	{
+	Japanese=凍りついたグール;
+	}
+
+[Frozen Mummy]
+	{
+	Japanese=凍りついたミイラ;
+	}
+
+[Stone Mummy]
+	{
+	Japanese=石化したミイラ;
+	}
+
+[Frozen Alchemist]
+	{
+	Japanese=凍りついた錬金術師;
+	}
+
+[Frozen Ayla]
+	{
+	Japanese=凍りついたアイラ;
+	}
+
+[Frozen Beggar]
+	{
+	Japanese=凍りついた物乞い;
+	}
+
+[Frozen Farmer]
+	{
+	Japanese=凍りついた農夫;
+	}
+
+[Frozen Heket]
+	{
+	Japanese=凍りついたヘケト;
+	}
+
+[Frozen Hunter]
+	{
+	Japanese=凍りついた狩人;
+	}
+
+[Frozen Leim]
+	{
+	Japanese=凍りついたレイマー;
+	}
+
+[Frozen Peasant]
+	{
+	Japanese=凍りついた農民;
+	}
+
+[Frozen Prisoner]
+	{
+	Japanese=凍りついた囚人;
+	}
+
+[Frozen Refugee]
+	{
+	Japanese=凍りついた難民;
+	}
+
+[Frozen Sailor]
+	{
+	Japanese=凍りついた水兵;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Japanese=凍りついた店主;
+	}
+
+[Frozen Tribesman]
+	{
+	Japanese=凍りついた部族民;
+	}
+
+[Frozen Skeleton]
+	{
+	Japanese=凍りついたスケルトン;
+	}
+
+[Frozen Rictus]
+	{
+	Japanese=凍りついたリクタス;
+	}
+
+[Frozen Blade Demon]
+	{
+	Japanese=凍りついた刃の悪魔;
+	}
+
+[Frozen Fire Demon]
+	{
+	Japanese=凍りついた炎の悪魔;
+	}
+
+[Stone Dark Hand]
+	{
+	Japanese=石化した闇の手;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Japanese=凍りついた特攻ネズミ;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Japanese=石化した特攻ネズミ;
+	}
+
+[Frozen Lich]
+	{
+	Japanese=凍りついたリッチ;
+	}
+
+[Frozen Fire Mage]
+	{
+	Japanese=凍りついた炎の魔術師;
+	}
+
+[Frozen Mind Mage]
+	{
+	Japanese=凍りついた心の魔術師;
+	}
+
+[Frozen Fire Spout]
+	{
+	Japanese=凍りついた火吹き獣;
+	}
+
+[Frozen Dark Mason]
+	{
+	Japanese=凍りついた闇の石工;
+	}
+
+[Frozen Witch]
+	{
+	Japanese=凍りついた魔女;
+	}
+
+[Frozen Zombie]
+	{
+	Japanese=凍りついたゾンビ;
+	}
+
+[Frozen Crossbowman]
+	{
+	Japanese=凍りついた弩兵;
+	}
+
+[Frozen Ballista]
+	{
+	Japanese=凍りついたバリスタ;
+	}
+
+[Frozen Berserker]
+	{
+	Japanese=凍りついた狂戦士;
+	}
+
+[Frozen Centaur]
+	{
+	Japanese=凍りついたケンタウロス;
+	}
+
+[Frozen Priestess]
+	{
+	Japanese=凍りついた女司祭;
+	}
+
+[Frozen Priest]
+	{
+	Japanese=凍りついた司祭;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Japanese=凍りついた人魚の戦士;
+	}
+
+[Frozen Musketeer]
+	{
+	Japanese=凍りついた銃士;
+	}
+
+[Frozen Orm]
+	{
+	Japanese=凍りついたオルム;
+	}
+
+[Frozen Basilisk]
+	{
+	Japanese=凍りついたバジリスク;
+	}
+
+[Frozen Goblin]
+	{
+	Japanese=凍りついたゴブリン;
+	}
+
+[Frozen Handler]
+	{
+	Japanese=凍りついた獣使い;
+	}
+
+[Frozen Beast Lord]
+	{
+	Japanese=凍りついた獣王;
+	}
+
+[Frozen Orc]
+	{
+	Japanese=凍りついたオーク;
+	}
+
+[Frozen Shaman]
+	{
+	Japanese=凍りついたシャーマン;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Japanese=凍りついた沼の獣;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Japanese=凍りついた獣の調教師;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Japanese=凍りついた霊狼;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Japanese=石化した霊狼;
+	}
+
+[Jungle Sound]
+	{
+	Japanese=密林の音;
+	}
+
+[Seatown Sound]
+	{
+	Japanese=港町の音;
+	}
+
+[Spooky Sound]
+	{
+	Japanese=不気味な音;
+	}
+
+[Town Sound]
+	{
+	Japanese=町の音;
+	}
+
+[Waves Sound]
+	{
+	Japanese=波の音;
+	}
+
+[Wind Sound]
+	{
+	Japanese=風の音;
+	}
+
+[Woodland Sound]
+	{
+	Japanese=森の音;
+	}
+
+[Stalagmite]
+	{
+	Japanese=石筍;
+	}
+
+[Chest of Gold]
+	{
+	Japanese=黄金の宝箱;
+	}
+
+[Automaton Corpse]
+	{
+	Japanese=オートマトンの死体;
+	}
+
+[Beast Rider Corpse]
+	{
+	Japanese=獣騎兵の死体;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Japanese=主任技師の死体;
+	}
+
+[Mechanic Corpse]
+	{
+	Japanese=機械工の死体;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Japanese=シーサーペントの死骸;
+	}
+
+[Mummy Corpse]
+	{
+	Japanese=ミイラの死体;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Japanese=シーシャドウ号の残骸;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Japanese=止まったテシュの心臓;
+	}
+
+[Helagrin Corpse]
+	{
+	Japanese=ヘラグリンの死体;
+	}
+
+[Centaur Corpse]
+	{
+	Japanese=ケンタウロスの死体;
+	}
+
+[Palace]
+	{
+	Japanese=宮殿;
+	}
+
+[Damaged Palace]
+	{
+	Japanese=傷んだ宮殿;
+	}
+
+[Destroyed Palace]
+	{
+	Japanese=破壊された宮殿;
+	}
+
+[Great Hall]
+	{
+	Japanese=大広間;
+	}
+
+[Damaged Great Hall]
+	{
+	Japanese=傷んだ大広間;
+	}
+
+[Destroyed Great Hall]
+	{
+	Japanese=破壊された大広間;
+	}
+
+[Senate]
+	{
+	Japanese=元老院;
+	}
+
+[Damaged Senate]
+	{
+	Japanese=傷んだ元老院;
+	}
+
+[Destroyed Senate]
+	{
+	Japanese=破壊された元老院;
+	}
+
+[Institute]
+	{
+	Japanese=研究所;
+	}
+
+[Damaged Institute]
+	{
+	Japanese=傷んだ研究所;
+	}
+
+[Destroyed Institute]
+	{
+	Japanese=破壊された研究所;
+	}
+
+[Coliseum]
+	{
+	Japanese=闘技場;
+	}
+
+[Damaged Coliseum]
+	{
+	Japanese=傷んだ闘技場;
+	}
+
+[Destroyed Coliseum]
+	{
+	Japanese=破壊された闘技場;
+	}
+
+[Observatory]
+	{
+	Japanese=天文台;
+	}
+
+[Hurt Observatory]
+	{
+	Japanese=傷んだ天文台;
+	}
+
+[Ruined Observatory]
+	{
+	Japanese=廃墟の天文台;
+	}
+
+[Embassy]
+	{
+	Japanese=大使館;
+	}
+
+[Damaged Embassy]
+	{
+	Japanese=傷んだ大使館;
+	}
+
+[Destroyed Embassy]
+	{
+	Japanese=破壊された大使館;
+	}
+
+[Stable]
+	{
+	Japanese=馬小屋;
+	}
+
+[Ruined Stable]
+	{
+	Japanese=廃墟の馬小屋;
+	}
+
+[Manor]
+	{
+	Japanese=荘園の館;
+	}
+
+[Ruined Manor]
+	{
+	Japanese=廃墟の荘園の館;
+	}
+
+[Villa]
+	{
+	Japanese=別荘;
+	}
+
+[Destroyed Villa]
+	{
+	Japanese=破壊された別荘;
+	}
+
+[Destroyed House]
+	{
+	Japanese=破壊された家;
+	}
+
+[Distillery]
+	{
+	Japanese=蒸留所;
+	}
+
+[Ruined Distillery]
+	{
+	Japanese=廃墟の蒸留所;
+	}
+
+[Extractor]
+	{
+	Japanese=抽出機;
+	}
+
+[Destroyed Extractor]
+	{
+	Japanese=破壊された抽出機;
+	}
+
+[Refinery]
+	{
+	Japanese=精錬所;
+	}
+
+[Destroyed Refinery]
+	{
+	Japanese=破壊された精錬所;
+	}
+
+[Argus Generator]
+	{
+	Japanese=アルゴス発生機;
+	}
+
+[Destroyed Generator]
+	{
+	Japanese=破壊された発生機;
+	}
+
+[Ruined Cart]
+	{
+	Japanese=壊れた荷車;
+	}
+
+[Destroyed Fence]
+	{
+	Japanese=破壊された柵;
+	}
+
+[Ruined Shed]
+	{
+	Japanese=朽ちた納屋;
+	}
+
+[Tomb of Garacaius]
+	{
+	Japanese=ガラカイウスの墓;
+	}
+
+[waves]
+	{
+	Japanese=波;
+	}
+
+[Kandran Altar]
+	{
+	Japanese=カンドランの祭壇;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Japanese=ゲーム名;
+	}
+
+[BYName]
+	{
+	Japanese=名前;
+	}
+
+[BYGame Continues]
+	{
+	Japanese=ゲーム続行;
+	}
+
+[BYGame Ends]
+	{
+	Japanese=ゲーム終了;
+	}
+
+[BYPassword]
+	{
+	Japanese=パスワード;
+	}
+
+[BYKills]
+	{
+	Japanese=撃破;
+	}
+
+[BYLosses]
+	{
+	Japanese=損失;
+	}
+
+[BYPlayer]
+	{
+	Japanese=プレイヤー;
+	}
+
+[BYGame]
+	{
+	Japanese=ゲーム;
+	}
+
+[BYStatus]
+	{
+	Japanese=状態;
+	}
+
+[BYHouse]
+	{
+	Japanese=家門;
+	}
+
+[BYPlayer Name]
+	{
+	Japanese=プレイヤー名;
+	}
+
+[BYHost a Game]
+	{
+	Japanese=ゲームをホスト;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Japanese=Mplayer.comの無料インターネット対戦;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Japanese=更新の確認に失敗しました。エラー：%d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Japanese=検証を開始できません。;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Japanese=%3.1fMバイトの空きがドライブ%c:に必要です;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Japanese=更新があります（%3.1fMバイト）;
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Japanese=更新を開始できません。エラー：%d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Japanese=完全更新を開始できません;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Japanese=ResetLocalVerifiesに失敗しました。エラー：%d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Japanese=内部エラーです。;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Japanese=完全更新が必要です;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Japanese=自動再起動がまだ実行中です。;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Japanese=更新に重大な問題が起きました。再インストールが必要な可能性があります。www.cavedog.com/boneyards/supportをご覧ください。;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Japanese=「DLLの読み込みに失敗」;
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Japanese=バージョン%dのインターフェースは%s（バージョン%d）より新しいものです;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Japanese=アップデーターを更新できません（バージョン）。;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Japanese=アップデーターを更新できません（パッケージ名）。;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Japanese=アップデーターを更新できません（パッケージのバージョン）。;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Japanese=DLLがありません：%s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Japanese=DLLを読み込めません：%s（エラーコード = %xh）;
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Japanese=バンドルエラー%ld：%s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Japanese=移動エラー%d：%s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Japanese=転送エラー%d：%s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Japanese=ファイルを開くエラー%d：%s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Japanese=検証エラー%d：%s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Japanese=転送元を開けません：%s;
+	}
+
+[READING_METAMAP...]
+	{
+	Japanese=メタマップを読み込み中...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Japanese=転送中（サイズ不明）;
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Japanese=転送中（%ldバイト）;
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Japanese=%s（%ldバイト）;
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Japanese=%ldバイトを処理中（%s）;
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Japanese=%ld%%完了（%s）;
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Japanese=ドライブ%cの空き容量が足りません。;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Japanese=ディスクの空き容量が足りません;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Japanese=処理エラー%d：%s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Japanese=警告（コード%d）：%s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Japanese=%s:%ldに接続中;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Japanese=%sに接続中;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Japanese=インターネットに接続していないようです。接続していることが確かな場合は、「はい」を押して続行してください。;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Japanese=ホストの初期化を待つ間にタイムアウトしました。;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Japanese=ユーザー名が正しくありません（長すぎます）：%s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Japanese=%sへの呼び出しを送信しました。;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Japanese=%sへの呼び出しを送信しました（長いため一部を省略）。;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Japanese=呼び出しコマンドは、Boneyardsから起動したゲームでのみ使えます。;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Japanese=呼び出しコマンドの書式：+page <user> <text>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Japanese=DirectPlayロビーへの接続がタイムアウトしました！;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Japanese=外部へのスコア報告を初期化できません。エラー%d。;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Japanese=ダウンロードに失敗したため終了します;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Japanese=Direct Playが新しいプレイヤーを追加できませんでした。前の画面に戻ってゲームセッションに参加し直すことをおすすめします。;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Japanese=Direct Playが新しいプレイヤーを追加できませんでした。前の画面に戻ってゲームセッションを作り直すことをおすすめします。;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Japanese=ホストを待っています。\n\n「OK」を押すと待機をやめます。;
+	}
+
+[Accept All]
+	{
+	Japanese=すべて許可;
+	}
+
+[Reject All]
+	{
+	Japanese=すべて拒否;
+	}
+
+[Game Type]
+	{
+	Japanese=ゲームの種類;
+	}
+
+[Players Connected]
+	{
+	Japanese=接続中のプレイヤー;
+	}
+
+[Number of Players]
+	{
+	Japanese=プレイヤー数;
+	}
+
+[On Monarch Death]
+	{
+	Japanese=君主が倒れたとき;
+	}
+
+[Novice]
+	{
+	Japanese=初心者;
+	}
+
+[Seasoned]
+	{
+	Japanese=熟練者;
+	}
+
+[Expert]
+	{
+	Japanese=達人;
+	}
+
+[Password (optional)]
+	{
+	Japanese=パスワード（任意）;
+	}
+
+[Player Skill]
+	{
+	Japanese=プレイヤーの腕前;
+	}
+
+[On Monarch Death:]
+	{
+	Japanese=君主が倒れたとき：;
+	}
+
+[Public Chat]
+	{
+	Japanese=公開チャット;
+	}
+
+[In Gathering]
+	{
+	Japanese=参加中の集会;
+	}
+
+[Order of Honor]
+	{
+	Japanese=名誉騎士団;
+	}
+
+[Council of Terror]
+	{
+	Japanese=恐怖評議会;
+	}
+
+[Login Password]
+	{
+	Japanese=ログインパスワード;
+	}
+
+[Email Address]
+	{
+	Japanese=メールアドレス;
+	}
+
+[Unfiltered]
+	{
+	Japanese=フィルターなし;
+	}
+
+[Houses of]
+	{
+	Japanese=家門の陣営;
+	}
+
+[Less than]
+	{
+	Japanese=次より少ない;
+	}
+
+[Greater than]
+	{
+	Japanese=次より多い;
+	}
+
+[Members]
+	{
+	Japanese=構成員;
+	}
+
+[Win %]
+	{
+	Japanese=勝率 %;
+	}
+
+[Stability]
+	{
+	Japanese=安定度;
+	}
+
+[Wins]
+	{
+	Japanese=勝利数;
+	}
+
+[Terror]
+	{
+	Japanese=恐怖;
+	}
+
+[Honor]
+	{
+	Japanese=名誉;
+	}
+
+[Gathering Name]
+	{
+	Japanese=集会の名前;
+	}
+
+[Description of Gathering]
+	{
+	Japanese=集会の説明;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Japanese=自作の集会には少なくとも1人のプレイヤーが必要です。無人になった集会は作り直す必要があります。;
+	}
+
+[House Creed]
+	{
+	Japanese=家訓;
+	}
+
+[Orders of the Day]
+	{
+	Japanese=本日の命令;
+	}
+
+[Creed]
+	{
+	Japanese=家訓;
+	}
+
+[Optional]
+	{
+	Japanese=任意;
+	}
+
+[House Description]
+	{
+	Japanese=家門の説明;
+	}
+
+[Contact Information]
+	{
+	Japanese=連絡先;
+	}
+
+[Find Closest Match]
+	{
+	Japanese=最も近いものを検索;
+	}
+
+[Previous]
+	{
+	Japanese=前へ;
+	}
+
+[Next]
+	{
+	Japanese=次へ;
+	}
+
+[Icon]
+	{
+	Japanese=紋章;
+	}
+
+[Icon Color]
+	{
+	Japanese=紋章の色;
+	}
+
+[Secondary Color]
+	{
+	Japanese=副色;
+	}
+
+[Primary Color]
+	{
+	Japanese=主色;
+	}
+
+[Shield]
+	{
+	Japanese=盾;
+	}
+
+[House Name]
+	{
+	Japanese=家門名;
+	}
+
+[Exit Boneyards]
+	{
+	Japanese=Boneyardsを退出;
+	}
+
+[Darien Crusades]
+	{
+	Japanese=ダリエン聖戦;
+	}
+
+[War Room]
+	{
+	Japanese=作戦室;
+	}
+
+[News and Information]
+	{
+	Japanese=ニュースとお知らせ;
+	}
+
+[Quickplay]
+	{
+	Japanese=クイックプレイ;
+	}
+
+[Boneyards Help]
+	{
+	Japanese=Boneyardsのヘルプ;
+	}
+
+[Search]
+	{
+	Japanese=検索;
+	}
+
+[Help]
+	{
+	Japanese=ヘルプ;
+	}
+
+[Crusades War Room]
+	{
+	Japanese=聖戦の作戦室;
+	}
+
+[Member List]
+	{
+	Japanese=構成員一覧;
+	}
+
+[House Overview]
+	{
+	Japanese=家門の概要;
+	}
+
+[Members Online]
+	{
+	Japanese=オンラインの構成員;
+	}
+
+[Members Pending]
+	{
+	Japanese=承認待ちの構成員;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Japanese=どの家門にも属していません。家門の画面に進むには、既存の家門に加わるか、自分の家門を作る必要があります。;
+	}
+
+[Take me to:]
+	{
+	Japanese=移動先：;
+	}
+
+[Recruitment]
+	{
+	Japanese=加入募集;
+	}
+
+[Lists of Houses]
+	{
+	Japanese=家門の一覧;
+	}
+
+[Help on Houses]
+	{
+	Japanese=家門のヘルプ;
+	}
+
+[Create a House]
+	{
+	Japanese=家門を作る;
+	}
+
+[Search String]
+	{
+	Japanese=検索する文字列;
+	}
+
+[Server]
+	{
+	Japanese=サーバー;
+	}
+
+[Register]
+	{
+	Japanese=登録;
+	}
+
+[Guest Login]
+	{
+	Japanese=ゲストログイン;
+	}
+
+[Allow Persistant Units]
+	{
+	Japanese=ユニットの引き継ぎを許可;
+	}
+
+[Public War Room]
+	{
+	Japanese=公開作戦室;
+	}
+
+[House Information]
+	{
+	Japanese=家門の情報;
+	}
+
+[Territory Details]
+	{
+	Japanese=領地の詳細;
+	}
+
+[Crusades Room]
+	{
+	Japanese=聖戦の間;
+	}
+
+[Crusades Overview]
+	{
+	Japanese=聖戦の概要;
+	}
+
+[Checking Crusade Status...]
+	{
+	Japanese=聖戦の状況を確認中...;
+	}
+
+[Territory Name]
+	{
+	Japanese=領地の名前;
+	}
+
+[Players in Chat:]
+	{
+	Japanese=チャット中の人数：;
+	}
+
+[Games Forming:]
+	{
+	Japanese=募集中のゲーム：;
+	}
+
+[Games in Progress:]
+	{
+	Japanese=進行中のゲーム：;
+	}
+
+[Map Type:]
+	{
+	Japanese=マップ：;
+	}
+
+[Darien History]
+	{
+	Japanese=ダリエンの歴史;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Japanese=ダリエン聖戦から退出します。よろしいですか？;
+	}
+
+[Don't show me this again.]
+	{
+	Japanese=今後は表示しない;
+	}
+
+[Done]
+	{
+	Japanese=完了;
+	}
+
+[People]
+	{
+	Japanese=プレイヤー;
+	}
+
+[Gatherings]
+	{
+	Japanese=集会;
+	}
+
+[Battles]
+	{
+	Japanese=戦闘;
+	}
+
+[Locator]
+	{
+	Japanese=プレイヤー検索;
+	}
+
+[Find Player/Game]
+	{
+	Japanese=プレイヤーやゲームを検索;
+	}
+
+[Create a Gathering]
+	{
+	Japanese=集会を作る;
+	}
+
+[Page a Player]
+	{
+	Japanese=プレイヤーを呼び出す;
+	}
+
+[Play]
+	{
+	Japanese=再生;
+	}
+
+[Pause]
+	{
+	Japanese=一時停止;
+	}
+
+[News Article]
+	{
+	Japanese=ニュース記事;
+	}
+
+[Ladders]
+	{
+	Japanese=ランキング;
+	}
+
+[News]
+	{
+	Japanese=ニュース;
+	}
+
+[Profile]
+	{
+	Japanese=プロフィール;
+	}
+
+[Reply to Page]
+	{
+	Japanese=呼び出しに返信;
+	}
+
+[Contact Info]
+	{
+	Japanese=連絡先;
+	}
+
+[Biography]
+	{
+	Japanese=自己紹介;
+	}
+
+[Edit Registration]
+	{
+	Japanese=登録内容を編集;
+	}
+
+[In Game Pages Ok]
+	{
+	Japanese=ゲーム中の呼び出しを許可;
+	}
+
+[Obscenity Filter On]
+	{
+	Japanese=不適切な言葉を隠す;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Japanese=このサイトで収集した情報は、社内でのみ使用します。Cavedogがお客様の情報を販売したり配布したりすることはありません。;
+	}
+
+[CD Key]
+	{
+	Japanese=CDキー;
+	}
+
+[Boneyardian Update]
+	{
+	Japanese=Boneyardsの更新;
+	}
+
+[Cancel Update]
+	{
+	Japanese=更新をキャンセル;
+	}
+
+[Quick Play]
+	{
+	Japanese=クイックプレイ;
+	}
+
+[Recipient]
+	{
+	Japanese=宛先;
+	}
+
+[Message]
+	{
+	Japanese=メッセージ;
+	}
+
+[Recipient of Message]
+	{
+	Japanese=メッセージの宛先;
+	}
+
+[Message to Send]
+	{
+	Japanese=送信するメッセージ;
+	}
+
+[Page all House Members]
+	{
+	Japanese=家門の全員を呼び出す;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Japanese=アブナーの段丘;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Japanese=9 x 7、4人、32 MB;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Japanese=9 x 7、2-4人、32 MB;
+	}
+
+[adamantine gate]
+	{
+	Japanese=金剛の門;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Japanese=6 x 6、2-4人、32 MB;
+	}
+
+[aibel's seaport]
+	{
+	Japanese=エイベルの港;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Japanese=9 x 9、2-4人、32 MB;
+	}
+
+[alchemist glen]
+	{
+	Japanese=錬金術師の谷;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Japanese=5 x 5、2人、32 MB;
+	}
+
+[arches of zhon]
+	{
+	Japanese=ゾンのアーチ;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Japanese=12 x 10、2-6人、32 MB;
+	}
+
+[barb coast]
+	{
+	Japanese=バーブ海岸;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Japanese=8 x 8、2人、32 MB;
+	}
+
+[bay of mist]
+	{
+	Japanese=霧の湾;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Japanese=14 x 14、2-4人、32 MB;
+	}
+
+[bell toll]
+	{
+	Japanese=弔鐘の関所;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Japanese=10 x 8、2-4人、32 MB;
+	}
+
+[black forest]
+	{
+	Japanese=黒い森;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Japanese=8 x 8、2-4人、32 MB;
+	}
+
+[blood feud]
+	{
+	Japanese=血の抗争;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Japanese=12 x 12、2-5人、32 MB;
+	}
+
+[brandon's woods]
+	{
+	Japanese=ブランドンの森;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Japanese=7 x 7、2-4人、32 MB;
+	}
+
+[burial mound]
+	{
+	Japanese=埋葬塚;
+	}
+
+[caer conlin]
+	{
+	Japanese=カー・コンリン;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Japanese=11 x 11、2-4人、32 MB;
+	}
+
+[canal crossing]
+	{
+	Japanese=運河の交差路;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Japanese=10 x 10、2-4人、32 MB;
+	}
+
+[canal walls]
+	{
+	Japanese=運河の壁;
+	}
+
+[cauldron waters]
+	{
+	Japanese=大釜の水辺;
+	}
+
+[clan village]
+	{
+	Japanese=氏族の村;
+	}
+
+[crab cove]
+	{
+	Japanese=カニの入り江;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Japanese=11 x 7、2-4人、32 MB;
+	}
+
+[crash barrens]
+	{
+	Japanese=難破船の荒れ地;
+	}
+
+[crossings]
+	{
+	Japanese=交差路;
+	}
+
+[cursed temple]
+	{
+	Japanese=呪われた神殿;
+	}
+
+[dancing river]
+	{
+	Japanese=踊る川;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Japanese=9 x 7、2人、32 MB;
+	}
+
+[dan'gel ravine]
+	{
+	Japanese=ダンゲル峡谷;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Japanese=6 x 8、2-4人、32 MB;
+	}
+
+[drake point]
+	{
+	Japanese=ドレイク岬;
+	}
+
+[dreadrock canal]
+	{
+	Japanese=ドレッドロック運河;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Japanese=6 x 4、2人、32 MB;
+	}
+
+[drialia's cliffs]
+	{
+	Japanese=ドリアリアの断崖;
+	}
+
+[dry ring]
+	{
+	Japanese=乾いた環;
+	}
+
+[east kaluen]
+	{
+	Japanese=東カルエン;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Japanese=12 x 12、2-4人、64 MB;
+	}
+
+[edmont's field]
+	{
+	Japanese=エドモントの野;
+	}
+
+[endocott isle]
+	{
+	Japanese=エンドコット島;
+	}
+
+[ensign's lament]
+	{
+	Japanese=少尉の嘆き;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Japanese=12 x 10、2-4人、32 MB;
+	}
+
+[evergreen ridge]
+	{
+	Japanese=常緑の尾根;
+	}
+
+[extinct volcano]
+	{
+	Japanese=死火山;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Japanese=9 x 8、2-4人、32 MB;
+	}
+
+[fallow fields]
+	{
+	Japanese=休耕地;
+	}
+
+[fel doom]
+	{
+	Japanese=フェルの破滅;
+	}
+
+[fey citadel]
+	{
+	Japanese=妖精の城塞;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Japanese=16 x 8、2人または2チーム、64 MB;
+	}
+
+[field of dasanko]
+	{
+	Japanese=ダサンコの野;
+	}
+
+[fire ant field]
+	{
+	Japanese=火蟻の野;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Japanese=9 x 9、2-8人、32 MB;
+	}
+
+[fossil cleft]
+	{
+	Japanese=化石の裂け目;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Japanese=11 x 11、2-8人、32 MB;
+	}
+
+[fountainhead]
+	{
+	Japanese=水源;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Japanese=14 x 14、2-4人、64 MB;
+	}
+
+[four barracks]
+	{
+	Japanese=四つの兵舎;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Japanese=15 x 16、2-4人、32 MB;
+	}
+
+[gaerion wood]
+	{
+	Japanese=ガエリオンの森;
+	}
+
+[ghost shipping]
+	{
+	Japanese=幽霊船の航路;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Japanese=6 x 20、2-4人、32 MB;
+	}
+
+[green island]
+	{
+	Japanese=緑の島;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Japanese=6 x 6、2人、32 MB;
+	}
+
+[greenstone point]
+	{
+	Japanese=緑石岬;
+	}
+
+[greenwater]
+	{
+	Japanese=グリーンウォーター;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Japanese=5 x 4、2-4人、32 MB;
+	}
+
+[grimm farms]
+	{
+	Japanese=グリムの農場;
+	}
+
+[hall of heroes]
+	{
+	Japanese=英雄の間;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Japanese=10 x 11、2-4人、32 MB;
+	}
+
+[hallowed river]
+	{
+	Japanese=聖なる川;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Japanese=6 x 16、2人、32 MB;
+	}
+
+[hanging gardens]
+	{
+	Japanese=空中庭園;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Japanese=8 x 12、2-4人、32 MB;
+	}
+
+[harsh dunes]
+	{
+	Japanese=過酷な砂丘;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Japanese=8 x 10、2-4人、32 MB;
+	}
+
+[highland village]
+	{
+	Japanese=高地の村;
+	}
+
+[hedgemaze]
+	{
+	Japanese=生け垣の迷路;
+	}
+
+[hillspire vista]
+	{
+	Japanese=ヒルスパイアの眺望;
+	}
+
+[human menagerie]
+	{
+	Japanese=人間動物園;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Japanese=7 x 9、2-4人、32 MB;
+	}
+
+[Icy Peaks]
+	{
+	Japanese=氷の峰;
+	}
+
+[ihom coast]
+	{
+	Japanese=イホム海岸;
+	}
+
+[ill fens]
+	{
+	Japanese=病の沼地;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Japanese=12 x 10、2人、32 MB;
+	}
+
+[inclined forest]
+	{
+	Japanese=斜面の森;
+	}
+
+[into the woods]
+	{
+	Japanese=森の中へ;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Japanese=10 x 10、2-8人、32 MB;
+	}
+
+[invasion bluffs]
+	{
+	Japanese=侵攻の断崖;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Japanese=9 x 12、2人、32 MB;
+	}
+
+[inwaari temple]
+	{
+	Japanese=インワーリの神殿;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Japanese=14 x 14、2-7人、64 MB;
+	}
+
+[inzacata]
+	{
+	Japanese=インザカタ;
+	}
+
+[iobar's theatre]
+	{
+	Japanese=アイオバーの劇場;
+	}
+
+[irontaste lake]
+	{
+	Japanese=鉄味の湖;
+	}
+
+[isle of sand]
+	{
+	Japanese=砂の島;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Japanese=9 x 6、2-3人、32 MB;
+	}
+
+[ivy mountains]
+	{
+	Japanese=ツタの山脈;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Japanese=13 x 13、2-4人、32 MB;
+	}
+
+[jungle adventure]
+	{
+	Japanese=密林の冒険;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Japanese=15 x 15、2-4人、64 MB;
+	}
+
+[jungle hunt]
+	{
+	Japanese=密林の狩り;
+	}
+
+[jungle island]
+	{
+	Japanese=密林の島;
+	}
+
+[kandran moat]
+	{
+	Japanese=カンドランの堀;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Japanese=12 x 12、2-4人、32 MB;
+	}
+
+[kraken temple]
+	{
+	Japanese=クラーケンの神殿;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Japanese=7 x 6、2-4人、32 MB;
+	}
+
+[lantern district]
+	{
+	Japanese=ランタン地区;
+	}
+
+[lieber's project]
+	{
+	Japanese=リーバーの計画;
+	}
+
+[living wastes]
+	{
+	Japanese=生ける荒れ地;
+	}
+
+[lobster manor]
+	{
+	Japanese=ロブスター荘;
+	}
+
+[loch brynn]
+	{
+	Japanese=ブリン湖;
+	}
+
+[long canal]
+	{
+	Japanese=長い運河;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Japanese=7 x 18、2-6人、32 MB;
+	}
+
+[lost river valley]
+	{
+	Japanese=失われた川の谷;
+	}
+
+[mana quarry]
+	{
+	Japanese=マナの採石場;
+	}
+
+[manorhome]
+	{
+	Japanese=荘園の里;
+	}
+
+[marina largo]
+	{
+	Japanese=マリーナ・ラルゴ;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Japanese=16 x 9、2-4人、32 MB;
+	}
+
+[marlok bay]
+	{
+	Japanese=マーロック湾;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Japanese=15 x 15、2-4人、32 MB;
+	}
+
+[mateo grasslands]
+	{
+	Japanese=マテオの草原;
+	}
+
+[m'hari outskirts]
+	{
+	Japanese=ムハリ郊外;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Japanese=10 x 12、2-4人、64 MB;
+	}
+
+[mithril run]
+	{
+	Japanese=ミスリルの谷;
+	}
+
+[mogrium mound]
+	{
+	Japanese=モグリウムの丘;
+	}
+
+[mountain madness]
+	{
+	Japanese=山岳の狂気;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Japanese=14 x 14、2-6人、32 MB;
+	}
+
+[mountain temple]
+	{
+	Japanese=山の神殿;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Japanese=8 x 8、2-8人、32 MB;
+	}
+
+[mud fern lakes]
+	{
+	Japanese=泥シダの湖;
+	}
+
+[mukiltrom valley]
+	{
+	Japanese=ムキルトロムの谷;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Japanese=6 x 10、2-4人、32 MB;
+	}
+
+[narmer harbor]
+	{
+	Japanese=ナルメル港;
+	}
+
+[navigator island]
+	{
+	Japanese=航海者の島;
+	}
+
+[neegam's pass]
+	{
+	Japanese=ニーガムの峠;
+	}
+
+[new hindigal]
+	{
+	Japanese=ニュー・ヒンディガル;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Japanese=12 x 13、2-4人、32 MB;
+	}
+
+[oggin landing]
+	{
+	Japanese=オギンの上陸地;
+	}
+
+[oldhenge]
+	{
+	Japanese=オールドヘンジ;
+	}
+
+[oracle at pentus]
+	{
+	Japanese=ペンタスの神託所;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Japanese=11 x 11、2-5人、32 MB;
+	}
+
+[orc rocks]
+	{
+	Japanese=オークの岩場;
+	}
+
+[overseer island]
+	{
+	Japanese=監督官の島;
+	}
+
+[overseer plateau]
+	{
+	Japanese=監督官の台地;
+	}
+
+[parched sea]
+	{
+	Japanese=干上がった海;
+	}
+
+[path of pardu]
+	{
+	Japanese=パルドゥの道;
+	}
+
+[peasant grove]
+	{
+	Japanese=農民の木立;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Japanese=10 x 10、2-4人、64 MB;
+	}
+
+[peninsular vina]
+	{
+	Japanese=ヴィナ半島;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Japanese=10 x 14、2-6人、32 MB;
+	}
+
+[peream land]
+	{
+	Japanese=ペレアムの地;
+	}
+
+[phantom crest]
+	{
+	Japanese=幻影の峰;
+	}
+
+[plateau aerinarr]
+	{
+	Japanese=エアリナー台地;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Japanese=10 x 8、2-3人、32 MB;
+	}
+
+[precipices]
+	{
+	Japanese=断崖絶壁;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Japanese=8 x 6、2-4人、32 MB;
+	}
+
+[qinzi plazas]
+	{
+	Japanese=チンジの広場;
+	}
+
+[quartz springs]
+	{
+	Japanese=水晶の泉;
+	}
+
+[red rivers]
+	{
+	Japanese=赤い川;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Japanese=12 x 12、2-6人、32 MB;
+	}
+
+[riverfork wood]
+	{
+	Japanese=川の分かれる森;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Japanese=7 x 7、2人、32 MB;
+	}
+
+[riverlook]
+	{
+	Japanese=川を望む地;
+	}
+
+[robber road]
+	{
+	Japanese=追いはぎの道;
+	}
+
+[rump's roost]
+	{
+	Japanese=ランプのねぐら;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Japanese=11 x 8、2-6人、32 MB;
+	}
+
+[rynn's valley]
+	{
+	Japanese=リンの谷;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Japanese=15 x 6、2人、32 MB;
+	}
+
+[salt pillars]
+	{
+	Japanese=塩の柱;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Japanese=10 x 6、2人、32 MB;
+	}
+
+[sandy shore]
+	{
+	Japanese=砂の岸辺;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Japanese=8 x 5、2人、32 MB;
+	}
+
+[sardonic isles]
+	{
+	Japanese=冷笑の諸島;
+	}
+
+[savage isle]
+	{
+	Japanese=野蛮の島;
+	}
+
+[scribe's slough]
+	{
+	Japanese=書記の沼;
+	}
+
+[sea castle]
+	{
+	Japanese=海の城;
+	}
+
+[sea snake]
+	{
+	Japanese=海の蛇;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Japanese=15 x 15、2-6人、32 MB;
+	}
+
+[seas of flame]
+	{
+	Japanese=炎の海;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Japanese=9 x 10、2-4人、32 MB;
+	}
+
+[seygon canal]
+	{
+	Japanese=セイゴン運河;
+	}
+
+[shiaugh lakes]
+	{
+	Japanese=シアウの湖沼;
+	}
+
+[shifting sands]
+	{
+	Japanese=流れる砂;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Japanese=5 x 7、2人、32 MB;
+	}
+
+[sinibad's cove]
+	{
+	Japanese=シニバッドの入り江;
+	}
+
+[siren rocks]
+	{
+	Japanese=セイレーンの岩;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Japanese=14 x 12、2-5人、32 MB;
+	}
+
+[slaver den]
+	{
+	Japanese=奴隷商人の巣窟;
+	}
+
+[soulspit]
+	{
+	Japanese=魂吐きの崖;
+	}
+
+[sparkly bay]
+	{
+	Japanese=きらめく湾;
+	}
+
+[spectre keep]
+	{
+	Japanese=亡霊の砦;
+	}
+
+[still lake]
+	{
+	Japanese=静寂の湖;
+	}
+
+[stone baths]
+	{
+	Japanese=巨人の水浴び場;
+	}
+
+[streets of pain]
+	{
+	Japanese=苦痛の街路;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Japanese=4 x 7、2人、32 MB;
+	}
+
+[syphon channels]
+	{
+	Japanese=サイフォン水路;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Japanese=16 x 16、2-6人、64 MB;
+	}
+
+[talgath's toll]
+	{
+	Japanese=タルガスの関所;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Japanese=9 x 8、2-6人、32 MB;
+	}
+
+[tartaglia narrows]
+	{
+	Japanese=タルタリア水道;
+	}
+
+[tarza's river]
+	{
+	Japanese=タルザの川;
+	}
+
+[temple of blood]
+	{
+	Japanese=血の神殿;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Japanese=シナリオ付き、マルチプレイ専用;
+	}
+
+[tenfinger road]
+	{
+	Japanese=テンフィンガー街道;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Japanese=12 x 9、2-4人、32 MB;
+	}
+
+[terror hamlet]
+	{
+	Japanese=恐怖の村;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Japanese=7 x 7、2-4人、64 MB;
+	}
+
+[terror town]
+	{
+	Japanese=恐怖の町;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Japanese=9 x 9、2-4人、96 MB;
+	}
+
+[the glavnos]
+	{
+	Japanese=グラヴノス;
+	}
+
+[the lochs]
+	{
+	Japanese=湖水地方;
+	}
+
+[the magic knot]
+	{
+	Japanese=魔法の結び目;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Japanese=5 x 5、2-4人、32 MB;
+	}
+
+[the muldoons]
+	{
+	Japanese=マルドゥーン諸島;
+	}
+
+[the quandary]
+	{
+	Japanese=窮地;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Japanese=14 x 10、2-3人、32 MB;
+	}
+
+[the sea wood]
+	{
+	Japanese=海の森;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Japanese=10 x 8、2-5人、32 MB;
+	}
+
+[the vault]
+	{
+	Japanese=宝物庫;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Japanese=7 x 10、2人、32 MB;
+	}
+
+[theatre of cruelty]
+	{
+	Japanese=残酷劇場;
+	}
+
+[thorn boscage]
+	{
+	Japanese=茨の茂み;
+	}
+
+[three jewels]
+	{
+	Japanese=三つの宝石;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Japanese=20 x 20、2-4人、32 MB;
+	}
+
+[toad river]
+	{
+	Japanese=ヒキガエルの川;
+	}
+
+[treehenge]
+	{
+	Japanese=ツリーヘンジ;
+	}
+
+[tribal shores]
+	{
+	Japanese=部族の岸辺;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Japanese=10 x 12、2-4人、32 MB;
+	}
+
+[tribelands]
+	{
+	Japanese=部族の地;
+	}
+
+[troubled waters]
+	{
+	Japanese=波乱の水域;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Japanese=5 x 4、2人、32 MB;
+	}
+
+[twisted grove]
+	{
+	Japanese=ねじれた木立;
+	}
+
+[twitching rock]
+	{
+	Japanese=震える岩;
+	}
+
+[two sins]
+	{
+	Japanese=ふたつの罪;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Japanese=9 x 13、2人、32 MB;
+	}
+
+[ulasem]
+	{
+	Japanese=ウラセム;
+	}
+
+[unholy purpose]
+	{
+	Japanese=不浄なる目的;
+	}
+
+[urban riverside]
+	{
+	Japanese=川辺の町;
+	}
+
+[valysia city]
+	{
+	Japanese=ヴァリシアの都;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Japanese=15 x 15、2-8人、96 MB;
+	}
+
+[verdun cliffs]
+	{
+	Japanese=ヴェルダンの断崖;
+	}
+
+[volcanic isles]
+	{
+	Japanese=火山諸島;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Japanese=16 x 16、2人、32 MB;
+	}
+
+[volcanic stone]
+	{
+	Japanese=火山岩;
+	}
+
+[voyager isles]
+	{
+	Japanese=旅人の諸島;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Japanese=15 x 15、2人、32 MB;
+	}
+
+[walls of carin vel]
+	{
+	Japanese=カリン・ヴェルの城壁;
+	}
+
+[walls of elam]
+	{
+	Japanese=エラムの城壁;
+	}
+
+[waterworks]
+	{
+	Japanese=水道施設;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Japanese=18 x 4、2人、32 MB;
+	}
+
+[whispering wood]
+	{
+	Japanese=ささやきの森;
+	}
+
+[windswept isle]
+	{
+	Japanese=風吹きすさぶ島;
+	}
+
+[worm wood]
+	{
+	Japanese=虫の森;
+	}
+
+[yew wood]
+	{
+	Japanese=イチイの森;
+	}
+
+[zhon highlands]
+	{
+	Japanese=ゾン高地;
+	}
+
+[zhorl valley]
+	{
+	Japanese=ゾールの谷;
+	}
+
+[zirra channel]
+	{
+	Japanese=ジラ海峡;
+	}
+
+[living dead]
+	{
+	Japanese=生ける屍;
+	}
+
+[trick or treat]
+	{
+	Japanese=トリック・オア・トリート;
+	}
+
+[home cookin']
+	{
+	Japanese=家庭の味;
+	}
+
+[pilgrims' passage]
+	{
+	Japanese=巡礼者の道;
+	}
+
+[black heart jungle]
+	{
+	Japanese=黒き心臓の密林;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Japanese=10 x 10、8人、32 MB;
+	}
+
+[blood and roses]
+	{
+	Japanese=血と薔薇;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Japanese=16 x 17、4人、32 MB;
+	}
+
+[crusader's keep]
+	{
+	Japanese=聖戦士の砦;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Japanese=15 x 13、6人、32 MB;
+	}
+
+[eye of belial]
+	{
+	Japanese=ベリアルの眼;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Japanese=11 x 11、4人、32 MB;
+	}
+
+[gemini run]
+	{
+	Japanese=双子の道;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Japanese=10 x 10、4人、32 MB;
+	}
+
+[haunted waterworks]
+	{
+	Japanese=呪われた水道施設;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Japanese=12 x 12、6人、32 MB;
+	}
+
+[islands of the mer warrior]
+	{
+	Japanese=人魚の戦士の島々;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Japanese=13 x 13、5人、64 MB;
+	}
+
+[isle of palms]
+	{
+	Japanese=椰子の島;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Japanese=10 x 10、2人、32 MB;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Japanese=チュモニワナキリヤ湖;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Japanese=15 x 15、5人、64 MB;
+	}
+
+[lost lake]
+	{
+	Japanese=失われた湖;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Japanese=10 x 10、3人、32 MB;
+	}
+
+[no zhonian is an island]
+	{
+	Japanese=ゾン人は孤島にあらず;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Japanese=12 x 12、4人、64 MB;
+	}
+
+[nobia's temple]
+	{
+	Japanese=ノビアの神殿;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Japanese=12 x 12、4人、32 MB;
+	}
+
+[rival hill]
+	{
+	Japanese=宿敵の丘;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Japanese=8 x 8、2人、32 MB;
+	}
+
+[sand river plain]
+	{
+	Japanese=砂の川の平原;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Japanese=14 x 14、8人、16 MB;
+	}
+
+[the gardens of atys]
+	{
+	Japanese=アティスの庭園;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Japanese=11 x 11、6人、16 MB;
+	}
+
+[ulasem arena]
+	{
+	Japanese=ウラセム闘技場;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Japanese=20 x 20、8人、32 MB;
+	}
+
+[whisper hills pass]
+	{
+	Japanese=ささやきの丘の峠;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Japanese=10 x 7、4人、16 MB;
+	}
+
+[theion's island]
+	{
+	Japanese=セイオンの島;
+	}
+
+[yaviza]
+	{
+	Japanese=ヤヴィザ;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Japanese=11 x 11、3人、32 MB;
+	}
+
+[moka's fingers]
+	{
+	Japanese=モカの指;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Japanese=14 x 14、5人、32 MB;
+	}
+
+[alkhest quadrille]
+	{
+	Japanese=アルケストのカドリーユ;
+	}
+
+[dinfrost pass]
+	{
+	Japanese=ディンフロスト峠;
+	}
+
+[the drafis bridge]
+	{
+	Japanese=ドラフィスの橋;
+	}
+
+[kaf's pit]
+	{
+	Japanese=カフの穴;
+	}
+
+[rift of grief]
+	{
+	Japanese=悲嘆の裂け目;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Japanese=15 x 15、4人、32 MB;
+	}
+
+[angvir's maze]
+	{
+	Japanese=アングヴィルの迷路;
+	}
+
+[athri cay]
+	{
+	Japanese=アスリの小島;
+	}
+
+[cairbray coast landing]
+	{
+	Japanese=ケアブレイ海岸の上陸;
+	}
+
+[castle]
+	{
+	Japanese=城;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Japanese=17 x 17、8人、128 MB;
+	}
+
+[fortresses of laingen]
+	{
+	Japanese=ラインゲンの要塞;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Japanese=12 x 12、3人、64 MB;
+	}
+
+[frey river plain]
+	{
+	Japanese=フレイ川の平原;
+	}
+
+[ground war]
+	{
+	Japanese=地上戦;
+	}
+
+[iapur narrows]
+	{
+	Japanese=イアプル水道;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Japanese=16 x 4、3人、32 MB;
+	}
+
+[increasing strength]
+	{
+	Japanese=高まる力;
+	}
+
+[inner circle]
+	{
+	Japanese=内なる輪;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Japanese=6 x 6、4人、32 MB;
+	}
+
+[king of the hill]
+	{
+	Japanese=丘の王;
+	}
+
+[Multiplayer scripted map]
+	{
+	Japanese=シナリオ付き、マルチプレイ専用;
+	}
+
+[lake ferrix_jm]
+	{
+	Japanese=フェリックス湖;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Japanese=15 x 12、8人、64 MB;
+	}
+
+[lake lokken]
+	{
+	Japanese=ロッケン湖;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Japanese=15 x 15、4人、64 MB;
+	}
+
+[ladron's tarn]
+	{
+	Japanese=ラドロンの湖;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Japanese=14 x 10、8人、64 MB;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Japanese=レルンの森の湖;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Japanese=12 x 8、6人、32 MB;
+	}
+
+[meredoc keys_jm]
+	{
+	Japanese=メレドックの小島群;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Japanese=6 x 13、5人、32 MB;
+	}
+
+[muntil's ford guard]
+	{
+	Japanese=マンティルの浅瀬の守り;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Japanese=11 x 7、6人、32 MB;
+	}
+
+[per mare per terras]
+	{
+	Japanese=海を越え陸を越え;
+	}
+
+[riparian conflict]
+	{
+	Japanese=川辺の争い;
+	}
+
+[savannah hunt]
+	{
+	Japanese=サバンナの狩り;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Japanese=シナリオ付き、マルチプレイ専用;
+	}
+
+[sea dragon spine]
+	{
+	Japanese=海竜の背骨;
+	}
+
+[sewers of elam]
+	{
+	Japanese=エラムの下水道;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Japanese=8 x 8、8人、32 MB;
+	}
+
+[tarosian plain]
+	{
+	Japanese=タロスの平原;
+	}
+
+[the old riverbed]
+	{
+	Japanese=古い川床;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Japanese=6 x 6、3人、32 MB;
+	}
+
+[threesacharm]
+	{
+	Japanese=三度目の正直;
+	}
+
+[two castles]
+	{
+	Japanese=ふたつの城;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Japanese=12 x 12、2人、32 MB;
+	}
+
+[ulin's folly]
+	{
+	Japanese=ウリンの愚行;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Japanese=12 x 10、3人、64 MB;
+	}
+
+[varro passage]
+	{
+	Japanese=ヴァロ水路;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Japanese=シナリオ付き、マルチプレイ専用;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Japanese=10 x 10、4人、32 MB;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Japanese=10 x 10、4人、32 MB;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Japanese=10 x 10、8人、32 MB;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Japanese=16 x 17、4人、32 MB;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Japanese=15 x 13、6人、32 MB;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Japanese=11 x 11、4人、32 MB;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Japanese=10 x 10、2-4人、32 MB;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Japanese=12 x 12、2-6人、32 MB;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Japanese=13 x 13、4人、64 MB;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Japanese=10 x 10、2人、32 MB;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Japanese=15 x 15、4人、32 MB;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Japanese=10 x 10、3人、32 MB;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Japanese=12 x 12、2-4人、64 MB;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Japanese=12 x 12、4人、32 MB;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Japanese=15 x 15、4人、32 MB;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Japanese=8 x 8、2人、32 MB;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Japanese=14 x 14、2-8人、16 MB;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Japanese=11 x 11、6人、16 MB;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Japanese=20 x 20、8人、128 MB;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Japanese=10 x 7、2-4人、16 MB;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Japanese=8 x 9、2-4人、32 MB;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Japanese=14 x 14、2-8人、64 MB;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Japanese=12 x 16、2-7人、32 MB;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Japanese=14 x 14、2-8人、32 MB;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Japanese=12 x 14、2-4人、32 MB;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Japanese=14 x 12、2-5人、32 MB;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Japanese=6 x 10、2人、32 MB;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Japanese=18 x 4、2人、32 MB;
+	}

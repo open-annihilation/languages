@@ -548,3 +548,48 @@ Caps Lock, F1–F12 and Win stay Latin. The rest:
 - Keys: ブレインラボの一時停止, 1ティック進める (as photo mode's Step a tick),
   ブレインラボのパネル, 次の席の視点, 前の席の視点, ブレインラボのマップ全体,
   ブレインラボの描画, ブレインラボのエディター, 再読み込み; descriptions end in `。`.
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+Japanese words. The voice is fantasy war. The screens and messages keep the
+pack's です・ます; the briefings give orders with 〜せよ and tell the rest in
+だ・である; the maps' stories are told in だ・である; units and buildings are
+plain nouns.
+
+- **Sides:** アラモン, タロス, ヴェルナ, ゾン, クレオン; ダリエン. ヴェルナ is
+  Veruna, short for the narrow columns.
+- **People:** エルシン, キレンナ, ティルシャ, ロッケン, 賢者 (the Sage); ジョレス,
+  エメン, アイラ, ブリアシュ卿, ダーンヘスト卿 (若君 for the Lordling),
+  レイマー男爵, ドゥマ・ゴー, ミラジ・ヘケト, ソラン・リックス, ヘラグリン. Lord after
+  a name is 卿, Baron 男爵, Baroness 女男爵.
+- **Gods:** アヌ, ベリアル, リール, タンムズ, ガラカイウス.
+- **Places:** アビアド, ロソル, シェケレシュ, ザクム, エラム, ナルメル, ムハリ,
+  カオラ, クヴェラ, カルエン, ペレアム, レンドラ, テシュの心臓, ウリンの指.
+  カンドラン for the Kandrans.
+- **Mana:** マナ; Lodestone マナ石, Divine Lodestone 聖なるマナ石, Sacred Stone
+  聖地の石, sacred site 聖地.
+- **Making:** 創造 for units and buildings by magic; 召喚 for soldiers; 建てる
+  or 築く where hands build. Intangible Mass 無形の塊.
+- **Monarch** 君主, Monarch Expendable 君主なしで続行. **Crusades** 聖戦,
+  Darien Crusades ダリエン聖戦. The Iron Plague 鉄の疫病, The Book of Darien
+  ダリエンの書. "Book of" before a player's name is 冒険の書.
+- **The Boneyards** stays; House 家門, House Creed 家訓, War Room 作戦室,
+  Gathering 集会, Order of Honor 名誉騎士団, Council of Terror 恐怖評議会,
+  Territory 領地, page 呼び出し. Novice, Seasoned, Expert: 初心者, 熟練者, 達人.
+- **Buildings:** Keep 砦, Stronghold 要塞, Citadel 城塞, Bastion 稜堡, Castle 城,
+  Barracks 兵舎, Cabal 邪教の館, Abyss 奈落, Enclave 神域, Sea Fort 海堡, Watch
+  Tower 監視塔, Guard Tower 防衛塔, Floating Tower 水上塔, Navy Yard 海軍工廠.
+  A gate is 開門 or 閉門; Clear is 撤去.
+- **Mages and priests:** 魔術師, never 魔法使い: 弓の魔術師, 建築の魔術師,
+  炎の魔術師, 心の魔術師, 魔術師の塔; 侍祭, 司祭, 女司祭, 闇の司祭, 漆黒の司祭.
+- **Beasts and their masters:** 獣使い (Handler), 獣の調教師 (Tamer), 獣王 (Lord),
+  獣騎兵 (Rider); ロック鳥, ドレイク, オルム, 貪食獣 (Devourer), 火吹き獣 (Fire
+  Spout).
+- **Unit names** have at most 31 bytes, ten characters and one more byte.
+- **What a unit leaves:** の死体 of a person, の死骸 of a beast; 石化した and
+  凍りついた before the unit's name.
+- **A map's size** is `6 x 6、2-4人、32 MB`, in the Crusades followed by
+  `、ダリエン聖戦マップ。` and the story.
+- **Narrow captions:** the Ready mark is 済. The big first letter of Chapter is
+  チ and the rest ャプター. The columns of the game list are 人数, 地形, 視界.
