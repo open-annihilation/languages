@@ -708,8 +708,8 @@ song, where a child is spoken to. Must is ter de (tem de sobreviver).
 - **Monarch** monarca (o or a, by the person). **Crusades** Cruzadas, Darien
   Crusades Cruzadas de Darien. The Iron Plague A Praga de Ferro, The Book of
   Darien O Livro de Darien; a player's Book of is Livro de.
-- **The Boneyards** stays, with os (Sair dos Boneyards); House casa, House
-  Creed Credo da casa, War Room Sala de guerra, Gathering reunião, Order of
+- **The Boneyards** stays, masculine singular in Kingdoms' own texts (Sair do
+  Boneyards); House casa, House Creed Credo da casa, War Room Sala de guerra, Gathering reunião, Order of
   Honor Ordem da Honra, Council of Terror Conselho do Terror, Territory
   território, page chamada, chamar. Novice, Seasoned, Expert: Novato,
   Experiente, Perito.
@@ -753,3 +753,23 @@ song, where a child is spoken to. Must is ter de (tem de sobreviver).
 - **Narrow captions:** Unid. for the units' columns, Eq. 1 to Eq. 4, Jogad.:,
   Tempo texto, Linhas texto, Vol. música, Vol. unidades, Resolução for Screen
   Size, Negar todos for Reject All, Palavra-passe (opc.).
+- **The War Room's words:** login entrar, entrada; user name nome de jogador; Whisper
+  sussurrar, Whisper Lock and UnLock Fixar and Soltar sussurro; Mute
+  silenciar; Boot expulsar, Reject recusar; frequency frequência; Ladder
+  classificação; rank posto; Set Champion and Set Leader Nomear campeão and
+  Nomear líder; Pledge Fealty Jurar lealdade; crest brasão; affiliation
+  (Honor or Terror) fação, since lado is Aramon's or Taros's; Contested Em
+  disputa; Debriefing Pós-batalha; Quick Play Partida rápida.
+- **Network messages:** the peer is o outro jogador, "this machine" este
+  computador, the starting commander o monarca inicial.
+- **A unit's name** is drawn whole however long it is. A short one still reads
+  better on a button.
+
+## Words for two games
+
+- **the developer** (of a game) a produtora; graphics pack pacote de gráficos;
+  shader shader, masculine; tileset tileset; a latched key tecla fixada, its label etiqueta;
+  hardware cursor cursor por hardware; speech fala; disk image imagem de disco;
+  the check that a person downloads verificação.
+- **Kingdoms** alone, the game, takes no article (de Kingdoms, em Kingdoms), but for o próprio Kingdoms. Total
+  Annihilation: Kingdoms and TA: Kingdoms as written.

@@ -20371,3 +20371,2402 @@
 	{
 	pt-PT=será expulso em %d segundos;
 	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	pt-PT=Repor predefinições;
+	}
+
+[More maps…]
+	{
+	pt-PT=Mais mapas…;
+	}
+
+[Sound]
+	{
+	pt-PT=Som;
+	}
+
+[Left-click orders]
+	{
+	pt-PT=Ordens com o clique esquerdo;
+	}
+
+[Open Annihilation settings]
+	{
+	pt-PT=Definições do Open Annihilation;
+	}
+
+// The graphics settings and what they say of the renderer in use.
+
+[A zoomed-out view looks smooth.]
+	{
+	pt-PT=A imagem afastada fica suave.;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	pt-PT=As aeronaves projetam sombras mais suaves, que nunca cobrem uma unidade nem uma árvore. Requer o 3D completo.;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	pt-PT=Para além do Limite de zoom, as unidades aparecem como pontos na cor do jogador.;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	pt-PT=Pontos abaixo do tamanho normal. Mais perto, as unidades são desenhadas como modelos.;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	pt-PT=Pontos abaixo do dobro do tamanho normal. Mais perto, as unidades são desenhadas como modelos.;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	pt-PT=O 3D completo não conseguiu posicionar modelos nesta placa gráfica, pelo que agora é o processador a posicioná-los quando a vista é rodada. Pode tentar novamente em Gráficos, nas definições do OA.;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	pt-PT=O 3D completo não conseguiu usar esta placa gráfica para uma vista rodada, pelo que não é possível rodar a vista. Pode tentar novamente em Gráficos, nas definições do OA.;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	pt-PT=3D completo em uso: o processador posiciona os modelos.;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	pt-PT=3D completo em uso: aqui não é possível rodar a vista.;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	pt-PT=3D completo: a placa gráfica desenha o campo de batalha.;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	pt-PT=Hardware 2D em uso. Afastada, a imagem fica mais áspera.;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	pt-PT=O Hardware 2D fica mais uniforme numa janela grande.;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	pt-PT=Hardware 2D: a placa gráfica dimensiona a imagem.;
+	}
+
+[Hardware cursor]
+	{
+	pt-PT=Cursor por hardware;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	pt-PT=A intensidade do brilho dos destroços recentes. 100% é o normal, 200% o máximo.;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	pt-PT=A intensidade do brilho do jato do nanotorno enquanto constrói. 100% é o normal, 200% o máximo.;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	pt-PT=A nitidez do reflexo dos navios na água. 100% é o normal, 200% o máximo.;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	pt-PT=Quanto o ar quente faz a imagem tremular. 100% é o normal, 200% o máximo.;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	pt-PT=A força da espuma que corre para a margem. 100% é o normal, 200% o máximo.;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	pt-PT=A intensidade com que os disparos iluminam o chão com a sua própria cor. 100% é o normal, 200% o máximo.;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	pt-PT=A força com que as ondas e as ondulações movem a água. 100% é o normal, 200% o máximo.;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	pt-PT=A intensidade com que a água tinge e ilumina o que está debaixo dela. 100% é o normal, 200% o máximo.;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	pt-PT=O 3D legado é agora o 3D completo, que desenha tudo o que o 3D legado desenhava. Pode escolher outro renderizador em Gráficos, nas definições do OA.;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	pt-PT=Os menus e painéis ficam uniformes em qualquer tamanho de janela.;
+	}
+
+[Needs Full 3D]
+	{
+	pt-PT=Requer o 3D completo;
+	}
+
+[Off or Basic]
+	{
+	pt-PT=Desligado ou Básico;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	pt-PT=Neste computador, fica igual ao Software.;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	pt-PT=Os painéis e a imagem aproximada ficam uniformes.;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	pt-PT=A imagem fica uniforme, e suave quando afastada.;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	pt-PT=O sistema desenha o cursor do jogo como o seu próprio ponteiro, no tamanho original. Desligado, é o jogo que o desenha.;
+	}
+
+[This lasts until you close the game.]
+	{
+	pt-PT=Isto mantém-se até fechar o jogo.;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	pt-PT=Rode e incline a vista para lá dos ângulos para os quais as imagens do jogo foram desenhadas.;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	pt-PT=Rodar a vista exige um suporte gráfico que este computador não tem.;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	pt-PT=As unidades distantes são desenhadas por completo. Ligado, são desenhadas de forma mais simples, para que as grandes batalhas do Modo melhorado corram mais depressa.;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	pt-PT=As unidades distantes são desenhadas de forma mais simples, para que as grandes batalhas do Modo melhorado corram mais depressa. Ficam com um aspeto um pouco diferente.;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	pt-PT=Funciona em 3D: a placa gráfica desenha a imagem mais fina para contornos mais suaves.;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	pt-PT=Afasta até 1/6 do tamanho normal com um renderizador 3D, ou até 1/2 sem ele.;
+	}
+
+// Graphics packs and shaders: the settings' rows, and what installing one says.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	pt-PT=Outra cópia do Open Annihilation está a alterar a sua pasta Graphics. Tente novamente quando terminar.;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	pt-PT=Outra cópia do Open Annihilation está a alterar a sua pasta Shaders.;
+	}
+
+[Check oashader.yaml.]
+	{
+	pt-PT=Verifique oashader.yaml.;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	pt-PT=PACOTE DE GRÁFICOS INSTALADO;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	pt-PT=PACOTE DE GRÁFICOS NÃO INSTALADO;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	pt-PT=PACOTE DE GRÁFICOS ATUALIZADO;
+	}
+
+[GRAPHICS PACKS]
+	{
+	pt-PT=PACOTES DE GRÁFICOS;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	pt-PT=INSTALAR PACOTE DE GRÁFICOS;
+	}
+
+[INSTALL SHADER]
+	{
+	pt-PT=INSTALAR SHADER;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	pt-PT=A INSTALAR PACOTE DE GRÁFICOS;
+	}
+
+[INSTALLING SHADER]
+	{
+	pt-PT=A INSTALAR SHADER;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	pt-PT=Pretende instalar o pacote de gráficos {name} {version}?;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	pt-PT=Pretende instalar o shader {name} {version}?;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	pt-PT=Contém mais de {limit} pastas, mais do que um pacote de gráficos pode ter.;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	pt-PT=Não contém oagfx.yaml na raiz, nem numa única pasta na raiz.;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	pt-PT=Requer {size} livres, e o disco da sua pasta Graphics tem {free}.;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	pt-PT=Depois de extraído, passa de {packed} para {size}, muito mais do que os ficheiros de um pacote de gráficos ocupam.;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	pt-PT=Depois de extraído, ocupa {size}, mais do que os {limit} que um pacote de gráficos pode ocupar.;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	pt-PT=O respetivo oagfx.yaml tem erros:;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	pt-PT=O respetivo oagfx.yaml tem mais de 8 MiB.;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	pt-PT=Nenhum pacote de gráficos instalado nem disponível para este jogo.;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	pt-PT=Só oashader.yaml e o respetivo ficheiro de código pertencem ao pacote. Remova {file}.;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	pt-PT=REINSTALAR PACOTE DE GRÁFICOS;
+	}
+
+[REINSTALL SHADER]
+	{
+	pt-PT=REINSTALAR SHADER;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	pt-PT=SUBSTITUIR PACOTE DE GRÁFICOS;
+	}
+
+[REPLACE SHADER]
+	{
+	pt-PT=SUBSTITUIR SHADER;
+	}
+
+[SHADER INSTALLED]
+	{
+	pt-PT=SHADER INSTALADO;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	pt-PT=SHADER NÃO INSTALADO;
+	}
+
+[SHADER UPDATED]
+	{
+	pt-PT=SHADER ATUALIZADO;
+	}
+
+[Search graphics packs]
+	{
+	pt-PT=Pesquisar pacotes de gráficos;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	pt-PT=A pasta {name} não contém este pacote de gráficos. É deixada como está.;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	pt-PT=A pasta {name} não contém este shader. É deixada como está.;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	pt-PT=O pacote refere {name}, mas não contém esse ficheiro.;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	pt-PT=O pacote contém {name}, fora dos ficheiros que um pacote de gráficos pode ter.;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	pt-PT=O pacote precisa de oashader.yaml na raiz ou dentro de uma única pasta na raiz.;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	pt-PT=O shader mudou durante a instalação. Abra o ficheiro novamente.;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	pt-PT=O manifesto do shader tem mais de 64 KiB.;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	pt-PT=O pacote do shader é demasiado grande para extrair.;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	pt-PT=Não há espaço suficiente no disco da sua pasta Shaders.;
+	}
+
+[This pack has problems:]
+	{
+	pt-PT=Este pacote tem problemas:;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	pt-PT=Este shader precisa da expansão {name}.;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	pt-PT=ATUALIZAR PACOTE DE GRÁFICOS;
+	}
+
+[UPDATE SHADER]
+	{
+	pt-PT=ATUALIZAR SHADER;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	pt-PT=A sua pasta Graphics mudou enquanto este pacote de gráficos era instalado. Nada foi alterado. Abra o ficheiro novamente.;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	pt-PT=A sua pasta Graphics não tem um nome de pasta livre para ele.;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	pt-PT=A sua pasta Shaders não tem um nome de pasta livre para ele.;
+	}
+
+[{count} graphics pack]
+	{
+	pt-PT={count} pacote de gráficos;
+	}
+
+[{count} graphics packs]
+	{
+	pt-PT={count} pacotes de gráficos;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	pt-PT={name} está instalado. Altera a forma como as unidades são desenhadas. Não altera o jogo.;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	pt-PT={title} {version} já está instalado. Pretende instalar novamente os seus ficheiros a partir de {file}?;
+	}
+
+// The Library: packages, registries, downloads and updates.
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	pt-PT=Um número aleatório, criado quando transfere algo pela primeira vez. Cada site de onde transfere recebe o seu, e só quando transfere desse site. Desligue-o em Definições e o OA esquece-o, e as transferências desse site param.;
+	}
+
+[Add another…]
+	{
+	pt-PT=Adicionar outro…;
+	}
+
+[Add mirror]
+	{
+	pt-PT=Adicionar espelho;
+	}
+
+[Add registry]
+	{
+	pt-PT=Adicionar repositório;
+	}
+
+[Address]
+	{
+	pt-PT=Endereço;
+	}
+
+[Check]
+	{
+	pt-PT=Verificar;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	pt-PT=A procurar uma versão mais recente do Open Annihilation…;
+	}
+
+[Couldn't reach]
+	{
+	pt-PT=Inacessível;
+	}
+
+[Demo downloads are off.]
+	{
+	pt-PT=As transferências de demos estão desligadas.;
+	}
+
+[Download cancelled.]
+	{
+	pt-PT=Transferência cancelada.;
+	}
+
+[Downloads and updates]
+	{
+	pt-PT=Transferências e atualizações;
+	}
+
+[Everything is up to date.]
+	{
+	pt-PT=Tudo está atualizado.;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	pt-PT=Ainda não é possível escolher ícones.;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	pt-PT=Instale o pacote de mapas {pack} para jogar no mapa {map}.;
+	}
+
+[Installed with the game, and always on.]
+	{
+	pt-PT=Instalado com o jogo e sempre ligado.;
+	}
+
+[Installed · not checked]
+	{
+	pt-PT=Instalado · não verificado;
+	}
+
+[Keep both]
+	{
+	pt-PT=Manter ambos;
+	}
+
+[Made at your first download.]
+	{
+	pt-PT=Criado na sua primeira transferência.;
+	}
+
+[More languages]
+	{
+	pt-PT=Mais idiomas;
+	}
+
+[Never refreshed]
+	{
+	pt-PT=Nunca atualizado;
+	}
+
+[No expansion is installed.]
+	{
+	pt-PT=Nenhuma expansão instalada.;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	pt-PT=Nenhum mutador instalado nem disponível para este jogo.;
+	}
+
+[Not installed]
+	{
+	pt-PT=Não instalado;
+	}
+
+[Not installed · version {version}]
+	{
+	pt-PT=Não instalado · versão {version};
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	pt-PT=Não revisto pela equipa do OA. Adicione apenas repositórios em que confie. O OA verifica cada pacote que transfere.;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	pt-PT=O OA procura atualizações sozinho e pode transferir do Core Prime.;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	pt-PT=O OA procura atualizações ao arrancar e quando a Biblioteca é aberta.;
+	}
+
+[OA couldn't reach the registries.]
+	{
+	pt-PT=O OA não conseguiu aceder aos repositórios.;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	pt-PT=O OA não conseguiu aceder a {names}.;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	pt-PT=O OA não procura atualizações e as transferências do Core Prime estão desligadas. Pode ligá-las em Definições.;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	pt-PT=O OA não procura versões mais recentes do Open Annihilation.;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	pt-PT=O OA só procura versões mais recentes do Open Annihilation quando prime Verificar agora.;
+	}
+
+[Open the Library…]
+	{
+	pt-PT=Abrir a Biblioteca…;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	pt-PT=Os outros idiomas são transferidos do Core Prime.;
+	}
+
+[Packages]
+	{
+	pt-PT=Pacotes;
+	}
+
+[Refreshed {age}]
+	{
+	pt-PT=Atualizado {age};
+	}
+
+[Rolling back]
+	{
+	pt-PT=A reverter;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	pt-PT=A primeira transferência cria um ID de instalação aleatório, explicado num passo seguinte.;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	pt-PT=O outro jogador usa o jogo original, que não funciona com pacotes de mapas. Escolha outro mapa.;
+	}
+
+[The package could not be installed.]
+	{
+	pt-PT=Não foi possível instalar o pacote.;
+	}
+
+[Unavailable]
+	{
+	pt-PT=Indisponível;
+	}
+
+[Uninstalling]
+	{
+	pt-PT=A desinstalar;
+	}
+
+[Units already in the game]
+	{
+	pt-PT=Unidades que já estão no jogo;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	pt-PT=Sem assinatura · aceite apenas no Modo de programador;
+	}
+
+[Version {version}]
+	{
+	pt-PT=Versão {version};
+	}
+
+[You already have this version or a later one.]
+	{
+	pt-PT=Já tem esta versão ou uma posterior.;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	pt-PT=Está a jogar {name}. Desative-o primeiro com Desativar e depois atualize-o.;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	pt-PT=Tem uma cópia de outra origem. Desinstale-a e tente novamente.;
+	}
+
+[by the developer]
+	{
+	pt-PT=da produtora;
+	}
+
+[the developer]
+	{
+	pt-PT=a produtora;
+	}
+
+[{name} is installed.]
+	{
+	pt-PT={name} está instalado.;
+	}
+
+// The check that a person downloads.
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	pt-PT=Antes de mais transferências, {registry} precisa de confirmar que isto não é um programa automático. Aceda a {address} noutro dispositivo e introduza:;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	pt-PT=Antes de mais transferências, {registry} precisa de confirmar que isto não é um programa automático. Abra a verificação neste computador ou aceda a {address} em qualquer dispositivo e introduza:;
+	}
+
+[Check that you're a person]
+	{
+	pt-PT=Confirme que é uma pessoa;
+	}
+
+[Enter this code on the verification page.]
+	{
+	pt-PT=Introduza este código na página de verificação.;
+	}
+
+[Open the check]
+	{
+	pt-PT=Abrir a verificação;
+	}
+
+[Verification expired. Try again.]
+	{
+	pt-PT=A verificação expirou. Tente novamente.;
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	pt-PT=A aguardar a verificação. Isto atualiza-se sozinho.;
+	}
+
+// Choosing the games to play, and where their files are.
+
+[Add your TA: Kingdoms files]
+	{
+	pt-PT=Adicione os seus ficheiros de TA: Kingdoms;
+	}
+
+[Application]
+	{
+	pt-PT=Aplicação;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	pt-PT=Os dois jogos, e os mods, mapas e outros extras que lhes adicionar.;
+	}
+
+[Cannot use this folder]
+	{
+	pt-PT=Não é possível usar esta pasta;
+	}
+
+[Choose Your Games]
+	{
+	pt-PT=Escolha os seus jogos;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	pt-PT=Escolha uma imagem de disco ou uma aplicação GOG para Mac, ou o instalador da demo.;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	pt-PT=Escolha uma instalação de Kingdoms com um data.hpi legível.;
+	}
+
+[Choose a game]
+	{
+	pt-PT=Escolha um jogo;
+	}
+
+[Choose a game folder]
+	{
+	pt-PT=Escolha uma pasta de jogo;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	pt-PT=Escolha uma instalação de Total Annihilation que possa ser jogada.;
+	}
+
+[Choose an installer]
+	{
+	pt-PT=Escolha um instalador;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	pt-PT=Escolha a aplicação ou a imagem de disco de Kingdoms da GOG.;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	pt-PT=Escolha a pasta de Kingdoms;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	pt-PT=Escolha a pasta de Kingdoms que contém data.hpi, {places}.;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	pt-PT=Escolha a pasta de Kingdoms que contém data.hpi.;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	pt-PT=Escolha a pasta de Total Annihilation;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	pt-PT=Escolha o disco, o instalador ou a pasta de onde copiar.;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	pt-PT=Escolha a pasta onde está Total Annihilation para jogar os dois jogos.;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	pt-PT=Escolha a pasta ou o instalador de Kingdoms;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	pt-PT=Escolha a pasta ou o instalador de Total Annihilation;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	pt-PT=Escolha a pasta que contém Kingdoms ou o respetivo instalador;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	pt-PT=Escolha a pasta que contém Total Annihilation ou o respetivo instalador;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	pt-PT=Escolha a pasta onde o jogo está instalado.;
+	}
+
+[Disk image]
+	{
+	pt-PT=Imagem de disco;
+	}
+
+[Folder]
+	{
+	pt-PT=Pasta;
+	}
+
+[Found]
+	{
+	pt-PT=Encontrado;
+	}
+
+[Found at {folder}]
+	{
+	pt-PT=Encontrado em {folder};
+	}
+
+[GOG installer]
+	{
+	pt-PT=Instalador GOG;
+	}
+
+[Game folder]
+	{
+	pt-PT=Pasta do jogo;
+	}
+
+[Game folder found]
+	{
+	pt-PT=Pasta do jogo encontrada;
+	}
+
+[Game {n} of {count}]
+	{
+	pt-PT=Jogo {n} de {count};
+	}
+
+[Installer]
+	{
+	pt-PT=Instalador;
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	pt-PT=Kingdoms fecha. Total Annihilation começa no menu principal. Cada jogo mantém as suas próprias definições, jogos guardados e gravações.;
+	}
+
+[Kingdoms folder]
+	{
+	pt-PT=Pasta de Kingdoms;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	pt-PT=Ainda não é possível abrir instaladores de Kingdoms. Escolha antes a pasta de um jogo instalado.;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	pt-PT=Kingdoms precisa de um data.hpi legível.;
+	}
+
+[Library › Games can set it up later.]
+	{
+	pt-PT=Pode configurá-lo mais tarde em Biblioteca › Jogos.;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	pt-PT=Localizar os ficheiros do jogo Total Annihilation: Kingdoms;
+	}
+
+[Locate…]
+	{
+	pt-PT=Localizar…;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	pt-PT=Bloqueado durante a partida. Mude de jogo no menu principal.;
+	}
+
+[Needs {names} · not installed]
+	{
+	pt-PT=Requer {names} · não instalados;
+	}
+
+[Not set up]
+	{
+	pt-PT=Não configurado;
+	}
+
+[Play Total Annihilation]
+	{
+	pt-PT=Jogar Total Annihilation;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	pt-PT=Jogar Total Annihilation: Kingdoms;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	pt-PT=Jogar com outra cópia de Total Annihilation.;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	pt-PT=Jogar com outra cópia do jogo. Kingdoms reinicia a partir da pasta escolhida.;
+	}
+
+[Play this game]
+	{
+	pt-PT=Jogar este jogo;
+	}
+
+[Plays from {folder}]
+	{
+	pt-PT=Funciona a partir de {folder};
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	pt-PT=Indique a pasta do jogo instalado ou jogue a demo.;
+	}
+
+[Press Locate… to find {game}.]
+	{
+	pt-PT=Prima Localizar… para encontrar {game}.;
+	}
+
+[Press {button} to find {game}.]
+	{
+	pt-PT=Prima {button} para encontrar {game}.;
+	}
+
+[Set up…]
+	{
+	pt-PT=Configurar…;
+	}
+
+[Starting {game}…]
+	{
+	pt-PT=A iniciar {game}…;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	pt-PT=Mude de jogo quando quiser na Biblioteca, em Jogos.;
+	}
+
+[Switch games from the main menu.]
+	{
+	pt-PT=Mude de jogo no menu principal.;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	pt-PT=Mude de jogo aqui. Obtenha, atualize e mude de mods, pacotes de mapas e idiomas. Um número mostra quantos pacotes adicionou, além das expansões copiadas com o seu jogo.;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	pt-PT=Pretende mudar para Total Annihilation: Kingdoms?;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	pt-PT=Pretende mudar para Total Annihilation?;
+	}
+
+[TA: Kingdoms]
+	{
+	pt-PT=TA: Kingdoms;
+	}
+
+[THE GAMES]
+	{
+	pt-PT=OS JOGOS;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	pt-PT=A pasta Kingdoms já contém um jogo.;
+	}
+
+[The command line chose this run's game.]
+	{
+	pt-PT=A linha de comandos escolheu o jogo desta execução.;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	pt-PT=A pasta que contém data.hpi: {places}.;
+	}
+
+[The game files are checked at every start.]
+	{
+	pt-PT=Os ficheiros do jogo são verificados em cada arranque.;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	pt-PT=A pasta ou o disco do jogo, ou a aplicação, a imagem de disco ou o instalador de Kingdoms da GOG.;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	pt-PT=A pasta ou o disco do jogo, ou um instalador do Commander Pack.;
+	}
+
+[This disk image does not contain the game files]
+	{
+	pt-PT=Esta imagem de disco não contém os ficheiros do jogo;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	pt-PT=Este ficheiro não é a imagem de disco para Macs mais antigos;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	pt-PT=Esta pasta não contém uma instalação de Kingdoms.;
+	}
+
+[This installer could not be read.]
+	{
+	pt-PT=Não foi possível ler este instalador.;
+	}
+
+[This installer is not recognised.]
+	{
+	pt-PT=Este instalador não é reconhecido.;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	pt-PT=Esta não é a versão reconhecida de Kingdoms da GOG.;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	pt-PT=Neste arranque, a pasta do jogo já vinha indicada. Para escolher outra, inicie o Open Annihilation a partir do seu próprio ícone.;
+	}
+
+[Tick a game to go on.]
+	{
+	pt-PT=Assinale um jogo para continuar.;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	pt-PT=Assinale cada jogo que quer configurar. Um jogo deixado de fora pode ser adicionado mais tarde.;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	pt-PT=Para Documentos › Open Annihilation › Kingdoms;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	pt-PT=Para Games e Expansions, em Documentos › Open Annihilation;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	pt-PT=Para o configurar, vá ao menu principal e escolha a pasta do jogo em Definições.;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	pt-PT=Para o configurar, inicie o Open Annihilation a partir do seu próprio ícone e escolha aqui a pasta do jogo.;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	pt-PT=Total Annihilation e TA: Kingdoms;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	pt-PT=Total Annihilation fecha. Total Annihilation: Kingdoms começa no menu principal. Cada jogo mantém as suas próprias definições, jogos guardados e gravações.;
+	}
+
+[Total Annihilation folder]
+	{
+	pt-PT=Pasta de Total Annihilation;
+	}
+
+[Total Annihilation is ready]
+	{
+	pt-PT=Total Annihilation está pronto;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	pt-PT=A Biblioteca de Total Annihilation adiciona repositórios e espelhos. Os dois jogos usam os mesmos.;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	pt-PT=Total Annihilation: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	pt-PT=Total Annihilation: Kingdoms está pronto;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	pt-PT=Por agora, use uma pasta com Kingdoms instalado.;
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	pt-PT={steps}, com o nome Kingdoms.;
+	}
+
+// Copying the games, and checking the copy.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	pt-PT=Uma cópia completa ocupa cerca de 1 GB. Os vídeos são opcionais.;
+	}
+
+[Check the files]
+	{
+	pt-PT=Verificar os ficheiros;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	pt-PT=Verificado. Todos os ficheiros que o OA copiou estão corretos.;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	pt-PT=Verificado. Alguns ficheiros estão diferentes. Copie-os novamente.;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	pt-PT=A verificar os ficheiros de Kingdoms…;
+	}
+
+[Checking the files… {percent}%]
+	{
+	pt-PT=A verificar os ficheiros… {percent}%;
+	}
+
+[Choose where to copy from…]
+	{
+	pt-PT=Escolha de onde copiar…;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	pt-PT=As cópias vão para Documentos › Open Annihilation · {size} no total;
+	}
+
+[Copy from a disc or installer]
+	{
+	pt-PT=Copiar de um disco ou instalador;
+	}
+
+[Copy the files]
+	{
+	pt-PT=Copiar os ficheiros;
+	}
+
+[Copy the games]
+	{
+	pt-PT=Copiar os jogos;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	pt-PT=Copie a pasta do seu jogo para a pasta do Open Annihilation e dê-lhe o nome Kingdoms. Espere que a cópia termine.;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	pt-PT=A copiar Total Annihilation: Kingdoms;
+	}
+
+[Copying {name}]
+	{
+	pt-PT=A copiar {name};
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	pt-PT=A copiar {size}. Mantenha o Open Annihilation aberto até a cópia terminar.;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	pt-PT=Não foi possível aceder ao Core Prime. Escolha uma pasta ou um instalador, ou tente novamente mais tarde.;
+	}
+
+[Every file was checked.]
+	{
+	pt-PT=Todos os ficheiros foram verificados.;
+	}
+
+[Extra maps]
+	{
+	pt-PT=Mapas extra;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	pt-PT=O OA não tem uma cópia própria para verificar. O jogo funciona a partir da sua própria pasta.;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	pt-PT=O OA usa os ficheiros onde estão e não os altera.;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	pt-PT=O Open Annihilation precisa de uma instalação limpa de Kingdoms, sem mods, para preparar a sua cópia. Nada foi copiado. Escolha outro local de onde copiar.;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	pt-PT=O Open Annihilation funciona a partir da sua pasta instalada, sem a copiar.;
+	}
+
+[Opening {place}…]
+	{
+	pt-PT=A abrir {place}…;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	pt-PT=Reinicie o jogo para concluir a reparação.;
+	}
+
+[Show the files]
+	{
+	pt-PT=Mostrar os ficheiros;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	pt-PT=Alguns dos seus ficheiros não têm o tamanho que têm em Kingdoms 4.0 e em A Praga de Ferro. Um mod ou outro programa pode tê-los alterado.;
+	}
+
+[The copy could not be read]
+	{
+	pt-PT=Não foi possível ler a cópia;
+	}
+
+[The copy could not be stored]
+	{
+	pt-PT=Não foi possível armazenar a cópia;
+	}
+
+[The copy could not be written]
+	{
+	pt-PT=Não foi possível gravar a cópia;
+	}
+
+[The copy is starting.]
+	{
+	pt-PT=A cópia está a começar.;
+	}
+
+[The disk filled while the game was copied]
+	{
+	pt-PT=O disco encheu durante a cópia do jogo;
+	}
+
+[The disk image could not be read]
+	{
+	pt-PT=Não foi possível ler a imagem de disco;
+	}
+
+[The file could not be found]
+	{
+	pt-PT=Não foi possível encontrar o ficheiro;
+	}
+
+[The file could not be read]
+	{
+	pt-PT=Não foi possível ler o ficheiro;
+	}
+
+[The file could not be read.]
+	{
+	pt-PT=Não foi possível ler o ficheiro.;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	pt-PT=Não é possível copiar o jogo deste local:;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	pt-PT=Não foi possível copiar o jogo para o Open Annihilation.;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	pt-PT=Não foi possível copiar o jogo para o Open Annihilation: {problem}.;
+	}
+
+[The game module could not be read.]
+	{
+	pt-PT=Não foi possível ler o módulo do jogo.;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	pt-PT=Não foi possível esvaziar a pasta de entrada do jogo.;
+	}
+
+[The incoming game folder is a link.]
+	{
+	pt-PT=A pasta de entrada do jogo é uma ligação.;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	pt-PT=Não há espaço livre suficiente para copiar o jogo para o Open Annihilation. Liberte espaço e inicie o jogo novamente.;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	pt-PT=Esta é a cópia do próprio OA. A instalação não é usada nem alterada.;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	pt-PT=Use Definições > Conteúdo do jogo > Copiar novamente de... para copiar os mapas extra.;
+	}
+
+[Wait for the check of the copy.]
+	{
+	pt-PT=Aguarde a verificação da cópia.;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	pt-PT=O seu Kingdoms foi modificado;
+	}
+
+[a bundle could not be found]
+	{
+	pt-PT=não foi possível encontrar um conjunto de ficheiros;
+	}
+
+[a copied file could not be stored]
+	{
+	pt-PT=não foi possível armazenar um ficheiro copiado;
+	}
+
+[a file could not be copied]
+	{
+	pt-PT=não foi possível copiar um ficheiro;
+	}
+
+[a file name cannot be stored]
+	{
+	pt-PT=não é possível armazenar um nome de ficheiro;
+	}
+
+[extra maps]
+	{
+	pt-PT=mapas extra;
+	}
+
+[the Atlas of Darien]
+	{
+	pt-PT=o Atlas de Darien;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	pt-PT=o Boneyards e as Cruzadas de Darien;
+	}
+
+[the copied file could not be read]
+	{
+	pt-PT=não foi possível ler o ficheiro copiado;
+	}
+
+[the copied file's time could not be set]
+	{
+	pt-PT=não foi possível definir a data do ficheiro copiado;
+	}
+
+[the copy could not be read]
+	{
+	pt-PT=não foi possível ler a cópia;
+	}
+
+[the copy could not be stored]
+	{
+	pt-PT=não foi possível armazenar a cópia;
+	}
+
+[the copy could not be written]
+	{
+	pt-PT=não foi possível gravar a cópia;
+	}
+
+[the disk filled while the game was copied]
+	{
+	pt-PT=o disco encheu durante a cópia do jogo;
+	}
+
+[the file could not be found]
+	{
+	pt-PT=não foi possível encontrar o ficheiro;
+	}
+
+[the file could not be read]
+	{
+	pt-PT=não foi possível ler o ficheiro;
+	}
+
+[the file is not a known installer]
+	{
+	pt-PT=o ficheiro não é um instalador conhecido;
+	}
+
+[the folder could not be created]
+	{
+	pt-PT=não foi possível criar a pasta;
+	}
+
+[the folder could not be read]
+	{
+	pt-PT=não foi possível ler a pasta;
+	}
+
+[the folder holds a link]
+	{
+	pt-PT=a pasta contém uma ligação;
+	}
+
+[the folder holds more files than an installation]
+	{
+	pt-PT=a pasta contém mais ficheiros do que uma instalação;
+	}
+
+[the folder is far larger than an installation]
+	{
+	pt-PT=a pasta é muito maior do que uma instalação;
+	}
+
+[the installer could not be read]
+	{
+	pt-PT=não foi possível ler o instalador;
+	}
+
+[the record could not be read]
+	{
+	pt-PT=não foi possível ler o registo;
+	}
+
+[the record could not be updated]
+	{
+	pt-PT=não foi possível atualizar o registo;
+	}
+
+[the record could not be written]
+	{
+	pt-PT=não foi possível gravar o registo;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	pt-PT=este ficheiro não é o instalador para macOS reconhecido;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	pt-PT=v4.0BB · GOG 30BB, a versão de referência;
+	}
+
+[{game} is next.]
+	{
+	pt-PT=A seguir: {game}.;
+	}
+
+[{size} copied]
+	{
+	pt-PT={size} copiados;
+	}
+
+// The demos.
+
+[Could not save the demo.]
+	{
+	pt-PT=Não foi possível guardar a demo.;
+	}
+
+[Could not save {name}]
+	{
+	pt-PT=Não foi possível guardar {name};
+	}
+
+[Demo download failed. Try again.]
+	{
+	pt-PT=A transferência da demo falhou. Tente novamente.;
+	}
+
+[Demo file failed verification.]
+	{
+	pt-PT=O ficheiro da demo não passou na verificação.;
+	}
+
+[Demo installer]
+	{
+	pt-PT=Instalador da demo;
+	}
+
+[Demo only]
+	{
+	pt-PT=Apenas a demo;
+	}
+
+[Download demo]
+	{
+	pt-PT=Transferir a demo;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	pt-PT=Transfira a {demo} do Core Prime ({size}).;
+	}
+
+[Downloading the demo]
+	{
+	pt-PT=A transferir a demo;
+	}
+
+[Downloading {file}...]
+	{
+	pt-PT=A transferir {file}...;
+	}
+
+[Files not found]
+	{
+	pt-PT=Ficheiros não encontrados;
+	}
+
+[Not enough space for the demo.]
+	{
+	pt-PT=Não há espaço suficiente para a demo.;
+	}
+
+[Play the Demo]
+	{
+	pt-PT=Jogar a demo;
+	}
+
+[Play the demo]
+	{
+	pt-PT=Jogar a demo;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	pt-PT=Prima Jogar a demo para obter a demo de {game}.;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	pt-PT=O jogo atual vai fechar e a {demo} vai começar.;
+	}
+
+[The demo download could not start.]
+	{
+	pt-PT=Não foi possível iniciar a transferência da demo.;
+	}
+
+[The demo is ready to play.]
+	{
+	pt-PT=A demo está pronta para jogar.;
+	}
+
+[The demo is unavailable.]
+	{
+	pt-PT=A demo está indisponível.;
+	}
+
+[Total Annihilation Demo]
+	{
+	pt-PT=Demo de Total Annihilation;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	pt-PT=Demo de Total Annihilation: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	pt-PT=demo de Total Annihilation: Kingdoms;
+	}
+
+[Unpacking the demo…]
+	{
+	pt-PT=A extrair a demo…;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	pt-PT=Aguarde a transferência da demo de {game}.;
+	}
+
+// Kingdoms' settings, orders and own pages.
+
+[Atlas]
+	{
+	pt-PT=Atlas;
+	}
+
+[Atlas of Darien]
+	{
+	pt-PT=Atlas de Darien;
+	}
+
+[Could not read the side definitions.]
+	{
+	pt-PT=Não foi possível ler as definições dos lados.;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	pt-PT=Creon, a campanha A Praga de Ferro e os respetivos mapas estão disponíveis.;
+	}
+
+[Every player in a game has the same.]
+	{
+	pt-PT=Todos os jogadores de uma partida têm o mesmo.;
+	}
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	pt-PT=Grupo: toque para o selecionar, mantenha premido para guardar a seleção nele.;
+	}
+
+[HEAL]
+	{
+	pt-PT=CURAR;
+	}
+
+[Iron Plague]
+	{
+	pt-PT=A Praga de Ferro;
+	}
+
+[Kingdoms key bindings]
+	{
+	pt-PT=Teclas de Kingdoms;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	pt-PT=A tabela de teclas do próprio Kingdoms, que atribui as teclas às ordens e aos menus.;
+	}
+
+[MODS]
+	{
+	pt-PT=MODS;
+	}
+
+[MONARCH]
+	{
+	pt-PT=MONARCA;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	pt-PT=MONARCA: seleciona o seu monarca.;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	pt-PT=MAIS: abre o anel de ordens.;
+	}
+
+[Mods folder]
+	{
+	pt-PT=Pasta de mods;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	pt-PT=O computador do próprio Open Annihilation. Joga como o do jogo original.;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	pt-PT=Ordem: toque para a preparar e, depois, toque no destino.;
+	}
+
+[SET BY THE GAME]
+	{
+	pt-PT=DEFINIDO PELO JOGO;
+	}
+
+[SET BY THE MOD]
+	{
+	pt-PT=DEFINIDO PELO MOD;
+	}
+
+[SOUND]
+	{
+	pt-PT=SOM;
+	}
+
+[SPECIAL]
+	{
+	pt-PT=ESPECIAL;
+	}
+
+[Select Commander at Start]
+	{
+	pt-PT=Selecionar o Comandante no início;
+	}
+
+[Select attackers]
+	{
+	pt-PT=Selecionar atacantes;
+	}
+
+[Select ballistic units]
+	{
+	pt-PT=Selecionar unidades balísticas;
+	}
+
+[Select boats]
+	{
+	pt-PT=Selecionar barcos;
+	}
+
+[Select builder units]
+	{
+	pt-PT=Selecionar construtores;
+	}
+
+[Select factory units]
+	{
+	pt-PT=Selecionar fábricas;
+	}
+
+[Select flying units]
+	{
+	pt-PT=Selecionar unidades voadoras;
+	}
+
+[Select magic units]
+	{
+	pt-PT=Selecionar unidades mágicas;
+	}
+
+[Select melee units]
+	{
+	pt-PT=Selecionar unidades corpo a corpo;
+	}
+
+[Select monarch]
+	{
+	pt-PT=Selecionar monarca;
+	}
+
+[Select naval units]
+	{
+	pt-PT=Selecionar unidades navais;
+	}
+
+[Select troops]
+	{
+	pt-PT=Selecionar tropas;
+	}
+
+[Self-Destruct Countdown]
+	{
+	pt-PT=Contagem da autodestruição;
+	}
+
+[Sides at most]
+	{
+	pt-PT=Máximo de lados;
+	}
+
+[Sound effects]
+	{
+	pt-PT=Efeitos sonoros;
+	}
+
+[Special weapon]
+	{
+	pt-PT=Arma especial;
+	}
+
+[Speech]
+	{
+	pt-PT=Fala;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	pt-PT=A Praga de Ferro não está instalada nesta pasta de TA: Kingdoms. Creon, a campanha A Praga de Ferro e os respetivos mapas não estão disponíveis, e não é possível entrar em partidas que permitam Creon.;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	pt-PT=Os mods de Kingdoms nesta pasta são as opções de Regras.;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	pt-PT=As páginas do próprio jogo sobre Darien, os seus reinos e os seus lugares.;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	pt-PT=As regras do próprio jogo, como a versão 4.0BB as aplica.;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	pt-PT=O texto do próprio jogo e os nomes das unidades, onde os dados do jogo os têm no idioma. A maioria das palavras nas imagens continua em inglês.;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	pt-PT=Não foi possível ler o mutador ou um dos seus requisitos.;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	pt-PT=As unidades selecionadas passam a usar a arma especial;
+	}
+
+[Tilesets from the developer]
+	{
+	pt-PT=Tilesets da produtora;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	pt-PT=Desligue para dar ordens com o clique direito.;
+	}
+
+[Unit Set]
+	{
+	pt-PT=Conjunto de unidades;
+	}
+
+[Unit speech]
+	{
+	pt-PT=Fala das unidades;
+	}
+
+[Units from the developer]
+	{
+	pt-PT=Unidades da produtora;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	pt-PT=Até 10,000 unidades por jogador e batalhas maiores do que o original permite, em partidas que inicie ou crie. Aplica-se a partir da próxima partida.;
+	}
+
+[Weapon types at most]
+	{
+	pt-PT=Máximo de tipos de arma;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	pt-PT=Vai perder o progresso por guardar desta missão.;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	pt-PT=Vai perder o progresso por guardar desta escaramuça.;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	pt-PT=As suas próprias alterações ao mod aplicam-se enquanto isto estiver ligado.;
+	}
+
+// Kingdoms in the Boneyards: its files, the War Room and the houses.
+
+[Answer Later]
+	{
+	pt-PT=Responder mais tarde;
+	}
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	pt-PT=O Core Prime ainda não disponibiliza repetições de Kingdoms.;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	pt-PT=Criar a sua própria casa anula o convite.;
+	}
+
+[Decline]
+	{
+	pt-PT=Recusar;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	pt-PT=A obter o Boneyards… {percent}%;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	pt-PT=Erro HTTP: tente novamente mais tarde;
+	}
+
+[Its champion becomes its leader.]
+	{
+	pt-PT=O campeão da casa passa a ser o líder.;
+	}
+
+[Join the House]
+	{
+	pt-PT=Entrar na casa;
+	}
+
+[Leave the house {house}?]
+	{
+	pt-PT=Pretende sair da casa {house}?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	pt-PT=Pretende passar a liderança da sua casa para {player}? Continua nela como membro.;
+	}
+
+[No replay is available for this war.]
+	{
+	pt-PT=Não há repetição disponível para esta guerra.;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	pt-PT=Pretende recusar todos os que esperam para entrar na sua casa?;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	pt-PT=Desative o seu mod. A Sala de guerra só inicia e regista batalhas em Kingdoms e em A Praga de Ferro.;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	pt-PT=O Boneyards e as Cruzadas de Darien;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	pt-PT=O Boneyards joga-se em Kingdoms sem mods. Pretende desativar {mod} e entrar no Boneyards?;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	pt-PT=A Sala de guerra não conseguiu verificar os ficheiros do jogo e as regras.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	pt-PT=O membro mais antigo passa a ser o líder.;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	pt-PT=Desligue o Modo melhorado para jogar na Sala de guerra.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	pt-PT=Não foi possível recusar este convite agora. Pode ter expirado.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	pt-PT=Não foi possível entrar nesta casa agora. O convite pode ter expirado.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	pt-PT=Não foi possível sair da casa agora. Tente novamente mais tarde.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	pt-PT=Não foi possível nomear o líder da casa agora. Tente novamente mais tarde.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	pt-PT=É o único membro, por isso a casa será desfeita.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	pt-PT=Recebeu um convite para entrar na casa {house}.;
+	}
+
+[Your answer:]
+	{
+	pt-PT=A sua resposta:;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	pt-PT=Os seus ficheiros do jogo diferem dos ficheiros de Kingdoms, por isso esta batalha não pode começar. Saia dela e repare-os em Definições.;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	pt-PT=O ficheiro {file} em {folder} não corresponde ao ficheiro de Kingdoms, por isso não é possível entrar no Boneyards. Copie o jogo novamente a partir da sua própria instalação ou CD para entrar.;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	pt-PT=O ficheiro {file} em {folder} não corresponde ao ficheiro de Kingdoms. O Boneyards só joga com a cópia do jogo do próprio Open Annihilation: copie-a a partir da sua própria instalação ou CD para entrar.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	pt-PT=O ficheiro {file} em {folder} não é um dos ficheiros de Kingdoms, por isso não é possível entrar no Boneyards. Remova-o para entrar.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	pt-PT=O ficheiro {file} em {folder} não é um dos ficheiros de Kingdoms. O Boneyards só joga com a cópia do jogo do próprio Open Annihilation: copie-a a partir da sua própria instalação ou CD para entrar.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	pt-PT=O ficheiro {file} em {folder} não é um dos ficheiros do próprio Kingdoms. Saia da Sala de guerra e repare-o em Definições › Conteúdo do jogo.;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	pt-PT=Os ficheiros do jogo de {player} diferem dos ficheiros de Kingdoms e têm de ser reparados antes de esta batalha poder começar.;
+	}
+
+// Key bindings, languages, sound and the other settings.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	pt-PT=Uma tecla que se fixa funciona como um interruptor: prima uma vez para ligar e outra para desligar. Uma etiqueta na batalha mostra quais estão ligadas.;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	pt-PT=Letras mais nítidas para o texto do jogo. Podem mostrar todos os idiomas.;
+	}
+
+[Double-click: {role}]
+	{
+	pt-PT=Duplo clique: {role};
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	pt-PT=Ativar chat multijogador Unicode;
+	}
+
+[Enable developer mode]
+	{
+	pt-PT=Ativar o Modo de programador;
+	}
+
+[File type registration]
+	{
+	pt-PT=Registo de tipos de ficheiro;
+	}
+
+[Fog of war]
+	{
+	pt-PT=Nevoeiro de guerra;
+	}
+
+[Hold: {role}]
+	{
+	pt-PT=Manter premido: {role};
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	pt-PT=A rapidez com que se repete uma tecla de câmara, de velocidade ou de página mantida premida.;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	pt-PT=Quanto tempo manter premida uma tecla de câmara, de velocidade ou de página até começar a repetir.;
+	}
+
+[KB]
+	{
+	pt-PT=KB;
+	}
+
+[Megamap and whiteboard]
+	{
+	pt-PT=Megamapa e quadro branco;
+	}
+
+[Menus and game text.]
+	{
+	pt-PT=Menus e texto do jogo.;
+	}
+
+[Needs Move overlays]
+	{
+	pt-PT=Requer Mover sobreposições;
+	}
+
+[Needs update checks]
+	{
+	pt-PT=Requer a procura de atualizações;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	pt-PT=Os ecrãs do OA num tipo de letra moderno e legível.;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	pt-PT=Os ecrãs do OA nos tipos de letra bitmap do próprio jogo. Faltam-lhes letras deste idioma, que ficam nos tipos de letra modernos.;
+	}
+
+[On the megamap]
+	{
+	pt-PT=No megamapa;
+	}
+
+[Play music]
+	{
+	pt-PT=Tocar música;
+	}
+
+[Reading the list of languages…]
+	{
+	pt-PT=A ler a lista de idiomas…;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	pt-PT=Lê em voz alta a linha de notícias que corre pelo ecrã. Repete as mesmas coisas vezes sem conta.;
+	}
+
+[Search]
+	{
+	pt-PT=Pesquisar;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	pt-PT=Ver só os ativos ({active}/{total});
+	}
+
+[Takes effect when you press OK.]
+	{
+	pt-PT=Aplica-se ao premir OK.;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	pt-PT=A lista de teclas, a linha de chat e as etiquetas das teclas fixadas aparecem onde as colocar.;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	pt-PT=O idioma falado na sua cópia do jogo.;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	pt-PT=O idioma falado na sua cópia do jogo. O que lhe falta fica em inglês.;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	pt-PT=Aguarde a transferência do idioma ou cancele-a.;
+	}
+
+[select all of that type]
+	{
+	pt-PT=selecionar todas desse tipo;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	pt-PT={name}, na tabela de teclas do próprio jogo, perde {chord}.;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	pt-PT={name} só aceita um botão do rato.;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	pt-PT={name} só aceita uma rotação da roda.;
+	}
+
+// Recordings, Core Prime's account, leaving, and errors of a saved game.
+
+[Core Prime is unavailable.]
+	{
+	pt-PT=O Core Prime está indisponível.;
+	}
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	pt-PT=Não foi possível iniciar {name} {version} para o lugar {n}.;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	pt-PT=O Modo de programador altera as regras desta batalha. Desligue o Modo de programador em Definições › Programador.;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	pt-PT=Todos podem ver e transferir o que partilhar. O chat, mesmo o que é só para aliados, fica na gravação. Todos os que estavam na sala aparecem pelo nome, incluindo os espetadores e quem saiu antes da batalha. O Core Prime remove as mensagens privadas de ligação, os endereços de rede, a palavra-passe da sala e as teclas que premiu.;
+	}
+
+[Exit to the system]
+	{
+	pt-PT=Sair para o sistema;
+	}
+
+[F]
+	{
+	pt-PT=F;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	pt-PT=A reprodução vai parar. A gravação será mantida.;
+	}
+
+[Quit Open Annihilation?]
+	{
+	pt-PT=Sair do Open Annihilation?;
+	}
+
+[Record network games]
+	{
+	pt-PT=Gravar partidas em rede;
+	}
+
+[Recordings]
+	{
+	pt-PT=Gravações;
+	}
+
+[Sharing cancelled.]
+	{
+	pt-PT=Partilha cancelada.;
+	}
+
+[Sign-in cancelled.]
+	{
+	pt-PT=Início de sessão cancelado.;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	pt-PT=Sessão iniciada no Core Prime como {handle}.;
+	}
+
+[Signed out of Core Prime.]
+	{
+	pt-PT=Sessão terminada no Core Prime.;
+	}
+
+[The recording is incomplete.]
+	{
+	pt-PT=A gravação está incompleta.;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	pt-PT=Ainda não é possível partilhar esta gravação. O Core Prime não conhece a versão dela.;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	pt-PT=Este jogo guardado é de {saved} e este jogo é {now}, por isso não pode ser carregado.;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	pt-PT=Vai sair da batalha em rede e perder o controlo do seu exército.;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	pt-PT=As suas partidas em rede, gravadas para as poder ver novamente.;
+	}
