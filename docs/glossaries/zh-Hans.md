@@ -98,3 +98,62 @@ End, Page Up, Page Down and Win stay Latin, as the keyboard prints them.
 - The keys are 大脑实验室 and the thing: 大脑实验室暂停, 大脑实验室面板,
   大脑实验室整张地图, 大脑实验室绘图, 大脑实验室编辑器; a seat's view is
   席位的视角. Their descriptions end with no 。, as the pack's others.
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+Simplified Chinese words. The voice is fantasy war: short imperatives in the
+briefings (摧毁, 保护, 别让……丧命), a storyteller's plain Chinese in the maps'
+stories. A briefing's line and a story end with 。; a caption, a hint and a
+one-clause status do not. Buttons keep the words of Total Annihilation's
+tables (护卫, 巡逻, 视野, 遭遇战, 战斗房间).
+
+- **Sides:** 阿拉蒙, 塔罗斯, 维鲁纳, 佐恩, 克里昂; 达里恩. The people are the
+  name and 人 (塔罗斯人); as an attribute the name stands alone
+  (塔罗斯巡逻队).
+- **People:** 艾尔辛, 琪伦娜, 瑟尔莎, 洛肯, 贤者; 艾门, 乔雷斯, 艾拉,
+  布里亚什勋爵, 德恩赫斯特勋爵 (Lordling: 德恩赫斯特少主), 莱玛尔男爵,
+  杜马·戈, 米拉齐·赫克特, 索兰·里克斯, 赫利格林. A name in two parts takes ·.
+  赫利格林's gender is not known: write no 他 or 她. The Sage is 将其, not 他.
+- **Gods:** 安努, 彼列, 利尔, 塔穆兹, 加拉凯乌斯.
+- **Places:** 阿比亚德, 洛索尔, 谢克莱什, 扎库姆, 埃兰, 纳尔迈, 姆哈里,
+  卡奥拉 (Kaora and Caora), 库维拉, 卡卢恩, 佩雷姆, 伦德拉, 乌林之指,
+  特什之心. 坎德兰, its people 坎德兰人.
+- **Mana:** 法力. Lodestone 法力石, Divine Lodestone 神圣法力石, Sacred Stone
+  圣石, sacred site 圣地, mana site 法力之地.
+- **Making:** 召唤 for conjure and summon, and for "build" where a mage makes
+  a unit or a Lodestone; 建造 and 修建 for towers, temples and works.
+  Intangible Mass 无形之体. Clear, the order, 清理. Paralyzed 麻痹, not
+  Total Annihilation's 瘫痪: these are living things.
+- **Monarch** 君主. **Crusades** 远征, Darien Crusades 达里恩远征. The Iron
+  Plague 《铁疫》, The Book of Darien 《达里恩之书》; no 《》 where the title
+  stands alone as a list's row.
+- **The Boneyards** stays Boneyards; House 家族, House Creed 家族信条, War
+  Room 作战室 (the battle room is 战斗房间), Gathering 集会, Order of Honor
+  荣誉骑士团, Council of Terror 恐怖议会, Territory 领地, page 传呼. Novice,
+  Seasoned, Expert: 新手, 老手, 高手.
+- **Buildings:** Keep 主堡, Stronghold 要塞, Citadel 卫城, Bastion 棱堡,
+  Castle 城堡, Sea Fort 海上堡垒 (fortress 堡垒), Barracks 兵营, Cabal 秘教堂,
+  Abyss 深渊, Enclave 据点, Watch Tower 瞭望塔, Guard Tower 守卫塔, Floating
+  Tower 浮塔, Mage Tower 法师塔. An outpost is 前哨, a camp 营地, a strong
+  point 要点.
+- **Siege engines:** Catapult 投石车, Trebuchet 重型抛石机, Trebuchet Ship
+  抛石船, Ballista 弩炮, Mortar 臼炮, Cannon 加农炮.
+- **Mages and priests:** 法师弓手, 法师工匠, 火焰法师, 心灵法师; 侍僧, 祭司,
+  女祭司, 黑暗祭司, 至暗祭司. A builder is 工匠, the Dark Mason 黑暗石匠, the
+  Weather Witch 天候女巫.
+- **Beasts and their masters:** Handler 牧兽人, Tamer 驯兽师, Lord 兽王, Rider
+  野兽骑手; Roc 巨鹏, Drake 飞龙, Dragon 龙, Wisp 鬼火, Basilisk 蛇怪, Kraken
+  海怪, Orm 蠕虫, Trapdoor Spider 伏地蜘蛛, Spirit Wolf 幽灵狼.
+- **Crusader**, the unit, is 圣战士; 远征 is the Crusades alone.
+- **Unit names** are at most ten characters (31 bytes).
+- **What a unit leaves:** Corpse 尸体, Carcass 尸骸, a thing's or a wisp's
+  残骸; Stone 石化, Frozen 冰冻, straight before the name (石化弓箭手). The
+  Stone Giant is 石巨人 and the Stone Wall 石墙: they are made of stone.
+- **Things on a map:** Damaged 受损的, Destroyed 被毁的, Ruined 残破的;
+  Sacked, Plundered, Pillaged and Ransacked all 遭劫的; a dead plant 枯萎的.
+- **A map's size** is `6 x 6，2-4人，32MB`, in the Crusades followed by
+  `，达里恩远征地图。` and the story.
+- **Chapter** is 章节, divided 章 and 节 for the large first letter. "Book
+  of", over the player's name, is 书主: Chinese puts the name first, so "之书"
+  cannot stand before it. The column of the ready players is 备.
