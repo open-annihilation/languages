@@ -9400,6 +9400,11 @@
 	Korean=10 x 10, 4인, 32 MB;
 	}
 
+[berms of glyn]
+	{
+	Korean=글린의 둔덕;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Korean=10 x 10, 4인, 32 MB;
@@ -9500,9 +9505,19 @@
 	Korean=8 x 9, 2-4인, 32 MB;
 	}
 
+[icy peaks]
+	{
+	Korean=얼음 봉우리;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Korean=14 x 14, 2-8인, 64 MB;
+	}
+
+[kingmaker isle]
+	{
+	Korean=킹메이커 섬;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Korean=12 x 14, 2-4인, 32 MB;
 	}
 
+[signal pointe]
+	{
+	Korean=시그널 포인트;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Korean=14 x 12, 2-5인, 32 MB;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Korean=18 x 4, 2인, 32 MB;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Korean=2인 대전;
+	}
+
+[Three Player]
+	{
+	Korean=3인 대전;
+	}
+
+[Clash of Nations]
+	{
+	Korean=국가들의 충돌;
+	}
+
+[Duel]
+	{
+	Korean=결투;
+	}
+
+[Winner Takes All]
+	{
+	Korean=승자 독식;
+	}
+
+[About You ...]
+	{
+	Korean=내 정보...;
+	}
+
+[Ladder Standings]
+	{
+	Korean=순위표 순위;
+	}
+
+[Your Profile]
+	{
+	Korean=내 프로필;
+	}
+
+[Winner Take All]
+	{
+	Korean=승자 독식;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Korean=다리엔 지도에서 ‘s’ 키를 눌러 보세요. 후회하지 않을 것입니다!;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Korean=다리엔 지도에서 ‘~’ 키를 누르면 지도 정보가 차례로 바뀝니다;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Korean=흐르는 글자의 소리가 거슬리나요? “+marqueesound”로 켜고 끌 수 있습니다;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Korean=누가 가장 강할까요? 채팅 창에서 “+sortpeoplebyrank”를 써 보세요;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Korean=도움말 - 플레이어 목록의 오른쪽 클릭 메뉴에서 상대를 차단할 수 있습니다;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Korean=도움말 - “+w <user>”를 쓰면 빠르게 귓속말을 보낼 수 있습니다;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Korean=마우스가 너무 느린가요? CTRL-Enter를 쓰면 더 빠릅니다;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Korean=도움말 - 가장 가까운 서버에 로그인하면 연결 문제가 줄어듭니다;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Korean=찾는 사람이 없나요? 검색하거나 호출해 보세요;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Korean=오른쪽 클릭 메뉴를 쓰면 더 편합니다;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Korean=Kingdoms 실력을 키우려면 눈을 가리고 연습하세요;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Korean=도움말 - 여기를 클릭하면 다음 도움말이 나옵니다;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Korean=단축키 CTRL 1-4로 패널을 바꾸면 더 편합니다;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Korean=플레이어를 찾아 게임에 참가하세요. 모두가 기다리고 있습니다;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Korean=계급은 어떻게 올릴까요? 도움말을 확인하세요;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Korean=프로필 확인도 변경도, 모두 ‘소식과 정보’에서 할 수 있습니다;
+	}
+
+[Disco is down, but not out]
+	{
+	Korean=디스코는 쓰러졌지만 끝나지 않았다;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Korean=도움말 - 돌다리는 두드리지 말고 일단 뛰어라;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Korean=믿기 어렵겠지만, 다른 모임으로 옮길 수도 있습니다;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Korean=최신 소식은 ‘소식과 정보’에서 들으세요;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Korean=바위 거인과 황금 용 이야기를 들어 보셨나요? 도움말을 확인하세요;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Korean=업데이트 확인 중...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Korean=boneyards.hpi: 검증 시작(파일 크기: 460225);
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Korean=boneyards2.hpi: 검증 시작(파일 크기: 48535);
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Korean=Jersey.hpi: 검증 시작(파일 크기: 67469);
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Korean=V2Rocket.hpi: 검증 시작(파일 크기: 486289);
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Korean=V3Rocket.hpi: 검증 시작(파일 크기: 2735599);
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Korean=meta.hpi: 검증 시작(파일 크기: 2105720);
+	}
+
+[Update sequence complete]
+	{
+	Korean=업데이트 완료;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Korean=Boneyards에 오신 것을 환영합니다.;
+	}
+
+[Enter your username and]
+	{
+	Korean=사용자 이름과 비밀번호를;
+	}
+
+[password, or press the]
+	{
+	Korean=입력하세요.;
+	}
+
+[Register button at the]
+	{
+	Korean=등록하지 않았다면;
+	}
+
+[upper right corner to]
+	{
+	Korean=오른쪽 위의 등록 버튼을;
+	}
+
+[register.]
+	{
+	Korean=눌러 등록하세요.;
+	}
+
+[If this is your first time]
+	{
+	Korean=이곳에 처음 오셨다면;
+	}
+
+[here, press the Register]
+	{
+	Korean=오른쪽 위에 있는;
+	}
+
+[button at the upper right]
+	{
+	Korean=등록 버튼을 눌러;
+	}
+
+[corner to register.]
+	{
+	Korean=등록하세요.;
+	}
+
+[Searching for a Server]
+	{
+	Korean=서버 검색 중;
+	}
+
+[Server System Found...]
+	{
+	Korean=서버를 찾았습니다...;
+	}
+
+[Requesting Permission]
+	{
+	Korean=접속 허가 요청 중;
+	}
+
+[Permission Granted]
+	{
+	Korean=허가되었습니다;
+	}
+
+[PERMISSION DENIED]
+	{
+	Korean=허가되지 않았습니다;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Korean=이미 등록했다면 사용자 이름과 비밀번호가 맞는지 확인하세요.;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Korean=등록하지 않았다면 등록 버튼을 눌러 등록하세요.;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Korean=손님으로는 이용할 수 없습니다. ‘등록’에서 계정을 만드세요.;
+	}
+
+[Type your username and password]
+	{
+	Korean=사용자 이름과 비밀번호를 입력하세요;
+	}
+
+[Signing in...]
+	{
+	Korean=로그인 중...;
+	}
+
+[Contacting Central Command]
+	{
+	Korean=중앙 사령부에 연락 중;
+	}
+
+[Contact Established]
+	{
+	Korean=연락이 닿았습니다;
+	}
+
+[Verifying Clearance]
+	{
+	Korean=권한 확인 중;
+	}
+
+[Transimision aborted by request.]
+	{
+	Korean=요청에 따라 전송을 중단했습니다.;
+	}
+
+[Server Not responding]
+	{
+	Korean=서버가 응답하지 않습니다;
+	}
+
+[Try a different server or come back later]
+	{
+	Korean=다른 서버를 이용하거나 나중에 다시 오세요;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Korean=등록 정보를 볼 수 없어 로그인을 중단했습니다;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Korean=Boneyards에 로그인할 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Korean=사용자 이름이 올바르지 않습니다(영문자, 숫자, 밑줄만 쓸 수 있습니다).;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Korean=다른 플레이어가 이미 그 (손님) 사용자 이름을 쓰고 있습니다. 다른 이름을 선택하세요.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Korean=이 사용자 이름의 비밀번호가 올바르지 않습니다. 입력한 내용을 확인하고 다시 시도하세요.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Korean=이 사용자 이름의 비밀번호가 올바르지 않습니다. 입력한 내용을 확인하고 다시 시도하세요. 잊으셨나요? coreprime.net/forgot에서 재설정하세요;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Korean=누군가 이미 그 (등록된) 사용자 이름으로 로그인했습니다.;
+	}
+
+[The registered username provided was not found.]
+	{
+	Korean=등록된 사용자 이름 중에 없습니다.;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Korean=지금은 손님으로 로그인할 수 없습니다.;
+	}
+
+[Please choose another username and try again.]
+	{
+	Korean=다른 사용자 이름을 선택하고 다시 시도하세요.;
+	}
+
+[Open this page in your browser]
+	{
+	Korean=이 페이지를 브라우저에서 열기;
+	}
+
+[Register here for the]
+	{
+	Korean=여기에서 Boneyards에;
+	}
+
+[Boneyards. If you've already]
+	{
+	Korean=등록합니다.;
+	}
+
+[registered for TA97 you]
+	{
+	Korean=이미 TA97에 등록했다면;
+	}
+
+[may register with the same]
+	{
+	Korean=같은 사용자 이름과;
+	}
+
+[username and password.]
+	{
+	Korean=비밀번호로 등록할 수 있습니다.;
+	}
+
+[Submitting Registration Request]
+	{
+	Korean=등록 요청 전송 중;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Korean=웹에서 등록;
+	}
+
+[Scan the code, or open]
+	{
+	Korean=코드를 스캔하거나;
+	}
+
+[the address in a browser]
+	{
+	Korean=주소를 브라우저에서 여세요;
+	}
+
+[Then log in here]
+	{
+	Korean=그런 다음 새 이름으로;
+	}
+
+[with your new name]
+	{
+	Korean=여기에서 로그인하세요;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Korean=CD 키 필요 없음;
+	}
+
+[No proof of ownership is asked]
+	{
+	Korean=소유 증명을 요구하지 않습니다;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Korean=스캔하여 등록;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Korean=주소 하나로 모든 Core Prime 서버를 이용할 수 있습니다.;
+	}
+
+[IN-GAME FORM]
+	{
+	Korean=게임 안에서 등록;
+	}
+
+[Back to login]
+	{
+	Korean=로그인으로 돌아가기;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Korean=비밀번호는 다이제스트로 전송되며, 그대로 보내지는 일은 없습니다.;
+	}
+
+[Ready to enlist.]
+	{
+	Korean=등록 준비가 되었습니다.;
+	}
+
+[Enter a name.]
+	{
+	Korean=이름을 입력하세요.;
+	}
+
+[The passwords do not match.]
+	{
+	Korean=비밀번호가 일치하지 않습니다.;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Korean=비밀번호에는 작은따옴표를 쓸 수 없습니다.;
+	}
+
+[Enter a password.]
+	{
+	Korean=비밀번호를 입력하세요.;
+	}
+
+[Enter an e-mail address.]
+	{
+	Korean=이메일 주소를 입력하세요.;
+	}
+
+[This server does not take]
+	{
+	Korean=이 서버는 아직 게임에서;
+	}
+
+[registrations from the game yet.]
+	{
+	Korean=등록을 받지 않습니다.;
+	}
+
+[Please use the web page.]
+	{
+	Korean=웹 페이지를 이용하세요.;
+	}
+
+[That name is taken.]
+	{
+	Korean=이미 사용 중인 이름입니다.;
+	}
+
+[Please choose another.]
+	{
+	Korean=다른 이름을 선택하세요.;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Korean=작전실을 불러오지 못했습니다.;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Korean=작전실에 연결하지 못했습니다. 다른 프로그램을 닫고 다시 시도하세요.;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Korean=작전실을 시작하지 못했습니다. 다른 프로그램을 닫고 다시 시도하세요.;
+	}
+
+[An unexpected network]
+	{
+	Korean=네트워크 연결이;
+	}
+
+[disconnect has occurred.]
+	{
+	Korean=예기치 않게 끊어졌습니다.;
+	}
+
+[Unable to connect to]
+	{
+	Korean=다음에 연결할 수 없습니다:;
+	}
+
+[login server.]
+	{
+	Korean=로그인 서버;
+	}
+
+[Boneyards server.]
+	{
+	Korean=Boneyards 서버;
+	}
+
+[Please try again later.]
+	{
+	Korean=나중에 다시 시도하세요.;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Korean=<TA Kingdoms Boneyards 오픈 베타에 오신 것을 환영합니다. 막힐 때는 화면 오른쪽 아래의 도움말을 이용하세요.>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Korean=<다리엔 성전에 오신 것을 환영합니다.>;
+	}
+
+[War Room: {gathering}]
+	{
+	Korean=작전실: {gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Korean=<모임에 들어갔습니다: {gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Korean=<모임에 다시 들어가지 못했습니다. 채팅을 잠시 쓸 수 없습니다>;
+	}
+
+[<Game: {text}>]
+	{
+	Korean=<게임: {text}>;
+	}
+
+[<Whispered>]
+	{
+	Korean=<귓속말>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Korean=<{player}에게 귓속말> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Korean=<{player} 님을 호출함> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Korean=<호출에 답장>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Korean=<플레이어 목록을 이름순으로 정렬>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Korean=<플레이어 목록을 계급순으로 정렬>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Korean=<플레이어 목록을 접속 시간순으로 정렬>;
+	}
+
+[No Battles]
+	{
+	Korean=전투 없음;
+	}
+
+[{count} Battle]
+	{
+	Korean=전투 {count}개;
+	}
+
+[{count} Battles]
+	{
+	Korean=전투 {count}개;
+	}
+
+[View Profile]
+	{
+	Korean=프로필 보기;
+	}
+
+[Whisper Lock]
+	{
+	Korean=귓속말 고정;
+	}
+
+[Whisper UnLock]
+	{
+	Korean=귓속말 고정 해제;
+	}
+
+[Mute User]
+	{
+	Korean=사용자 차단;
+	}
+
+[Un-Mute User]
+	{
+	Korean=차단 해제;
+	}
+
+[Invite into House]
+	{
+	Korean=가문에 초대;
+	}
+
+[View Gathering]
+	{
+	Korean=모임 보기;
+	}
+
+[Enter Gathering]
+	{
+	Korean=모임에 들어가기;
+	}
+
+[Hide Gathering]
+	{
+	Korean=모임 숨기기;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Korean=모임에 들어가지 못했습니다.;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Korean=이전 모임으로 돌아갑니다.;
+	}
+
+[Returning to default gathering.]
+	{
+	Korean=기본 모임으로 돌아갑니다.;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Korean=지금 Boneyards가 너무 붐빕니다.;
+	}
+
+[Please try again, later.]
+	{
+	Korean=나중에 다시 시도하세요.;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Korean=이 빌드에서는 다른 서버로 옮길 수 없습니다.;
+	}
+
+[The gathering could not be created.]
+	{
+	Korean=모임을 만들지 못했습니다.;
+	}
+
+[Persistent]
+	{
+	Korean=상설;
+	}
+
+[Debriefing]
+	{
+	Korean=전투 보고;
+	}
+
+[User Created]
+	{
+	Korean=사용자 제작;
+	}
+
+[Invalid]
+	{
+	Korean=잘못됨;
+	}
+
+[Required]
+	{
+	Korean=필수;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Korean=명예와 공포의 장대한 전투, 다리엔 성전이 준비되었습니다. 어서 참전하세요!;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Korean=가문(준비 중);
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Korean=빠른 대전(준비 중);
+	}
+
+[Map of Darien]
+	{
+	Korean=다리엔 지도;
+	}
+
+[Entered '{gathering}']
+	{
+	Korean=‘{gathering}’에 들어갔습니다;
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Korean=‘{gathering}’에 들어가지 못했습니다;
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Korean=‘{gathering}’에 들어가지 못했습니다 - 기본 모임을 시도하는 중;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Korean=‘{gathering}’에 들어가지 못했습니다 - 더 이상 없는 채널입니다;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Korean=이 행성에서는 채팅에 들어갈 수 없습니다. 다른 행성을 이용하세요.;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Korean=새 채널을 만들 수 없습니다;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Korean=귓속말 고정을 해제했습니다;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Korean=귓속말 상대를 고정했습니다: ‘{player}’;
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Korean=귓속말 실패 - 메시지를 보내지 못했습니다;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Korean=<<<< 명령어 목록 >>>>>;
+	}
+
+[Show this list:]
+	{
+	Korean=이 목록 보기:;
+	}
+
+[Whisper msg to user:]
+	{
+	Korean=사용자에게 귓속말:;
+	}
+
+[Lock whisper on user:]
+	{
+	Korean=귓속말 상대 고정:;
+	}
+
+[Clear whisper lock:]
+	{
+	Korean=귓속말 고정 해제:;
+	}
+
+[Page msg to user:]
+	{
+	Korean=사용자 호출:;
+	}
+
+[Muzzle user:]
+	{
+	Korean=사용자 차단:;
+	}
+
+[Stop muzzling user:]
+	{
+	Korean=사용자 차단 해제:;
+	}
+
+[Locate user:]
+	{
+	Korean=사용자 찾기:;
+	}
+
+[Create frequency:]
+	{
+	Korean=채널 만들기:;
+	}
+
+[Create private frequency:]
+	{
+	Korean=비공개 채널 만들기:;
+	}
+
+[Go to frequency:]
+	{
+	Korean=채널로 이동:;
+	}
+
+[Usage:]
+	{
+	Korean=사용법:;
+	}
+
+[User name too long]
+	{
+	Korean=사용자 이름이 너무 깁니다;
+	}
+
+[Room name too long]
+	{
+	Korean=방 이름이 너무 깁니다;
+	}
+
+[Room password too long]
+	{
+	Korean=방 비밀번호가 너무 깁니다;
+	}
+
+[Room description too long]
+	{
+	Korean=방 설명이 너무 깁니다;
+	}
+
+[Room creation failed]
+	{
+	Korean=방을 만들지 못했습니다;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Korean=이 대화방에 ‘{player}’ 사용자가 없습니다.;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Korean=이 채팅 구역에 ‘{gathering}’ 채널이 없습니다.;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Korean=‘{gathering}’ 채널에는 비밀번호가 필요합니다.;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Korean=이미 ‘{gathering}’ 채널에 있습니다;
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Korean=이미 ‘{gathering}’ 채널로 이동하는 중입니다;
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Korean=등록된 사용자만 이 기능을 쓸 수 있습니다.;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Korean=등록하려면 등록 화면으로 가세요.;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Korean={player} 님은 지금 로그인해 있지 않습니다.;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Korean={player} 님은 지금 {area} 행성의 {gathering} 채널에서 채팅 중입니다.;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Korean={player} 님은 지금 {area} 행성의 전투를 살펴보는 중입니다.;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Korean={player} 님은 지금 {area} 행성의 {game} 전투에서 싸우는 중입니다.;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Korean={player} 님은 지금 {server} 서버에 있습니다.;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Korean={player} 님은 없는 사용자입니다. 철자를 확인하고 다시 시도하세요.;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Korean={player} 님은 지금 지도, 소식, 도움말, 순위표, 정찰 중 하나를 보고 있습니다.;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Korean=찾기 시스템에 오류가 발생했습니다. 나중에 다시 시도하세요.;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Korean=바로 아래의 찾기 버튼을 누르면 사용자나 게임을 찾을 수 있습니다.;
+	}
+
+[Right click for quick access.]
+	{
+	Korean=오른쪽 클릭으로 빠르게 이용하세요.;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Korean=사용자를 찾을 수 없습니다: {player};
+	}
+
+[Unable to find game: {game}.]
+	{
+	Korean=게임을 찾을 수 없습니다: {game};
+	}
+
+[This person is chatting.]
+	{
+	Korean=이 사람은 채팅 중입니다.;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Korean=이 사람은 다리엔 성전에 있습니다.;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Korean=이 사람은 다리엔 성전에서 전투 중입니다.;
+	}
+
+[This person is engaged in battle.]
+	{
+	Korean=이 사람은 전투 중입니다.;
+	}
+
+[This person is logged in on another server:]
+	{
+	Korean=이 사람은 다른 서버에 로그인해 있습니다:;
+	}
+
+[This person is reading news or help.]
+	{
+	Korean=이 사람은 소식이나 도움말을 읽고 있습니다.;
+	}
+
+[This person does not exist.]
+	{
+	Korean=이 사람은 존재하지 않습니다.;
+	}
+
+[This person could not be found.]
+	{
+	Korean=이 사람을 찾지 못했습니다.;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Korean=다리엔 성전의 전투입니다.;
+	}
+
+[Area: {area}]
+	{
+	Korean=구역: {area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Korean=모임: {gathering};
+	}
+
+[Go to]
+	{
+	Korean=이동;
+	}
+
+[Go to Server]
+	{
+	Korean=서버로 이동;
+	}
+
+[Page]
+	{
+	Korean=호출;
+	}
+
+[Page Person]
+	{
+	Korean=이 사람 호출;
+	}
+
+[Find Battle]
+	{
+	Korean=전투 찾기;
+	}
+
+[View Battle]
+	{
+	Korean=전투 보기;
+	}
+
+[Join Battle]
+	{
+	Korean=전투 참가;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Korean=재미로;
+	}
+
+[Crusades Units Testing]
+	{
+	Korean=성전 유닛 시험;
+	}
+
+[Revised Balance]
+	{
+	Korean=개정 밸런스;
+	}
+
+[Creon Game]
+	{
+	Korean=크레온 게임;
+	}
+
+[Unknown]
+	{
+	Korean=알 수 없음;
+	}
+
+[DeathMatch]
+	{
+	Korean=데스매치;
+	}
+
+[Game Time: Not Available]
+	{
+	Korean=게임 시간: 알 수 없음;
+	}
+
+[{count} Minutes]
+	{
+	Korean={count}분;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Korean=게임이 사라졌습니다: ‘{game}’;
+	}
+
+[User already in game]
+	{
+	Korean=사용자가 이미 게임에 있습니다;
+	}
+
+[Wrong password for game]
+	{
+	Korean=게임 비밀번호가 틀렸습니다;
+	}
+
+[Game is full]
+	{
+	Korean=게임이 가득 찼습니다;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Korean=이 전투에는 참가할 수 없습니다. 공포끼리, 명예끼리 싸우는 전투는 허용되지 않습니다.;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Korean=이 게임에는 참가할 수 없습니다. 같은 진영의 성전사가 이미 너무 많습니다.;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Korean=내부: 이 전투 구역에서 요청한 종류의 게임을 시작하거나 참가할 수 있는 유형의 플레이어가 아닙니다;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Korean=내부: 구역 ID가 잘못되었거나 사용자가 다른 구역에 있습니다;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Korean=내부: 게임 정보를 만들거나 게임 목록에 추가하지 못했습니다;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Korean=내부: 사용자가 지정한 일부 옵션이 요청한 게임 종류와 맞지 않습니다;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Korean=내부: 알 수 없는 오류;
+	}
+
+[Favourite map]
+	{
+	Korean=즐겨 찾는 맵;
+	}
+
+[Any side]
+	{
+	Korean=모든 진영;
+	}
+
+[Any map]
+	{
+	Korean=모든 맵;
+	}
+
+[Stop searching]
+	{
+	Korean=검색 중지;
+	}
+
+[Searching for a battle...]
+	{
+	Korean=전투 검색 중...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Korean=이 계정으로는 빠른 대전을 이용할 수 없습니다.;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Korean=이 행성에서는 허용되지 않는 전투입니다.;
+	}
+
+[You are already in a battle.]
+	{
+	Korean=이미 전투에 참가하고 있습니다.;
+	}
+
+[That battle has filled.]
+	{
+	Korean=그 전투는 가득 찼습니다.;
+	}
+
+[That battle was abandoned.]
+	{
+	Korean=그 전투는 취소되었습니다.;
+	}
+
+[The queue dropped this search.]
+	{
+	Korean=대기열에서 이 검색이 빠졌습니다.;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Korean=그 설정으로는 대기열에 들어갈 수 없습니다.;
+	}
+
+[The search could not be started.]
+	{
+	Korean=검색을 시작하지 못했습니다.;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Korean=개요;
+	}
+
+[Achievements]
+	{
+	Korean=업적;
+	}
+
+[Page Member]
+	{
+	Korean=구성원 호출;
+	}
+
+[Set Champion]
+	{
+	Korean=챔피언 임명;
+	}
+
+[Boot Member]
+	{
+	Korean=구성원 내보내기;
+	}
+
+[Pledge Fealty]
+	{
+	Korean=충성 맹세;
+	}
+
+[Set Leader]
+	{
+	Korean=가주 임명;
+	}
+
+[Reject User]
+	{
+	Korean=사용자 거절;
+	}
+
+[Leave House]
+	{
+	Korean=가문 떠나기;
+	}
+
+[Boot User: {player}?]
+	{
+	Korean={player} 님을 내보내시겠습니까?;
+	}
+
+[Make {player} the house champion?]
+	{
+	Korean={player} 님을 가문의 챔피언으로 임명하시겠습니까?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Korean={player} 님을 가문의 가주로 임명하시겠습니까? 자신은 구성원으로 남습니다.;
+	}
+
+[Reject {player} from your house?]
+	{
+	Korean={player} 님의 가문 가입을 거절하시겠습니까?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Korean=가문 가입을 기다리는 사람을 모두 거절하시겠습니까?;
+	}
+
+[Invite {player} into your House?]
+	{
+	Korean={player} 님을 가문에 초대하시겠습니까?;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Korean={player} 님이 초대를 수락하거나 거절하면 알려 드립니다.;
+	}
+
+[Leave the house {house}?]
+	{
+	Korean={house} 가문을 떠나시겠습니까?;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Korean=가문의 챔피언이 가주가 됩니다.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Korean=가장 먼저 가입한 구성원이 가주가 됩니다.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Korean=유일한 구성원이므로 가문이 해체됩니다.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Korean={house} 가문에 초대받았습니다.;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Korean=직접 가문을 만들면 이 초대는 사라집니다.;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Korean={player} 님이 가문의 챔피언이라는 영예를 얻었습니다.;
+	}
+
+[Your answer:]
+	{
+	Korean=답변:;
+	}
+
+[Join the House]
+	{
+	Korean=가문에 가입;
+	}
+
+[Decline]
+	{
+	Korean=거절;
+	}
+
+[Answer Later]
+	{
+	Korean=나중에 답하기;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Korean=가문 가입이 승인을 기다리고 있습니다. 직접 가문을 만들 수도 있지만, 그러면 가입 신청이 취소됩니다.;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Korean=가문 가입이 승인을 기다리고 있습니다. 직접 가문을 만들려면 4번째 계급에 올라야 합니다.;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Korean=가문에 가입하려면 가문 구성원의 초대를 받아야 합니다. 직접 가문을 만들 수도 있습니다.;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Korean=가문에 가입하려면 가문 구성원의 초대를 받아야 합니다. 직접 가문을 만들려면 4번째 계급에 올라야 합니다.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Korean=지금은 이 가문에 가입할 수 없습니다. 초대가 끝났을 수 있습니다.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Korean=지금은 이 초대를 거절할 수 없습니다. 초대가 끝났을 수 있습니다.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Korean=지금은 가문을 떠날 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Korean=지금은 가주를 임명할 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Korean=지금은 가문의 챔피언을 임명할 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Korean=지금은 이 사용자의 가입을 거절할 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Korean=지금은 충성을 맹세할 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Korean=지금은 사용자를 내보낼 수 없습니다. 걱정하지 마세요. 나중에 언제든 쫓아낼 수 있습니다.;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Korean=지금은 이 사용자를 추천할 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Korean=가문 구성원 정보를 설정할 수 없습니다. 나중에 다시 시도하세요.;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Korean=선택한 문장은 이미 사용 중입니다. 다른 문장을 선택하세요.;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Korean=입력한 가문 이름은 이미 사용 중입니다. 다른 이름을 선택하세요.;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Korean=가문 이름과 문장 모두 이미 사용 중입니다. 다른 이름과 문장을 선택하세요.;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Korean=가문을 만들지 못했습니다. 나중에 다시 시도하세요.;
+	}
+
+[Could not find a valid default house]
+	{
+	Korean=유효한 기본 가문을 찾지 못했습니다;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Korean=경고: 가문 정보를 설정하지 못했습니다. 나중에 다시 설정하세요.;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Korean=이 빌드에서는 가문을 호출할 수 없습니다.;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Korean=이 빌드에서는 구성원을 호출할 수 없습니다.;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Korean=“{player}” 사용자는 이 순위표에 없습니다.;
+	}
+
+[{player}'s Profile]
+	{
+	Korean={player} 님의 프로필;
+	}
+
+[Edit Profile]
+	{
+	Korean=프로필 편집;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Korean=소속을 변경했습니다.;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Korean=소속을 변경하지 못했습니다.;
+	}
+
+[Profile updated successfully.]
+	{
+	Korean=프로필을 업데이트했습니다.;
+	}
+
+[Profile could not be updated.]
+	{
+	Korean=프로필을 업데이트하지 못했습니다.;
+	}
+
+[Registration updated successfully.]
+	{
+	Korean=등록 정보를 업데이트했습니다.;
+	}
+
+[Registration could not be updated.]
+	{
+	Korean=등록 정보를 업데이트하지 못했습니다.;
+	}
+
+[Try again later.]
+	{
+	Korean=나중에 다시 시도하세요.;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Korean=소속을 바꾸면 계급이 하나 내려갑니다. 계속하려면 확인을 누르세요.;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Korean=현재 가문의 구성원입니다. 가문에 속해 있는 동안에는 소속을 바꿀 수 없습니다. 가문에서 탈퇴하려면 확인을 누르세요.;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Korean=가문을 떠나려고 합니다. 확정하려면 확인을 누르세요.;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Korean=축하합니다, 여기까지 오셨군요. 하지만 아쉽게도 이 부분은 아직 완성되지 않았습니다. 너무 상심하지 말고 제프에게 가 보세요. 커피를 사 줄 겁니다;
+	}
+
+[Search News]
+	{
+	Korean=소식 검색;
+	}
+
+[Search Ladders]
+	{
+	Korean=순위표 검색;
+	}
+
+[Help Keyword]
+	{
+	Korean=도움말 키워드;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Korean=목차를 불러올 때까지 기다리는 중입니다.;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Korean=인터넷에서 목차를 불러올 때까지 기다리는 중입니다.;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Korean=목차를 불러오지 못했습니다.;
+	}
+
+[The page could not be loaded.]
+	{
+	Korean=페이지를 불러오지 못했습니다.;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Korean=가문의 상세 정보를 보려면 목록에서 선택하세요.;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Korean=필터 버튼으로 검색 범위를 좁히세요.;
+	}
+
+[You must enter a ladder name]
+	{
+	Korean=순위표 이름을 입력해야 합니다;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Korean=키워드를 찾을 수 없습니다: {word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Korean=지난번 방문 이후 다리엔;
+	}
+
+[begun anew since your last]
+	{
+	Korean=성전이 새로 시작되었습니다.;
+	}
+
+[visit. Click this button to]
+	{
+	Korean=이 버튼을 눌러 그동안의;
+	}
+
+[see what you missed.]
+	{
+	Korean=소식을 확인하세요.;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Korean=분쟁 중인 영토입니다.;
+	}
+
+[only place where battles may be fought.]
+	{
+	Korean=전투는 이런 영토에서만 벌어집니다.;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Korean=승패는 이 땅의 지배권에 영향을 줍니다.;
+	}
+
+[control of this land. Right click on the]
+	{
+	Korean=여기서 싸우려면 영토를 오른쪽 클릭하세요.;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Korean=~ 키를 누를 때마다;
+	}
+
+[cycle through additional information]
+	{
+	Korean=영토에 관한 다른 정보가;
+	}
+
+[about the territories.]
+	{
+	Korean=차례로 표시됩니다.;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Korean=분쟁 중이 아닌 영토입니다.;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Korean=오늘은 이곳에서 싸울 수 없습니다.;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Korean=녹색과 파란색 영토는 명예 기사단이,;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Korean=갈색과 베이지색 영토는 공포 평의회가;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Korean=지배하고 있습니다.;
+	}
+
+[This gives additional information about the contested]
+	{
+	Korean=선택한 분쟁 영토의 추가 정보를 보여 줍니다.;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Korean=아래쪽 눈금은 이 영토가 명예(녹색)나 공포(갈색)에;
+	}
+
+[measures how close the territory is from being]
+	{
+	Korean=얼마나 가까이;
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Korean=넘어갔는지를 나타냅니다.;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Korean=이 빌드에서는 성전 서비스를 이용할 수 없습니다.;
+	}
+
+[Land]
+	{
+	Korean=육지;
+	}
+
+[Coastal]
+	{
+	Korean=해안;
+	}
+
+[Enter Territory]
+	{
+	Korean=영토에 들어가기;
+	}
+
+[Details]
+	{
+	Korean=자세히;
+	}
+
+[Go to Battles]
+	{
+	Korean=전투 목록으로;
+	}
+
+[Contested]
+	{
+	Korean=분쟁 중;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Korean={side} 우세 ( {lead} / {all} );
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Korean=분쟁 중: {days}일 {hours}시간 {minutes}분;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Korean={days}일 {hours}시간 {minutes}분;
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Korean={territory}의 새로운 지배자: {side}. 이 땅에서 최고의 영예를 얻은 사람은 {holder} 님입니다.;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Korean=전쟁은 끝났습니다 - 명예의 승리입니다.;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Korean=전쟁은 끝났습니다 - 공포의 승리입니다.;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Korean=다리엔 성전에 로그인하지 못했습니다. 나중에 다시 시도하세요;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Korean=다리엔 성전에서 로그아웃하지 못했습니다. 나중에 다시 시도하세요;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Korean=경고: 다리엔 성전에 로그인하려고 했지만 이미 로그인되어 있습니다;
+	}
+
+[Peace]
+	{
+	Korean=평화;
+	}
+
+[Not Today]
+	{
+	Korean=오늘은 없다;
+	}
+
+[Not in Darien]
+	{
+	Korean=다리엔에는 없다;
+	}
+
+[Darien]
+	{
+	Korean=다리엔;
+	}
+
+[Darien is at War]
+	{
+	Korean=다리엔은 전쟁 중;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Korean=전선이 그어졌다;
+	}
+
+[Sir, News from the East...]
+	{
+	Korean=각하, 동쪽에서 소식이...;
+	}
+
+[The Dead Walk]
+	{
+	Korean=죽은 자들이 걷는다;
+	}
+
+[My Lord, they are Coming]
+	{
+	Korean=주군, 그들이 옵니다;
+	}
+
+[They are Here]
+	{
+	Korean=그들이 여기 있다;
+	}
+
+[The end will come...]
+	{
+	Korean=끝이 올 것이다...;
+	}
+
+[Choose your side wisely]
+	{
+	Korean=편을 현명하게 골라라;
+	}
+
+[Welcome to the]
+	{
+	Korean=환영합니다;
+	}
+
+[Silence]
+	{
+	Korean=정적;
+	}
+
+[The War is Over]
+	{
+	Korean=전쟁은 끝났다;
+	}
+
+[The Order of Honor]
+	{
+	Korean=명예 기사단;
+	}
+
+[Lies in Ruins!]
+	{
+	Korean=폐허가 되다!;
+	}
+
+[The Council of Terror]
+	{
+	Korean=공포 평의회;
+	}
+
+[Reigns Supreme]
+	{
+	Korean=정상에 군림하다;
+	}
+
+[Has been Crushed!]
+	{
+	Korean=산산이 무너지다!;
+	}
+
+[Downloading {file}...]
+	{
+	Korean={file} 다운로드 중...;
+	}
+
+[No replay is available for this war.]
+	{
+	Korean=이 전쟁의 리플레이가 없습니다.;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Korean=HTTP 오류: 나중에 다시 시도하세요;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Korean=데스크톱;
+	}
+
+[Custom]
+	{
+	Korean=사용자 지정;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Korean=Boneyards의 무료 인터넷 플레이입니다. 실력에 자신 있나요? 증명해 보세요.;
+	}
+
+[A game is already open.]
+	{
+	Korean=이미 열린 게임이 있습니다.;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Korean=Kingdoms 게임을 공개하지 못했습니다.;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Korean=호스트에게 맵을 요청하지 못했습니다.;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Korean=Kingdoms 게임에 새 플레이어가 들어오는 것을 막지 못했습니다.;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Korean=게스트의 설정을 확인하지 못했습니다.;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Korean=Kingdoms 게임에 참가하지 못했습니다.;
+	}
+
+[Could not open the network connection.]
+	{
+	Korean=네트워크 연결을 열지 못했습니다.;
+	}
+
+[Could not register the local player.]
+	{
+	Korean=내 플레이어를 등록하지 못했습니다.;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Korean=내 주소나 호스트 주소를 확인하지 못했습니다.;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Korean=Kingdoms 게임을 검색하지 못했습니다.;
+	}
+
+[Could not send the changed setting.]
+	{
+	Korean=변경한 설정을 보내지 못했습니다.;
+	}
+
+[Could not send the chat line.]
+	{
+	Korean=채팅을 보내지 못했습니다.;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Korean=게스트의 게임 파일 검사 결과를 보내지 못했습니다.;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Korean=게스트의 설정을 보내지 못했습니다.;
+	}
+
+[Could not send the mission settings.]
+	{
+	Korean=미션 설정을 보내지 못했습니다.;
+	}
+
+[Could not send the player's settings.]
+	{
+	Korean=플레이어의 설정을 보내지 못했습니다.;
+	}
+
+[Could not send the selected colour.]
+	{
+	Korean=선택한 색상을 보내지 못했습니다.;
+	}
+
+[Could not send the selected map.]
+	{
+	Korean=선택한 맵을 보내지 못했습니다.;
+	}
+
+[Could not send the selected side.]
+	{
+	Korean=선택한 진영을 보내지 못했습니다.;
+	}
+
+[Could not send the selected team.]
+	{
+	Korean=선택한 팀을 보내지 못했습니다.;
+	}
+
+[Could not send the unit limit.]
+	{
+	Korean=유닛 제한을 보내지 못했습니다.;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Korean=이 컴퓨터의 유닛 데이터를 보내지 못했습니다.;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Korean=누가 방에서 내보내졌는지 플레이어들에게 알리지 못했습니다.;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Korean=선택한 유닛 이름을 교환하지 못했습니다.;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Korean=유닛 데이터를 교환하지 못했습니다.;
+	}
+
+[Invalid network unit name.]
+	{
+	Korean=네트워크 유닛 이름이 잘못되었습니다.;
+	}
+
+[Invalid team selection.]
+	{
+	Korean=팀 선택이 잘못되었습니다.;
+	}
+
+[Missing starting commander.]
+	{
+	Korean=시작 군주가 없습니다.;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Korean=이 미션의 유닛 목록이 없습니다.;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Korean=시작 전에는 호스트만 설정을 바꿀 수 있습니다.;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Korean=시작 전에는 호스트만 맵을 선택할 수 있습니다.;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Korean=시작 전에는 호스트만 유닛 제한을 정할 수 있습니다.;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Korean=자리에 앉은 게스트만 준비 상태를 바꿀 수 있습니다.;
+	}
+
+[The battle room was not kept.]
+	{
+	Korean=대기실이 유지되지 않았습니다.;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Korean=게임 비밀번호가 15자를 넘습니다.;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Korean=호스트가 실행된 전투를 시작하지 못했습니다.;
+	}
+
+[The host did not send the map.]
+	{
+	Korean=호스트가 맵을 보내지 않았습니다.;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Korean=호스트가 원래 게임을 사용하고 있어 모드 프로필로 플레이할 수 없습니다.;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Korean=호스트가 이 플레이어를 대기실에서 내보냈습니다.;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Korean=호스트의 모드, 프로필, 뮤테이터가 도착하기 전에 게임이 시작되었습니다.;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Korean=호스트의 뮤테이터 목록이 온전히 도착하지 않았습니다.;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Korean=마지막 불러오기 기록을 보내지 못했습니다.;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Korean=런치 파일의 맵 이름이 방에 쓰기에는 너무 깁니다.;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Korean=런치 파일의 이름들이 방에 쓰기에는 너무 깁니다.;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Korean=런치 파일의 비밀번호가 방에 쓰기에는 너무 깁니다.;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Korean=방이 열린 뒤에 런치 파일의 규칙이 도착했습니다.;
+	}
+
+[The network match did not finish loading.]
+	{
+	Korean=네트워크 대전을 끝까지 불러오지 못했습니다.;
+	}
+
+[The network mission is not selected.]
+	{
+	Korean=네트워크 미션이 선택되지 않았습니다.;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Korean=상대 Kingdoms 플레이어가 불러오기를 시작하지 않았습니다.;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Korean=상대가 원래 게임을 사용하고 있어 모드 프로필로 플레이할 수 없습니다.;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Korean=상대가 원래 게임을 사용하고 있어 뮤테이터로 플레이할 수 없습니다.;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Korean=상대의 군주를 배치하지 못했습니다.;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Korean=플레이어 이름이 12자를 넘습니다.;
+	}
+
+[The players selected different unit files.]
+	{
+	Korean=플레이어들이 선택한 유닛 파일이 서로 다릅니다.;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Korean=녹화 이름은 날짜, 시간, 맵에 따라 정해집니다.;
+	}
+
+[The recording will be named {name}.]
+	{
+	Korean=녹화 이름: {name};
+	}
+
+[The room has no such setting.]
+	{
+	Korean=방에 그런 설정이 없습니다.;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Korean=이 방에서는 선택한 맵을 쓸 수 없습니다.;
+	}
+
+[There is no chat line to send.]
+	{
+	Korean=보낼 채팅이 없습니다.;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Korean=대기실에 다른 플레이어가 없습니다.;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Korean=이 게임을 녹화하고 있습니다: {name};
+	}
+
+[This game is not being recorded.]
+	{
+	Korean=이 게임은 녹화되고 있지 않습니다.;
+	}
+
+[This installation has no online battle room.]
+	{
+	Korean=이 설치본에는 온라인 대기실이 없습니다.;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Korean=이 컴퓨터의 모드, 프로필, 뮤테이터를 보내지 못했습니다.;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Korean=호스트의 맵을 기다리다가 시간이 초과되었습니다.;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Korean=상대 Kingdoms 플레이어를 기다리다가 시간이 초과되었습니다.;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Korean=상대의 유닛 데이터를 기다리다가 시간이 초과되었습니다.;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Korean=상대의 유닛 목록을 기다리다가 시간이 초과되었습니다.;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Korean=N;
 	}

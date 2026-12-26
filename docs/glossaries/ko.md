@@ -511,7 +511,8 @@ nominal status words; units and buildings are plain nouns.
 - **Beasts and their masters:** 야수 사육사 (Handler), 야수 조련사 (Tamer), 야수
   군주 (Lord), 야수 기수 (Rider); 로크새, 드레이크, 오르므, 포식수 (Devourer),
   불뿜는 짐승 (Fire Spout).
-- **Unit names** have at most 31 bytes: ten syllables, spaces counting one byte.
+- **Unit names** are drawn whole however long they are. Short is still better:
+  ten syllables at most where that reads well.
 - **What a unit leaves:** 시체 of a person, the undead among them, 사체 of a
   beast or a demon; 석화된 and 얼어붙은 before the unit's name.
 - **A map's size** is `6 x 6, 2-4인, 32 MB`, in the Crusades followed by
@@ -521,3 +522,22 @@ nominal status words; units and buildings are plain nouns.
   fixed name write the one form that fits.
 - **Narrow captions:** the Ready mark is OK. The big first letter of Chapter is
   챕 and the rest 터.
+- **Map:** 맵, Map type 맵 유형: the two stand together on the Crusades' map.
+- **The War Room's people:** 로그인; user 사용자, with 님 after a name; guest 손님
+  where an account is meant and 게스트 for the player opposite the 호스트; rank
+  계급, ladder 순위표, profile 프로필, achievements 업적, affiliation 소속.
+- **Talk:** whisper 귓속말, page 호출, mute and muzzle 차단, whisper lock 귓속말
+  고정. A frequency is a 채널, a planet 행성, an area 구역.
+- **Houses:** the leader is 가주, the champion 챔피언, a member 구성원, the crest
+  문장; to pledge fealty 충성을 맹세하다. A house boots a member (내보내기) and
+  rejects who asks to come in (거절); a host rejects a player (추방).
+- **The Crusades' map:** a contested territory is 분쟁 중; momentum 우세. The map of
+  Darien is 다리엔 지도, a map to play on 맵. The Atlas is 지도책.
+- **The signs over the War Room** (Silence, The Dead Walk) are plain and solemn,
+  in 해라체 without -습니다.
+- **A line of a text of several lines** counts a syllable as two of the English
+  line's `COLUMNS` and a space as one. The lines are read as one sentence.
+- **Both games' files:** the demo 데모, the disc 디스크, a disk image 디스크
+  이미지, OA's own copy 자체 복사본, another copy of the game 사본, the original
+  game 원래 게임.
+- **Graphics packs** 그래픽 팩, shader 셰이더; the developer 개발사.
