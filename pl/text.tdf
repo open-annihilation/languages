@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Polish, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Polish=Gracz %s poległ.;
+	}
+
+[DEATH2]
+	{
+	Polish=Gracz %s został rozgromiony.;
+	}
+
+[DEATH3]
+	{
+	Polish=Gracza %s już nie ma.;
+	}
+
+[DEATH4]
+	{
+	Polish=Gracz %s został pokonany.;
+	}
+
+[Activate]
+	{
+	Polish=Aktywuj;
+	}
+
+[Attack]
+	{
+	Polish=Atak;
+	}
+
+[Clear]
+	{
+	Polish=Oczyść;
+	}
+
+[Cloak]
+	{
+	Polish=Maskowanie;
+	}
+
+[Closed]
+	{
+	Polish=Zamknięte;
+	}
+
+[Deactivate]
+	{
+	Polish=Dezaktywuj;
+	}
+
+[Defensive]
+	{
+	Polish=Obrona;
+	}
+
+[Game Speed Normal]
+	{
+	Polish=Normalna prędkość gry;
+	}
+
+[Game Time]
+	{
+	Polish=Czas gry;
+	}
+
+[Guard]
+	{
+	Polish=Ochrona;
+	}
+
+[Heal]
+	{
+	Polish=Leczenie;
+	}
+
+[Load]
+	{
+	Polish=Załaduj;
+	}
+
+[Move]
+	{
+	Polish=Ruch;
+	}
+
+[Offensive]
+	{
+	Polish=Natarcie;
+	}
+
+[Open]
+	{
+	Polish=Otwarte;
+	}
+
+[Passive]
+	{
+	Polish=Bez ataku;
+	}
+
+[Patrol]
+	{
+	Polish=Patrol;
+	}
+
+[Stop]
+	{
+	Polish=Stop;
+	}
+
+[UnCloak]
+	{
+	Polish=Odsłoń się;
+	}
+
+[Unload]
+	{
+	Polish=Wyładuj;
+	}
+
+[Adjust maximum number of units]
+	{
+	Polish=Zmień największą liczbę jednostek;
+	}
+
+[Allow non-playing observers]
+	{
+	Polish=Wpuszczaj obserwatorów;
+	}
+
+[Blocked]
+	{
+	Polish=Zablok.;
+	}
+
+[Click to create teams]
+	{
+	Polish=Kliknij, by utworzyć drużyny;
+	}
+
+[Click to select color]
+	{
+	Polish=Kliknij, by wybrać kolor;
+	}
+
+[Click to select side]
+	{
+	Polish=Kliknij, by wybrać stronę;
+	}
+
+[Click when ready to play]
+	{
+	Polish=Kliknij, gdy zechcesz zacząć;
+	}
+
+[Color]
+	{
+	Polish=Kolor;
+	}
+
+[_MPColor_]
+	{
+	Polish=Kolor;
+	}
+
+[Empty]
+	{
+	Polish=Puste;
+	}
+
+[Fog of War]
+	{
+	Polish=Mgła wojny;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Polish=Gra trwa po śmierci monarchy;
+	}
+
+[Game Information]
+	{
+	Polish=Informacje o grze;
+	}
+
+[Go]
+	{
+	Polish=Got.;
+	}
+
+[_MPGo_]
+	{
+	Polish=Got.;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Polish=Własne SI;
+	}
+
+[Line of Sight]
+	{
+	Polish=Pole widzenia;
+	}
+
+[Map Revealed]
+	{
+	Polish=Odkryta mapa;
+	}
+
+[Maximum number of units]
+	{
+	Polish=Największa liczba jednostek;
+	}
+
+[Monarch Expendable]
+	{
+	Polish=Gra bez monarchy;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Polish=Monarchowie zaczynają w losowych miejscach mapy;
+	}
+
+[Name]
+	{
+	Polish=Imię;
+	}
+
+[_MPName_]
+	{
+	Polish=Imię;
+	}
+
+[Network latency]
+	{
+	Polish=Opóźnienie sieci;
+	}
+
+[Options]
+	{
+	Polish=Opcje;
+	}
+
+[Permanent alliances]
+	{
+	Polish=Stałe sojusze;
+	}
+
+[Ping]
+	{
+	Polish=Ping;
+	}
+
+[_MPPing_]
+	{
+	Polish=Ping;
+	}
+
+[Play custom scenario]
+	{
+	Polish=Graj według scenariusza mapy;
+	}
+
+[Player]
+	{
+	Polish=Gracz;
+	}
+
+[Previous Screen]
+	{
+	Polish=Wstecz;
+	}
+
+[Random Start Locations]
+	{
+	Polish=Losowe pozycje;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Polish=Zdalne SI;
+	}
+
+[Select Map]
+	{
+	Polish=Wybierz mapę;
+	}
+
+[Select map]
+	{
+	Polish=Wybierz mapę;
+	}
+
+[Selected map]
+	{
+	Polish=Wybrana mapa;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Polish=Wybierz gracza albo SI;
+	}
+
+[Select player or AI]
+	{
+	Polish=Wybierz gracza albo SI;
+	}
+
+[Side]
+	{
+	Polish=Strona;
+	}
+
+[_MPSide_]
+	{
+	Polish=Strona;
+	}
+
+[Start Game]
+	{
+	Polish=Zacznij grę;
+	}
+
+[Team]
+	{
+	Polish=Drużyna;
+	}
+
+[Team 1]
+	{
+	Polish=Druż. 1;
+	}
+
+[Team 2]
+	{
+	Polish=Druż. 2;
+	}
+
+[Team 3]
+	{
+	Polish=Druż. 3;
+	}
+
+[Team 4]
+	{
+	Polish=Druż. 4;
+	}
+
+[_MPTeam_]
+	{
+	Polish=Drużyna;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Polish=Teren widać od początku gry;
+	}
+
+[Unbreakable Teams]
+	{
+	Polish=Nierozerwalne sojusze;
+	}
+
+[Unit los reveals map]
+	{
+	Polish=Pole widzenia jednostek odkrywa mapę;
+	}
+
+[Units]
+	{
+	Polish=Jedn.;
+	}
+
+[_MPUnits_]
+	{
+	Polish=Jedn.;
+	}
+
+[Use Map Script]
+	{
+	Polish=Scenariusz mapy;
+	}
+
+[View Map]
+	{
+	Polish=Pokaż mapę;
+	}
+
+[Watching]
+	{
+	Polish=Obserwator;
+	}
+
+[_SPColor_]
+	{
+	Polish=Kolor;
+	}
+
+[Map description]
+	{
+	Polish=Opis mapy;
+	}
+
+[Map Name]
+	{
+	Polish=Nazwa mapy;
+	}
+
+[Map view]
+	{
+	Polish=Widok mapy;
+	}
+
+[_SPName_]
+	{
+	Polish=Imię;
+	}
+
+[Power Codes]
+	{
+	Polish=Kody;
+	}
+
+[Power codes are allowed]
+	{
+	Polish=Kody są dozwolone;
+	}
+
+[_SPSide_]
+	{
+	Polish=Strona;
+	}
+
+[_SPTeam_]
+	{
+	Polish=Drużyna;
+	}
+
+[Book of]
+	{
+	Polish=Księga;
+	}
+
+[C]
+	{
+	Polish=R;
+	}
+
+[HAPTER]
+	{
+	Polish=OZDZIAŁ;
+	}
+
+[Change User Name]
+	{
+	Polish=Zmień gracza;
+	}
+
+[Load Game]
+	{
+	Polish=Wczytaj grę;
+	}
+
+[Next Chapter]
+	{
+	Polish=Następny rozdział;
+	}
+
+[Player Name]
+	{
+	Polish=Imię gracza;
+	}
+
+[Previous Chapter]
+	{
+	Polish=Poprzedni rozdział;
+	}
+
+[Map]
+	{
+	Polish=Mapa;
+	}
+
+[Kills]
+	{
+	Polish=Zabici;
+	}
+
+[Losses]
+	{
+	Polish=Straty;
+	}
+
+[Main Menu]
+	{
+	Polish=Menu główne;
+	}
+
+[Score]
+	{
+	Polish=Wynik;
+	}
+
+[Time]
+	{
+	Polish=Czas;
+	}
+
+[Defeat]
+	{
+	Polish=Porażka;
+	}
+
+[Paused]
+	{
+	Polish=Pauza;
+	}
+
+[Reject]
+	{
+	Polish=Wyrzuć;
+	}
+
+[Victory]
+	{
+	Polish=Zwycięstwo;
+	}
+
+[Chat]
+	{
+	Polish=Czat;
+	}
+
+[Mana]
+	{
+	Polish=Mana;
+	}
+
+[None]
+	{
+	Polish=Brak;
+	}
+
+[Share]
+	{
+	Polish=Przekaż;
+	}
+
+[Team Victory]
+	{
+	Polish=Zwycięstwo drużyny;
+	}
+
+[_DIPUnits_]
+	{
+	Polish=Jedn.;
+	}
+
+[Vision]
+	{
+	Polish=Wizja;
+	}
+
+[Cancel]
+	{
+	Polish=Anuluj;
+	}
+
+[Enter Password]
+	{
+	Polish=Podaj hasło;
+	}
+
+[OK]
+	{
+	Polish=OK;
+	}
+
+[Enter IP Address]
+	{
+	Polish=Podaj adres IP;
+	}
+
+[Leave blank to search subnet]
+	{
+	Polish=Puste — szukaj w swojej sieci;
+	}
+
+[Control]
+	{
+	Polish=Sterowanie;
+	}
+
+[Diplomacy]
+	{
+	Polish=Dyplomacja;
+	}
+
+[Quit Game]
+	{
+	Polish=Wyjdź z gry;
+	}
+
+[Resume Game]
+	{
+	Polish=Wznów grę;
+	}
+
+[Exit]
+	{
+	Polish=Wyjdź;
+	}
+
+[Exit/Restart Game]
+	{
+	Polish=Wyjdź / zacznij od nowa;
+	}
+
+[Save Game]
+	{
+	Polish=Zapisz grę;
+	}
+
+[Briefing]
+	{
+	Polish=Odprawa;
+	}
+
+[Fixed]
+	{
+	Polish=Stałe;
+	}
+
+[Game Attribute]
+	{
+	Polish=Właściwość gry;
+	}
+
+[Game Settings]
+	{
+	Polish=Ustawienia gry;
+	}
+
+[Line of Sight:]
+	{
+	Polish=Pole widzenia:;
+	}
+
+[Map Revealed:]
+	{
+	Polish=Odkryta mapa:;
+	}
+
+[Max Units:]
+	{
+	Polish=Maks. jednostek:;
+	}
+
+[Monarch Expendable:]
+	{
+	Polish=Gra bez monarchy:;
+	}
+
+[Random]
+	{
+	Polish=Losowe;
+	}
+
+[Setting]
+	{
+	Polish=Wartość;
+	}
+
+[Start Locations:]
+	{
+	Polish=Pozycje:;
+	}
+
+[Game Name]
+	{
+	Polish=Nazwa gry;
+	}
+
+[Password]
+	{
+	Polish=Hasło;
+	}
+
+[Default Settings]
+	{
+	Polish=Domyślne;
+	}
+
+[Game Speed]
+	{
+	Polish=Prędkość gry;
+	}
+
+[Right-Click Interface]
+	{
+	Polish=Rozkazy prawym;
+	}
+
+[Scroll Speed]
+	{
+	Polish=Przewijanie;
+	}
+
+[Text Delay]
+	{
+	Polish=Czas tekstu;
+	}
+
+[Text Lines]
+	{
+	Polish=Linie tekstu;
+	}
+
+[Unit Chat On]
+	{
+	Polish=Głosy wojsk;
+	}
+
+[Delete selected game]
+	{
+	Polish=Usuń wybraną grę;
+	}
+
+[Game Time:]
+	{
+	Polish=Czas gry:;
+	}
+
+[Map:]
+	{
+	Polish=Mapa:;
+	}
+
+[Side:]
+	{
+	Polish=Strona:;
+	}
+
+[Exit to Windows]
+	{
+	Polish=Wyjście do systemu;
+	}
+
+[Play an Opponent]
+	{
+	Polish=Zmierz się z przeciwnikiem;
+	}
+
+[Play the Adventure]
+	{
+	Polish=Rozpocznij przygodę;
+	}
+
+[Play the Machine]
+	{
+	Polish=Zmierz się z komputerem;
+	}
+
+[v]
+	{
+	Polish=v;
+	}
+
+[Allow Watching]
+	{
+	Polish=Wpuść obserwatorów;
+	}
+
+[Boot]
+	{
+	Polish=Wyrzuć;
+	}
+
+[Exit Battle]
+	{
+	Polish=Wyjdź z bitwy;
+	}
+
+[Exit Program]
+	{
+	Polish=Zamknij program;
+	}
+
+[Music On]
+	{
+	Polish=Muzyka wł.;
+	}
+
+[Music Volume]
+	{
+	Polish=Muzyka;
+	}
+
+[Interface]
+	{
+	Polish=Interfejs;
+	}
+
+[Music]
+	{
+	Polish=Muzyka;
+	}
+
+[Sound]
+	{
+	Polish=Dźwięk;
+	}
+
+[Visual]
+	{
+	Polish=Grafika;
+	}
+
+[Chapter]
+	{
+	Polish=Rozdział;
+	}
+
+[Delete user name]
+	{
+	Polish=Usuń gracza;
+	}
+
+[Enter Your Name]
+	{
+	Polish=Wpisz swoje imię;
+	}
+
+[List of user names]
+	{
+	Polish=Lista graczy;
+	}
+
+[Game Name:]
+	{
+	Polish=Nazwa gry:;
+	}
+
+[Connect to Boneyards]
+	{
+	Polish=Darmowa gra przez internet od Cavedog;
+	}
+
+[Death:]
+	{
+	Polish=Śmierć:;
+	}
+
+[Find Game Using IP Address]
+	{
+	Polish=Znajdź grę po adresie IP;
+	}
+
+[Game:]
+	{
+	Polish=Gra:;
+	}
+
+[Game Continues]
+	{
+	Polish=Gra trwa;
+	}
+
+[Game Ends]
+	{
+	Polish=Koniec gry;
+	}
+
+[Host]
+	{
+	Polish=Gospodarz;
+	}
+
+[Host:]
+	{
+	Polish=Gospod.:;
+	}
+
+[Host a Game]
+	{
+	Polish=Załóż grę;
+	}
+
+[Join Selected Game]
+	{
+	Polish=Dołącz do wybranej gry;
+	}
+
+[LoS:]
+	{
+	Polish=Wizja:;
+	}
+
+[Mapping:]
+	{
+	Polish=Teren:;
+	}
+
+[Mplayer.com]
+	{
+	Polish=Darmowa gra przez internet na Mplayer.com;
+	}
+
+[Off]
+	{
+	Polish=Wył.;
+	}
+
+[On]
+	{
+	Polish=Wł.;
+	}
+
+[Players:]
+	{
+	Polish=Gracze:;
+	}
+
+[Scripted:]
+	{
+	Polish=Scenar.:;
+	}
+
+[Status:]
+	{
+	Polish=Stan:;
+	}
+
+[Update List]
+	{
+	Polish=Odśwież listę;
+	}
+
+[Restart]
+	{
+	Polish=Od nowa;
+	}
+
+[Sound On]
+	{
+	Polish=Dźwięk wł.;
+	}
+
+[Master Volume]
+	{
+	Polish=Głośność;
+	}
+
+[Unit Sounds]
+	{
+	Polish=Głos wojsk;
+	}
+
+[Anti-Aliasing]
+	{
+	Polish=Wygładzanie;
+	}
+
+[Hardware Cursor]
+	{
+	Polish=Kursor sprzęt.;
+	}
+
+[Health Bars]
+	{
+	Polish=Paski zdrowia;
+	}
+
+[Screen Size]
+	{
+	Polish=Rozm. ekranu;
+	}
+
+[Shading]
+	{
+	Polish=Cieniowanie;
+	}
+
+[Shadows]
+	{
+	Polish=Cienie;
+	}
+
+[Show Blood]
+	{
+	Polish=Krew;
+	}
+
+[No]
+	{
+	Polish=Nie;
+	}
+
+[Yes]
+	{
+	Polish=Tak;
+	}
+
+[Campaign]
+	{
+	Polish=Kampania;
+	}
+
+[List of campaign names]
+	{
+	Polish=Lista kampanii;
+	}
+
+[List of campaigns]
+	{
+	Polish=Lista kampanii;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Polish=Zmień gracza lub kampanię;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Polish=Włóż płytę CD „Żelazna zaraza” i spróbuj ponownie.;
+	}
+
+[book of darien.tdf]
+	{
+	Polish=Księga Darienu;
+	}
+
+[the iron plague.tdf]
+	{
+	Polish=Żelazna zaraza;
+	}
+
+[Creon:]
+	{
+	Polish=Creon:;
+	}
+
+[Allow Creon]
+	{
+	Polish=Z Creonem;
+	}
+
+[Allowed]
+	{
+	Polish=Dozwolony;
+	}
+
+[Not Allowed]
+	{
+	Polish=Niedozwolony;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Polish=Aby dołączyć do gry z Creonem, musisz mieć zainstalowany dodatek „Żelazna zaraza”.;
+	}
+
+[Crusades Balance]
+	{
+	Polish=Balans krucjat;
+	}
+
+[Use Crusades Units]
+	{
+	Polish=Jednostki z balansem Krucjat;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Polish=Imię;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Polish=Wynik;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Polish=Zabici;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Polish=Straty;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Polish=Jednostki;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Polish=wychodzi na prowadzenie;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Polish=Pobieranie listy jednostek;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Polish=Pobieranie mapy;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Polish=Tekstury;
+	}
+
+[LOAD_POCKY]
+	{
+	Polish=Dane gry;
+	}
+
+[LOAD_MAP]
+	{
+	Polish=Mapa;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Polish=Teren;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Polish=Dane mapy;
+	}
+
+[LOAD_UNITS]
+	{
+	Polish=Jednostki;
+	}
+
+[LOAD_FEATURES]
+	{
+	Polish=Obiekty;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Polish=Dane ruchu;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Polish=Oczekiwanie na gracza;
+	}
+
+[SLOWING DOWN]
+	{
+	Polish=Gra zwalnia, by poczekać na gracza;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Polish=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Polish=Nieznany gospodarz;
+	}
+
+[MESG_BOX_YES]
+	{
+	Polish=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Polish=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Polish=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Polish=Nie masz właściwej wersji DirectX, by grać w Kingdoms.  Zainstaluj DX 6.1;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Polish=Błąd instalacji;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Polish=Nie znaleziono płyty CD z TA: Kingdoms.  Włóż ją do napędu.;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Polish=Brak danych gry;
+	}
+
+[Slow Game]
+	{
+	Polish=Spowalnia grę;
+	}
+
+[Degrade Performance]
+	{
+	Polish=Obniża wydajność;
+	}
+
+[Map Description]
+	{
+	Polish=Opis mapy;
+	}
+
+[Unit LOS reveals map]
+	{
+	Polish=Pole widzenia jednostek odkrywa mapę;
+	}
+
+[Select Map to Play]
+	{
+	Polish=Wybierz mapę do gry;
+	}
+
+[Game]
+	{
+	Polish=Gra;
+	}
+
+[Searching for games...]
+	{
+	Polish=Szukanie gier...;
+	}
+
+[Host Name]
+	{
+	Polish=Gospodarz;
+	}
+
+[Max Velocity]
+	{
+	Polish=Maks. prędkość;
+	}
+
+[Acceleration]
+	{
+	Polish=Przyspieszenie;
+	}
+
+[Turn Rate]
+	{
+	Polish=Szybkość obrotu;
+	}
+
+[Unit Info]
+	{
+	Polish=O jednostce;
+	}
+
+[Bilinear Filter]
+	{
+	Polish=Filtr dwulin.;
+	}
+
+[Bilinear Filtering]
+	{
+	Polish=Filtrowanie dwuliniowe;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Polish=Gracz %s zostanie wyrzucony za %d s;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Polish=Gracze mają różne wersje tej mapy;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Polish=Gospodarz wyrzucił cię z gry.;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Polish=Największa liczba graczy na tej mapie: %d.;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Polish=W pokoju bitwy nie ma żadnego człowieka.;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Polish=W pokoju bitwy nie ma żadnego przeciwnika.;
+	}
+
+[INSERT_CD]
+	{
+	Polish=Włóż płytę CD z TA: Kingdoms i spróbuj ponownie.;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Polish=Wył.;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Polish=Nieprawidłowa nazwa pliku.;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Polish=Włączono kursor sprzętowy.  Jeśli go nie widzisz albo porusza się skokami, naciśnij ESC, by cofnąć zmianę.  Jeśli wszystko gra, kliknij OK.;
+	}
+
+[AI_NAME]
+	{
+	Polish=SI %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Polish=Plik ustawień wskazuje nieznaną mapę.  Wybrano mapę domyślną.;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Polish=Usunąć gracza „%s”?;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Polish=Wszyscy gracze są w jednej drużynie, gra się nie zacznie.;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Polish=Wybór gry wieloosobowej;
+	}
+
+[GAME_LAUNCH]
+	{
+	Polish=Uruchamianie gry;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Polish=Pokój bitwy potyczki;
+	}
+
+[REPLAY_MISSION]
+	{
+	Polish=Zagraj misję ponownie;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Polish=Następna misja;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Polish=Film zwycięstwa;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Polish=Menu „Sterowanie” przywrócono do ustawień początkowych, bo zmieniła się liczba graczy.;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Polish=Menu „Dyplomacja” przywrócono do ustawień początkowych, bo zmieniła się liczba graczy.;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Polish=Nie ma odpowiednich map.;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Polish=Szukanie gier...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Polish=Szukanie gier pod adresem TCP/IP %s...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Polish=Przegrywasz!  Chcesz obserwować grę do końca?;
+	}
+
+[WATCH_MODE]
+	{
+	Polish=Trafiasz w tryb obserwatora, bo jesteś gospodarzem graczy SI, którzy wciąż żyją.  Jeśli wyjdziesz, zostaną usunięci.;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Polish=Poddać się w tej bitwie i wyjść do menu głównego?;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Polish=Wyjść z bitwy?;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Polish=Poddać się w tej bitwie i wyjść do systemu?;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Polish=Stary format TED nie jest już obsługiwany!;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Polish=Nie ma zapisanych gier.;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Polish=Plik zapisu gry jest uszkodzony.;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Polish=Zanim zagrasz, załóż nową księgę.;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Polish=Nie ma map do wyboru.;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Polish=Nie ma kampanii do wyboru.;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Polish=Misja %s nie istnieje.;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Polish=Nie udało się otworzyć pliku Quickstart.tdf.  Przykro nam!;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Polish=Na pewno wyrzucić tego gracza?;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Polish=Wpisz nazwę gry.;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Polish=Wpisz imię.;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Polish=Wpisz swoje imię.;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Polish=Nie udało się dołączyć do gry.;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Polish=Nie masz wersji zgodnej z tą grą.\nTwoja wersja = %s (%i).\nWersja gospodarza = %s (%i).;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Polish=Mapa %s nie istnieje.;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Polish=Nie masz mapy %s.;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Polish=Gracz %d nie ma tej mapy.;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Polish=Żądany plik kampanii, %s, nie istnieje.;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Polish=Żądany plik misji, %s, nie istnieje.;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Polish=Brak definicji misji %s.;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Polish=Plik misji %s jest uszkodzony (brak nagłówka).;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Polish=To zmyślony tekst Ingrid do sprawdzania dużych i długich komunikatów w innych językach.;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Polish=Gospodarz opuścił grę.  Powrót do wyboru gry.;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Polish=Minął czas oczekiwania na gospodarza.  Powrót do wyboru gry.;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Polish=Oczekiwanie na odpowiedź gospodarza.;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Polish=Adres TCP/IP jest źle zapisany.;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Polish=Ten adres TCP/IP wygląda na zastrzeżony.;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Polish=Adres TCP/IP jest prawidłowy.;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Polish=Gra jest zamknięta lub już trwa.;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Polish=Nieprawidłowe hasło.;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Polish=koszt;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Polish=Przewozi;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Polish=Mana;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Polish=Nie udało się uruchomić systemu dźwięku, więc zostanie wyłączony. Zamknij wszystkie inne programy i uruchom grę ponownie. Kod błędu:;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Polish=Błąd TA: Kingdoms;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Polish=Zużycie %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Polish=Wydajność %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Polish=Na pewno wyrzucić gracza %s?  Tego nie da się cofnąć.;
+	}
+
+[ZON]
+	{
+	Polish=Zhon;
+	}
+
+[Zon]
+	{
+	Polish=Zhon;
+	}
+
+[No Narration]
+	{
+	Polish=Bez narracji;
+	}
+
+[Narration]
+	{
+	Polish=Narracja;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Polish=zostanie wyrzucony za %d s;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Polish=Nie masz wersji zgodnej z tą grą.;
+	}
+
+[is not responding]
+	{
+	Polish=nie odpowiada;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Polish=Minął czas łączenia z lobby DirectPlay!;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Polish=Nie udało się wykonać akcji przycisku.;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Polish=Usługa „%s” nie działa lub trwa%sza długo. Zajrzyj do pliku%sreadme, tam są szczegóły.;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Polish=Nie udało się połączyć z lobby DirectPlay.;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Polish=Nie udało się otworzyć URL: %s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Polish=Nie udało się wywołać DLL: %s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Polish=Nie udało się wykonać polecenia: %s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Polish=Nie udało się dopasować typu broni „%s” do synchronizacji!;
+	}
+
+[Updating...]
+	{
+	Polish=Odświeżanie...;
+	}
+
+[You must enter a game name]
+	{
+	Polish=Wpisz nazwę gry;
+	}
+
+[You must enter your name]
+	{
+	Polish=Wpisz swoje imię;
+	}
+
+[You were rejected from the game]
+	{
+	Polish=Wyrzucono cię z gry;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Polish=Usługa %s nie działa lub trwa%sza długo. Zajrzyj do pliku%sreadme, tam są szczegóły.;
+	}
+
+[Direct Connections]
+	{
+	Polish=Połączenia bezp.;
+	}
+
+[Internet Access]
+	{
+	Polish=Dostęp do sieci;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Polish=Nie ma gier wieloosobowych do wyboru;
+	}
+
+[Player has left the game]
+	{
+	Polish=Gracz opuścił grę;
+	}
+
+[Player is joining the game]
+	{
+	Polish=Gracz dołącza do gry;
+	}
+
+[Player has disconnected]
+	{
+	Polish=Gracz się rozłączył;
+	}
+
+[Player %s has disconnected]
+	{
+	Polish=Gracz %s się rozłączył;
+	}
+
+[You did not have the correct password]
+	{
+	Polish=Nie masz poprawnego hasła;
+	}
+
+[Waiting for other players]
+	{
+	Polish=Oczekiwanie na innych graczy;
+	}
+
+[10 seconds]
+	{
+	Polish=10 sekund;
+	}
+
+[Please Select Provider]
+	{
+	Polish=Wybierz łącze;
+	}
+
+[Select Provider]
+	{
+	Polish=Wybierz;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Polish=Ostrzeżenie!\n\nNie udało się zarejestrować %1 dla DirectPlay.;
+	}
+
+[Unidentified object]
+	{
+	Polish=Niezidentyfikowany obiekt;
+	}
+
+[Error]
+	{
+	Polish=Błąd;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Polish=Dla tej mapy włączono zbyt wielu graczy;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Polish=Musi być co najmniej jeden gracz-człowiek i jeden przeciwnik SI;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Polish=Musi być co najmniej jeden gracz i jeden komputer;
+	}
+
+[You have lost connection with the game]
+	{
+	Polish=Utracono połączenie z partią;
+	}
+
+[Lost connection with game]
+	{
+	Polish=Połączenie z partią utracone;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Polish=Ta partia wymaga jednostki, której nie masz;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Polish=By wejść, potrzebujesz nowszej wersji gry;
+	}
+
+[No watching is allowed for this game]
+	{
+	Polish=Tej partii nie można obserwować;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Polish=Brak pamięci! Twój dysk twardy może być pełny.;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Polish=Żądany plik kampanii, %s, nie istnieje.;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Polish=Błąd — misja bez nazwy;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Polish=Żądany plik misji, %s, nie istnieje.;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Polish=W pliku misji nie ma bloku GlobalHeader!;
+	}
+
+[No description available]
+	{
+	Polish=Brak opisu;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Polish=W pliku misji nie ma odpowiedniego typu schematu!;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Polish=Bardzo złe wieści!  Nie ma MSG!;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Polish=Ej, jełopie!  Domyślne dane deszczu meteorów były fałszywe!;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Polish=Nie udało się otworzyć pliku filmu. Sprawdź nazwę pliku w INI.;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Polish=Nie udało się skonfigurować Direct Draw do odtworzenia filmu.;
+	}
+
+[Unsupported pixel format.]
+	{
+	Polish=Nieobsługiwany format pikseli.;
+	}
+
+[Smacker Error]
+	{
+	Polish=Błąd Smacker;
+	}
+
+[Summary]
+	{
+	Polish=Podsumowanie;
+	}
+
+[getbuilt]
+	{
+	Polish=w budowie;
+	}
+
+[TransportDrop]
+	{
+	Polish=Wyładunek z transportu;
+	}
+
+[QueryTransport]
+	{
+	Polish=Szukanie transportu;
+	}
+
+[EndTransport]
+	{
+	Polish=Koniec transportu;
+	}
+
+[QueryLandingPad]
+	{
+	Polish=Szukanie lądowiska;
+	}
+
+[Landing aborted]
+	{
+	Polish=Lądowanie przerwane;
+	}
+
+[Invalid logo setting]
+	{
+	Polish=Nieprawidłowe ustawienie logo;
+	}
+
+[Unable to start the thread!]
+	{
+	Polish=Nie udało się uruchomić wątku!;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Polish=W plikach obiektów mapy brak wpisu „%s”;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Polish=Przy próbie użycia tej usługi wystąpił błąd;
+	}
+
+[expecting int]
+	{
+	Polish=oczekiwano liczby całkowitej;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Polish=błąd składni przy odczycie profilu SI %s\n%s\nostatni ciąg =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Polish=Znaleziono niekompatybilne jednostki.  Zostaną zignorowane.  Pobierz najnowszą wersję gry.;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Polish=Nie udało się wczytać MOVEINFO.TDF;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Polish=Nie udało się wczytać GAMEDATA.TDF;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Polish=Łączenie  (ESC, by przerwać);
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Polish=Brakuje CD do gry;
+	}
+
+[You must select a map before starting]
+	{
+	Polish=Przed startem wybierz mapę;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Polish=\nPrzed startem wybierz mapę\n\n;
+	}
+
+[n/a]
+	{
+	Polish=n.d.;
+	}
+
+[N/A]
+	{
+	Polish=N.D.;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Polish=Nie znaleziono mapy wieloosobowej!!;
+	}
+
+[does not have this map]
+	{
+	Polish=nie ma tej mapy;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Polish=Nie ma zapisanych list do wyboru;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Polish=odłączanie gracza z powodu TIMEOUT_SECS;
+	}
+
+[%s is joining the game...]
+	{
+	Polish=%s dołącza do gry...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Polish=gracz odłączony przez DPSYS_;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Polish=gracz „%s” dostaje pozycję startową %d\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Polish=Odpadasz!  Chcesz oglądać dalej?;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Polish=Nie ma map potyczki do wyboru;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Polish=Nie ma map wieloosobowych do wyboru;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Polish=Teren wybranej mapy nie istnieje.;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Polish=Nie można umieścić wszystkich graczy w jednym sojuszu.;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Polish=Błąd:  Nie udało się uruchomić systemu dźwięku.;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Polish=%s wychodzi na prowadzenie. Zabici: %d;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Polish=wychodzi na prowadzenie. Zabici: %d;
+	}
+
+[has taken the lead with]
+	{
+	Polish=wychodzi na prowadzenie z;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Polish=Numer gracza %d jest błędny dla jednostki %s;
+	}
+
+[deg/s]
+	{
+	Polish=st./s;
+	}
+
+[Invalid savegame file]
+	{
+	Polish=Nieprawidłowy plik zapisu gry;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Polish=Nie udało się uruchomić wątku wczytywania!;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Polish=Rejestracja DirectPlay nie powiodła się.;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Polish=Ostrzeżenie!  Twój plik Revision.GPF ma wersję niewłaściwą dla tego programu.  Dalsza gra może sprawiać kłopoty.  Pobierz najnowszą łatkę TA z www.cavedog.com i zainstaluj ją ponownie.;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Polish=Nie można dodać kolejnego gracza, gdy gra jest zamknięta.;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Polish=Direct Play nie dodał nowego gracza.\n\nWróć do poprzedniego ekranu i utwórz sesję gry od nowa.\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Polish=Direct Play nie dodał nowego gracza.\n\nWróć do poprzedniego ekranu i dołącz do sesji gry ponownie.\n;
+	}
+
+[has joined the]
+	{
+	Polish=wchodzi do grupy;
+	}
+
+[has left the]
+	{
+	Polish=opuszcza grupę;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Polish=Trafiasz w tryb obserwatora, bo jesteś gospodarzem graczy SI, którzy wciąż żyją.  Jeśli wyjdziesz, zostaną usunięci.;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Polish=Nie udało się uruchomić wysyłania wyników.;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Polish=Brak dostępnego sterownika dźwięku.\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Polish=Diagnostyka:  Musisz być w pełnym ekranie, by odtworzyć film.;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Polish=Stary format TED nie jest już obsługiwany!;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Polish=Nie można zacząć gry, gdy wszyscy gracze są w jednej drużynie.;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Polish=Naprawa przerwana;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Polish=Naprawa nieudana;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Polish=Zadanie naprawy nieudane;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Polish=Budowa wstrzymana;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Polish=Budowa przerwana;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Polish=Osiągnięto limit, nie można stworzyć więcej jednostek;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Polish=Nie dotrę na plac budowy;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Polish=Oczekiwanie na wolne miejsce docelowe;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Polish=Obszar docelowy zajęty;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Polish=Nie dotrę tam;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Polish=Oczyszczanie nieudane;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Polish=Wskrzeszenie nieudane;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Polish=Zadanie transportu nieudane;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Polish=Jednostka nie może przewieźć celu;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Polish=W pogotowiu;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Polish=Błąka się;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Polish=Maszeruje w szyku;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Polish=Porusza się;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Polish=Szuka transportu;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Polish=Chroni;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Polish=Ogień zaporowy;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Polish=Atakuje;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Polish=Parkuje;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Polish=Patroluje;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Polish=Ładuje;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Polish=Wyładunek;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Polish=Wyczarowuje;
+	}
+
+[Being Conjured]
+	{
+	Polish=Wyczarowywanie;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Polish=Naprawia;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Polish=Wskrzesza zmarłych;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Polish=Oczyszcza;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Polish=Oczyszcza okolicę;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Polish=Obraca się;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Polish=Zatrzymuje się;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Polish=Aktywuj;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Polish=Dezaktywuj;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Polish=Maskuje się;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Polish=Odsłania się;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Polish=Wedle rozkazu;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Polish=Opuszcza cię;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Polish=Opuszcza cię;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Polish=Sparaliżowany;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Polish=Bezcielesna masa;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Polish=W transporcie;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Polish=Jednostka dostępna;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Polish=Oczekiwanie;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Polish=Oczekiwanie na atak;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Polish=Gotowe;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Polish=Gotowe z rozkazami;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Polish=Atak z powietrza;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Polish=Atakuje cel;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Polish=Unika;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Polish=Rusza do ataku;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Polish=Rusza do ochrony;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Polish=Szuka lądowiska;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Polish=Omija latających;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Polish=Rozdział;
+	}
+
+[takx01_dh]
+	{
+	Polish=Krew i złoto;
+	}
+
+[takx02_ph]
+	{
+	Polish=Mroczne kadłuby;
+	}
+
+[takx03_ph]
+	{
+	Polish=Dołącz do nas;
+	}
+
+[takx04_ph]
+	{
+	Polish=Grzechy państwa;
+	}
+
+[takx05_ph]
+	{
+	Polish=Blaszani bogowie;
+	}
+
+[takx06_dh]
+	{
+	Polish=W rękach wroga;
+	}
+
+[takx07_ph]
+	{
+	Polish=Zewrzeć szeregi;
+	}
+
+[takx08_ph]
+	{
+	Polish=Czarna burza;
+	}
+
+[takx09_mt]
+	{
+	Polish=Próba;
+	}
+
+[takx10_mt]
+	{
+	Polish=Zabawki wojny;
+	}
+
+[takx11_mt]
+	{
+	Polish=Wzgórza królewskich kurhanów;
+	}
+
+[takx12_mt]
+	{
+	Polish=Ujawnione tajemnice;
+	}
+
+[takx13_mt]
+	{
+	Polish=Śmiały i ryzykowny plan;
+	}
+
+[takx14_mt]
+	{
+	Polish=Żółte mundury;
+	}
+
+[takx15_dh]
+	{
+	Polish=Sojusz;
+	}
+
+[takx16_mt]
+	{
+	Polish=Nocne koszmary;
+	}
+
+[takx17_ph]
+	{
+	Polish=Nauka ponad magią;
+	}
+
+[takx18_ph]
+	{
+	Polish=Promyk nadziei;
+	}
+
+[takx19_dh]
+	{
+	Polish=Zdradliwe wiatry;
+	}
+
+[takx20_dh]
+	{
+	Polish=Potworna zniewaga;
+	}
+
+[takx21_dh]
+	{
+	Polish=Powrót nekromanty;
+	}
+
+[takx22_mt]
+	{
+	Polish=Syn Garacaiusa;
+	}
+
+[takx23_ph]
+	{
+	Polish=Wymarsz o świcie;
+	}
+
+[takx24_mt]
+	{
+	Polish=Nieugięty Mędrzec;
+	}
+
+[takx25_dh]
+	{
+	Polish=Krucha równowaga;
+	}
+
+[takx26_dh]
+	{
+	Polish=Dzień Ojca;
+	}
+
+[takmission01_mt]
+	{
+	Polish=Rozpętało się piekło;
+	}
+
+[takmission02_mt]
+	{
+	Polish=Ofiary, nie zwycięzcy;
+	}
+
+[takmission03_mt]
+	{
+	Polish=Obalony porządek;
+	}
+
+[takmission04_ph]
+	{
+	Polish=Klin;
+	}
+
+[takmission05_dh]
+	{
+	Polish=Czarny pokój;
+	}
+
+[takmission06_ph]
+	{
+	Polish=Krzyki dżungli;
+	}
+
+[takmission07_ph]
+	{
+	Polish=Oczyszczenie;
+	}
+
+[takmission08_dh]
+	{
+	Polish=Bez litości;
+	}
+
+[takmission09_dh]
+	{
+	Polish=Niewidzialne ręce;
+	}
+
+[takmission10_dh]
+	{
+	Polish=Legiony koszmaru;
+	}
+
+[takmission11_dh]
+	{
+	Polish=Bezbożna wyprawa;
+	}
+
+[takmission12_mt]
+	{
+	Polish=Furia eteru;
+	}
+
+[takmission13_ph]
+	{
+	Polish=Szaleństwo i zaraza;
+	}
+
+[takmission14_ph]
+	{
+	Polish=Nieproszeni goście;
+	}
+
+[takmission15_ph]
+	{
+	Polish=Wzburzone oceany;
+	}
+
+[takmission16_mt]
+	{
+	Polish=Nowa flota;
+	}
+
+[takmission17_mt]
+	{
+	Polish=Kroczące wieże;
+	}
+
+[takmission18_ph]
+	{
+	Polish=Wojna;
+	}
+
+[takmission19_ph]
+	{
+	Polish=Jeden miecz;
+	}
+
+[takmission20_ph]
+	{
+	Polish=Lądowanie;
+	}
+
+[takmission21_ph]
+	{
+	Polish=Okręty zagłady;
+	}
+
+[takmission22_ph]
+	{
+	Polish=Ćwiczenia strzeleckie;
+	}
+
+[takmission23_ph]
+	{
+	Polish=Rzeźnik z Zakum;
+	}
+
+[takmission24_mt]
+	{
+	Polish=Straszne odkrycie;
+	}
+
+[takmission25_dh]
+	{
+	Polish=Zdrada;
+	}
+
+[takmission26_dh]
+	{
+	Polish=Przyszłość to my;
+	}
+
+[takmission27_mt]
+	{
+	Polish=Ziemia nie dla ludzi;
+	}
+
+[takmission28_dh]
+	{
+	Polish=Pogrzebcie zmarłych;
+	}
+
+[takmission29_dh]
+	{
+	Polish=Puste ulice;
+	}
+
+[takmission30_dh]
+	{
+	Polish=Szwadrony śmierci;
+	}
+
+[takmission31_dh]
+	{
+	Polish=Rzeź w Shekelesh;
+	}
+
+[takmission32_mt]
+	{
+	Polish=Przynęta;
+	}
+
+[takmission33_mt]
+	{
+	Polish=Jeden cichy człowiek;
+	}
+
+[takmission34_mt]
+	{
+	Polish=Zemsta;
+	}
+
+[takmission35_mt]
+	{
+	Polish=Wiadomość Emena;
+	}
+
+[takmission36_mt]
+	{
+	Polish=Prosty lud;
+	}
+
+[takmission37_mt]
+	{
+	Polish=Serce Thesh;
+	}
+
+[takmission38_mt]
+	{
+	Polish=Splot sił;
+	}
+
+[takmission39a_mt]
+	{
+	Polish=Ogniem zapisane w historii;
+	}
+
+[takmission39_mt]
+	{
+	Polish=Olśniewające skrzydła;
+	}
+
+[takmission40_dh]
+	{
+	Polish=Upadek;
+	}
+
+[takmission41_dh]
+	{
+	Polish=Ucieczka;
+	}
+
+[takmission42_dh]
+	{
+	Polish=Cenny ładunek;
+	}
+
+[takmission43_ph]
+	{
+	Polish=Pętla się zaciska;
+	}
+
+[takmission44_dh]
+	{
+	Polish=W kręgu niebezpieczeństw;
+	}
+
+[takmission45_ph]
+	{
+	Polish=Serce Elam;
+	}
+
+[takmission46_dh]
+	{
+	Polish=„Cień Morza”;
+	}
+
+[takmission47_ph]
+	{
+	Polish=Zadrżą niebiosa;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Polish=Latający budowniczy;
+	}
+
+[Builder Corpse]
+	{
+	Polish=Zwłoki budowniczego;
+	}
+
+[Stone Builder]
+	{
+	Polish=Skamieniały budowniczy;
+	}
+
+[Grenadier]
+	{
+	Polish=Grenadier;
+	}
+
+[Grenadier Corpse]
+	{
+	Polish=Zwłoki grenadiera;
+	}
+
+[Stone Grenadier]
+	{
+	Polish=Skamieniały grenadier;
+	}
+
+[Explosive]
+	{
+	Polish=Granat wybuchowy;
+	}
+
+[Incendiary]
+	{
+	Polish=Granat zapalający;
+	}
+
+[Stun]
+	{
+	Polish=Granat ogłuszający;
+	}
+
+[Rolling Tower]
+	{
+	Polish=Wieża oblężnicza;
+	}
+
+[Ark]
+	{
+	Polish=Arka;
+	}
+
+[Alchemist]
+	{
+	Polish=Alchemik;
+	}
+
+[Alchemist Corpse]
+	{
+	Polish=Zwłoki alchemika;
+	}
+
+[Stone Alchemist]
+	{
+	Polish=Skamieniały alchemik;
+	}
+
+[Ayla]
+	{
+	Polish=Ayla;
+	}
+
+[Ayla Corpse]
+	{
+	Polish=Zwłoki Ayli;
+	}
+
+[Stone Ayla]
+	{
+	Polish=Skamieniała Ayla;
+	}
+
+[Basic Demon]
+	{
+	Polish=Demon;
+	}
+
+[Demon Carcass]
+	{
+	Polish=Zwłoki demona;
+	}
+
+[Stone Demon]
+	{
+	Polish=Skamieniały demon;
+	}
+
+[Beggar]
+	{
+	Polish=Żebrak;
+	}
+
+[Beggar Corpse]
+	{
+	Polish=Zwłoki żebraka;
+	}
+
+[Stone Beggar]
+	{
+	Polish=Skamieniały żebrak;
+	}
+
+[Bird]
+	{
+	Polish=Ptak;
+	}
+
+[Bird Carcass]
+	{
+	Polish=Truchło ptaka;
+	}
+
+[Stone Bird]
+	{
+	Polish=Skamieniały ptak;
+	}
+
+[Bottle Wagon]
+	{
+	Polish=Wóz z butlą;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Polish=Skamieniały wóz z butlą;
+	}
+
+[Buck]
+	{
+	Polish=Rogacz;
+	}
+
+[Buck Carcass]
+	{
+	Polish=Truchło rogacza;
+	}
+
+[Stone Buck]
+	{
+	Polish=Skamieniały rogacz;
+	}
+
+[Cow]
+	{
+	Polish=Krowa;
+	}
+
+[Cow Carcass]
+	{
+	Polish=Truchło krowy;
+	}
+
+[Stone Cow]
+	{
+	Polish=Skamieniała krowa;
+	}
+
+[Crow]
+	{
+	Polish=Wrona;
+	}
+
+[Crow Carcass]
+	{
+	Polish=Truchło wrony;
+	}
+
+[Stone Crow]
+	{
+	Polish=Skamieniała wrona;
+	}
+
+[Deer]
+	{
+	Polish=Jeleń;
+	}
+
+[Deer Carcass]
+	{
+	Polish=Truchło jelenia;
+	}
+
+[Stone Deer]
+	{
+	Polish=Skamieniały jeleń;
+	}
+
+[Devourer]
+	{
+	Polish=Pożeracz;
+	}
+
+[Devourer Carcass]
+	{
+	Polish=Truchło pożeracza;
+	}
+
+[Stone Devourer]
+	{
+	Polish=Skamieniały pożeracz;
+	}
+
+[Duma Goh]
+	{
+	Polish=Duma Goh;
+	}
+
+[Duma Goh Corpse]
+	{
+	Polish=Zwłoki Dumy Goh;
+	}
+
+[Stone Duma Goh]
+	{
+	Polish=Skamieniały Duma Goh;
+	}
+
+[Emen the Messenger]
+	{
+	Polish=Posłaniec Emen;
+	}
+
+[Emen Corpse]
+	{
+	Polish=Zwłoki Emena;
+	}
+
+[Stone Emen]
+	{
+	Polish=Skamieniały Emen;
+	}
+
+[Farmer]
+	{
+	Polish=Rolnik;
+	}
+
+[Farmer Corpse]
+	{
+	Polish=Zwłoki rolnika;
+	}
+
+[Stone Farmer]
+	{
+	Polish=Skamieniały rolnik;
+	}
+
+[Feral Kandran]
+	{
+	Polish=Dziki Kandran;
+	}
+
+[Kandran Carcass]
+	{
+	Polish=Zwłoki Kandrana;
+	}
+
+[Stone Kandran]
+	{
+	Polish=Skamieniały Kandran;
+	}
+
+[Field Hand]
+	{
+	Polish=Parobek;
+	}
+
+[Field Hand Corpse]
+	{
+	Polish=Zwłoki parobka;
+	}
+
+[Stone Field Hand]
+	{
+	Polish=Skamieniały parobek;
+	}
+
+[Flag]
+	{
+	Polish=Flaga;
+	}
+
+[Flag Corpse]
+	{
+	Polish=Resztki flagi;
+	}
+
+[Ghoul]
+	{
+	Polish=Ghul;
+	}
+
+[Ghoul Carcass]
+	{
+	Polish=Zwłoki ghula;
+	}
+
+[Stone Ghoul]
+	{
+	Polish=Skamieniały ghul;
+	}
+
+[Giant Boar]
+	{
+	Polish=Olbrzymi dzik;
+	}
+
+[Boar Carcass]
+	{
+	Polish=Truchło dzika;
+	}
+
+[Stone Boar]
+	{
+	Polish=Skamieniały dzik;
+	}
+
+[Gryphon]
+	{
+	Polish=Gryf;
+	}
+
+[Gryphon Carcass]
+	{
+	Polish=Truchło gryfa;
+	}
+
+[Stone Gryphon]
+	{
+	Polish=Skamieniały gryf;
+	}
+
+[Heart of Thesh]
+	{
+	Polish=Serce Thesh;
+	}
+
+[Joreth of Heldain]
+	{
+	Polish=Joreth z Heldain;
+	}
+
+[Joreth]
+	{
+	Polish=Joreth;
+	}
+
+[Joreth Corpse]
+	{
+	Polish=Zwłoki Joretha;
+	}
+
+[Stone Joreth]
+	{
+	Polish=Skamieniały Joreth;
+	}
+
+[Baron Leimar]
+	{
+	Polish=Baron Leimar;
+	}
+
+[Leim Corpse]
+	{
+	Polish=Zwłoki Leimara;
+	}
+
+[Stone Leim]
+	{
+	Polish=Skamieniały Leimar;
+	}
+
+[Lord Buriash]
+	{
+	Polish=Lord Buriash;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Polish=Zwłoki lorda Buriasha;
+	}
+
+[Stone Buriash]
+	{
+	Polish=Skamieniały Buriash;
+	}
+
+[Lordling Dernhest]
+	{
+	Polish=Lord Dernhest;
+	}
+
+[Dernhest Corpse]
+	{
+	Polish=Zwłoki Dernhesta;
+	}
+
+[Stone Dernhest]
+	{
+	Polish=Skamieniały Dernhest;
+	}
+
+[Merchant]
+	{
+	Polish=Kupiec;
+	}
+
+[Merchant Corpse]
+	{
+	Polish=Zwłoki kupca;
+	}
+
+[Stone Merchant]
+	{
+	Polish=Skamieniały kupiec;
+	}
+
+[Mirazi Heket]
+	{
+	Polish=Mirazi Heket;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Polish=Zwłoki Mirazi Heket;
+	}
+
+[Stone Heket]
+	{
+	Polish=Skamieniała Heket;
+	}
+
+[Non-human Farmer]
+	{
+	Polish=Nieludzki rolnik;
+	}
+
+[Non-human Corpse]
+	{
+	Polish=Zwłoki nieczłowieka;
+	}
+
+[Nyrian Hunter]
+	{
+	Polish=Nyriański łowca;
+	}
+
+[Nyrian Corpse]
+	{
+	Polish=Zwłoki Nyrianina;
+	}
+
+[Stone Hunter]
+	{
+	Polish=Skamieniały łowca;
+	}
+
+[Peasant]
+	{
+	Polish=Chłop;
+	}
+
+[Peasant Corpse]
+	{
+	Polish=Zwłoki chłopa;
+	}
+
+[Stone Peasant]
+	{
+	Polish=Skamieniały chłop;
+	}
+
+[Piranha]
+	{
+	Polish=Pirania;
+	}
+
+[Piranha Carcass]
+	{
+	Polish=Truchło piranii;
+	}
+
+[Stone Piranha]
+	{
+	Polish=Skamieniała pirania;
+	}
+
+[Prisoner I]
+	{
+	Polish=Jeniec I;
+	}
+
+[Prisoner Corpse]
+	{
+	Polish=Zwłoki jeńca;
+	}
+
+[Stone Prisoner]
+	{
+	Polish=Skamieniały jeniec;
+	}
+
+[Prisoner]
+	{
+	Polish=Jeniec;
+	}
+
+[Refugee]
+	{
+	Polish=Uchodźca;
+	}
+
+[Refugee Corpse]
+	{
+	Polish=Zwłoki uchodźcy;
+	}
+
+[Stone Refugee]
+	{
+	Polish=Skamieniały uchodźca;
+	}
+
+[Restless Spirit]
+	{
+	Polish=Niespokojny duch;
+	}
+
+[Dead Spirit]
+	{
+	Polish=Zgasły duch;
+	}
+
+[Stone Spirit]
+	{
+	Polish=Skamieniały duch;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Polish=Tygrys szablozębny;
+	}
+
+[Tiger Carcass]
+	{
+	Polish=Truchło tygrysa;
+	}
+
+[Stone Tiger]
+	{
+	Polish=Skamieniały tygrys;
+	}
+
+[Sailor]
+	{
+	Polish=Marynarz;
+	}
+
+[Sailor Corpse]
+	{
+	Polish=Zwłoki marynarza;
+	}
+
+[Stone Sailor]
+	{
+	Polish=Skamieniały marynarz;
+	}
+
+[Satyr]
+	{
+	Polish=Satyr;
+	}
+
+[Satyr Carcass]
+	{
+	Polish=Truchło satyra;
+	}
+
+[Stone Satyr]
+	{
+	Polish=Skamieniały satyr;
+	}
+
+[Seagull]
+	{
+	Polish=Mewa;
+	}
+
+[Seagull Carcass]
+	{
+	Polish=Truchło mewy;
+	}
+
+[Stone Seagull]
+	{
+	Polish=Skamieniała mewa;
+	}
+
+[Sea Shadow]
+	{
+	Polish=Cień Morza;
+	}
+
+[Serf]
+	{
+	Polish=Poddany;
+	}
+
+[Serf Corpse]
+	{
+	Polish=Zwłoki poddanego;
+	}
+
+[Stone Serf]
+	{
+	Polish=Skamieniały poddany;
+	}
+
+[Ship Eater]
+	{
+	Polish=Pożeracz statków;
+	}
+
+[Ship Eater Carcass]
+	{
+	Polish=Truchło pożeracza statków;
+	}
+
+[Stone Ship Eater]
+	{
+	Polish=Skamieniały pożeracz statków;
+	}
+
+[Shopkeeper]
+	{
+	Polish=Kramarz;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Polish=Zwłoki kramarza;
+	}
+
+[Stone Shopkeeper]
+	{
+	Polish=Skamieniały kramarz;
+	}
+
+[Small Livestock]
+	{
+	Polish=Drobny inwentarz;
+	}
+
+[Dead Livestock]
+	{
+	Polish=Padły inwentarz;
+	}
+
+[Stone Livestock]
+	{
+	Polish=Skamieniały inwentarz;
+	}
+
+[Smuggler Ship]
+	{
+	Polish=Statek przemytników;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Polish=Okręt flagowy Rixxa;
+	}
+
+[Stone Solan Rixx]
+	{
+	Polish=Skamieniały Solan Rixx;
+	}
+
+[Temple]
+	{
+	Polish=Świątynia;
+	}
+
+[Vagrant]
+	{
+	Polish=Włóczęga;
+	}
+
+[Vagrant Corpse]
+	{
+	Polish=Zwłoki włóczęgi;
+	}
+
+[Stone Vagrant]
+	{
+	Polish=Skamieniały włóczęga;
+	}
+
+[Wolf]
+	{
+	Polish=Wilk;
+	}
+
+[Wolf Carcass]
+	{
+	Polish=Truchło wilka;
+	}
+
+[Stone Wolf]
+	{
+	Polish=Skamieniały wilk;
+	}
+
+[Wreckage]
+	{
+	Polish=Szczątki;
+	}
+
+[Zhonian Tribesman]
+	{
+	Polish=Zhoński tubylec;
+	}
+
+[Zhonian Corpse]
+	{
+	Polish=Zwłoki Zhonianina;
+	}
+
+[Stone Tribesman]
+	{
+	Polish=Skamieniały tubylec;
+	}
+
+[Rictus]
+	{
+	Polish=Rictus;
+	}
+
+[Stone Rictus]
+	{
+	Polish=Skamieniały rictus;
+	}
+
+[Dark Hand]
+	{
+	Polish=Mroczna dłoń;
+	}
+
+[Dark Hand Corpse]
+	{
+	Polish=Zwłoki mrocznej dłoni;
+	}
+
+[Archer]
+	{
+	Polish=Łucznik;
+	}
+
+[Archer Corpse]
+	{
+	Polish=Zwłoki łucznika;
+	}
+
+[Stone Archer]
+	{
+	Polish=Skamieniały łucznik;
+	}
+
+[Watch Tower]
+	{
+	Polish=Strażnica;
+	}
+
+[Mage Archer]
+	{
+	Polish=Mag-łucznik;
+	}
+
+[Mage Archer Corpse]
+	{
+	Polish=Zwłoki maga-łucznika;
+	}
+
+[Stone Mage Archer]
+	{
+	Polish=Skamieniały mag-łucznik;
+	}
+
+[Barbarian]
+	{
+	Polish=Barbarzyńca;
+	}
+
+[Barbarian Corpse]
+	{
+	Polish=Zwłoki barbarzyńcy;
+	}
+
+[Stone Barbarian]
+	{
+	Polish=Skamieniały barbarzyńca;
+	}
+
+[Mage Builder]
+	{
+	Polish=Mag-budowniczy;
+	}
+
+[Mage Builder Corpse]
+	{
+	Polish=Zwłoki maga-budowniczego;
+	}
+
+[Cannoneer]
+	{
+	Polish=Kanonier;
+	}
+
+[Stone Cannoneer]
+	{
+	Polish=Skamieniały kanonier;
+	}
+
+[Keep]
+	{
+	Polish=Warownia;
+	}
+
+[Gold Dragon]
+	{
+	Polish=Złoty smok;
+	}
+
+[Dragon Carcass]
+	{
+	Polish=Truchło smoka;
+	}
+
+[Stone Gold Dragon]
+	{
+	Polish=Skamieniały złoty smok;
+	}
+
+[Spyhawk]
+	{
+	Polish=Jastrząb-szpieg;
+	}
+
+[Spyhawk Carcass]
+	{
+	Polish=Truchło jastrzębia-szpiega;
+	}
+
+[Stone Spyhawk]
+	{
+	Polish=Skamieniały jastrząb-szpieg;
+	}
+
+[Avatar of Anu]
+	{
+	Polish=Awatar Anu;
+	}
+
+[Avatar Corpse]
+	{
+	Polish=Zwłoki awatara;
+	}
+
+[Barracks]
+	{
+	Polish=Koszary;
+	}
+
+[Elsin]
+	{
+	Polish=Elsin;
+	}
+
+[Elsin Corpse]
+	{
+	Polish=Zwłoki Elsina;
+	}
+
+[Horseman]
+	{
+	Polish=Jeździec;
+	}
+
+[Horseman Corpse]
+	{
+	Polish=Zwłoki jeźdźca;
+	}
+
+[Stone Horseman]
+	{
+	Polish=Skamieniały jeździec;
+	}
+
+[Lodestone]
+	{
+	Polish=Kamień many;
+	}
+
+[Divine Lodestone]
+	{
+	Polish=Boski kamień many;
+	}
+
+[Gate]
+	{
+	Polish=Brama;
+	}
+
+[Knight]
+	{
+	Polish=Rycerz;
+	}
+
+[Knight Corpse]
+	{
+	Polish=Zwłoki rycerza;
+	}
+
+[Stone Knight]
+	{
+	Polish=Skamieniały rycerz;
+	}
+
+[Acolyte]
+	{
+	Polish=Akolita;
+	}
+
+[Acolyte Corpse]
+	{
+	Polish=Zwłoki akolity;
+	}
+
+[Stone Acolyte]
+	{
+	Polish=Skamieniały akolita;
+	}
+
+[Acolyte of Anu]
+	{
+	Polish=Akolita Anu;
+	}
+
+[Catapult]
+	{
+	Polish=Katapulta;
+	}
+
+[Stone Catapult]
+	{
+	Polish=Skamieniała katapulta;
+	}
+
+[Titan]
+	{
+	Polish=Tytan;
+	}
+
+[Titan Corpse]
+	{
+	Polish=Zwłoki tytana;
+	}
+
+[Stone Titan]
+	{
+	Polish=Skamieniały tytan;
+	}
+
+[Assassin]
+	{
+	Polish=Skrytobójca;
+	}
+
+[Assassin Corpse]
+	{
+	Polish=Zwłoki skrytobójcy;
+	}
+
+[Stone Assassin]
+	{
+	Polish=Skamieniały skrytobójca;
+	}
+
+[Stronghold]
+	{
+	Polish=Twierdza;
+	}
+
+[Swordsman]
+	{
+	Polish=Miecznik;
+	}
+
+[Swordsman Corpse]
+	{
+	Polish=Zwłoki miecznika;
+	}
+
+[Stone Swordsman]
+	{
+	Polish=Skamieniały miecznik;
+	}
+
+[Trebuchet]
+	{
+	Polish=Trebusz;
+	}
+
+[Stone Trebuchet]
+	{
+	Polish=Skamieniały trebusz;
+	}
+
+[Stone Wall]
+	{
+	Polish=Kamienny mur;
+	}
+
+[War Galley]
+	{
+	Polish=Galera wojenna;
+	}
+
+[Skeleton Archer]
+	{
+	Polish=Szkielet-łucznik;
+	}
+
+[Bones]
+	{
+	Polish=Kości;
+	}
+
+[Stone Skeleton]
+	{
+	Polish=Skamieniały szkielet;
+	}
+
+[Iron Beak]
+	{
+	Polish=Żelazny dziób;
+	}
+
+[Iron Beak Carcass]
+	{
+	Polish=Truchło żelaznego dzioba;
+	}
+
+[Stone Iron Beak]
+	{
+	Polish=Skamieniały żelazny dziób;
+	}
+
+[Black Knight]
+	{
+	Polish=Czarny rycerz;
+	}
+
+[Black Knight Corpse]
+	{
+	Polish=Zwłoki czarnego rycerza;
+	}
+
+[Stone Black Knight]
+	{
+	Polish=Skamieniały czarny rycerz;
+	}
+
+[Caged Demon]
+	{
+	Polish=Demon w klatce;
+	}
+
+[Cabal]
+	{
+	Polish=Chram;
+	}
+
+[Blade Demon]
+	{
+	Polish=Demon ostrzy;
+	}
+
+[Stone Blade Demon]
+	{
+	Polish=Skamieniały demon ostrzy;
+	}
+
+[Black Dragon]
+	{
+	Polish=Czarny smok;
+	}
+
+[Stone Black Dragon]
+	{
+	Polish=Skamieniały czarny smok;
+	}
+
+[Abyss]
+	{
+	Polish=Otchłań;
+	}
+
+[Fire Demon]
+	{
+	Polish=Ognisty demon;
+	}
+
+[Fire Demon Carcass]
+	{
+	Polish=Zwłoki ognistego demona;
+	}
+
+[Stone Fire Demon]
+	{
+	Polish=Skamieniały ognisty demon;
+	}
+
+[Gargoyle]
+	{
+	Polish=Gargulec;
+	}
+
+[Gargoyle Carcass]
+	{
+	Polish=Truchło gargulca;
+	}
+
+[Stone Gargoyle]
+	{
+	Polish=Skamieniały gargulec;
+	}
+
+[Spawn of Belial]
+	{
+	Polish=Pomiot Beliala;
+	}
+
+[Spawn Corpse]
+	{
+	Polish=Zwłoki pomiotu;
+	}
+
+[Sky Knight]
+	{
+	Polish=Podniebny rycerz;
+	}
+
+[Sky Knight Corpse]
+	{
+	Polish=Zwłoki podniebnego rycerza;
+	}
+
+[Stone Sky Knight]
+	{
+	Polish=Skamieniały podniebny rycerz;
+	}
+
+[Lich]
+	{
+	Polish=Licz;
+	}
+
+[Lich Carcass]
+	{
+	Polish=Zwłoki licza;
+	}
+
+[Stone Lich]
+	{
+	Polish=Skamieniały licz;
+	}
+
+[Fire Mage]
+	{
+	Polish=Mag ognia;
+	}
+
+[Mage Carcass]
+	{
+	Polish=Zwłoki maga;
+	}
+
+[Stone Fire Mage]
+	{
+	Polish=Skamieniały mag ognia;
+	}
+
+[Mind Mage]
+	{
+	Polish=Mag umysłu;
+	}
+
+[Mind Mage Carcass]
+	{
+	Polish=Zwłoki maga umysłu;
+	}
+
+[Stone Mind Mage]
+	{
+	Polish=Skamieniały mag umysłu;
+	}
+
+[Lokken]
+	{
+	Polish=Lokken;
+	}
+
+[Lokken Corpse]
+	{
+	Polish=Zwłoki Lokkena;
+	}
+
+[Dark Priest]
+	{
+	Polish=Mroczny kapłan;
+	}
+
+[Dark Priest Carcass]
+	{
+	Polish=Zwłoki mrocznego kapłana;
+	}
+
+[Stone Dark Priest]
+	{
+	Polish=Skamieniały mroczny kapłan;
+	}
+
+[Darkest Priest]
+	{
+	Polish=Najmroczniejszy kapłan;
+	}
+
+[Mage Tower]
+	{
+	Polish=Wieża magów;
+	}
+
+[Ghost Ship]
+	{
+	Polish=Statek widmo;
+	}
+
+[Fire Spout]
+	{
+	Polish=Ognista trąba;
+	}
+
+[Fire Spout Carcass]
+	{
+	Polish=Resztki ognistej trąby;
+	}
+
+[Stone Fire Spout]
+	{
+	Polish=Skamieniała ognista trąba;
+	}
+
+[Dark Mason]
+	{
+	Polish=Mroczny murarz;
+	}
+
+[Dark Mason Corpse]
+	{
+	Polish=Zwłoki mrocznego murarza;
+	}
+
+[Stone Dark Mason]
+	{
+	Polish=Skamieniały mroczny murarz;
+	}
+
+[Executioner]
+	{
+	Polish=Kat;
+	}
+
+[Executioner Corpse]
+	{
+	Polish=Zwłoki kata;
+	}
+
+[Stone Executioner]
+	{
+	Polish=Skamieniały kat;
+	}
+
+[Weather Witch]
+	{
+	Polish=Wiedźma burz;
+	}
+
+[Witch Corpse]
+	{
+	Polish=Zwłoki wiedźmy;
+	}
+
+[Stone Witch]
+	{
+	Polish=Skamieniała wiedźma;
+	}
+
+[Zombie]
+	{
+	Polish=Zombie;
+	}
+
+[Zombie Carcass]
+	{
+	Polish=Zwłoki zombie;
+	}
+
+[Stone Zombie]
+	{
+	Polish=Skamieniały zombie;
+	}
+
+[Crossbowman]
+	{
+	Polish=Kusznik;
+	}
+
+[Crossbowman Corpse]
+	{
+	Polish=Zwłoki kusznika;
+	}
+
+[Stone Crossbowman]
+	{
+	Polish=Skamieniały kusznik;
+	}
+
+[Sea Fort]
+	{
+	Polish=Morski fort;
+	}
+
+[Guard Tower]
+	{
+	Polish=Wieża obronna;
+	}
+
+[Dirigible]
+	{
+	Polish=Sterowiec;
+	}
+
+[Stone Dirigible]
+	{
+	Polish=Skamieniały sterowiec;
+	}
+
+[Berserker]
+	{
+	Polish=Berserker;
+	}
+
+[Berserker Corpse]
+	{
+	Polish=Zwłoki berserkera;
+	}
+
+[Stone Berserker]
+	{
+	Polish=Skamieniały berserker;
+	}
+
+[Citadel]
+	{
+	Polish=Cytadela;
+	}
+
+[Crusader]
+	{
+	Polish=Krzyżowiec;
+	}
+
+[Crusader Corpse]
+	{
+	Polish=Zwłoki krzyżowca;
+	}
+
+[Stone Crusader]
+	{
+	Polish=Skamieniały krzyżowiec;
+	}
+
+[Sea Dragon]
+	{
+	Polish=Smok morski;
+	}
+
+[Stone Dragon]
+	{
+	Polish=Skamieniały smok;
+	}
+
+[Flagship]
+	{
+	Polish=Okręt flagowy;
+	}
+
+[Floating Tower]
+	{
+	Polish=Pływająca wieża;
+	}
+
+[Angel of Lihr]
+	{
+	Polish=Anioł Lihra;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Polish=Zwłoki anioła Lihra;
+	}
+
+[Harpoon Ship]
+	{
+	Polish=Okręt harpunniczy;
+	}
+
+[Enclave]
+	{
+	Polish=Enklawa;
+	}
+
+[Amazon Knight]
+	{
+	Polish=Amazonka;
+	}
+
+[Amazon Corpse]
+	{
+	Polish=Zwłoki amazonki;
+	}
+
+[Stone Amazon]
+	{
+	Polish=Skamieniała amazonka;
+	}
+
+[Priestess]
+	{
+	Polish=Kapłanka;
+	}
+
+[Priestess Corpse]
+	{
+	Polish=Zwłoki kapłanki;
+	}
+
+[Stone Priestess]
+	{
+	Polish=Skamieniała kapłanka;
+	}
+
+[Priest of Lihr]
+	{
+	Polish=Kapłan Lihra;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Polish=Zwłoki kapłana Lihra;
+	}
+
+[Stone Priest]
+	{
+	Polish=Skamieniały kapłan;
+	}
+
+[Kirenna]
+	{
+	Polish=Kirenna;
+	}
+
+[Kirenna Corpse]
+	{
+	Polish=Zwłoki Kirenny;
+	}
+
+[Man of War]
+	{
+	Polish=Okręt liniowy;
+	}
+
+[Mortar]
+	{
+	Polish=Moździerz;
+	}
+
+[Stone Mortar]
+	{
+	Polish=Skamieniały moździerz;
+	}
+
+[Musketeer]
+	{
+	Polish=Muszkieter;
+	}
+
+[Musketeer Corpse]
+	{
+	Polish=Zwłoki muszkietera;
+	}
+
+[Stone Musketeer]
+	{
+	Polish=Skamieniały muszkieter;
+	}
+
+[Parrot]
+	{
+	Polish=Papuga;
+	}
+
+[Parrot Carcass]
+	{
+	Polish=Truchło papugi;
+	}
+
+[Stone Parrot]
+	{
+	Polish=Skamieniała papuga;
+	}
+
+[Pillar of Light]
+	{
+	Polish=Słup światła;
+	}
+
+[Skiff]
+	{
+	Polish=Szalupa;
+	}
+
+[Warrior]
+	{
+	Polish=Wojownik;
+	}
+
+[Warrior Corpse]
+	{
+	Polish=Zwłoki wojownika;
+	}
+
+[Stone Warrior]
+	{
+	Polish=Skamieniały wojownik;
+	}
+
+[Bastion]
+	{
+	Polish=Bastion;
+	}
+
+[Transport Ship]
+	{
+	Polish=Transportowiec;
+	}
+
+[Trebuchet Ship]
+	{
+	Polish=Okręt z trebuszem;
+	}
+
+[Basilisk]
+	{
+	Polish=Bazyliszek;
+	}
+
+[Basilisk Carcass]
+	{
+	Polish=Truchło bazyliszka;
+	}
+
+[Bat]
+	{
+	Polish=Nietoperz;
+	}
+
+[Bat Carcass]
+	{
+	Polish=Truchło nietoperza;
+	}
+
+[Stone Bat]
+	{
+	Polish=Skamieniały nietoperz;
+	}
+
+[Ancient Dragon]
+	{
+	Polish=Pradawny smok;
+	}
+
+[Drake]
+	{
+	Polish=Drak;
+	}
+
+[Drake Carcass]
+	{
+	Polish=Truchło draka;
+	}
+
+[Stone Drake]
+	{
+	Polish=Skamieniały drak;
+	}
+
+[Sacred Fire]
+	{
+	Polish=Święty ogień;
+	}
+
+[Wisp]
+	{
+	Polish=Błędny ognik;
+	}
+
+[Wisp Carcass]
+	{
+	Polish=Zgasły ognik;
+	}
+
+[Stone Wisp]
+	{
+	Polish=Skamieniały ognik;
+	}
+
+[Stone Giant]
+	{
+	Polish=Kamienny olbrzym;
+	}
+
+[Stone Giant Carcass]
+	{
+	Polish=Szczątki kamiennego olbrzyma;
+	}
+
+[Death Totem]
+	{
+	Polish=Totem śmierci;
+	}
+
+[Goblin]
+	{
+	Polish=Goblin;
+	}
+
+[Goblin Carcass]
+	{
+	Polish=Zwłoki goblina;
+	}
+
+[Stone Goblin]
+	{
+	Polish=Skamieniały goblin;
+	}
+
+[Wrath of Tammuz]
+	{
+	Polish=Gniew Tammuza;
+	}
+
+[Wrath Corpse]
+	{
+	Polish=Zwłoki Gniewu Tammuza;
+	}
+
+[Beast Handler]
+	{
+	Polish=Treser bestii;
+	}
+
+[Handler Corpse]
+	{
+	Polish=Zwłoki tresera bestii;
+	}
+
+[Stone Handler]
+	{
+	Polish=Skamieniały treser bestii;
+	}
+
+[Harpy]
+	{
+	Polish=Harpia;
+	}
+
+[Harpy Carcass]
+	{
+	Polish=Truchło harpii;
+	}
+
+[Stone Harpy]
+	{
+	Polish=Skamieniała harpia;
+	}
+
+[Thirsha]
+	{
+	Polish=Thirsha;
+	}
+
+[Thirsha Corpse]
+	{
+	Polish=Zwłoki Thirshy;
+	}
+
+[Injured Thirsha]
+	{
+	Polish=Ranna Thirsha;
+	}
+
+[Kraken]
+	{
+	Polish=Kraken;
+	}
+
+[Kraken Carcass]
+	{
+	Polish=Truchło krakena;
+	}
+
+[Stone Kraken]
+	{
+	Polish=Skamieniały kraken;
+	}
+
+[Beast Lord]
+	{
+	Polish=Władca bestii;
+	}
+
+[Beast Lord Corpse]
+	{
+	Polish=Zwłoki władcy bestii;
+	}
+
+[Stone Beast Lord]
+	{
+	Polish=Skamieniały władca bestii;
+	}
+
+[Jungle Orc]
+	{
+	Polish=Ork z dżungli;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Polish=Zwłoki orka z dżungli;
+	}
+
+[Stone Orc]
+	{
+	Polish=Skamieniały ork;
+	}
+
+[Roc]
+	{
+	Polish=Ptak Rok;
+	}
+
+[Roc Carcass]
+	{
+	Polish=Truchło ptaka Rok;
+	}
+
+[Stone Roc]
+	{
+	Polish=Skamieniały ptak Rok;
+	}
+
+[Shaman]
+	{
+	Polish=Szaman;
+	}
+
+[Shaman Corpse]
+	{
+	Polish=Zwłoki szamana;
+	}
+
+[Stone Shaman]
+	{
+	Polish=Skamieniały szaman;
+	}
+
+[Hunter]
+	{
+	Polish=Łowca;
+	}
+
+[Hunter Corpse]
+	{
+	Polish=Zwłoki łowcy;
+	}
+
+[Beast Tamer]
+	{
+	Polish=Poskramiacz bestii;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Polish=Zwłoki poskramiacza bestii;
+	}
+
+[Stone Beast Tamer]
+	{
+	Polish=Skamieniały poskramiacz bestii;
+	}
+
+[Troll]
+	{
+	Polish=Troll;
+	}
+
+[Troll Carcass]
+	{
+	Polish=Zwłoki trolla;
+	}
+
+[Stone Troll]
+	{
+	Polish=Skamieniały troll;
+	}
+
+[Standard Arrow]
+	{
+	Polish=Zwykła strzała;
+	}
+
+[Tracking Arrow]
+	{
+	Polish=Samonaprowadzająca strzała;
+	}
+
+[Paralyze Arrow]
+	{
+	Polish=Paraliżująca strzała;
+	}
+
+[Fire Breath]
+	{
+	Polish=Ognisty oddech;
+	}
+
+[Fire Ball]
+	{
+	Polish=Kula ognia;
+	}
+
+[Earthquake]
+	{
+	Polish=Trzęsienie ziemi;
+	}
+
+[Lightning]
+	{
+	Polish=Błyskawica;
+	}
+
+[Meteor]
+	{
+	Polish=Meteor;
+	}
+
+[Earthen Wave]
+	{
+	Polish=Ziemna fala;
+	}
+
+[Hail Shower]
+	{
+	Polish=Grad;
+	}
+
+[Turn To Stone]
+	{
+	Polish=Zamiana w kamień;
+	}
+
+[Ring of Fire]
+	{
+	Polish=Pierścień ognia;
+	}
+
+[Death Breath]
+	{
+	Polish=Oddech śmierci;
+	}
+
+[Fire Swirl]
+	{
+	Polish=Ognisty wir;
+	}
+
+[Fire Storm]
+	{
+	Polish=Burza ognia;
+	}
+
+[Area Mind Control]
+	{
+	Polish=Władza nad tłumem;
+	}
+
+[Individual Mind Control]
+	{
+	Polish=Władza nad umysłem;
+	}
+
+[Guided Fire Ball]
+	{
+	Polish=Kierowana kula ognia;
+	}
+
+[Fire Wave]
+	{
+	Polish=Fala ognia;
+	}
+
+[Ball Lightning]
+	{
+	Polish=Piorun kulisty;
+	}
+
+[Fire Bomb]
+	{
+	Polish=Bomba ogniowa;
+	}
+
+[Tornado]
+	{
+	Polish=Tornado;
+	}
+
+[Thunderbolt]
+	{
+	Polish=Grom;
+	}
+
+[Ice Storm]
+	{
+	Polish=Burza lodowa;
+	}
+
+[Water Ball]
+	{
+	Polish=Wodna kula;
+	}
+
+[Tsunami]
+	{
+	Polish=Tsunami;
+	}
+
+[Water Burst]
+	{
+	Polish=Wybuch wody;
+	}
+
+[Water Blast]
+	{
+	Polish=Uderzenie wody;
+	}
+
+[Lightning Ball]
+	{
+	Polish=Kula błyskawic;
+	}
+
+[Shockring]
+	{
+	Polish=Pierścień wyładowań;
+	}
+
+[Wind Wave]
+	{
+	Polish=Fala wiatru;
+	}
+
+[Ballista]
+	{
+	Polish=Balista;
+	}
+
+[Stone Ballista]
+	{
+	Polish=Skamieniała balista;
+	}
+
+[Centaur]
+	{
+	Polish=Centaur;
+	}
+
+[Centaur Carcass]
+	{
+	Polish=Truchło centaura;
+	}
+
+[Stone Centaur]
+	{
+	Polish=Skamieniały centaur;
+	}
+
+[Lighthouse]
+	{
+	Polish=Latarnia morska;
+	}
+
+[Flame Beam]
+	{
+	Polish=Promień płomieni;
+	}
+
+[Paralyze Beam]
+	{
+	Polish=Paraliżujący promień;
+	}
+
+[Mer Warrior]
+	{
+	Polish=Morski wojownik;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Polish=Zwłoki morskiego wojownika;
+	}
+
+[Stone Mer Warrior]
+	{
+	Polish=Skamieniały morski wojownik;
+	}
+
+[Giant Orm]
+	{
+	Polish=Olbrzymi orm;
+	}
+
+[Orm Carcass]
+	{
+	Polish=Truchło orma;
+	}
+
+[Stone Orm]
+	{
+	Polish=Skamieniały orm;
+	}
+
+[Giant Barracuda]
+	{
+	Polish=Olbrzymia barakuda;
+	}
+
+[Barracuda Carcass]
+	{
+	Polish=Truchło barakudy;
+	}
+
+[Stone Barracuda]
+	{
+	Polish=Skamieniała barakuda;
+	}
+
+[Trapdoor Spider]
+	{
+	Polish=Pająk zapadkowy;
+	}
+
+[Spider Carcass]
+	{
+	Polish=Truchło pająka;
+	}
+
+[Swamp Beast]
+	{
+	Polish=Bestia z bagien;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Polish=Truchło bestii z bagien;
+	}
+
+[Stone Swamp Beast]
+	{
+	Polish=Skamieniała bestia z bagien;
+	}
+
+[Spirit Wolf]
+	{
+	Polish=Widmowy wilk;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Polish=Skamieniały widmowy wilk;
+	}
+
+[Risen Wolf]
+	{
+	Polish=Wskrzeszony wilk;
+	}
+
+[Bow and Arrows]
+	{
+	Polish=Łuk i strzały;
+	}
+
+[Arrow]
+	{
+	Polish=Strzała;
+	}
+
+[Sword]
+	{
+	Polish=Miecz;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Polish=Młot ze świątyni murarzy;
+	}
+
+[Cannon]
+	{
+	Polish=Armata;
+	}
+
+[Magical Sword]
+	{
+	Polish=Magiczny miecz;
+	}
+
+[Flail]
+	{
+	Polish=Kiścień;
+	}
+
+[Cannonball]
+	{
+	Polish=Kula armatnia;
+	}
+
+[Mounted Ballista]
+	{
+	Polish=Balista na podstawie;
+	}
+
+[Anti-Air Arrows]
+	{
+	Polish=Strzały przeciwlotnicze;
+	}
+
+[Hammer]
+	{
+	Polish=Młot;
+	}
+
+[Deadly Dagger]
+	{
+	Polish=Zabójczy sztylet;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Polish=Kule armatnie;
+	}
+
+[cannon]
+	{
+	Polish=Armata;
+	}
+
+[Academy]
+	{
+	Polish=Akademia;
+	}
+
+[Aerial Juggernaut]
+	{
+	Polish=Podniebny kolos;
+	}
+
+[anti-air arrows]
+	{
+	Polish=Strzały przeciwlotnicze;
+	}
+
+[Automaton]
+	{
+	Polish=Automaton;
+	}
+
+[Barnstormer]
+	{
+	Polish=Podniebny akrobata;
+	}
+
+[Beast Rider]
+	{
+	Polish=Jeździec bestii;
+	}
+
+[Beast Claws]
+	{
+	Polish=Pazury bestii;
+	}
+
+[Bomb Sprinkler]
+	{
+	Polish=Siewca bomb;
+	}
+
+[Chief Engineer]
+	{
+	Polish=Główny inżynier;
+	}
+
+[Taser]
+	{
+	Polish=Paralizator;
+	}
+
+[Freeze Blast]
+	{
+	Polish=Lodowe uderzenie;
+	}
+
+[Long Term Stun]
+	{
+	Polish=Długie ogłuszenie;
+	}
+
+[Neo Dragon]
+	{
+	Polish=Neosmok;
+	}
+
+[Blue Flame]
+	{
+	Polish=Błękitny płomień;
+	}
+
+[Freezing Breath]
+	{
+	Polish=Lodowy oddech;
+	}
+
+[Freezing Storm]
+	{
+	Polish=Mroźna burza;
+	}
+
+[Fire Wagon]
+	{
+	Polish=Ognisty wóz;
+	}
+
+[Real fire]
+	{
+	Polish=Prawdziwy ogień;
+	}
+
+[Gatling Crossbow]
+	{
+	Polish=Kusza Gatlinga;
+	}
+
+[Ghost of Garacaius]
+	{
+	Polish=Duch Garacaiusa;
+	}
+
+[Supernatural Staff]
+	{
+	Polish=Nadprzyrodzona laska;
+	}
+
+[Earthquakes]
+	{
+	Polish=Trzęsienia ziemi;
+	}
+
+[Ice Storms]
+	{
+	Polish=Burze lodowe;
+	}
+
+[Iron Clad]
+	{
+	Polish=Pancernik;
+	}
+
+[Mana Refinery]
+	{
+	Polish=Rafineria many;
+	}
+
+[Mana Amplifier]
+	{
+	Polish=Wzmacniacz many;
+	}
+
+[Mechanic]
+	{
+	Polish=Mechanik;
+	}
+
+[Freeze Beam]
+	{
+	Polish=Lodowy promień;
+	}
+
+[Navy Yard]
+	{
+	Polish=Stocznia;
+	}
+
+[Prismatic Mirror]
+	{
+	Polish=Zwierciadło pryzmatyczne;
+	}
+
+[Lightbeam]
+	{
+	Polish=Promień światła;
+	}
+
+[Sage]
+	{
+	Polish=Mędrzec;
+	}
+
+[Energy Blast]
+	{
+	Polish=Uderzenie mocy;
+	}
+
+[Shock Trooper]
+	{
+	Polish=Szturmowiec;
+	}
+
+[Smithy]
+	{
+	Polish=Kuźnia;
+	}
+
+[Stern Wheeler]
+	{
+	Polish=Tylnokołowiec;
+	}
+
+[Submersible]
+	{
+	Polish=Łódź podwodna;
+	}
+
+[Marine Mortar]
+	{
+	Polish=Morski moździerz;
+	}
+
+[Tortoise]
+	{
+	Polish=Żółw;
+	}
+
+[Claws]
+	{
+	Polish=Pazury;
+	}
+
+[Tusks]
+	{
+	Polish=Kły;
+	}
+
+[Arms]
+	{
+	Polish=Ramiona;
+	}
+
+[Sea Serpent]
+	{
+	Polish=Wąż morski;
+	}
+
+[Mummy]
+	{
+	Polish=Mumia;
+	}
+
+[Fist]
+	{
+	Polish=Pięść;
+	}
+
+[Teeth]
+	{
+	Polish=Zęby;
+	}
+
+[Staff]
+	{
+	Polish=Laska;
+	}
+
+[Dagger]
+	{
+	Polish=Sztylet;
+	}
+
+[Hoe]
+	{
+	Polish=Motyka;
+	}
+
+[Chains]
+	{
+	Polish=Łańcuchy;
+	}
+
+[Gibberish]
+	{
+	Polish=Bełkot;
+	}
+
+[Axe]
+	{
+	Polish=Topór;
+	}
+
+[Fallen Angel]
+	{
+	Polish=Upadły anioł;
+	}
+
+[Death Sword]
+	{
+	Polish=Miecz śmierci;
+	}
+
+[Wrath]
+	{
+	Polish=Gniew;
+	}
+
+[Flame Arrow]
+	{
+	Polish=Płonąca strzała;
+	}
+
+[Egg Bomb]
+	{
+	Polish=Jajo-bomba;
+	}
+
+[fireball]
+	{
+	Polish=Kula ognia;
+	}
+
+[Fireball]
+	{
+	Polish=Kula ognia;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Polish=Statek kultu Lokkena;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Polish=Kula ognia mroku;
+	}
+
+[Claws of Belial]
+	{
+	Polish=Szpony Beliala;
+	}
+
+[Fire Vortex]
+	{
+	Polish=Ognisty lej;
+	}
+
+[Swinging Melee]
+	{
+	Polish=Cios z zamachu;
+	}
+
+[Heligrin]
+	{
+	Polish=Heligrin;
+	}
+
+[Kamikaze Rat]
+	{
+	Polish=Szczur kamikadze;
+	}
+
+[Bite]
+	{
+	Polish=Ugryzienie;
+	}
+
+[fire_breath]
+	{
+	Polish=Ognisty oddech;
+	}
+
+[Death Aura]
+	{
+	Polish=Aura śmierci;
+	}
+
+[lightning]
+	{
+	Polish=Błyskawica;
+	}
+
+[Ghost Cannon]
+	{
+	Polish=Widmowa armata;
+	}
+
+[Mean Swordy]
+	{
+	Polish=Wredny mieczyk;
+	}
+
+[Knuckle Samwich]
+	{
+	Polish=Kanapka z pięści;
+	}
+
+[Bolt]
+	{
+	Polish=Bełt;
+	}
+
+[dropped cannonball of love]
+	{
+	Polish=Kula zrzucona z miłością;
+	}
+
+[Axe/Sword]
+	{
+	Polish=Topór i miecz;
+	}
+
+[harpoon]
+	{
+	Polish=Harpun;
+	}
+
+[Trident of the Angel]
+	{
+	Polish=Trójząb anioła;
+	}
+
+[Water Vortex]
+	{
+	Polish=Wodny wir;
+	}
+
+[Spear]
+	{
+	Polish=Włócznia;
+	}
+
+[Trident]
+	{
+	Polish=Trójząb;
+	}
+
+[Musket]
+	{
+	Polish=Muszkiet;
+	}
+
+[Rocky in the Sky]
+	{
+	Polish=Kamyczek z nieba;
+	}
+
+[arrow]
+	{
+	Polish=Strzała;
+	}
+
+[trebuchet]
+	{
+	Polish=Trebusz;
+	}
+
+[Individual Turn To Stone]
+	{
+	Polish=Zamiana jednego w kamień;
+	}
+
+[Flying Stones]
+	{
+	Polish=Latające kamienie;
+	}
+
+[Dead Guy Bone]
+	{
+	Polish=Kość nieboszczyka;
+	}
+
+[Hurricane]
+	{
+	Polish=Huragan;
+	}
+
+[Throwing spear]
+	{
+	Polish=Włócznia do rzucania;
+	}
+
+[Whip]
+	{
+	Polish=Bicz;
+	}
+
+[bolo]
+	{
+	Polish=Bolas;
+	}
+
+[South Paw Sally]
+	{
+	Polish=Mańkutka Sally;
+	}
+
+[spear]
+	{
+	Polish=Włócznia;
+	}
+
+[Axe Thingy]
+	{
+	Polish=Coś jak topór;
+	}
+
+[Blade]
+	{
+	Polish=Ostrze;
+	}
+
+[Aramon]
+	{
+	Polish=Aramon;
+	}
+
+[Taros]
+	{
+	Polish=Taros;
+	}
+
+[Veruna]
+	{
+	Polish=Veruna;
+	}
+
+[Zhon]
+	{
+	Polish=Zhon;
+	}
+
+[Creon]
+	{
+	Polish=Creon;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Polish=Porzucony wóz;
+	}
+
+[Ancient Temple]
+	{
+	Polish=Pradawna świątynia;
+	}
+
+[Bonfire]
+	{
+	Polish=Ognisko;
+	}
+
+[Building]
+	{
+	Polish=Budynek;
+	}
+
+[Cart]
+	{
+	Polish=Wózek;
+	}
+
+[Cheese Factory]
+	{
+	Polish=Serowarnia;
+	}
+
+[Corn Stalks]
+	{
+	Polish=Łodygi kukurydzy;
+	}
+
+[Damaged Building]
+	{
+	Polish=Uszkodzony budynek;
+	}
+
+[Damaged Factory]
+	{
+	Polish=Uszkodzony warsztat;
+	}
+
+[Damaged Impaler]
+	{
+	Polish=Uszkodzony pal;
+	}
+
+[Damaged Prison]
+	{
+	Polish=Uszkodzone więzienie;
+	}
+
+[Damaged Temple]
+	{
+	Polish=Uszkodzona świątynia;
+	}
+
+[Damaged Tent]
+	{
+	Polish=Uszkodzony namiot;
+	}
+
+[Damaged Tower]
+	{
+	Polish=Uszkodzona wieża;
+	}
+
+[Damaged Wall]
+	{
+	Polish=Uszkodzony mur;
+	}
+
+[Dead Fern]
+	{
+	Polish=Uschnięta paproć;
+	}
+
+[Dead Groundcover]
+	{
+	Polish=Uschnięte zarośla;
+	}
+
+[Dead Ivy]
+	{
+	Polish=Uschnięty bluszcz;
+	}
+
+[Dead Lettuce]
+	{
+	Polish=Uschnięta sałata;
+	}
+
+[Dead Plant]
+	{
+	Polish=Uschnięta roślina;
+	}
+
+[Dead Tree]
+	{
+	Polish=Uschnięte drzewo;
+	}
+
+[Debris]
+	{
+	Polish=Gruzy;
+	}
+
+[Desert Fern]
+	{
+	Polish=Pustynna paproć;
+	}
+
+[Destroyed Building]
+	{
+	Polish=Zniszczony budynek;
+	}
+
+[Destroyed Cart]
+	{
+	Polish=Zniszczony wózek;
+	}
+
+[Destroyed Crops]
+	{
+	Polish=Zniszczone uprawy;
+	}
+
+[Destroyed Gibbet]
+	{
+	Polish=Zniszczona szubienica;
+	}
+
+[Destroyed Hovel]
+	{
+	Polish=Zniszczona rudera;
+	}
+
+[Destroyed Hut]
+	{
+	Polish=Zniszczona chata;
+	}
+
+[Destroyed Impaler]
+	{
+	Polish=Zniszczony pal;
+	}
+
+[Destroyed Lamp]
+	{
+	Polish=Zniszczona latarnia;
+	}
+
+[Destroyed Plant]
+	{
+	Polish=Zniszczona roślina;
+	}
+
+[Destroyed Shed]
+	{
+	Polish=Zniszczona szopa;
+	}
+
+[Destroyed Stocks]
+	{
+	Polish=Zniszczone dyby;
+	}
+
+[Destroyed Tent]
+	{
+	Polish=Zniszczony namiot;
+	}
+
+[Destroyed Tomb]
+	{
+	Polish=Zniszczony grobowiec;
+	}
+
+[Dock]
+	{
+	Polish=Przystań;
+	}
+
+[Fence]
+	{
+	Polish=Płot;
+	}
+
+[Fir Tree]
+	{
+	Polish=Jodła;
+	}
+
+[Fire Ring]
+	{
+	Polish=Krąg ogniska;
+	}
+
+[Fountain]
+	{
+	Polish=Fontanna;
+	}
+
+[Gibbet]
+	{
+	Polish=Szubienica;
+	}
+
+[Granary]
+	{
+	Polish=Spichlerz;
+	}
+
+[Grass]
+	{
+	Polish=Trawa;
+	}
+
+[Groundcover]
+	{
+	Polish=Zarośla;
+	}
+
+[Guillotine]
+	{
+	Polish=Gilotyna;
+	}
+
+[Haystack]
+	{
+	Polish=Stóg siana;
+	}
+
+[House]
+	{
+	Polish=Dom;
+	}
+
+[Hovel]
+	{
+	Polish=Rudera;
+	}
+
+[Hut]
+	{
+	Polish=Chata;
+	}
+
+[Impaler]
+	{
+	Polish=Pal;
+	}
+
+[Ivy]
+	{
+	Polish=Bluszcz;
+	}
+
+[Kandran Ruins]
+	{
+	Polish=Kandrańskie ruiny;
+	}
+
+[Kandran Tomb]
+	{
+	Polish=Kandrański grobowiec;
+	}
+
+[Lamp]
+	{
+	Polish=Latarnia;
+	}
+
+[Lettuce]
+	{
+	Polish=Sałata;
+	}
+
+[Pillaged House]
+	{
+	Polish=Ograbiony dom;
+	}
+
+[Plant]
+	{
+	Polish=Roślina;
+	}
+
+[Plundered Building]
+	{
+	Polish=Splądrowany budynek;
+	}
+
+[Plundered Factory]
+	{
+	Polish=Splądrowany warsztat;
+	}
+
+[Prison]
+	{
+	Polish=Więzienie;
+	}
+
+[Pumpkin Patch]
+	{
+	Polish=Grządka dyń;
+	}
+
+[Pumpkins]
+	{
+	Polish=Dynie;
+	}
+
+[Ransacked Building]
+	{
+	Polish=Ogołocony budynek;
+	}
+
+[Rock]
+	{
+	Polish=Skała;
+	}
+
+[Rubble]
+	{
+	Polish=Gruz;
+	}
+
+[Ruined Building]
+	{
+	Polish=Budynek w ruinie;
+	}
+
+[Ruined Fence]
+	{
+	Polish=Zrujnowany płot;
+	}
+
+[Ruined Fountain]
+	{
+	Polish=Zrujnowana fontanna;
+	}
+
+[Ruined Granary]
+	{
+	Polish=Zrujnowany spichlerz;
+	}
+
+[Ruined Guillotine]
+	{
+	Polish=Zrujnowana gilotyna;
+	}
+
+[Ruined Haystack]
+	{
+	Polish=Rozrzucony stóg;
+	}
+
+[Ruined House]
+	{
+	Polish=Dom w ruinie;
+	}
+
+[Ruined Hovel]
+	{
+	Polish=Rudera w ruinie;
+	}
+
+[Ruined Temple]
+	{
+	Polish=Świątynia w ruinie;
+	}
+
+[Ruined Well]
+	{
+	Polish=Zawalona studnia;
+	}
+
+[Sacked Dock]
+	{
+	Polish=Złupiona przystań;
+	}
+
+[Sacked Granary]
+	{
+	Polish=Złupiony spichlerz;
+	}
+
+[Sacked House]
+	{
+	Polish=Złupiony dom;
+	}
+
+[Sacred Stone]
+	{
+	Polish=Święty kamień;
+	}
+
+[Sand]
+	{
+	Polish=Piasek;
+	}
+
+[Shed]
+	{
+	Polish=Szopa;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Polish=Rozgniecione dynie;
+	}
+
+[Spire]
+	{
+	Polish=Iglica;
+	}
+
+[Standing Stones]
+	{
+	Polish=Stojące głazy;
+	}
+
+[Stocks]
+	{
+	Polish=Dyby;
+	}
+
+[Temple of Anu]
+	{
+	Polish=Świątynia Anu;
+	}
+
+[Temple of Belial]
+	{
+	Polish=Świątynia Beliala;
+	}
+
+[Tent]
+	{
+	Polish=Namiot;
+	}
+
+[Termite Mound]
+	{
+	Polish=Kopiec termitów;
+	}
+
+[Tower]
+	{
+	Polish=Wieża;
+	}
+
+[Tree]
+	{
+	Polish=Drzewo;
+	}
+
+[Wall]
+	{
+	Polish=Mur;
+	}
+
+[Waves]
+	{
+	Polish=Fale;
+	}
+
+[Well]
+	{
+	Polish=Studnia;
+	}
+
+[Wretched Hovel]
+	{
+	Polish=Nędzna rudera;
+	}
+
+[Frozen Archer]
+	{
+	Polish=Zamarznięty łucznik;
+	}
+
+[Frozen Mage Archer]
+	{
+	Polish=Zamarznięty mag-łucznik;
+	}
+
+[Frozen Barbarian]
+	{
+	Polish=Zamarznięty barbarzyńca;
+	}
+
+[Frozen Builder]
+	{
+	Polish=Zamarznięty budowniczy;
+	}
+
+[Frozen Grenadier]
+	{
+	Polish=Zamarznięty grenadier;
+	}
+
+[Frozen Acolyte]
+	{
+	Polish=Zamarznięty akolita;
+	}
+
+[Frozen Catapult]
+	{
+	Polish=Zamarznięta katapulta;
+	}
+
+[Frozen Titan]
+	{
+	Polish=Zamarznięty tytan;
+	}
+
+[Frozen Assassin]
+	{
+	Polish=Zamarznięty skrytobójca;
+	}
+
+[Frozen Beast Rider]
+	{
+	Polish=Zamarznięty jeździec bestii;
+	}
+
+[Stone Beast Rider]
+	{
+	Polish=Skamieniały jeździec bestii;
+	}
+
+[Frozen Engineer]
+	{
+	Polish=Zamarznięty inżynier;
+	}
+
+[Stone Chief Engineer]
+	{
+	Polish=Skamieniały główny inżynier;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Polish=Zamarznięty ognisty wóz;
+	}
+
+[Stone Fire Wagon]
+	{
+	Polish=Skamieniały ognisty wóz;
+	}
+
+[Frozen Mechanic]
+	{
+	Polish=Zamarznięty mechanik;
+	}
+
+[Stone Mechanic]
+	{
+	Polish=Skamieniały mechanik;
+	}
+
+[Frozen Trooper]
+	{
+	Polish=Zamarznięty szturmowiec;
+	}
+
+[Stone Shock Trooper]
+	{
+	Polish=Skamieniały szturmowiec;
+	}
+
+[Frozen Cow]
+	{
+	Polish=Zamarznięta krowa;
+	}
+
+[Frozen Deer]
+	{
+	Polish=Zamarznięty jeleń;
+	}
+
+[Frozen Tiger]
+	{
+	Polish=Zamarznięty tygrys;
+	}
+
+[Frozen Wolf]
+	{
+	Polish=Zamarznięty wilk;
+	}
+
+[Frozen Boar]
+	{
+	Polish=Zamarznięty dzik;
+	}
+
+[Frozen Devourer]
+	{
+	Polish=Zamarznięty pożeracz;
+	}
+
+[Frozen Ghoul]
+	{
+	Polish=Zamarznięty ghul;
+	}
+
+[Frozen Mummy]
+	{
+	Polish=Zamarznięta mumia;
+	}
+
+[Stone Mummy]
+	{
+	Polish=Skamieniała mumia;
+	}
+
+[Frozen Alchemist]
+	{
+	Polish=Zamarznięty alchemik;
+	}
+
+[Frozen Ayla]
+	{
+	Polish=Zamarznięta Ayla;
+	}
+
+[Frozen Beggar]
+	{
+	Polish=Zamarznięty żebrak;
+	}
+
+[Frozen Farmer]
+	{
+	Polish=Zamarznięty rolnik;
+	}
+
+[Frozen Heket]
+	{
+	Polish=Zamarznięta Heket;
+	}
+
+[Frozen Hunter]
+	{
+	Polish=Zamarznięty łowca;
+	}
+
+[Frozen Leim]
+	{
+	Polish=Zamarznięty Leimar;
+	}
+
+[Frozen Peasant]
+	{
+	Polish=Zamarznięty chłop;
+	}
+
+[Frozen Prisoner]
+	{
+	Polish=Zamarznięty jeniec;
+	}
+
+[Frozen Refugee]
+	{
+	Polish=Zamarznięty uchodźca;
+	}
+
+[Frozen Sailor]
+	{
+	Polish=Zamarznięty marynarz;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Polish=Zamarznięty kramarz;
+	}
+
+[Frozen Tribesman]
+	{
+	Polish=Zamarznięty tubylec;
+	}
+
+[Frozen Skeleton]
+	{
+	Polish=Zamarznięty szkielet;
+	}
+
+[Frozen Rictus]
+	{
+	Polish=Zamarznięty rictus;
+	}
+
+[Frozen Blade Demon]
+	{
+	Polish=Zamarznięty demon ostrzy;
+	}
+
+[Frozen Fire Demon]
+	{
+	Polish=Zamarznięty ognisty demon;
+	}
+
+[Stone Dark Hand]
+	{
+	Polish=Skamieniała mroczna dłoń;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Polish=Zamarznięty szczur kamikadze;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Polish=Skamieniały szczur kamikadze;
+	}
+
+[Frozen Lich]
+	{
+	Polish=Zamarznięty licz;
+	}
+
+[Frozen Fire Mage]
+	{
+	Polish=Zamarznięty mag ognia;
+	}
+
+[Frozen Mind Mage]
+	{
+	Polish=Zamarznięty mag umysłu;
+	}
+
+[Frozen Fire Spout]
+	{
+	Polish=Zamarznięta ognista trąba;
+	}
+
+[Frozen Dark Mason]
+	{
+	Polish=Zamarznięty mroczny murarz;
+	}
+
+[Frozen Witch]
+	{
+	Polish=Zamarznięta wiedźma;
+	}
+
+[Frozen Zombie]
+	{
+	Polish=Zamarznięty zombie;
+	}
+
+[Frozen Crossbowman]
+	{
+	Polish=Zamarznięty kusznik;
+	}
+
+[Frozen Ballista]
+	{
+	Polish=Zamarznięta balista;
+	}
+
+[Frozen Berserker]
+	{
+	Polish=Zamarznięty berserker;
+	}
+
+[Frozen Centaur]
+	{
+	Polish=Zamarznięty centaur;
+	}
+
+[Frozen Priestess]
+	{
+	Polish=Zamarznięta kapłanka;
+	}
+
+[Frozen Priest]
+	{
+	Polish=Zamarznięty kapłan;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Polish=Zamarznięty morski wojownik;
+	}
+
+[Frozen Musketeer]
+	{
+	Polish=Zamarznięty muszkieter;
+	}
+
+[Frozen Orm]
+	{
+	Polish=Zamarznięty orm;
+	}
+
+[Frozen Basilisk]
+	{
+	Polish=Zamarznięty bazyliszek;
+	}
+
+[Frozen Goblin]
+	{
+	Polish=Zamarznięty goblin;
+	}
+
+[Frozen Handler]
+	{
+	Polish=Zamarznięty treser bestii;
+	}
+
+[Frozen Beast Lord]
+	{
+	Polish=Zamarznięty władca bestii;
+	}
+
+[Frozen Orc]
+	{
+	Polish=Zamarznięty ork;
+	}
+
+[Frozen Shaman]
+	{
+	Polish=Zamarznięty szaman;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Polish=Zamarznięta bestia z bagien;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Polish=Zamarznięty poskramiacz bestii;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Polish=Zamarznięty widmowy wilk;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Polish=Skamieniały widmowy wilk;
+	}
+
+[Jungle Sound]
+	{
+	Polish=Odgłosy dżungli;
+	}
+
+[Seatown Sound]
+	{
+	Polish=Odgłosy portu;
+	}
+
+[Spooky Sound]
+	{
+	Polish=Upiorne odgłosy;
+	}
+
+[Town Sound]
+	{
+	Polish=Odgłosy miasta;
+	}
+
+[Waves Sound]
+	{
+	Polish=Szum fal;
+	}
+
+[Wind Sound]
+	{
+	Polish=Szum wiatru;
+	}
+
+[Woodland Sound]
+	{
+	Polish=Odgłosy lasu;
+	}
+
+[Stalagmite]
+	{
+	Polish=Stalagmit;
+	}
+
+[Chest of Gold]
+	{
+	Polish=Skrzynia złota;
+	}
+
+[Automaton Corpse]
+	{
+	Polish=Zwłoki automatona;
+	}
+
+[Beast Rider Corpse]
+	{
+	Polish=Zwłoki jeźdźca bestii;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Polish=Zwłoki głównego inżyniera;
+	}
+
+[Mechanic Corpse]
+	{
+	Polish=Zwłoki mechanika;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Polish=Truchło węża morskiego;
+	}
+
+[Mummy Corpse]
+	{
+	Polish=Zwłoki mumii;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Polish=Wrak „Cienia Morza”;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Polish=Martwe Serce Thesh;
+	}
+
+[Helagrin Corpse]
+	{
+	Polish=Zwłoki Heligrin;
+	}
+
+[Centaur Corpse]
+	{
+	Polish=Truchło centaura;
+	}
+
+[Palace]
+	{
+	Polish=Pałac;
+	}
+
+[Damaged Palace]
+	{
+	Polish=Uszkodzony pałac;
+	}
+
+[Destroyed Palace]
+	{
+	Polish=Zniszczony pałac;
+	}
+
+[Great Hall]
+	{
+	Polish=Wielka sala;
+	}
+
+[Damaged Great Hall]
+	{
+	Polish=Uszkodzona wielka sala;
+	}
+
+[Destroyed Great Hall]
+	{
+	Polish=Zniszczona wielka sala;
+	}
+
+[Senate]
+	{
+	Polish=Senat;
+	}
+
+[Damaged Senate]
+	{
+	Polish=Uszkodzony senat;
+	}
+
+[Destroyed Senate]
+	{
+	Polish=Zniszczony senat;
+	}
+
+[Institute]
+	{
+	Polish=Instytut;
+	}
+
+[Damaged Institute]
+	{
+	Polish=Uszkodzony instytut;
+	}
+
+[Destroyed Institute]
+	{
+	Polish=Zniszczony instytut;
+	}
+
+[Coliseum]
+	{
+	Polish=Koloseum;
+	}
+
+[Damaged Coliseum]
+	{
+	Polish=Uszkodzone koloseum;
+	}
+
+[Destroyed Coliseum]
+	{
+	Polish=Zniszczone koloseum;
+	}
+
+[Observatory]
+	{
+	Polish=Obserwatorium;
+	}
+
+[Hurt Observatory]
+	{
+	Polish=Uszkodzone obserwatorium;
+	}
+
+[Ruined Observatory]
+	{
+	Polish=Obserwatorium w ruinie;
+	}
+
+[Embassy]
+	{
+	Polish=Ambasada;
+	}
+
+[Damaged Embassy]
+	{
+	Polish=Uszkodzona ambasada;
+	}
+
+[Destroyed Embassy]
+	{
+	Polish=Zniszczona ambasada;
+	}
+
+[Stable]
+	{
+	Polish=Stajnia;
+	}
+
+[Ruined Stable]
+	{
+	Polish=Stajnia w ruinie;
+	}
+
+[Manor]
+	{
+	Polish=Dwór;
+	}
+
+[Ruined Manor]
+	{
+	Polish=Dwór w ruinie;
+	}
+
+[Villa]
+	{
+	Polish=Willa;
+	}
+
+[Destroyed Villa]
+	{
+	Polish=Zniszczona willa;
+	}
+
+[Destroyed House]
+	{
+	Polish=Zniszczony dom;
+	}
+
+[Distillery]
+	{
+	Polish=Gorzelnia;
+	}
+
+[Ruined Distillery]
+	{
+	Polish=Gorzelnia w ruinie;
+	}
+
+[Extractor]
+	{
+	Polish=Ekstraktor;
+	}
+
+[Destroyed Extractor]
+	{
+	Polish=Zniszczony ekstraktor;
+	}
+
+[Refinery]
+	{
+	Polish=Rafineria;
+	}
+
+[Destroyed Refinery]
+	{
+	Polish=Zniszczona rafineria;
+	}
+
+[Argus Generator]
+	{
+	Polish=Generator Argus;
+	}
+
+[Destroyed Generator]
+	{
+	Polish=Zniszczony generator;
+	}
+
+[Ruined Cart]
+	{
+	Polish=Zrujnowany wózek;
+	}
+
+[Destroyed Fence]
+	{
+	Polish=Zniszczony płot;
+	}
+
+[Ruined Shed]
+	{
+	Polish=Szopa w ruinie;
+	}
+
+[Tomb of Garacaius]
+	{
+	Polish=Grobowiec Garacaiusa;
+	}
+
+[waves]
+	{
+	Polish=Fale;
+	}
+
+[Kandran Altar]
+	{
+	Polish=Kandrański ołtarz;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Polish=Nazwa gry;
+	}
+
+[BYName]
+	{
+	Polish=Imię;
+	}
+
+[BYGame Continues]
+	{
+	Polish=Gra trwa;
+	}
+
+[BYGame Ends]
+	{
+	Polish=Koniec gry;
+	}
+
+[BYPassword]
+	{
+	Polish=Hasło;
+	}
+
+[BYKills]
+	{
+	Polish=Zabici;
+	}
+
+[BYLosses]
+	{
+	Polish=Straty;
+	}
+
+[BYPlayer]
+	{
+	Polish=Gracz;
+	}
+
+[BYGame]
+	{
+	Polish=Gra;
+	}
+
+[BYStatus]
+	{
+	Polish=Stan;
+	}
+
+[BYHouse]
+	{
+	Polish=Ród;
+	}
+
+[BYPlayer Name]
+	{
+	Polish=Imię gracza;
+	}
+
+[BYHost a Game]
+	{
+	Polish=Załóż grę;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Polish=Darmowa gra przez internet na Mplayer.com;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Polish=Test aktualizacji nieudany.  Błąd: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Polish=Nie udało się rozpocząć weryfikacji.;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Polish=Potrzeba %3.1f MB na dysku %c:;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Polish=Dostępna jest aktualizacja (%3.1f MB);
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Polish=Nie udało się rozpocząć aktualizacji.  Błąd: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Polish=Nie udało się rozpocząć pełnej aktualizacji;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Polish=Błąd ResetLocalVerifies.  Błąd: %d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Polish=Błąd wewnętrzny.;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Polish=Potrzebna jest pełna aktualizacja;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Polish=Automatyczne ponowne uruchamianie wciąż trwa.;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Polish=Poważne problemy z aktualizacją.  Może być potrzebna ponowna instalacja.  Odwiedź www.cavedog.com/boneyards/support.;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Polish=„BŁĄD WCZYTYWANIA DLL”;
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Polish=interfejs w wersji %d nowszy niż %s (wersja %d);
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Polish=Nie udało się zaktualizować programu aktualizacji (wersja).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Polish=Nie udało się zaktualizować programu aktualizacji (nazwa pakietu).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Polish=Nie udało się zaktualizować programu aktualizacji (wersja pakietu).;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Polish=Brak DLL: %s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Polish=Nie udało się wczytać DLL: %s (kod błędu = %xh);
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Polish=Błąd pakietu %ld: %s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Polish=Błąd przenoszenia %d: %s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Polish=Błąd transferu %d: %s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Polish=Błąd otwierania %d: %s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Polish=Błąd weryfikacji %d: %s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Polish=Nie udało się otworzyć źródła: %s;
+	}
+
+[READING_METAMAP...]
+	{
+	Polish=Odczyt mapy Krucjat...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Polish=Trwa transfer (rozmiar nieznany);
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Polish=Transfer (bajty: %ld);
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Polish=%s (bajty: %ld);
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Polish=przetwarzanie, bajty: %ld (%s);
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Polish=gotowe w %ld%% (%s);
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Polish=Za mało miejsca na dysku %c.;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Polish=Za mało miejsca na dysku;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Polish=błąd przetwarzania %d: %s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Polish=OSTRZEŻENIE (kod %d): %s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Polish=Łączenie z %s:%ld;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Polish=Łączenie z %s;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Polish=Wygląda na to, że nie masz połączenia z internetem.  Jeśli wiesz, że je masz, naciśnij „Tak”.;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Polish=Minął czas oczekiwania na gospodarza.;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Polish=Nieprawidłowe imię gracza (za długie): %s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Polish=Wezwanie wysłane. Gracz: %s.;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Polish=Wezwanie wysłane (skrócone). Gracz: %s.;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Polish=Graczy można wzywać tylko w grze uruchomionej z Boneyards.;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Polish=Polecenie wezwania: +page <gracz> <tekst>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Polish=Minął czas łączenia z lobby DirectPlay!;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Polish=Nie udało się uruchomić wysyłania wyników.  Błąd %d.;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Polish=Wyjście z powodu nieudanego pobierania;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Polish=Direct Play nie dodał nowego gracza.  Wróć do poprzedniego ekranu i dołącz do gry ponownie.;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Polish=Direct Play nie dodał nowego gracza.  Wróć do poprzedniego ekranu i załóż grę od nowa.;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Polish=Oczekiwanie na gospodarza.\n\nNaciśnij „OK”, by nie czekać.;
+	}
+
+[Accept All]
+	{
+	Polish=Przyjmij wsz.;
+	}
+
+[Reject All]
+	{
+	Polish=Odrzuć wsz.;
+	}
+
+[Game Type]
+	{
+	Polish=Typ gry;
+	}
+
+[Players Connected]
+	{
+	Polish=Połączeni gracze;
+	}
+
+[Number of Players]
+	{
+	Polish=Liczba graczy;
+	}
+
+[On Monarch Death]
+	{
+	Polish=Po śmierci monarchy;
+	}
+
+[Novice]
+	{
+	Polish=Nowicjusz;
+	}
+
+[Seasoned]
+	{
+	Polish=Wprawny;
+	}
+
+[Expert]
+	{
+	Polish=Ekspert;
+	}
+
+[Password (optional)]
+	{
+	Polish=Hasło (opcjonalnie);
+	}
+
+[Player Skill]
+	{
+	Polish=Poziom graczy;
+	}
+
+[On Monarch Death:]
+	{
+	Polish=Śmierć monarchy:;
+	}
+
+[Public Chat]
+	{
+	Polish=Czat ogólny;
+	}
+
+[In Gathering]
+	{
+	Polish=Zgromadzenie;
+	}
+
+[Order of Honor]
+	{
+	Polish=Zakon Honoru;
+	}
+
+[Council of Terror]
+	{
+	Polish=Rada Terroru;
+	}
+
+[Login Password]
+	{
+	Polish=Hasło logowania;
+	}
+
+[Email Address]
+	{
+	Polish=Adres e-mail;
+	}
+
+[Unfiltered]
+	{
+	Polish=Bez filtra;
+	}
+
+[Houses of]
+	{
+	Polish=Rody strony;
+	}
+
+[Less than]
+	{
+	Polish=Mniej niż;
+	}
+
+[Greater than]
+	{
+	Polish=Więcej niż;
+	}
+
+[Members]
+	{
+	Polish=Członkowie;
+	}
+
+[Win %]
+	{
+	Polish=Wygrane, %;
+	}
+
+[Stability]
+	{
+	Polish=Stabilność;
+	}
+
+[Wins]
+	{
+	Polish=Wygrane;
+	}
+
+[Terror]
+	{
+	Polish=Terror;
+	}
+
+[Honor]
+	{
+	Polish=Honor;
+	}
+
+[Gathering Name]
+	{
+	Polish=Nazwa zgromadzenia;
+	}
+
+[Description of Gathering]
+	{
+	Polish=Opis zgromadzenia;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Polish=Zgromadzenie trwa, póki jest w nim choć jeden gracz. Opustoszałe trzeba zwołać od nowa.;
+	}
+
+[House Creed]
+	{
+	Polish=Kredo rodu;
+	}
+
+[Orders of the Day]
+	{
+	Polish=Rozkazy dnia;
+	}
+
+[Creed]
+	{
+	Polish=Kredo;
+	}
+
+[Optional]
+	{
+	Polish=Opcjonalne;
+	}
+
+[House Description]
+	{
+	Polish=Opis rodu;
+	}
+
+[Contact Information]
+	{
+	Polish=Kontakt;
+	}
+
+[Find Closest Match]
+	{
+	Polish=Znajdź najbliższy;
+	}
+
+[Previous]
+	{
+	Polish=Wstecz;
+	}
+
+[Next]
+	{
+	Polish=Dalej;
+	}
+
+[Icon]
+	{
+	Polish=Symbol;
+	}
+
+[Icon Color]
+	{
+	Polish=Kolor symbolu;
+	}
+
+[Secondary Color]
+	{
+	Polish=Drugi kolor;
+	}
+
+[Primary Color]
+	{
+	Polish=Główny kolor;
+	}
+
+[Shield]
+	{
+	Polish=Tarcza;
+	}
+
+[House Name]
+	{
+	Polish=Nazwa rodu;
+	}
+
+[Exit Boneyards]
+	{
+	Polish=Wyjdź z Boneyards;
+	}
+
+[Darien Crusades]
+	{
+	Polish=Krucjaty Darienu;
+	}
+
+[War Room]
+	{
+	Polish=Sala wojenna;
+	}
+
+[News and Information]
+	{
+	Polish=Nowości i informacje;
+	}
+
+[Quickplay]
+	{
+	Polish=Szybka gra;
+	}
+
+[Boneyards Help]
+	{
+	Polish=Pomoc Boneyards;
+	}
+
+[Search]
+	{
+	Polish=Szukaj;
+	}
+
+[Help]
+	{
+	Polish=Pomoc;
+	}
+
+[Crusades War Room]
+	{
+	Polish=Sala wojenna Krucjat;
+	}
+
+[Member List]
+	{
+	Polish=Lista członków;
+	}
+
+[House Overview]
+	{
+	Polish=O rodzie;
+	}
+
+[Members Online]
+	{
+	Polish=Członkowie w sieci;
+	}
+
+[Members Pending]
+	{
+	Polish=Oczekują na przyjęcie;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Polish=Nie należysz do żadnego rodu. Aby przejść do działu rodów, wstąp do istniejącego rodu albo załóż własny.;
+	}
+
+[Take me to:]
+	{
+	Polish=Przejdź do:;
+	}
+
+[Recruitment]
+	{
+	Polish=Rekrutacja;
+	}
+
+[Lists of Houses]
+	{
+	Polish=Listy rodów;
+	}
+
+[Help on Houses]
+	{
+	Polish=Pomoc o rodach;
+	}
+
+[Create a House]
+	{
+	Polish=Załóż ród;
+	}
+
+[Search String]
+	{
+	Polish=Szukany tekst;
+	}
+
+[Server]
+	{
+	Polish=Serwer;
+	}
+
+[Register]
+	{
+	Polish=Rejestracja;
+	}
+
+[Guest Login]
+	{
+	Polish=Wejdź jako gość;
+	}
+
+[Allow Persistant Units]
+	{
+	Polish=Trwałe jednostki;
+	}
+
+[Public War Room]
+	{
+	Polish=Publiczna sala wojenna;
+	}
+
+[House Information]
+	{
+	Polish=Informacje o rodzie;
+	}
+
+[Territory Details]
+	{
+	Polish=O terytorium;
+	}
+
+[Crusades Room]
+	{
+	Polish=Sala Krucjat;
+	}
+
+[Crusades Overview]
+	{
+	Polish=Przegląd Krucjat;
+	}
+
+[Checking Crusade Status...]
+	{
+	Polish=Sprawdzanie stanu Krucjat...;
+	}
+
+[Territory Name]
+	{
+	Polish=Terytorium;
+	}
+
+[Players in Chat:]
+	{
+	Polish=Gracze na czacie:;
+	}
+
+[Games Forming:]
+	{
+	Polish=Gry w przyg.:;
+	}
+
+[Games in Progress:]
+	{
+	Polish=Gry w toku:;
+	}
+
+[Map Type:]
+	{
+	Polish=Mapa:;
+	}
+
+[Darien History]
+	{
+	Polish=Historia Darienu;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Polish=Opuszczasz Krucjaty Darienu.  Na pewno?;
+	}
+
+[Don't show me this again.]
+	{
+	Polish=Nie pokazuj więcej.;
+	}
+
+[Done]
+	{
+	Polish=Gotowe;
+	}
+
+[People]
+	{
+	Polish=Ludzie;
+	}
+
+[Gatherings]
+	{
+	Polish=Zgromadzenia;
+	}
+
+[Battles]
+	{
+	Polish=Bitwy;
+	}
+
+[Locator]
+	{
+	Polish=Wyszukiwarka;
+	}
+
+[Find Player/Game]
+	{
+	Polish=Znajdź gracza lub grę;
+	}
+
+[Create a Gathering]
+	{
+	Polish=Zwołaj zgromadzenie;
+	}
+
+[Page a Player]
+	{
+	Polish=Wezwij gracza;
+	}
+
+[Play]
+	{
+	Polish=Graj;
+	}
+
+[Pause]
+	{
+	Polish=Pauza;
+	}
+
+[News Article]
+	{
+	Polish=Wiadomość;
+	}
+
+[Ladders]
+	{
+	Polish=Rankingi;
+	}
+
+[News]
+	{
+	Polish=Nowości;
+	}
+
+[Profile]
+	{
+	Polish=Profil;
+	}
+
+[Reply to Page]
+	{
+	Polish=Odpowiedz na wezwanie;
+	}
+
+[Contact Info]
+	{
+	Polish=Kontakt;
+	}
+
+[Biography]
+	{
+	Polish=O sobie;
+	}
+
+[Edit Registration]
+	{
+	Polish=Edytuj rejestrację;
+	}
+
+[In Game Pages Ok]
+	{
+	Polish=Wezwania w grze;
+	}
+
+[Obscenity Filter On]
+	{
+	Polish=Filtr wulgaryzmów;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Polish=Informacje zbierane w tym miejscu służą wyłącznie do użytku wewnętrznego. Cavedog nie sprzedaje ani nie udostępnia podanych przez ciebie informacji.;
+	}
+
+[CD Key]
+	{
+	Polish=Klucz CD;
+	}
+
+[Boneyardian Update]
+	{
+	Polish=Aktualizacja Boneyards;
+	}
+
+[Cancel Update]
+	{
+	Polish=Anuluj aktualizację;
+	}
+
+[Quick Play]
+	{
+	Polish=Szybka gra;
+	}
+
+[Recipient]
+	{
+	Polish=Odbiorca;
+	}
+
+[Message]
+	{
+	Polish=Wiadomość;
+	}
+
+[Recipient of Message]
+	{
+	Polish=Odbiorca wiadomości;
+	}
+
+[Message to Send]
+	{
+	Polish=Treść wiadomości;
+	}
+
+[Page all House Members]
+	{
+	Polish=Wezwij cały ród;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Polish=Taras Abnara;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Polish=9 x 7, graczy: 4, 32 MB;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Polish=9 x 7, graczy: 2-4, 32 MB;
+	}
+
+[adamantine gate]
+	{
+	Polish=Adamantowa Brama;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Polish=6 x 6, graczy: 2-4, 32 MB;
+	}
+
+[aibel's seaport]
+	{
+	Polish=Port Aibela;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Polish=9 x 9, graczy: 2-4, 32 MB;
+	}
+
+[alchemist glen]
+	{
+	Polish=Dolina Alchemika;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Polish=5 x 5, graczy: 2, 32 MB;
+	}
+
+[arches of zhon]
+	{
+	Polish=Łuki Zhonu;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Polish=12 x 10, graczy: 2-6, 32 MB;
+	}
+
+[barb coast]
+	{
+	Polish=Kolczaste Wybrzeże;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Polish=8 x 8, graczy: 2, 32 MB;
+	}
+
+[bay of mist]
+	{
+	Polish=Zatoka Mgieł;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Polish=14 x 14, graczy: 2-4, 32 MB;
+	}
+
+[bell toll]
+	{
+	Polish=Rogatka Dzwonu;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Polish=10 x 8, graczy: 2-4, 32 MB;
+	}
+
+[black forest]
+	{
+	Polish=Czarny Las;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Polish=8 x 8, graczy: 2-4, 32 MB;
+	}
+
+[blood feud]
+	{
+	Polish=Krwawa waśń;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Polish=12 x 12, graczy: 2-5, 32 MB;
+	}
+
+[brandon's woods]
+	{
+	Polish=Lasy Brandona;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Polish=7 x 7, graczy: 2-4, 32 MB;
+	}
+
+[burial mound]
+	{
+	Polish=Kurhan;
+	}
+
+[caer conlin]
+	{
+	Polish=Caer Conlin;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Polish=11 x 11, graczy: 2-4, 32 MB;
+	}
+
+[canal crossing]
+	{
+	Polish=Skrzyżowanie Kanałów;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Polish=10 x 10, graczy: 2-4, 32 MB;
+	}
+
+[canal walls]
+	{
+	Polish=Mury nad kanałem;
+	}
+
+[cauldron waters]
+	{
+	Polish=Wody Kotła;
+	}
+
+[clan village]
+	{
+	Polish=Wioska klanu;
+	}
+
+[crab cove]
+	{
+	Polish=Krabia Zatoczka;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Polish=11 x 7, graczy: 2-4, 32 MB;
+	}
+
+[crash barrens]
+	{
+	Polish=Pustkowie Wraków;
+	}
+
+[crossings]
+	{
+	Polish=Przeprawy;
+	}
+
+[cursed temple]
+	{
+	Polish=Przeklęta Świątynia;
+	}
+
+[dancing river]
+	{
+	Polish=Tańcząca Rzeka;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Polish=9 x 7, graczy: 2, 32 MB;
+	}
+
+[dan'gel ravine]
+	{
+	Polish=Wąwóz Dan'gel;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Polish=6 x 8, graczy: 2-4, 32 MB;
+	}
+
+[drake point]
+	{
+	Polish=Przylądek Draków;
+	}
+
+[dreadrock canal]
+	{
+	Polish=Kanał Dreadrock;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Polish=6 x 4, graczy: 2, 32 MB;
+	}
+
+[drialia's cliffs]
+	{
+	Polish=Klify Drialii;
+	}
+
+[dry ring]
+	{
+	Polish=Suchy Krąg;
+	}
+
+[east kaluen]
+	{
+	Polish=Wschodnie Kaluen;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Polish=12 x 12, graczy: 2-4, 64 MB;
+	}
+
+[edmont's field]
+	{
+	Polish=Pole Edmonta;
+	}
+
+[endocott isle]
+	{
+	Polish=Wyspa Endocott;
+	}
+
+[ensign's lament]
+	{
+	Polish=Lament chorążego;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Polish=12 x 10, graczy: 2-4, 32 MB;
+	}
+
+[evergreen ridge]
+	{
+	Polish=Wiecznie Zielona Grań;
+	}
+
+[extinct volcano]
+	{
+	Polish=Wygasły wulkan;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Polish=9 x 8, graczy: 2-4, 32 MB;
+	}
+
+[fallow fields]
+	{
+	Polish=Ugory;
+	}
+
+[fel doom]
+	{
+	Polish=Zguba Fela;
+	}
+
+[fey citadel]
+	{
+	Polish=Cytadela Wróżek;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Polish=16 x 8, 2 graczy lub 2 drużyny, 64 MB;
+	}
+
+[field of dasanko]
+	{
+	Polish=Pole Dasanko;
+	}
+
+[fire ant field]
+	{
+	Polish=Pole Ognistych Mrówek;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Polish=9 x 9, graczy: 2-8, 32 MB;
+	}
+
+[fossil cleft]
+	{
+	Polish=Rozpadlina Skamielin;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Polish=11 x 11, graczy: 2-8, 32 MB;
+	}
+
+[fountainhead]
+	{
+	Polish=Źródło;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Polish=14 x 14, graczy: 2-4, 64 MB;
+	}
+
+[four barracks]
+	{
+	Polish=Cztery koszary;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Polish=15 x 16, graczy: 2-4, 32 MB;
+	}
+
+[gaerion wood]
+	{
+	Polish=Las Gaerion;
+	}
+
+[ghost shipping]
+	{
+	Polish=Szlak statków widm;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Polish=6 x 20, graczy: 2-4, 32 MB;
+	}
+
+[green island]
+	{
+	Polish=Zielona Wyspa;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Polish=6 x 6, graczy: 2, 32 MB;
+	}
+
+[greenstone point]
+	{
+	Polish=Przylądek Zielonego Kamienia;
+	}
+
+[greenwater]
+	{
+	Polish=Zielona Woda;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Polish=5 x 4, graczy: 2-4, 32 MB;
+	}
+
+[grimm farms]
+	{
+	Polish=Farmy Grimma;
+	}
+
+[hall of heroes]
+	{
+	Polish=Dwór Bohaterów;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Polish=10 x 11, graczy: 2-4, 32 MB;
+	}
+
+[hallowed river]
+	{
+	Polish=Święta Rzeka;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Polish=6 x 16, graczy: 2, 32 MB;
+	}
+
+[hanging gardens]
+	{
+	Polish=Wiszące ogrody;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Polish=8 x 12, graczy: 2-4, 32 MB;
+	}
+
+[harsh dunes]
+	{
+	Polish=Surowe Wydmy;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Polish=8 x 10, graczy: 2-4, 32 MB;
+	}
+
+[highland village]
+	{
+	Polish=Górska wioska;
+	}
+
+[hedgemaze]
+	{
+	Polish=Żywopłotowy labirynt;
+	}
+
+[hillspire vista]
+	{
+	Polish=Widok z Ostrego Wzgórza;
+	}
+
+[human menagerie]
+	{
+	Polish=Ludzka menażeria;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Polish=7 x 9, graczy: 2-4, 32 MB;
+	}
+
+[Icy Peaks]
+	{
+	Polish=Lodowe Szczyty;
+	}
+
+[ihom coast]
+	{
+	Polish=Wybrzeże Ihom;
+	}
+
+[ill fens]
+	{
+	Polish=Zgubne Mokradła;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Polish=12 x 10, graczy: 2, 32 MB;
+	}
+
+[inclined forest]
+	{
+	Polish=Las na zboczu;
+	}
+
+[into the woods]
+	{
+	Polish=W głąb lasu;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Polish=10 x 10, graczy: 2-8, 32 MB;
+	}
+
+[invasion bluffs]
+	{
+	Polish=Urwiska Inwazji;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Polish=9 x 12, graczy: 2, 32 MB;
+	}
+
+[inwaari temple]
+	{
+	Polish=Świątynia Inwaari;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Polish=14 x 14, graczy: 2-7, 64 MB;
+	}
+
+[inzacata]
+	{
+	Polish=Inzacata;
+	}
+
+[iobar's theatre]
+	{
+	Polish=Teatr Iobara;
+	}
+
+[irontaste lake]
+	{
+	Polish=Jezioro Żelaznego Smaku;
+	}
+
+[isle of sand]
+	{
+	Polish=Piaszczysta Wyspa;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Polish=9 x 6, graczy: 2-3, 32 MB;
+	}
+
+[ivy mountains]
+	{
+	Polish=Bluszczowe Góry;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Polish=13 x 13, graczy: 2-4, 32 MB;
+	}
+
+[jungle adventure]
+	{
+	Polish=Przygoda w dżungli;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Polish=15 x 15, graczy: 2-4, 64 MB;
+	}
+
+[jungle hunt]
+	{
+	Polish=Polowanie w dżungli;
+	}
+
+[jungle island]
+	{
+	Polish=Wyspa dżungli;
+	}
+
+[kandran moat]
+	{
+	Polish=Kandrańska fosa;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Polish=12 x 12, graczy: 2-4, 32 MB;
+	}
+
+[kraken temple]
+	{
+	Polish=Świątynia Krakena;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Polish=7 x 6, graczy: 2-4, 32 MB;
+	}
+
+[lantern district]
+	{
+	Polish=Dzielnica Latarni;
+	}
+
+[lieber's project]
+	{
+	Polish=Projekt Liebera;
+	}
+
+[living wastes]
+	{
+	Polish=Żywe Pustkowie;
+	}
+
+[lobster manor]
+	{
+	Polish=Dwór Homara;
+	}
+
+[loch brynn]
+	{
+	Polish=Loch Brynn;
+	}
+
+[long canal]
+	{
+	Polish=Długi kanał;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Polish=7 x 18, graczy: 2-6, 32 MB;
+	}
+
+[lost river valley]
+	{
+	Polish=Dolina Zaginionej Rzeki;
+	}
+
+[mana quarry]
+	{
+	Polish=Kamieniołom many;
+	}
+
+[manorhome]
+	{
+	Polish=Dwór rodowy;
+	}
+
+[marina largo]
+	{
+	Polish=Marina Largo;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Polish=16 x 9, graczy: 2-4, 32 MB;
+	}
+
+[marlok bay]
+	{
+	Polish=Zatoka Marlok;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Polish=15 x 15, graczy: 2-4, 32 MB;
+	}
+
+[mateo grasslands]
+	{
+	Polish=Łąki Mateo;
+	}
+
+[m'hari outskirts]
+	{
+	Polish=Przedmieścia M'hari;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Polish=10 x 12, graczy: 2-4, 64 MB;
+	}
+
+[mithril run]
+	{
+	Polish=Mithrilowa Żyła;
+	}
+
+[mogrium mound]
+	{
+	Polish=Kopiec Mogrium;
+	}
+
+[mountain madness]
+	{
+	Polish=Górskie szaleństwo;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Polish=14 x 14, graczy: 2-6, 32 MB;
+	}
+
+[mountain temple]
+	{
+	Polish=Górska świątynia;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Polish=8 x 8, graczy: 2-8, 32 MB;
+	}
+
+[mud fern lakes]
+	{
+	Polish=Jeziora Błotnych Paproci;
+	}
+
+[mukiltrom valley]
+	{
+	Polish=Dolina Mukiltrom;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Polish=6 x 10, graczy: 2-4, 32 MB;
+	}
+
+[narmer harbor]
+	{
+	Polish=Port Narmer;
+	}
+
+[navigator island]
+	{
+	Polish=Wyspa Nawigatora;
+	}
+
+[neegam's pass]
+	{
+	Polish=Przełęcz Neegam;
+	}
+
+[new hindigal]
+	{
+	Polish=Nowy Hindigal;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Polish=12 x 13, graczy: 2-4, 32 MB;
+	}
+
+[oggin landing]
+	{
+	Polish=Przystań Oggin;
+	}
+
+[oldhenge]
+	{
+	Polish=Oldhenge;
+	}
+
+[oracle at pentus]
+	{
+	Polish=Wyrocznia w Pentus;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Polish=11 x 11, graczy: 2-5, 32 MB;
+	}
+
+[orc rocks]
+	{
+	Polish=Skały Orków;
+	}
+
+[overseer island]
+	{
+	Polish=Wyspa Nadzorcy;
+	}
+
+[overseer plateau]
+	{
+	Polish=Płaskowyż Nadzorcy;
+	}
+
+[parched sea]
+	{
+	Polish=Wyschnięte Morze;
+	}
+
+[path of pardu]
+	{
+	Polish=Ścieżka Pardu;
+	}
+
+[peasant grove]
+	{
+	Polish=Chłopski Gaj;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Polish=10 x 10, graczy: 2-4, 64 MB;
+	}
+
+[peninsular vina]
+	{
+	Polish=Półwysep Vina;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Polish=10 x 14, graczy: 2-6, 32 MB;
+	}
+
+[peream land]
+	{
+	Polish=Ziemia Peream;
+	}
+
+[phantom crest]
+	{
+	Polish=Grań Widm;
+	}
+
+[plateau aerinarr]
+	{
+	Polish=Płaskowyż Aerinarr;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Polish=10 x 8, graczy: 2-3, 32 MB;
+	}
+
+[precipices]
+	{
+	Polish=Przepaście;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Polish=8 x 6, graczy: 2-4, 32 MB;
+	}
+
+[qinzi plazas]
+	{
+	Polish=Place Qinzi;
+	}
+
+[quartz springs]
+	{
+	Polish=Kwarcowe Źródła;
+	}
+
+[red rivers]
+	{
+	Polish=Czerwone Rzeki;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Polish=12 x 12, graczy: 2-6, 32 MB;
+	}
+
+[riverfork wood]
+	{
+	Polish=Las przy rozwidleniu;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Polish=7 x 7, graczy: 2, 32 MB;
+	}
+
+[riverlook]
+	{
+	Polish=Widok na rzekę;
+	}
+
+[robber road]
+	{
+	Polish=Zbójecki trakt;
+	}
+
+[rump's roost]
+	{
+	Polish=Gniazdo Rumpa;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Polish=11 x 8, graczy: 2-6, 32 MB;
+	}
+
+[rynn's valley]
+	{
+	Polish=Dolina Rynna;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Polish=15 x 6, graczy: 2, 32 MB;
+	}
+
+[salt pillars]
+	{
+	Polish=Słupy soli;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Polish=10 x 6, graczy: 2, 32 MB;
+	}
+
+[sandy shore]
+	{
+	Polish=Piaszczysty brzeg;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Polish=8 x 5, graczy: 2, 32 MB;
+	}
+
+[sardonic isles]
+	{
+	Polish=Sardoniczne Wyspy;
+	}
+
+[savage isle]
+	{
+	Polish=Dzika Wyspa;
+	}
+
+[scribe's slough]
+	{
+	Polish=Bagno Skryby;
+	}
+
+[sea castle]
+	{
+	Polish=Morski zamek;
+	}
+
+[sea snake]
+	{
+	Polish=Wąż Morski;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Polish=15 x 15, graczy: 2-6, 32 MB;
+	}
+
+[seas of flame]
+	{
+	Polish=Morza Płomieni;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Polish=9 x 10, graczy: 2-4, 32 MB;
+	}
+
+[seygon canal]
+	{
+	Polish=Kanał Seygon;
+	}
+
+[shiaugh lakes]
+	{
+	Polish=Jeziora Shiaugh;
+	}
+
+[shifting sands]
+	{
+	Polish=Ruchome piaski;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Polish=5 x 7, graczy: 2, 32 MB;
+	}
+
+[sinibad's cove]
+	{
+	Polish=Zatoczka Sinibada;
+	}
+
+[siren rocks]
+	{
+	Polish=Skały Syren;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Polish=14 x 12, graczy: 2-5, 32 MB;
+	}
+
+[slaver den]
+	{
+	Polish=Nora łowców niewolników;
+	}
+
+[soulspit]
+	{
+	Polish=Plwocina Duszy;
+	}
+
+[sparkly bay]
+	{
+	Polish=Iskrząca się Zatoka;
+	}
+
+[spectre keep]
+	{
+	Polish=Warownia Widma;
+	}
+
+[still lake]
+	{
+	Polish=Ciche Jezioro;
+	}
+
+[stone baths]
+	{
+	Polish=Kamienne łaźnie;
+	}
+
+[streets of pain]
+	{
+	Polish=Ulice bólu;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Polish=4 x 7, graczy: 2, 32 MB;
+	}
+
+[syphon channels]
+	{
+	Polish=Kanały Syfonu;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Polish=16 x 16, graczy: 2-6, 64 MB;
+	}
+
+[talgath's toll]
+	{
+	Polish=Myto Talgatha;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Polish=9 x 8, graczy: 2-6, 32 MB;
+	}
+
+[tartaglia narrows]
+	{
+	Polish=Cieśnina Tartaglia;
+	}
+
+[tarza's river]
+	{
+	Polish=Rzeka Tarzy;
+	}
+
+[temple of blood]
+	{
+	Polish=Świątynia Krwi;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Polish=Tylko gra wieloosobowa ze scenariuszem;
+	}
+
+[tenfinger road]
+	{
+	Polish=Trakt Dziesięciu Palców;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Polish=12 x 9, graczy: 2-4, 32 MB;
+	}
+
+[terror hamlet]
+	{
+	Polish=Sioło grozy;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Polish=7 x 7, graczy: 2-4, 64 MB;
+	}
+
+[terror town]
+	{
+	Polish=Miasto grozy;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Polish=9 x 9, graczy: 2-4, 96 MB;
+	}
+
+[the glavnos]
+	{
+	Polish=Glavnos;
+	}
+
+[the lochs]
+	{
+	Polish=Górskie jeziora;
+	}
+
+[the magic knot]
+	{
+	Polish=Magiczny węzeł;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Polish=5 x 5, graczy: 2-4, 32 MB;
+	}
+
+[the muldoons]
+	{
+	Polish=Muldoony;
+	}
+
+[the quandary]
+	{
+	Polish=Rozterka;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Polish=14 x 10, graczy: 2-3, 32 MB;
+	}
+
+[the sea wood]
+	{
+	Polish=Las Morski;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Polish=10 x 8, graczy: 2-5, 32 MB;
+	}
+
+[the vault]
+	{
+	Polish=Skarbiec;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Polish=7 x 10, graczy: 2, 32 MB;
+	}
+
+[theatre of cruelty]
+	{
+	Polish=Teatr okrucieństwa;
+	}
+
+[thorn boscage]
+	{
+	Polish=Cierniowy Gąszcz;
+	}
+
+[three jewels]
+	{
+	Polish=Trzy klejnoty;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Polish=20 x 20, graczy: 2-4, 32 MB;
+	}
+
+[toad river]
+	{
+	Polish=Ropusza Rzeka;
+	}
+
+[treehenge]
+	{
+	Polish=Treehenge;
+	}
+
+[tribal shores]
+	{
+	Polish=Brzegi plemion;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Polish=10 x 12, graczy: 2-4, 32 MB;
+	}
+
+[tribelands]
+	{
+	Polish=Ziemie plemienia;
+	}
+
+[troubled waters]
+	{
+	Polish=Niespokojne wody;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Polish=5 x 4, graczy: 2, 32 MB;
+	}
+
+[twisted grove]
+	{
+	Polish=Powykręcany gaj;
+	}
+
+[twitching rock]
+	{
+	Polish=Drżąca Skała;
+	}
+
+[two sins]
+	{
+	Polish=Dwa grzechy;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Polish=9 x 13, graczy: 2, 32 MB;
+	}
+
+[ulasem]
+	{
+	Polish=Ulasem;
+	}
+
+[unholy purpose]
+	{
+	Polish=Bezbożny cel;
+	}
+
+[urban riverside]
+	{
+	Polish=Miasto nad rzeką;
+	}
+
+[valysia city]
+	{
+	Polish=Miasto Valysia;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Polish=15 x 15, graczy: 2-8, 96 MB;
+	}
+
+[verdun cliffs]
+	{
+	Polish=Klify Verdun;
+	}
+
+[volcanic isles]
+	{
+	Polish=Wyspy wulkaniczne;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Polish=16 x 16, graczy: 2, 32 MB;
+	}
+
+[volcanic stone]
+	{
+	Polish=Wulkaniczny kamień;
+	}
+
+[voyager isles]
+	{
+	Polish=Wyspy Podróżnika;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Polish=15 x 15, graczy: 2, 32 MB;
+	}
+
+[walls of carin vel]
+	{
+	Polish=Mury Carin Vel;
+	}
+
+[walls of elam]
+	{
+	Polish=Mury Elam;
+	}
+
+[waterworks]
+	{
+	Polish=Wodociągi;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Polish=18 x 4, graczy: 2, 32 MB;
+	}
+
+[whispering wood]
+	{
+	Polish=Szepczący Las;
+	}
+
+[windswept isle]
+	{
+	Polish=Wietrzna Wyspa;
+	}
+
+[worm wood]
+	{
+	Polish=Robaczywy Las;
+	}
+
+[yew wood]
+	{
+	Polish=Cisowy Las;
+	}
+
+[zhon highlands]
+	{
+	Polish=Wyżyna Zhonu;
+	}
+
+[zhorl valley]
+	{
+	Polish=Dolina Zhorl;
+	}
+
+[zirra channel]
+	{
+	Polish=Cieśnina Zirra;
+	}
+
+[living dead]
+	{
+	Polish=Żywe trupy;
+	}
+
+[trick or treat]
+	{
+	Polish=Cukierek albo psikus;
+	}
+
+[home cookin']
+	{
+	Polish=Domowa kuchnia;
+	}
+
+[pilgrims' passage]
+	{
+	Polish=Szlak Pielgrzymów;
+	}
+
+[black heart jungle]
+	{
+	Polish=Dżungla Czarnego Serca;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 8, 32 MB;
+	}
+
+[blood and roses]
+	{
+	Polish=Krew i róże;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Polish=16 x 17, graczy: 4, 32 MB;
+	}
+
+[crusader's keep]
+	{
+	Polish=Warownia Krzyżowca;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Polish=15 x 13, graczy: 6, 32 MB;
+	}
+
+[eye of belial]
+	{
+	Polish=Oko Beliala;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Polish=11 x 11, graczy: 4, 32 MB;
+	}
+
+[gemini run]
+	{
+	Polish=Bieg Bliźniąt;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 4, 32 MB;
+	}
+
+[haunted waterworks]
+	{
+	Polish=Nawiedzone wodociągi;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Polish=12 x 12, graczy: 6, 32 MB;
+	}
+
+[islands of the mer warrior]
+	{
+	Polish=Wyspy Morskiego Wojownika;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Polish=13 x 13, graczy: 5, 64 MB;
+	}
+
+[isle of palms]
+	{
+	Polish=Wyspa Palm;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 2, 32 MB;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Polish=Jezioro Chumoniwanakilya;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Polish=15 x 15, graczy: 5, 64 MB;
+	}
+
+[lost lake]
+	{
+	Polish=Zaginione jezioro;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 3, 32 MB;
+	}
+
+[no zhonian is an island]
+	{
+	Polish=Żaden Zhonianin nie jest wyspą;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Polish=12 x 12, graczy: 4, 64 MB;
+	}
+
+[nobia's temple]
+	{
+	Polish=Świątynia Nobii;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Polish=12 x 12, graczy: 4, 32 MB;
+	}
+
+[rival hill]
+	{
+	Polish=Wzgórze Rywali;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Polish=8 x 8, graczy: 2, 32 MB;
+	}
+
+[sand river plain]
+	{
+	Polish=Równina Piaszczystej Rzeki;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Polish=14 x 14, graczy: 8, 16 MB;
+	}
+
+[the gardens of atys]
+	{
+	Polish=Ogrody Atys;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Polish=11 x 11, graczy: 6, 16 MB;
+	}
+
+[ulasem arena]
+	{
+	Polish=Arena Ulasem;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Polish=20 x 20, graczy: 8, 32 MB;
+	}
+
+[whisper hills pass]
+	{
+	Polish=Przełęcz Szepczących Wzgórz;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Polish=10 x 7, graczy: 4, 16 MB;
+	}
+
+[theion's island]
+	{
+	Polish=Wyspa Theiona;
+	}
+
+[yaviza]
+	{
+	Polish=Yaviza;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Polish=11 x 11, graczy: 3, 32 MB;
+	}
+
+[moka's fingers]
+	{
+	Polish=Palce Moki;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Polish=14 x 14, graczy: 5, 32 MB;
+	}
+
+[alkhest quadrille]
+	{
+	Polish=Kadryl Alkhesta;
+	}
+
+[dinfrost pass]
+	{
+	Polish=Przełęcz Dinfrost;
+	}
+
+[the drafis bridge]
+	{
+	Polish=Most Drafis;
+	}
+
+[kaf's pit]
+	{
+	Polish=Jama Kafa;
+	}
+
+[rift of grief]
+	{
+	Polish=Szczelina Żalu;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Polish=15 x 15, graczy: 4, 32 MB;
+	}
+
+[angvir's maze]
+	{
+	Polish=Labirynt Angvira;
+	}
+
+[athri cay]
+	{
+	Polish=Rafa Athri;
+	}
+
+[cairbray coast landing]
+	{
+	Polish=Lądowanie na wybrzeżu Cairbray;
+	}
+
+[castle]
+	{
+	Polish=Zamek;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Polish=17 x 17, graczy: 8, 128 MB;
+	}
+
+[fortresses of laingen]
+	{
+	Polish=Fortece Laingen;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Polish=12 x 12, graczy: 3, 64 MB;
+	}
+
+[frey river plain]
+	{
+	Polish=Równina rzeki Frey;
+	}
+
+[ground war]
+	{
+	Polish=Wojna lądowa;
+	}
+
+[iapur narrows]
+	{
+	Polish=Cieśnina Iapur;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Polish=16 x 4, graczy: 3, 32 MB;
+	}
+
+[increasing strength]
+	{
+	Polish=Rosnąca siła;
+	}
+
+[inner circle]
+	{
+	Polish=Wewnętrzny krąg;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Polish=6 x 6, graczy: 4, 32 MB;
+	}
+
+[king of the hill]
+	{
+	Polish=Król wzgórza;
+	}
+
+[Multiplayer scripted map]
+	{
+	Polish=Tylko gra wieloosobowa ze scenariuszem;
+	}
+
+[lake ferrix_jm]
+	{
+	Polish=Jezioro Ferrix;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Polish=15 x 12, graczy: 8, 64 MB;
+	}
+
+[lake lokken]
+	{
+	Polish=Jezioro Lokkena;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Polish=15 x 15, graczy: 4, 64 MB;
+	}
+
+[ladron's tarn]
+	{
+	Polish=Jeziorko Ladrona;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Polish=14 x 10, graczy: 8, 64 MB;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Polish=Jeziora Lasu Lern;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Polish=12 x 8, graczy: 6, 32 MB;
+	}
+
+[meredoc keys_jm]
+	{
+	Polish=Wysepki Meredoc;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Polish=6 x 13, graczy: 5, 32 MB;
+	}
+
+[muntil's ford guard]
+	{
+	Polish=Straż Brodu Muntila;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Polish=11 x 7, graczy: 6, 32 MB;
+	}
+
+[per mare per terras]
+	{
+	Polish=Per Mare Per Terras;
+	}
+
+[riparian conflict]
+	{
+	Polish=Bitwa nad rzeką;
+	}
+
+[savannah hunt]
+	{
+	Polish=Polowanie na sawannie;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Polish=Tylko gra wieloosobowa ze scenariuszem;
+	}
+
+[sea dragon spine]
+	{
+	Polish=Grzbiet Morskiego Smoka;
+	}
+
+[sewers of elam]
+	{
+	Polish=Kanały Elam;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Polish=8 x 8, graczy: 8, 32 MB;
+	}
+
+[tarosian plain]
+	{
+	Polish=Taroska Równina;
+	}
+
+[the old riverbed]
+	{
+	Polish=Stare koryto rzeki;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Polish=6 x 6, graczy: 3, 32 MB;
+	}
+
+[threesacharm]
+	{
+	Polish=Do trzech razy sztuka;
+	}
+
+[two castles]
+	{
+	Polish=Dwa zamki;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Polish=12 x 12, graczy: 2, 32 MB;
+	}
+
+[ulin's folly]
+	{
+	Polish=Szaleństwo Ulina;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Polish=12 x 10, graczy: 3, 64 MB;
+	}
+
+[varro passage]
+	{
+	Polish=Przejście Varro;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Polish=Tylko gra wieloosobowa ze scenariuszem;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 4, 32 MB;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Polish=10 x 10, graczy: 4, 32 MB;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 8, 32 MB;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Polish=16 x 17, graczy: 4, 32 MB;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Polish=15 x 13, graczy: 6, 32 MB;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Polish=11 x 11, graczy: 4, 32 MB;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 2-4, 32 MB;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Polish=12 x 12, graczy: 2-6, 32 MB;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Polish=13 x 13, graczy: 4, 64 MB;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Polish=10 x 10, graczy: 2, 32 MB;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Polish=15 x 15, graczy: 4, 32 MB;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Polish=10 x 10, graczy: 3, 32 MB;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Polish=12 x 12, graczy: 2-4, 64 MB;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Polish=12 x 12, graczy: 4, 32 MB;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Polish=15 x 15, graczy: 4, 32 MB;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Polish=8 x 8, graczy: 2, 32 MB;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Polish=14 x 14, graczy: 2-8, 16 MB;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Polish=11 x 11, graczy: 6, 16 MB;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Polish=20 x 20, graczy: 8, 128 MB;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Polish=10 x 7, graczy: 2-4, 16 MB;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Polish=8 x 9, graczy: 2-4, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Polish=14 x 14, graczy: 2-8, 64 MB;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Polish=12 x 16, graczy: 2-7, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Polish=14 x 14, graczy: 2-8, 32 MB;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Polish=12 x 14, graczy: 2-4, 32 MB;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Polish=14 x 12, graczy: 2-5, 32 MB;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Polish=6 x 10, graczy: 2, 32 MB;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Polish=18 x 4, graczy: 2, 32 MB;
+	}

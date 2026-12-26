@@ -1,0 +1,1 @@
+Do czterech graczy.  Aby wygrać, wyczaruj trzy kamienie many w rzędzie: poziomo, pionowo albo na skos. Grasz Zhonem i masz do dyspozycji tylko Thirshę, treserów bestii, trolle i łowców.

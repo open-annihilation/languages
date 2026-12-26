@@ -1,0 +1,5 @@
+Scenariusz dla trzech graczy, wszyscy grają Aramonem.  Wygrywa ten, kto pierwszy wykona jedno z zadań:
+1) Zbuduje po jednej strażnicy przy każdym z trzech mostów.
+2) Zbuduje trzy strażnice przy górze pośrodku mapy.
+3) Zabije czterech rolników przeciwnika.
+4) Będzie miał najwięcej mieczników po 45 minutach gry.

@@ -1,0 +1,1 @@
+Do czterech graczy dostaje nową jednostkę co trzy sekundy.  Jednostki są coraz silniejsze, a na koniec czeka bitwa bogów.  Wygrywa ostatni żywy bóg.

@@ -720,3 +720,66 @@ as written here.
   mózgów, Widok następnego / poprzedniego miejsca, Cała mapa w
   Laboratorium mózgów, Rysunki w Laboratorium mózgów, Edytor
   Laboratorium mózgów.
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+Polish words. The voice is fantasy war: ty and the informal imperative in the
+briefings (Zniszcz, Chroń, Utrzymaj przy życiu), a storyteller's voice in the
+maps' descriptions. An order to a unit is `Niech kapłanka zbuduje` or `Każ
+murarzowi`, not an instrumental (`zbuduj kapłanką`). Write no form that shows
+the player's gender (`gotów`, `przegrałeś`).
+
+- **Sides** keep the English spelling and decline: Aramon, Aramonu; Taros,
+  Tarosu; Veruna, Veruny; Zhon, Zhonu; Creon, Creonu; Darien, Darienu.
+  Adjectives aramoński, taroski, veruński, zhoński, creoński; people
+  Aramończycy, Tarosianie, Verunianie, Zhonianie, Creonianie.
+- **People:** Elsin (Elsina), Kirenna (Kirenny), Thirsha (Thirshy), Lokken
+  (Lokkena), Mędrzec; Joreth (Joretha), Emen, Ayla (Ayli), lord Buriash, lord
+  Dernhest, baron Leimar, Duma Goh (Dumy Goh), Solan Rixx (Solana Rixxa)
+  decline; Mirazi Heket and Heligrin do not. Heligrin's gender is not known:
+  write no form that shows it.
+- **Gods:** Anu (does not decline), Belial, Lihr (Lihra), Tammuz (Tammuza),
+  Garacaius (Garacaiusa).
+- **Places:** Abiad, Lothol, Shekelesh, Zakum, Elam, Narmer, M'hari, Kaluen,
+  Peream do not decline; Caora, Lendra do. Serce Thesh, Palce Ullina.
+  Kandran (Kandrana), kandrański.
+- **Mana:** mana; Lodestone kamień many, Divine Lodestone Boski kamień many,
+  Sacred Stone Święty kamień, sacred site święte miejsce, mana site źródło
+  many.
+- **Making:** wyczarować for units and buildings by magic; przywołać for
+  soldiers; zbudować, wznieść where hands build. Intangible Mass Bezcielesna
+  masa. Unit is jednostka, Jedn. in a narrow column.
+- **Cloak** is maskowanie, UnCloak Odsłoń się, as in Total Annihilation.
+- **Monarch** monarcha. **Crusades** Krucjaty, Darien Crusades Krucjaty
+  Darienu. The Iron Plague „Żelazna zaraza”, The Book of Darien Księga
+  Darienu.
+- **The Boneyards** stays; House ród, House Creed kredo rodu, War Room Sala
+  wojenna, Gathering zgromadzenie, Order of Honor Zakon Honoru, Council of
+  Terror Rada Terroru, Territory terytorium, page wezwanie. Novice, Seasoned,
+  Expert: Nowicjusz, Wprawny, Ekspert. The creator is gospodarz, the battle
+  room pokój bitwy.
+- **Buildings:** Keep Warownia, Stronghold Twierdza, Citadel Cytadela, Bastion
+  Bastion, Castle Zamek, Sea Fort Morski fort, Barracks Koszary, Cabal Chram,
+  Abyss Otchłań, Enclave Enklawa, Watch Tower Strażnica, Guard Tower Wieża
+  obronna, Floating Tower Pływająca wieża, Navy Yard and shipyard stocznia,
+  outpost posterunek. A fortress of no such kind is forteca.
+- **Mages and priests:** Mag-łucznik, Mag-budowniczy, Mag ognia, Mag umysłu,
+  Wieża magów; Akolita, Kapłan, Kapłanka, Mroczny kapłan, Najmroczniejszy
+  kapłan.
+- **Beasts and their masters:** Treser bestii (Handler), Poskramiacz bestii
+  (Tamer), Władca bestii (Lord), Jeździec bestii (Rider); Ptak Rok (rok alone
+  is a year), Drak, Błędny ognik (Wisp), Pająk zapadkowy, Widmowy wilk.
+- **Ships:** okręt for a warship, statek for the rest (Statek widmo, Statek
+  przemytników), Transportowiec, Okręt flagowy.
+- **Unit names** have the first letter alone in capitals, but for a proper
+  name in them.
+- **What a unit leaves:** zwłoki of a person or a demon, truchło of a beast,
+  each with the genitive; Skamieniały and Zamarznięty agree with the unit's
+  gender (Skamieniała harpia).
+- **A map's size** is `6 x 6, graczy: 2-4, 32 MB`, in the Crusades followed
+  by `, mapa Krucjat Darienu.` and the story.
+- **Results:** Kills Zabici (Total Annihilation's is Zniszczone: its units
+  are machines), Losses Straty. A seat's Empty is Puste, Blocked Zablok.; the
+  doors are Otwarte and Zamknięte.
+- **Chapter** is Rozdział, divided R and OZDZIAŁ.
