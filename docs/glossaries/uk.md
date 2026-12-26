@@ -155,14 +155,14 @@ instrumental (`збудуйте жрицею`).
   корабельня, outpost застава. A wall is мур.
 - **Mages and priests:** Маг-лучник, Маг-будівник, Маг вогню, Маг розуму,
   Вежа магів; Послушник, Жрець, Жриця, Темний жрець, Жрець пітьми (Darkest
-  Priest: Найтемніший жрець is too long).
+  Priest).
 - **Beasts and their masters:** Доглядач звірів (Handler), Приборкувач
   (Tamer), Володар звірів (Lord), Звіриний вершник (Rider); Птах Рух (рух
   alone is movement), Дрейк, Вогник (Wisp), Павук-засідник, Вовк-привид.
-- **Unit names** have the first letter alone in capitals and at most 31
-  bytes: fifteen letters and a space. Віз із бутлем, Вантажне судно, Бойовий
-  корабель (Man of War) and Камʼяний гігант are chosen for that, and the
-  briefings use the same words.
+- **Unit names** have the first letter alone in capitals and are drawn whole,
+  however long they are. Віз із бутлем, Вантажне судно, Бойовий корабель (Man
+  of War) and Камʼяний гігант are short by choice, and the briefings use the
+  same words. Joreth of Heldain is Джорет із Гелдейна.
 - **What a unit leaves:** труп of a person or a demon, туша of a beast, each
   with the genitive; Скамʼянілий and Замерзлий agree with the unit's gender
   (Скамʼяніла гарпія; папуга and кажан are masculine).
@@ -172,3 +172,31 @@ instrumental (`збудуйте жрицею`).
   machines), Losses Втрати. A seat's Empty is Порожньо, Blocked Закрито; the
   doors are Відчинено and Зачинено.
 - **Chapter** is Розділ, divided Р and ОЗДІЛ.
+- **Narrow captions:** Ready is OK, Side Стор. (сторона in a sentence),
+  Optional За бажанням, Help on Houses Довідка: доми. The title Darien
+  Crusades is Хрестові походи alone; a sentence has the full name.
+- **The War Room:** ви, as in the briefings. A frequency and a chat room are
+  зібрання, a planet or an area is край. Whisper шепіт (шепнути), Whisper Lock
+  закріпити шепіт, Mute заглушити, Boot вигнати, crest герб, rank ранг,
+  affiliation сторона, ladder рейтинг. A house's leader is глава, its champion
+  чемпіон, Pledge Fealty Скласти присягу. Contested is спірна (територія),
+  Land Суходіл, Coastal Узбережжя. A user is гравець, at the login console
+  імʼя користувача.
+- **MESG_BOX_NO** is the key N, not a word to translate.
+
+## The words of 0.9.13
+
+These serve both games and keep the interface's ти. The words of a house of
+the Boneyards are Kingdoms' alone and keep ви, the same in `text.tdf` and
+`interface.tdf`.
+
+- Graphics pack: набір графіки, beside набір мап. Shader: шейдер.
+- The developer (of the game): розробник, by the developer: від розробника.
+- Set up a game: налаштувати, Locate…: Вказати…, a copy: копія, demo:
+  демоверсія, disk image: образ диска.
+- The strengths of an effect end in `100% — звичайно, 200% — найбільше.`
+- Special weapon: особлива зброя, its button ОСОБЛИВА. HEAL: ЗЦІЛЕННЯ. The
+  latched keys' labels: написи закріплених клавіш. Even (a scaled picture):
+  рівне.
+- Speech, the language the units speak: Мова озвучення. Unit speech: Репліки
+  підрозділів.

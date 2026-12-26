@@ -193,12 +193,12 @@
 
 [Go]
 	{
-	Ukrainian=Гот.;
+	Ukrainian=OK;
 	}
 
 [_MPGo_]
 	{
-	Ukrainian=Гот.;
+	Ukrainian=OK;
 	}
 
 [LOCALLY_HOSTED_AI]
@@ -318,12 +318,12 @@
 
 [Side]
 	{
-	Ukrainian=Сторона;
+	Ukrainian=Стор.;
 	}
 
 [_MPSide_]
 	{
-	Ukrainian=Сторона;
+	Ukrainian=Стор.;
 	}
 
 [Start Game]
@@ -438,7 +438,7 @@
 
 [_SPSide_]
 	{
-	Ukrainian=Сторона;
+	Ukrainian=Стор.;
 	}
 
 [_SPTeam_]
@@ -3196,7 +3196,7 @@
 
 [Joreth of Heldain]
 	{
-	Ukrainian=Джорет;
+	Ukrainian=Джорет із Гелдейна;
 	}
 
 [Joreth]
@@ -7195,7 +7195,7 @@
 
 [Optional]
 	{
-	Ukrainian=Необовʼязково;
+	Ukrainian=За бажанням;
 	}
 
 [House Description]
@@ -7260,7 +7260,7 @@
 
 [Darien Crusades]
 	{
-	Ukrainian=Хрестові походи Дарієну;
+	Ukrainian=Хрестові походи;
 	}
 
 [War Room]
@@ -7340,7 +7340,7 @@
 
 [Help on Houses]
 	{
-	Ukrainian=Довідка про доми;
+	Ukrainian=Довідка: доми;
 	}
 
 [Create a House]
@@ -9400,6 +9400,11 @@
 	Ukrainian=10 x 10, гравців: 4, 32 МБ;
 	}
 
+[berms of glyn]
+	{
+	Ukrainian=Вали Гліна;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Ukrainian=10 x 10, гравців: 4, 32 МБ;
@@ -9500,9 +9505,19 @@
 	Ukrainian=8 x 9, гравців: 2-4, 32 МБ;
 	}
 
+[icy peaks]
+	{
+	Ukrainian=Крижані піки;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Ukrainian=14 x 14, гравців: 2-8, 64 МБ;
+	}
+
+[kingmaker isle]
+	{
+	Ukrainian=Острів творця королів;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Ukrainian=12 x 14, гравців: 2-4, 32 МБ;
 	}
 
+[signal pointe]
+	{
+	Ukrainian=Сигнальний мис;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Ukrainian=14 x 12, гравців: 2-5, 32 МБ;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Ukrainian=18 x 4, гравців: 2, 32 МБ;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Ukrainian=Для двох;
+	}
+
+[Three Player]
+	{
+	Ukrainian=Для трьох;
+	}
+
+[Clash of Nations]
+	{
+	Ukrainian=Битва народів;
+	}
+
+[Duel]
+	{
+	Ukrainian=Двобій;
+	}
+
+[Winner Takes All]
+	{
+	Ukrainian=Переможець забирає все;
+	}
+
+[About You ...]
+	{
+	Ukrainian=Про себе...;
+	}
+
+[Ladder Standings]
+	{
+	Ukrainian=Місця в рейтингу;
+	}
+
+[Your Profile]
+	{
+	Ukrainian=Ваш профіль;
+	}
+
+[Winner Take All]
+	{
+	Ukrainian=Переможець забирає все;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Ukrainian=Натисніть «s» на мапі Дарієну — не пошкодуєте!;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Ukrainian=Клавіша «~» на мапі Дарієну по черзі змінює відомості, які вона показує;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Ukrainian=Дратує звук біжучого рядка? Команда «+marqueesound» вимикає й вмикає його;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Ukrainian=Хто на вершині? Введіть у чаті «+sortpeoplebyrank»;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Ukrainian=Порада: заглушити гравця можна через меню правої кнопки в списку людей;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Ukrainian=Порада: щоб швидко шепнути, введіть «+w <гравець>»;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Ukrainian=Миша заповільна для вас? Ctrl-Enter спрацює швидше;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Ukrainian=Порада: заходьте на найближчий сервер, тоді звʼязок буде кращим;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Ukrainian=Не можете когось знайти? Скористайтеся пошуком або киньте виклик;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Ukrainian=Не ускладнюйте собі життя: є меню правої кнопки;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Ukrainian=Хочете грати в Kingdoms краще? Тренуйтеся із завʼязаними очима;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Ukrainian=Порада: клацніть мене, і буде ще одна;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Ukrainian=Не ускладнюйте собі життя: Ctrl 1-4 перемикає панелі;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Ukrainian=Шукайте людей і приєднуйтеся до їхніх ігор. Ми на вас чекаємо;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Ukrainian=Як здобути вищий ранг? Загляньте в довідку;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Ukrainian=Перегляньте свій профіль. Змініть свій профіль. Усе це й не тільки — у розділі «Новини й відомості»;
+	}
+
+[Disco is down, but not out]
+	{
+	Ukrainian=Диско лежить, але ще дихає;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Ukrainian=Порада: завжди спершу стрибайте, а тоді дивіться куди;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Ukrainian=Хочете вірте, хочете ні, а перейти до іншого зібрання можете й ви;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Ukrainian=Усе найсвіжіше — у розділі «Новини й відомості»;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Ukrainian=Чули історію про камʼяного гіганта й золотого дракона? Загляньте в довідку;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Ukrainian=Перевірка оновлень...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Ukrainian=boneyards.hpi: початок перевірки (розмір файлу: 460225);
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Ukrainian=boneyards2.hpi: початок перевірки (розмір файлу: 48535);
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Ukrainian=Jersey.hpi: початок перевірки (розмір файлу: 67469);
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Ukrainian=V2Rocket.hpi: початок перевірки (розмір файлу: 486289);
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Ukrainian=V3Rocket.hpi: початок перевірки (розмір файлу: 2735599);
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Ukrainian=meta.hpi: початок перевірки (розмір файлу: 2105720);
+	}
+
+[Update sequence complete]
+	{
+	Ukrainian=Оновлення завершено;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Ukrainian=Ласкаво просимо до Boneyards.;
+	}
+
+[Enter your username and]
+	{
+	Ukrainian=Введіть імʼя користувача та;
+	}
+
+[password, or press the]
+	{
+	Ukrainian=пароль або натисніть кнопку;
+	}
+
+[Register button at the]
+	{
+	Ukrainian=«Реєстрація» у верхньому;
+	}
+
+[upper right corner to]
+	{
+	Ukrainian=правому куті, щоб;
+	}
+
+[register.]
+	{
+	Ukrainian=зареєструватися.;
+	}
+
+[If this is your first time]
+	{
+	Ukrainian=Якщо ви тут уперше,;
+	}
+
+[here, press the Register]
+	{
+	Ukrainian=натисніть кнопку «Реєстрація»;
+	}
+
+[button at the upper right]
+	{
+	Ukrainian=у верхньому правому куті, щоб;
+	}
+
+[corner to register.]
+	{
+	Ukrainian=зареєструватися.;
+	}
+
+[Searching for a Server]
+	{
+	Ukrainian=Пошук сервера;
+	}
+
+[Server System Found...]
+	{
+	Ukrainian=Сервер знайдено...;
+	}
+
+[Requesting Permission]
+	{
+	Ukrainian=Запит дозволу;
+	}
+
+[Permission Granted]
+	{
+	Ukrainian=Дозвіл надано;
+	}
+
+[PERMISSION DENIED]
+	{
+	Ukrainian=У ДОЗВОЛІ ВІДМОВЛЕНО;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Ukrainian=Якщо ви вже зареєстровані, перевірте, чи правильні імʼя користувача й пароль.;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Ukrainian=Якщо ні, натисніть кнопку «Реєстрація».;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Ukrainian=Гостей не пускають. Кнопка «Реєстрація» створює обліковий запис.;
+	}
+
+[Type your username and password]
+	{
+	Ukrainian=Введіть імʼя користувача й пароль;
+	}
+
+[Signing in...]
+	{
+	Ukrainian=Вхід...;
+	}
+
+[Contacting Central Command]
+	{
+	Ukrainian=Звʼязок із головним штабом;
+	}
+
+[Contact Established]
+	{
+	Ukrainian=Звʼязок установлено;
+	}
+
+[Verifying Clearance]
+	{
+	Ukrainian=Перевірка допуску;
+	}
+
+[Transimision aborted by request.]
+	{
+	Ukrainian=Передавання перервано на вимогу.;
+	}
+
+[Server Not responding]
+	{
+	Ukrainian=Сервер не відповідає;
+	}
+
+[Try a different server or come back later]
+	{
+	Ukrainian=Спробуйте інший сервер або поверніться пізніше;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Ukrainian=Досьє недоступне, вхід перервано;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Ukrainian=Не вдалося увійти до Boneyards, спробуйте пізніше.;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Ukrainian=Неприпустиме імʼя користувача (можна лише літери, цифри та знак підкреслення).;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Ukrainian=Це імʼя (гостьове) уже зайняв інший гравець, оберіть інше.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Ukrainian=Пароль не підходить до цього імені користувача.  Перевірте їх і спробуйте ще раз.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Ukrainian=Пароль не підходить до цього імені користувача.  Перевірте їх і спробуйте ще раз. Забули пароль? Новий можна задати на coreprime.net/forgot;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Ukrainian=Хтось уже увійшов із цим (зареєстрованим) іменем користувача.;
+	}
+
+[The registered username provided was not found.]
+	{
+	Ukrainian=Такого зареєстрованого імені користувача не знайдено.;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Ukrainian=Вхід для гостей зараз вимкнено.;
+	}
+
+[Please choose another username and try again.]
+	{
+	Ukrainian=Оберіть інше імʼя користувача й спробуйте ще раз.;
+	}
+
+[Open this page in your browser]
+	{
+	Ukrainian=Відкрити цю сторінку в браузері;
+	}
+
+[Register here for the]
+	{
+	Ukrainian=Тут можна зареєструватися в;
+	}
+
+[Boneyards. If you've already]
+	{
+	Ukrainian=Boneyards. Якщо ви вже;
+	}
+
+[registered for TA97 you]
+	{
+	Ukrainian=реєструвалися для TA97,;
+	}
+
+[may register with the same]
+	{
+	Ukrainian=можна взяти ті самі імʼя;
+	}
+
+[username and password.]
+	{
+	Ukrainian=користувача й пароль.;
+	}
+
+[Submitting Registration Request]
+	{
+	Ukrainian=Надсилання запиту на реєстрацію;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Ukrainian=ВСТУП ДО ЛАВ У ВЕБІ;
+	}
+
+[Scan the code, or open]
+	{
+	Ukrainian=Відскануйте код або відкрийте;
+	}
+
+[the address in a browser]
+	{
+	Ukrainian=цю адресу в браузері;
+	}
+
+[Then log in here]
+	{
+	Ukrainian=Потім увійдіть тут;
+	}
+
+[with your new name]
+	{
+	Ukrainian=з новим іменем;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Ukrainian=КЛЮЧ ДИСКА НЕ ПОТРІБЕН;
+	}
+
+[No proof of ownership is asked]
+	{
+	Ukrainian=Доводити, що гра ваша, не треба;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Ukrainian=СКАНУЙТЕ ДЛЯ РЕЄСТРАЦІЇ;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Ukrainian=Одна адреса для всіх серверів Core Prime.;
+	}
+
+[IN-GAME FORM]
+	{
+	Ukrainian=РЕЄСТРАЦІЯ В ГРІ;
+	}
+
+[Back to login]
+	{
+	Ukrainian=Назад до входу;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Ukrainian=Ваш пароль передається як хеш, а не відкритим текстом.;
+	}
+
+[Ready to enlist.]
+	{
+	Ukrainian=Можна вступати до лав.;
+	}
+
+[Enter a name.]
+	{
+	Ukrainian=Введіть імʼя.;
+	}
+
+[The passwords do not match.]
+	{
+	Ukrainian=Паролі не збігаються.;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Ukrainian=У паролі не може бути апострофа.;
+	}
+
+[Enter a password.]
+	{
+	Ukrainian=Введіть пароль.;
+	}
+
+[Enter an e-mail address.]
+	{
+	Ukrainian=Введіть адресу пошти.;
+	}
+
+[This server does not take]
+	{
+	Ukrainian=Цей сервер поки що не;
+	}
+
+[registrations from the game yet.]
+	{
+	Ukrainian=приймає реєстрацію з гри.;
+	}
+
+[Please use the web page.]
+	{
+	Ukrainian=Скористайтеся веб-сторінкою.;
+	}
+
+[That name is taken.]
+	{
+	Ukrainian=Це імʼя вже зайнято.;
+	}
+
+[Please choose another.]
+	{
+	Ukrainian=Оберіть інше.;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Ukrainian=Не вдалося завантажити Військову залу.;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Ukrainian=Не вдалося приєднати Військову залу. Закрийте інші програми й спробуйте ще раз.;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Ukrainian=Не вдалося відкрити Військову залу. Закрийте інші програми й спробуйте ще раз.;
+	}
+
+[An unexpected network]
+	{
+	Ukrainian=Несподівано перервався;
+	}
+
+[disconnect has occurred.]
+	{
+	Ukrainian=звʼязок із мережею.;
+	}
+
+[Unable to connect to]
+	{
+	Ukrainian=Не вдалося підключитися до;
+	}
+
+[login server.]
+	{
+	Ukrainian=сервера входу.;
+	}
+
+[Boneyards server.]
+	{
+	Ukrainian=сервера Boneyards.;
+	}
+
+[Please try again later.]
+	{
+	Ukrainian=Спробуйте пізніше.;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Ukrainian=<Ласкаво просимо до ВІДКРИТОЇ БЕТИ TA Kingdoms Boneyards. Якщо щось незрозуміло, відкрийте довідку в правому нижньому куті екрана.>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Ukrainian=<Ласкаво просимо на Хрестові походи Дарієну.>;
+	}
+
+[War Room: {gathering}]
+	{
+	Ukrainian=Військова зала: {gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Ukrainian=<Ви в зібранні: {gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Ukrainian=<Не вдалося повернутися до зібрання. Чат тимчасово вимкнено>;
+	}
+
+[<Game: {text}>]
+	{
+	Ukrainian=<Гра: {text}>;
+	}
+
+[<Whispered>]
+	{
+	Ukrainian=<Шепіт>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Ukrainian=<Ви шепнули гравцеві {player}> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Ukrainian=<Ви викликали гравця {player}> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Ukrainian=<Відповідь на виклик>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Ukrainian=<Список людей упорядковано за іменем>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Ukrainian=<Список людей упорядковано за рангом>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Ukrainian=<Список людей упорядковано за часом у мережі>;
+	}
+
+[No Battles]
+	{
+	Ukrainian=Битв немає;
+	}
+
+[{count} Battle]
+	{
+	Ukrainian={count} битва;
+	}
+
+[{count} Battles]
+	{
+	Ukrainian=Битв: {count};
+	}
+
+[View Profile]
+	{
+	Ukrainian=Переглянути профіль;
+	}
+
+[Whisper Lock]
+	{
+	Ukrainian=Закріпити шепіт;
+	}
+
+[Whisper UnLock]
+	{
+	Ukrainian=Відкріпити шепіт;
+	}
+
+[Mute User]
+	{
+	Ukrainian=Заглушити гравця;
+	}
+
+[Un-Mute User]
+	{
+	Ukrainian=Знову чути гравця;
+	}
+
+[Invite into House]
+	{
+	Ukrainian=Запросити до дому;
+	}
+
+[View Gathering]
+	{
+	Ukrainian=Відомості про зібрання;
+	}
+
+[Enter Gathering]
+	{
+	Ukrainian=Увійти до зібрання;
+	}
+
+[Hide Gathering]
+	{
+	Ukrainian=Приховати зібрання;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Ukrainian=Не вдалося увійти до зібрання.;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Ukrainian=Повернення до попереднього зібрання.;
+	}
+
+[Returning to default gathering.]
+	{
+	Ukrainian=Повернення до головного зібрання.;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Ukrainian=Boneyards зараз переповнено.;
+	}
+
+[Please try again, later.]
+	{
+	Ukrainian=Спробуйте пізніше.;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Ukrainian=У цій збірці ще не можна перейти на інший сервер.;
+	}
+
+[The gathering could not be created.]
+	{
+	Ukrainian=Не вдалося скликати зібрання.;
+	}
+
+[Persistent]
+	{
+	Ukrainian=Постійне;
+	}
+
+[Debriefing]
+	{
+	Ukrainian=Розбір битви;
+	}
+
+[User Created]
+	{
+	Ukrainian=Скликане гравцем;
+	}
+
+[Invalid]
+	{
+	Ukrainian=Недійсне;
+	}
+
+[Required]
+	{
+	Ukrainian=Потрібен;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Ukrainian=Величне протистояння честі й жаху, Хрестові походи Дарієну, розпочато. Зброю до рук!;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Ukrainian=Доми (незабаром);
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Ukrainian=Швидка гра (незабаром);
+	}
+
+[Map of Darien]
+	{
+	Ukrainian=Мапа Дарієну;
+	}
+
+[Entered '{gathering}']
+	{
+	Ukrainian=Ви в зібранні «{gathering}»;
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Ukrainian=Не вдалося увійти до зібрання «{gathering}»;
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Ukrainian=Не вдалося увійти до зібрання «{gathering}» — пробуємо головне;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Ukrainian=Не вдалося увійти до зібрання «{gathering}» — його вже немає;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Ukrainian=У цьому краї чат недоступний. Спробуйте інший край.;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Ukrainian=Не вдалося скликати нове зібрання;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Ukrainian=Шепіт відкріплено;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Ukrainian=Шепіт закріплено за гравцем «{player}»;
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Ukrainian=Шепіт не вдався — повідомлення не надіслано;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Ukrainian=<<<< Перелік команд >>>>>;
+	}
+
+[Show this list:]
+	{
+	Ukrainian=Показати цей перелік:;
+	}
+
+[Whisper msg to user:]
+	{
+	Ukrainian=Шепнути гравцеві:;
+	}
+
+[Lock whisper on user:]
+	{
+	Ukrainian=Закріпити шепіт за гравцем:;
+	}
+
+[Clear whisper lock:]
+	{
+	Ukrainian=Відкріпити шепіт:;
+	}
+
+[Page msg to user:]
+	{
+	Ukrainian=Викликати гравця:;
+	}
+
+[Muzzle user:]
+	{
+	Ukrainian=Заглушити гравця:;
+	}
+
+[Stop muzzling user:]
+	{
+	Ukrainian=Знову чути гравця:;
+	}
+
+[Locate user:]
+	{
+	Ukrainian=Знайти гравця:;
+	}
+
+[Create frequency:]
+	{
+	Ukrainian=Скликати зібрання:;
+	}
+
+[Create private frequency:]
+	{
+	Ukrainian=Скликати закрите зібрання:;
+	}
+
+[Go to frequency:]
+	{
+	Ukrainian=Перейти до зібрання:;
+	}
+
+[Usage:]
+	{
+	Ukrainian=Як уводити:;
+	}
+
+[User name too long]
+	{
+	Ukrainian=Імʼя гравця задовге;
+	}
+
+[Room name too long]
+	{
+	Ukrainian=Назва зібрання задовга;
+	}
+
+[Room password too long]
+	{
+	Ukrainian=Пароль зібрання задовгий;
+	}
+
+[Room description too long]
+	{
+	Ukrainian=Опис зібрання задовгий;
+	}
+
+[Room creation failed]
+	{
+	Ukrainian=Не вдалося скликати зібрання;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Ukrainian=Гравця «{player}» у цьому зібранні немає.;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Ukrainian=Зібрання «{gathering}» у цьому краї немає.;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Ukrainian=Зібрання «{gathering}» закрито паролем.;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Ukrainian=Ви вже в зібранні «{gathering}»;
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Ukrainian=Перехід до зібрання «{gathering}» уже триває;
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Ukrainian=Це доступно лише зареєстрованим гравцям.;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Ukrainian=Щоб зареєструватися, відкрийте розділ «Реєстрація».;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Ukrainian=Гравця {player} зараз немає в мережі.;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Ukrainian=Гравець {player} зараз у чаті: край {area}, зібрання {gathering}.;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Ukrainian=Гравець {player} зараз переглядає битви: край {area}.;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Ukrainian=Гравець {player} зараз бʼється: битва {game}, край {area}.;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Ukrainian=Гравець {player} зараз на сервері {server}.;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Ukrainian=Гравця {player} не існує.  Перевірте імʼя й спробуйте ще раз.;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Ukrainian=Гравець {player} зараз переглядає мапу, новини, довідку, рейтинги чи розвіддані.;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Ukrainian=Сталася помилка пошуку гравців.  Спробуйте пізніше.;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Ukrainian=Щоб знайти гравця чи гру, натисніть кнопку пошуку просто під цим написом.;
+	}
+
+[Right click for quick access.]
+	{
+	Ukrainian=Права кнопка відкриває швидке меню.;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Ukrainian=Гравця {player} не знайдено.;
+	}
+
+[Unable to find game: {game}.]
+	{
+	Ukrainian=Гру {game} не знайдено.;
+	}
+
+[This person is chatting.]
+	{
+	Ukrainian=Цей гравець у чаті.;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Ukrainian=Цей гравець на Хрестових походах Дарієну.;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Ukrainian=Цей гравець бʼється на Хрестових походах Дарієну.;
+	}
+
+[This person is engaged in battle.]
+	{
+	Ukrainian=Цей гравець бʼється.;
+	}
+
+[This person is logged in on another server:]
+	{
+	Ukrainian=Цей гравець на іншому сервері:;
+	}
+
+[This person is reading news or help.]
+	{
+	Ukrainian=Цей гравець читає новини або довідку.;
+	}
+
+[This person does not exist.]
+	{
+	Ukrainian=Такого гравця не існує.;
+	}
+
+[This person could not be found.]
+	{
+	Ukrainian=Цього гравця не знайдено.;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Ukrainian=Це битва Хрестових походів Дарієну.;
+	}
+
+[Area: {area}]
+	{
+	Ukrainian=Край: {area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Ukrainian=Зібрання: {gathering};
+	}
+
+[Go to]
+	{
+	Ukrainian=Перейти;
+	}
+
+[Go to Server]
+	{
+	Ukrainian=На сервер;
+	}
+
+[Page]
+	{
+	Ukrainian=Виклик;
+	}
+
+[Page Person]
+	{
+	Ukrainian=Викликати гравця;
+	}
+
+[Find Battle]
+	{
+	Ukrainian=Знайти битву;
+	}
+
+[View Battle]
+	{
+	Ukrainian=Оглянути битву;
+	}
+
+[Join Battle]
+	{
+	Ukrainian=Вступити в битву;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Ukrainian=Заради розваги;
+	}
+
+[Crusades Units Testing]
+	{
+	Ukrainian=Випробування військ Хрестових походів;
+	}
+
+[Revised Balance]
+	{
+	Ukrainian=Оновлений баланс;
+	}
+
+[Creon Game]
+	{
+	Ukrainian=Гра з Креоном;
+	}
+
+[Unknown]
+	{
+	Ukrainian=Невідомо;
+	}
+
+[DeathMatch]
+	{
+	Ukrainian=Смертельний бій;
+	}
+
+[Game Time: Not Available]
+	{
+	Ukrainian=Час гри: невідомо;
+	}
+
+[{count} Minutes]
+	{
+	Ukrainian={count} хв;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Ukrainian=Гра, відома колись як «{game}», зникла;
+	}
+
+[User already in game]
+	{
+	Ukrainian=Гравець уже в грі;
+	}
+
+[Wrong password for game]
+	{
+	Ukrainian=Неправильний пароль гри;
+	}
+
+[Game is full]
+	{
+	Ukrainian=У грі немає місць;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Ukrainian=Вступити в цю битву не можна. Жах не бʼється з Жахом, а Честь — із Честю.;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Ukrainian=Приєднатися до цієї гри не можна. У ній уже забагато хрестоносців вашої сторони.;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Ukrainian=ВНУТРІШНЯ ПОМИЛКА:  гравець не того типу, щоб почати таку гру в цьому краї чи приєднатися до неї;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Ukrainian=ВНУТРІШНЯ ПОМИЛКА:  хибний номер краю або гравець не в тому краї;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Ukrainian=ВНУТРІШНЯ ПОМИЛКА:  не вдалося створити запис гри або додати його до словника ігор;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Ukrainian=ВНУТРІШНЯ ПОМИЛКА:  деякі параметри гравця не відповідають обраному типу гри;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Ukrainian=ВНУТРІШНЯ ПОМИЛКА:  невідомий збій;
+	}
+
+[Favourite map]
+	{
+	Ukrainian=Улюблена мапа;
+	}
+
+[Any side]
+	{
+	Ukrainian=Будь-яка сторона;
+	}
+
+[Any map]
+	{
+	Ukrainian=Будь-яка мапа;
+	}
+
+[Stop searching]
+	{
+	Ukrainian=Припинити пошук;
+	}
+
+[Searching for a battle...]
+	{
+	Ukrainian=Пошук битви...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Ukrainian=Швидка гра недоступна для цього облікового запису.;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Ukrainian=У цьому краї така битва заборонена.;
+	}
+
+[You are already in a battle.]
+	{
+	Ukrainian=Ви вже в битві.;
+	}
+
+[That battle has filled.]
+	{
+	Ukrainian=У цій битві вже немає місць.;
+	}
+
+[That battle was abandoned.]
+	{
+	Ukrainian=Цю битву покинуто.;
+	}
+
+[The queue dropped this search.]
+	{
+	Ukrainian=Черга відкинула цей пошук.;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Ukrainian=З такими налаштуваннями стати в чергу не можна.;
+	}
+
+[The search could not be started.]
+	{
+	Ukrainian=Не вдалося почати пошук.;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Ukrainian=Огляд;
+	}
+
+[Achievements]
+	{
+	Ukrainian=Здобутки;
+	}
+
+[Page Member]
+	{
+	Ukrainian=Викликати члена дому;
+	}
+
+[Set Champion]
+	{
+	Ukrainian=Обрати чемпіоном;
+	}
+
+[Boot Member]
+	{
+	Ukrainian=Вигнати з дому;
+	}
+
+[Pledge Fealty]
+	{
+	Ukrainian=Скласти присягу;
+	}
+
+[Set Leader]
+	{
+	Ukrainian=Поставити главою;
+	}
+
+[Reject User]
+	{
+	Ukrainian=Відхилити гравця;
+	}
+
+[Leave House]
+	{
+	Ukrainian=Покинути дім;
+	}
+
+[Boot User: {player}?]
+	{
+	Ukrainian=Вигнати гравця {player}?;
+	}
+
+[Make {player} the house champion?]
+	{
+	Ukrainian=Зробити гравця {player} чемпіоном дому?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Ukrainian=Поставити гравця {player} главою вашого дому? Ви лишитеся в ньому звичайним членом.;
+	}
+
+[Reject {player} from your house?]
+	{
+	Ukrainian=Не приймати гравця {player} до вашого дому?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Ukrainian=Відмовити всім, хто чекає на прийом до вашого дому?;
+	}
+
+[Invite {player} into your House?]
+	{
+	Ukrainian=Запросити гравця {player} до вашого дому?;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Ukrainian=Вас сповістять, коли {player} прийме чи відхилить запрошення.;
+	}
+
+[Leave the house {house}?]
+	{
+	Ukrainian=Покинути дім {house}?;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Ukrainian=Главою стане чемпіон дому.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Ukrainian=Главою стане той, хто вступив до дому раніше за інших.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Ukrainian=Крім вас, у ньому нікого немає, тож дім буде розпущено.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Ukrainian=Вас запрошують до дому {house}.;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Ukrainian=Якщо ви заснуєте власний дім, запрошення втратить силу.;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Ukrainian=Гравця {player} удостоєно звання чемпіона дому.;
+	}
+
+[Your answer:]
+	{
+	Ukrainian=Ваша відповідь:;
+	}
+
+[Join the House]
+	{
+	Ukrainian=Вступити до дому;
+	}
+
+[Decline]
+	{
+	Ukrainian=Відмовитися;
+	}
+
+[Answer Later]
+	{
+	Ukrainian=Відповісти пізніше;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Ukrainian=Ваш вступ до дому ще не підтверджено. Ви можете заснувати власний дім, але тоді цей запит буде скасовано.;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Ukrainian=Ваш вступ до дому ще не підтверджено. Щоб заснувати власний дім, потрібен 4-й ранг.;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Ukrainian=Вступити до дому можна лише на запрошення його члена. Ви можете заснувати власний дім.;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Ukrainian=Вступити до дому можна лише на запрошення його члена. Щоб заснувати власний дім, потрібен 4-й ранг.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Ukrainian=Зараз не вдалося вступити до цього дому. Можливо, запрошення вже втратило силу.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Ukrainian=Зараз не вдалося відхилити це запрошення. Можливо, воно вже втратило силу.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Ukrainian=Зараз не вдалося покинути дім. Спробуйте пізніше.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Ukrainian=Зараз не вдалося поставити главу дому. Спробуйте пізніше.;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Ukrainian=Зараз не вдалося обрати чемпіона дому. Спробуйте пізніше.;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Ukrainian=Зараз не вдалося відхилити цього гравця. Спробуйте пізніше.;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Ukrainian=Зараз не вдалося скласти присягу. Спробуйте пізніше.;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Ukrainian=Зараз не вдалося вигнати гравця. Не журіться — виженете пізніше.;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Ukrainian=Зараз не вдалося висунути цього гравця. Спробуйте пізніше.;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Ukrainian=Не вдалося записати дані члена дому. Спробуйте пізніше.;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Ukrainian=Обраний герб уже зайнято. Оберіть інший.;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Ukrainian=Введену назву дому вже зайнято, оберіть іншу.;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Ukrainian=І назву дому, і герб уже зайнято. Оберіть інші.;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Ukrainian=Не вдалося заснувати дім. Спробуйте пізніше.;
+	}
+
+[Could not find a valid default house]
+	{
+	Ukrainian=Не вдалося знайти придатний початковий дім;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Ukrainian=Увага: не вдалося зберегти відомості про дім. Спробуйте ввести їх ще раз пізніше.;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Ukrainian=У цій збірці не можна викликати цілий дім.;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Ukrainian=У цій збірці не можна викликати члена дому.;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Ukrainian=Гравця «{player}» немає в цьому рейтингу.;
+	}
+
+[{player}'s Profile]
+	{
+	Ukrainian=Профіль гравця {player};
+	}
+
+[Edit Profile]
+	{
+	Ukrainian=Змінити профіль;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Ukrainian=Сторону змінено.;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Ukrainian=Не вдалося змінити сторону.;
+	}
+
+[Profile updated successfully.]
+	{
+	Ukrainian=Профіль оновлено.;
+	}
+
+[Profile could not be updated.]
+	{
+	Ukrainian=Не вдалося оновити профіль.;
+	}
+
+[Registration updated successfully.]
+	{
+	Ukrainian=Реєстрацію оновлено.;
+	}
+
+[Registration could not be updated.]
+	{
+	Ukrainian=Не вдалося оновити реєстрацію.;
+	}
+
+[Try again later.]
+	{
+	Ukrainian=Спробуйте пізніше.;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Ukrainian=Зміна сторони коштуватиме вам рангу. Натисніть OK, щоб продовжити.;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Ukrainian=Ви належите до дому. Доки ви в ньому, змінити сторону не можна. Щоб вийти з дому, натисніть OK.;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Ukrainian=Ви полишаєте свій дім. Натисніть OK, щоб підтвердити.;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Ukrainian=Вітаємо, далеко ж ви зайшли! Та цю частину, на жаль, ще не доробили. Не сумуйте, знайдіть Джеффа — він пригостить вас кавою;
+	}
+
+[Search News]
+	{
+	Ukrainian=Пошук у новинах;
+	}
+
+[Search Ladders]
+	{
+	Ukrainian=Пошук у рейтингах;
+	}
+
+[Help Keyword]
+	{
+	Ukrainian=Слово для пошуку в довідці;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Ukrainian=Очікування змісту.;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Ukrainian=Очікування змісту з інтернету.;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Ukrainian=Не вдалося завантажити зміст.;
+	}
+
+[The page could not be loaded.]
+	{
+	Ukrainian=Не вдалося завантажити сторінку.;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Ukrainian=Щоб дізнатися більше про дім, оберіть його зі списку.;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Ukrainian=Кнопка фільтра звузить пошук.;
+	}
+
+[You must enter a ladder name]
+	{
+	Ukrainian=Введіть назву рейтингу;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Ukrainian=Слова «{word}» не знайдено;
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Ukrainian=Після вашого останнього;
+	}
+
+[begun anew since your last]
+	{
+	Ukrainian=візиту Хрестові походи;
+	}
+
+[visit. Click this button to]
+	{
+	Ukrainian=почалися знову. Натисніть,;
+	}
+
+[see what you missed.]
+	{
+	Ukrainian=щоб побачити пропущене.;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Ukrainian=Це спірна територія. Лише на таких;
+	}
+
+[only place where battles may be fought.]
+	{
+	Ukrainian=територіях можна вести битви. Ваші;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Ukrainian=перемоги й поразки вирішують, хто;
+	}
+
+[control of this land. Right click on the]
+	{
+	Ukrainian=володітиме цим краєм. Щоб битися тут,;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Ukrainian=клацніть територію правою кнопкою.;
+	}
+
+[cycle through additional information]
+	{
+	Ukrainian=Клавіша ~ по черзі показує додаткові;
+	}
+
+[about the territories.]
+	{
+	Ukrainian=відомості про території.;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Ukrainian=Ця територія не спірна. Сьогодні тут;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Ukrainian=битися не можна. Зелені й сині землі;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Ukrainian=належать Ордену Честі, а коричневі;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Ukrainian=й бежеві —;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Ukrainian=Раді Жаху.;
+	}
+
+[This gives additional information about the contested]
+	{
+	Ukrainian=Тут зібрано додаткові відомості про обрану спірну;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Ukrainian=територію. Шкала внизу показує, наскільки близько;
+	}
+
+[measures how close the territory is from being]
+	{
+	Ukrainian=вона до того, щоб перейти до Честі (зелений колір);
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Ukrainian=чи до Жаху (коричневий).;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Ukrainian=У цій збірці Хрестові походи недоступні.;
+	}
+
+[Land]
+	{
+	Ukrainian=Суходіл;
+	}
+
+[Coastal]
+	{
+	Ukrainian=Узбережжя;
+	}
+
+[Enter Territory]
+	{
+	Ukrainian=Увійти на територію;
+	}
+
+[Details]
+	{
+	Ukrainian=Докладно;
+	}
+
+[Go to Battles]
+	{
+	Ukrainian=До битв;
+	}
+
+[Contested]
+	{
+	Ukrainian=Спірна;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Ukrainian=Перевагу має {side} ( {lead} / {all} );
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Ukrainian=Спірна: {days} д {hours} год {minutes} хв;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Ukrainian=Днів: {days}, годин: {hours}, хвилин: {minutes};
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Ukrainian=Територією {territory} тепер володіє {side}. Найбільшу славу на цій землі здобуває {holder}.;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Ukrainian=Війну завершено — перемогла Честь.;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Ukrainian=Війну завершено — переміг Жах.;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Ukrainian=Не вдалося увійти до Хрестових походів Дарієну. Спробуйте пізніше;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Ukrainian=Не вдалося вийти з Хрестових походів. Спробуйте пізніше;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Ukrainian=Увага: під час входу до Хрестових походів виявилося, що ви вже там;
+	}
+
+[Peace]
+	{
+	Ukrainian=Мир;
+	}
+
+[Not Today]
+	{
+	Ukrainian=Не сьогодні;
+	}
+
+[Not in Darien]
+	{
+	Ukrainian=Не в Дарієні;
+	}
+
+[Darien]
+	{
+	Ukrainian=Дарієн;
+	}
+
+[Darien is at War]
+	{
+	Ukrainian=У Дарієні війна;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Ukrainian=Лінії бою накреслено;
+	}
+
+[Sir, News from the East...]
+	{
+	Ukrainian=Володарю, вісті зі сходу...;
+	}
+
+[The Dead Walk]
+	{
+	Ukrainian=Мерці повстали;
+	}
+
+[My Lord, they are Coming]
+	{
+	Ukrainian=Мій лорде, вони йдуть;
+	}
+
+[They are Here]
+	{
+	Ukrainian=Вони вже тут;
+	}
+
+[The end will come...]
+	{
+	Ukrainian=Кінець близько...;
+	}
+
+[Choose your side wisely]
+	{
+	Ukrainian=Обирайте бік мудро;
+	}
+
+[Welcome to the]
+	{
+	Ukrainian=Ласкаво просимо на;
+	}
+
+[Silence]
+	{
+	Ukrainian=Тиша;
+	}
+
+[The War is Over]
+	{
+	Ukrainian=Війну завершено;
+	}
+
+[The Order of Honor]
+	{
+	Ukrainian=Орден Честі;
+	}
+
+[Lies in Ruins!]
+	{
+	Ukrainian=Лежить у руїнах!;
+	}
+
+[The Council of Terror]
+	{
+	Ukrainian=Рада Жаху;
+	}
+
+[Reigns Supreme]
+	{
+	Ukrainian=Панує над усіма;
+	}
+
+[Has been Crushed!]
+	{
+	Ukrainian=Повержена!;
+	}
+
+[Downloading {file}...]
+	{
+	Ukrainian=Завантаження {file}...;
+	}
+
+[No replay is available for this war.]
+	{
+	Ukrainian=Для цієї війни повтору немає.;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Ukrainian=Помилка HTTP: спробуйте пізніше;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Ukrainian=Робочий стіл;
+	}
+
+[Custom]
+	{
+	Ukrainian=Власний;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Ukrainian=Безкоштовна гра через інтернет у Boneyards. Гадаєте, що граєте добре? Доведіть.;
+	}
+
+[A game is already open.]
+	{
+	Ukrainian=Гру вже відкрито.;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Ukrainian=Не вдалося оголосити гру Kingdoms.;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Ukrainian=Не вдалося запитати мапу в хоста.;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Ukrainian=Не вдалося закрити гру Kingdoms для нових гравців.;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Ukrainian=Не вдалося підтвердити налаштування гостя.;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Ukrainian=Не вдалося приєднатися до гри Kingdoms.;
+	}
+
+[Could not open the network connection.]
+	{
+	Ukrainian=Не вдалося відкрити мережеве зʼєднання.;
+	}
+
+[Could not register the local player.]
+	{
+	Ukrainian=Не вдалося зареєструвати місцевого гравця.;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Ukrainian=Не вдалося визначити власну адресу чи адресу хоста.;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Ukrainian=Не вдалося шукати ігри Kingdoms.;
+	}
+
+[Could not send the changed setting.]
+	{
+	Ukrainian=Не вдалося надіслати змінене налаштування.;
+	}
+
+[Could not send the chat line.]
+	{
+	Ukrainian=Не вдалося надіслати рядок чату.;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Ukrainian=Не вдалося надіслати перевірку файлів гри гостя.;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Ukrainian=Не вдалося надіслати налаштування гостя.;
+	}
+
+[Could not send the mission settings.]
+	{
+	Ukrainian=Не вдалося надіслати налаштування місії.;
+	}
+
+[Could not send the player's settings.]
+	{
+	Ukrainian=Не вдалося надіслати налаштування гравця.;
+	}
+
+[Could not send the selected colour.]
+	{
+	Ukrainian=Не вдалося надіслати обраний колір.;
+	}
+
+[Could not send the selected map.]
+	{
+	Ukrainian=Не вдалося надіслати обрану мапу.;
+	}
+
+[Could not send the selected side.]
+	{
+	Ukrainian=Не вдалося надіслати обрану сторону.;
+	}
+
+[Could not send the selected team.]
+	{
+	Ukrainian=Не вдалося надіслати обрану команду.;
+	}
+
+[Could not send the unit limit.]
+	{
+	Ukrainian=Не вдалося надіслати найбільшу кількість підрозділів.;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Ukrainian=Не вдалося надіслати дані підрозділів цього компʼютера.;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Ukrainian=Не вдалося сповістити гравців, кого вигнано з кімнати.;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Ukrainian=Не вдалося обмінятися назвами обраних підрозділів.;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Ukrainian=Не вдалося обмінятися даними підрозділів.;
+	}
+
+[Invalid network unit name.]
+	{
+	Ukrainian=Недійсна мережева назва підрозділу.;
+	}
+
+[Invalid team selection.]
+	{
+	Ukrainian=Недійсний вибір команди.;
+	}
+
+[Missing starting commander.]
+	{
+	Ukrainian=Немає початкового монарха.;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Ukrainian=Для цієї місії немає списку підрозділів.;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Ukrainian=Лише хост може змінювати налаштування перед грою.;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Ukrainian=Лише хост може обирати мапу перед грою.;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Ukrainian=Лише хост може задати найбільшу кількість підрозділів перед грою.;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Ukrainian=Позначку готовності може змінити лише гість, який зайняв місце.;
+	}
+
+[The battle room was not kept.]
+	{
+	Ukrainian=Кімнату бою не збережено.;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Ukrainian=Пароль гри довший за 15 символів.;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Ukrainian=Хосту не вдалося почати запущену битву.;
+	}
+
+[The host did not send the map.]
+	{
+	Ukrainian=Хост не надіслав мапу.;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Ukrainian=У хоста оригінальна гра, а вона не підтримує профілів модів.;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Ukrainian=Хост вигнав цього гравця з кімнати бою.;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Ukrainian=Хост почав гру раніше, ніж надійшли його мод, профіль і мутатори.;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Ukrainian=Список мутаторів хоста надійшов не повністю.;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Ukrainian=Не вдалося надіслати останні дані завантаження.;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Ukrainian=Назва мапи запуску задовга для кімнати.;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Ukrainian=Імена запуску задовгі для кімнати.;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Ukrainian=Пароль запуску задовгий для кімнати.;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Ukrainian=Правила запуску надійшли вже після відкриття кімнати.;
+	}
+
+[The network match did not finish loading.]
+	{
+	Ukrainian=Мережева гра не завантажилася до кінця.;
+	}
+
+[The network mission is not selected.]
+	{
+	Ukrainian=Мережеву місію не обрано.;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Ukrainian=Інший гравець Kingdoms не почав завантаження.;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Ukrainian=В іншого гравця оригінальна гра, а вона не підтримує профілів модів.;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Ukrainian=В іншого гравця оригінальна гра, а вона не підтримує мутаторів.;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Ukrainian=Не вдалося розмістити монарха іншого гравця.;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Ukrainian=Імʼя гравця довше за 12 символів.;
+	}
+
+[The players selected different unit files.]
+	{
+	Ukrainian=Гравці обрали різні файли підрозділів.;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Ukrainian=Запис буде названо за датою, часом і мапою.;
+	}
+
+[The recording will be named {name}.]
+	{
+	Ukrainian=Запис матиме назву {name}.;
+	}
+
+[The room has no such setting.]
+	{
+	Ukrainian=У кімнаті немає такого налаштування.;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Ukrainian=Обрана мапа недоступна в цій кімнаті.;
+	}
+
+[There is no chat line to send.]
+	{
+	Ukrainian=Немає рядка чату, який можна надіслати.;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Ukrainian=У кімнаті бою немає іншого гравця.;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Ukrainian=Ця гра записується як {name}.;
+	}
+
+[This game is not being recorded.]
+	{
+	Ukrainian=Ця гра не записується.;
+	}
+
+[This installation has no online battle room.]
+	{
+	Ukrainian=Ця копія гри не має мережевої кімнати бою.;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Ukrainian=Не вдалося надіслати мод, профіль чи мутатори цього компʼютера.;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Ukrainian=Минув час очікування мапи від хоста.;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Ukrainian=Минув час очікування іншого гравця Kingdoms.;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Ukrainian=Минув час очікування даних підрозділів іншого гравця.;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Ukrainian=Минув час очікування списку підрозділів іншого гравця.;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Ukrainian=N;
 	}

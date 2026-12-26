@@ -20349,3 +20349,2406 @@
 	{
 	uk=буде вигнано через %d с;
 	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	uk=Відновити типові;
+	}
+
+[More maps…]
+	{
+	uk=Більше мап…;
+	}
+
+[Sound]
+	{
+	uk=Звук;
+	}
+
+[Left-click orders]
+	{
+	uk=Накази лівою кнопкою;
+	}
+
+[Open Annihilation settings]
+	{
+	uk=Налаштування Open Annihilation;
+	}
+
+// The words that serve both games, Total Annihilation and Kingdoms.
+
+// Settings › Games: the two games, their folders, mods and recordings.
+
+[Atlas]
+	{
+	uk=Атлас;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	uk=Обидві гри, а також моди, мапи та інші доповнення, які ти до них додаєш.;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	uk=Обери папку, де лежить Total Annihilation, щоб грати в обидві гри.;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	uk=Креон, кампанія «Залізна чума» та її мапи доступні.;
+	}
+
+[Exit to the system]
+	{
+	uk=Вийти до системи;
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	uk=Kingdoms закриється, а Total Annihilation відкриється на головному меню. Кожна гра має власні налаштування, збережені ігри й записи.;
+	}
+
+[Kingdoms folder]
+	{
+	uk=Папка Kingdoms;
+	}
+
+[Kingdoms key bindings]
+	{
+	uk=Клавіші Kingdoms;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	uk=Власна таблиця клавіш Kingdoms, яка призначає клавіші наказам і меню.;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	uk=Заблоковано під час гри. Гру можна змінити в головному меню.;
+	}
+
+[MODS]
+	{
+	uk=МОДИ;
+	}
+
+[Mods folder]
+	{
+	uk=Папка модів;
+	}
+
+[Not set up]
+	{
+	uk=Не налаштовано;
+	}
+
+[Off or Basic]
+	{
+	uk=«Вимк.» або «Базовий»;
+	}
+
+[Play Total Annihilation]
+	{
+	uk=Грати в Total Annihilation;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	uk=Грати в Total Annihilation: Kingdoms;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	uk=Грати в іншу копію Total Annihilation.;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	uk=Грати в іншу копію гри. Kingdoms запуститься знову з обраної папки.;
+	}
+
+[Play this game]
+	{
+	uk=Обрати цю гру;
+	}
+
+[Record network games]
+	{
+	uk=Записувати мережеві ігри;
+	}
+
+[Recordings]
+	{
+	uk=Записи;
+	}
+
+[Speech]
+	{
+	uk=Мова озвучення;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	uk=Перейти до Total Annihilation: Kingdoms?;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	uk=Перейти до Total Annihilation?;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	uk=У цій папці TA: Kingdoms немає «Залізної чуми». Креон, кампанія «Залізна чума» та її мапи недоступні, а до ігор, де дозволено Креон, не можна приєднатися.;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	uk=Моди Kingdoms із цієї папки — це варіанти в пункті «Правила».;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	uk=Власні сторінки гри про Дарієн, його королівства й місця.;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	uk=Власні правила гри, як у версії 4.0BB.;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	uk=Мова, якою говорить твоя копія гри.;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	uk=Мова, якою говорить твоя копія гри. Чого в ній бракує, те англійською.;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	uk=Папку гри для цього запуску вказано наперед. Щоб обрати іншу, запусти Open Annihilation з його власного значка.;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	uk=Щоб налаштувати її, перейди до головного меню й обери папку гри в налаштуваннях.;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	uk=Щоб налаштувати її, запусти Open Annihilation з його власного значка й обери папку гри тут.;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	uk=Total Annihilation закриється, а Total Annihilation: Kingdoms відкриється на головному меню. Кожна гра має власні налаштування, збережені ігри й записи.;
+	}
+
+[Total Annihilation folder]
+	{
+	uk=Папка Total Annihilation;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	uk=Реєстри й дзеркала додаються в Бібліотеці Total Annihilation. Обидві гри користуються тими самими.;
+	}
+
+[You already have this version or a later one.]
+	{
+	uk=У тебе вже є ця версія або новіша.;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	uk=Ти граєш із модом {name}. Спершу вимкни його кнопкою ВИМКНУТИ, а потім оновлюй.;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	uk=У тебе копія з іншого джерела. Видали її й спробуй ще раз.;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	uk=Твої мережеві ігри, записані, щоб можна було передивитися їх знову.;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	uk=v4.0BB · GOG 30BB, еталонна збірка;
+	}
+
+// First start: choosing the games, their copies and the online features.
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	uk=Випадкове число, яке створюється, коли ти вперше щось завантажуєш. Кожен сайт, з якого ти завантажуєш, отримує власне, і лише під час завантаження з нього. Вимкни його в налаштуваннях, і OA забуде його, а завантаження з цього сайту припиняться.;
+	}
+
+[Add another…]
+	{
+	uk=Додати ще…;
+	}
+
+[Application]
+	{
+	uk=Програма;
+	}
+
+[Checking the files… {percent}%]
+	{
+	uk=Перевірка файлів… {percent}%;
+	}
+
+[Choose Your Games]
+	{
+	uk=Обери свої ігри;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	uk=Обери диск, інсталятор або папку, звідки скопіювати гру.;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	uk=Обери папку, у якій встановлено гру.;
+	}
+
+[Choose where to copy from…]
+	{
+	uk=Обрати, звідки копіювати…;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	uk=Копії зберігаються в папці Документи › Open Annihilation · разом {size};
+	}
+
+[Copy from a disc or installer]
+	{
+	uk=Скопіювати з диска чи інсталятора;
+	}
+
+[Copy the games]
+	{
+	uk=Скопіювати ігри;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	uk=Копіювання Total Annihilation: Kingdoms;
+	}
+
+[Copying {name}]
+	{
+	uk=Копіювання {name};
+	}
+
+[Demo installer]
+	{
+	uk=Інсталятор демоверсії;
+	}
+
+[Disk image]
+	{
+	uk=Образ диска;
+	}
+
+[Downloads and updates]
+	{
+	uk=Завантаження й оновлення;
+	}
+
+[Every file was checked.]
+	{
+	uk=Кожен файл перевірено.;
+	}
+
+[Folder]
+	{
+	uk=Папка;
+	}
+
+[GOG installer]
+	{
+	uk=Інсталятор GOG;
+	}
+
+[Game {n} of {count}]
+	{
+	uk=Гра {n} з {count};
+	}
+
+[Installer]
+	{
+	uk=Інсталятор;
+	}
+
+[Library › Games can set it up later.]
+	{
+	uk=Налаштувати її можна й пізніше: Бібліотека › Ігри.;
+	}
+
+[Locate…]
+	{
+	uk=Вказати…;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	uk=OA шукає оновлення, а ти можеш завантажувати з Core Prime.;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	uk=OA шукає оновлення під час запуску та під час відкриття Бібліотеки.;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	uk=OA не шукає оновлень, і завантаження з Core Prime вимкнено. Увімкнути їх можна в налаштуваннях.;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	uk=Щоб підготувати власну копію, Open Annihilation потрібна щойно встановлена Kingdoms без модів. Нічого не скопійовано. Обери інше місце, звідки копіювати.;
+	}
+
+[Opening {place}…]
+	{
+	uk=Відкривається {place}…;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	uk=Інші мови завантажуються з Core Prime.;
+	}
+
+[Play the demo]
+	{
+	uk=Грати в демоверсію;
+	}
+
+[Plays from {folder}]
+	{
+	uk=Запускається з {folder};
+	}
+
+[Press Locate… to find {game}.]
+	{
+	uk=Натисни «Вказати…», щоб знайти {game}.;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	uk=Натисни «Грати в демоверсію», щоб отримати демоверсію {game}.;
+	}
+
+[Press {button} to find {game}.]
+	{
+	uk=Натисни «{button}», щоб знайти {game}.;
+	}
+
+[Reading the list of languages…]
+	{
+	uk=Зчитування списку мов…;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	uk=Деякі її файли мають інший розмір, ніж у Kingdoms 4.0 та «Залізній чумі». Їх міг змінити мод або інша програма.;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	uk=Перемикай ігри тут. Отримуй, оновлюй і перемикай моди, набори мап і мови. Число показує, скільки пакетів додано, не рахуючи доповнень, скопійованих разом із грою.;
+	}
+
+[The copy is starting.]
+	{
+	uk=Копіювання починається.;
+	}
+
+[The demo is ready to play.]
+	{
+	uk=Демоверсія готова до гри.;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	uk=Перше завантаження створює випадковий ідентифікатор встановлення — про нього йдеться на одному з наступних кроків.;
+	}
+
+[Tick a game to go on.]
+	{
+	uk=Познач гру, щоб продовжити.;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	uk=Познач кожну гру, яку хочеш налаштувати. Решту можна додати пізніше.;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	uk=До папки Документи › Open Annihilation › Kingdoms;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	uk=До папки Games and Expansions у Документи › Open Annihilation;
+	}
+
+[Total Annihilation is ready]
+	{
+	uk=Total Annihilation готова;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	uk=Total Annihilation: Kingdoms готова;
+	}
+
+[Wait for the check of the copy.]
+	{
+	uk=Дочекайся перевірки копії.;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	uk=Дочекайся завантаження демоверсії {game}.;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	uk=Дочекайся завантаження мови або скасуй його.;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	uk=Твою копію Kingdoms змінено;
+	}
+
+[{game} is next.]
+	{
+	uk=Далі — {game}.;
+	}
+
+[{size} copied]
+	{
+	uk=Скопійовано {size};
+	}
+
+// Settings › Game Content: Kingdoms' files and the demos.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	uk=Повна копія займає близько 1 ГБ. Відеоролики — за бажанням.;
+	}
+
+[Add your TA: Kingdoms files]
+	{
+	uk=Додай свої файли TA: Kingdoms;
+	}
+
+[Atlas of Darien]
+	{
+	uk=Атлас Дарієну;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	uk=Обери образ диска чи програму GOG для Mac або інсталятор демоверсії.;
+	}
+
+[Choose a game folder]
+	{
+	uk=Обери папку гри;
+	}
+
+[Choose an installer]
+	{
+	uk=Обери інсталятор;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	uk=Обери папку Kingdoms, де лежить data.hpi: {places}.;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	uk=Обери папку Kingdoms, у якій є data.hpi.;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	uk=Скопіюй папку своєї гри в папку Open Annihilation і назви її Kingdoms. Дочекайся кінця копіювання.;
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	uk=Копіюється {size}. Не закривай Open Annihilation до кінця копіювання.;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	uk=Не вдалося звʼязатися з Core Prime. Обери папку чи інсталятор або спробуй ще раз пізніше.;
+	}
+
+[Demo downloads are off.]
+	{
+	uk=Завантаження демоверсій вимкнено.;
+	}
+
+[Download demo]
+	{
+	uk=Завантажити демоверсію;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	uk=Завантажити з Core Prime: {demo} ({size}).;
+	}
+
+[Downloading the demo]
+	{
+	uk=Завантаження демоверсії;
+	}
+
+[Enter this code on the verification page.]
+	{
+	uk=Введи цей код на сторінці перевірки.;
+	}
+
+[Extra maps]
+	{
+	uk=Додаткові мапи;
+	}
+
+[Game folder found]
+	{
+	uk=Папку гри знайдено;
+	}
+
+[Iron Plague]
+	{
+	uk=Залізна чума;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	uk=Інсталятори Kingdoms поки не можна відкривати. Обери натомість папку встановленої гри.;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	uk=Open Annihilation запускає гру з папки, де її встановлено, і не копіює її.;
+	}
+
+[TA: Kingdoms]
+	{
+	uk=TA: Kingdoms;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	uk=Boneyards і Хрестові походи Дарієну;
+	}
+
+[The demo download could not start.]
+	{
+	uk=Не вдалося почати завантаження демоверсії.;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	uk=Папка, де лежить data.hpi: {places}.;
+	}
+
+[The game files are checked at every start.]
+	{
+	uk=Файли гри перевіряються під час кожного запуску.;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	uk=Total Annihilation і TA: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	uk=Total Annihilation: Kingdoms;
+	}
+
+[Unavailable]
+	{
+	uk=Недоступно;
+	}
+
+[Unpacking the demo…]
+	{
+	uk=Розпакування демоверсії…;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	uk=Поки що використовуй папку встановленої Kingdoms.;
+	}
+
+[extra maps]
+	{
+	uk=додаткові мапи;
+	}
+
+[the Atlas of Darien]
+	{
+	uk=Атлас Дарієну;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	uk=Boneyards і Хрестові походи Дарієну;
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	uk={steps}, під назвою Kingdoms.;
+	}
+
+// The folder chooser: Kingdoms and the content it can find.
+
+[Downloading {file}...]
+	{
+	uk=Завантаження {file}...;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	uk=Помилка HTTP: спробуйте пізніше;
+	}
+
+[No replay is available for this war.]
+	{
+	uk=Для цієї війни повтору немає.;
+	}
+
+// The choice of a game before the main menu.
+
+[Choose a game]
+	{
+	uk=Обери гру;
+	}
+
+[Demo only]
+	{
+	uk=Лише демоверсія;
+	}
+
+[Found]
+	{
+	uk=Знайдено;
+	}
+
+[Found at {folder}]
+	{
+	uk=Знайдено в {folder};
+	}
+
+[Play the Demo]
+	{
+	uk=Грати в демоверсію;
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	uk=Вкажи папку встановленої гри або грай у демоверсію.;
+	}
+
+[Set up…]
+	{
+	uk=Налаштувати…;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	uk=Перемикай ігри будь-коли в Бібліотеці, у розділі «Ігри».;
+	}
+
+// The settings dialog: Graphics, Keys, Updates, Registries and Developer.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	uk=Клавіша, що закріплюється, працює як перемикач: натисни раз, щоб увімкнути, і ще раз, щоб вимкнути. Напис у бою показує, які з них увімкнено.;
+	}
+
+[A zoomed-out view looks smooth.]
+	{
+	uk=Віддалене зображення має згладжений вигляд.;
+	}
+
+[Add mirror]
+	{
+	uk=Додати дзеркало;
+	}
+
+[Add registry]
+	{
+	uk=Додати реєстр;
+	}
+
+[Address]
+	{
+	uk=Адреса;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	uk=Авіація відкидає мʼякші тіні, які ніколи не закривають підрозділів і дерев. Потрібен «Повний 3D».;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	uk=Перш ніж дозволити нові завантаження, {registry} має переконатися, що це не автоматична програма. Відкрий {address} на іншому пристрої та введи:;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	uk=Перш ніж дозволити нові завантаження, {registry} має переконатися, що це не автоматична програма. Відкрий перевірку на цьому компʼютері або перейди на {address} на будь-якому пристрої та введи:;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	uk=Далі за межею «Від масштабу» підрозділи показано точками кольору їхнього гравця.;
+	}
+
+[Check]
+	{
+	uk=Перевірити;
+	}
+
+[Check that you're a person]
+	{
+	uk=Підтверди, що ти людина;
+	}
+
+[Check the files]
+	{
+	uk=Перевірити файли;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	uk=Чіткіші літери для тексту гри. Вони показують будь-яку мову.;
+	}
+
+[Copy the files]
+	{
+	uk=Скопіювати файли;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	uk=Точки, коли масштаб менший за звичайний. Ближче підрозділи малюються моделями.;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	uk=Точки, коли масштаб менший за подвійний звичайний. Ближче підрозділи малюються моделями.;
+	}
+
+[Every player in a game has the same.]
+	{
+	uk=Усі гравці однієї гри мають те саме.;
+	}
+
+[Fog of war]
+	{
+	uk=Туман війни;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	uk=Діє «Повний 3D»: моделі розставляє процесор.;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	uk=Діє «Повний 3D»: повертати вигляд тут не можна.;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	uk=«Повний 3D»: поле бою малює відеокарта.;
+	}
+
+[GRAPHICS PACKS]
+	{
+	uk=НАБОРИ ГРАФІКИ;
+	}
+
+[Game folder]
+	{
+	uk=Папка гри;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	uk=Діє «Апаратний 2D». Віддалене зображення грубіше.;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	uk=«Апаратний 2D» має рівніший вигляд у великому вікні.;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	uk=«Апаратний 2D»: зображення масштабує відеокарта.;
+	}
+
+[Hardware cursor]
+	{
+	uk=Апаратний вказівник;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки яскраво світяться свіжі уламки. 100% — звичайно, 200% — найбільше.;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки яскраво світиться струмінь нановерстата під час будівництва. 100% — звичайно, 200% — найбільше.;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки чітко кораблі відображаються у воді. 100% — звичайно, 200% — найбільше.;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки гаряче повітря спотворює зображення. 100% — звичайно, 200% — найбільше.;
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	uk=Як швидко повторюється утримана клавіша камери, швидкості чи сторінки.;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	uk=Скільки тримати клавішу камери, швидкості чи сторінки, щоб вона почала повторюватися.;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки сильна піна, що набігає на берег. 100% — звичайно, 200% — найбільше.;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки сильно постріли освітлюють землю своїм кольором. 100% — звичайно, 200% — найбільше.;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки сильно хвилі та брижі рухають воду. 100% — звичайно, 200% — найбільше.;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	uk=Наскільки сильно вода забарвлює й освітлює те, що під нею. 100% — звичайно, 200% — найбільше.;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	uk=Значки поки не можна обрати.;
+	}
+
+[KB]
+	{
+	uk=КБ;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	uk=«Старий 3D» тепер зветься «Повний 3D» і малює все, що малював «Старий 3D». Інший рендерер можна обрати в налаштуваннях OA, у розділі «Графіка».;
+	}
+
+[Made at your first download.]
+	{
+	uk=Зʼявиться з першим завантаженням.;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	uk=Меню й панелі рівні за будь-якого розміру вікна.;
+	}
+
+[More languages]
+	{
+	uk=Більше мов;
+	}
+
+[Needs Full 3D]
+	{
+	uk=Потрібен «Повний 3D»;
+	}
+
+[Needs Move overlays]
+	{
+	uk=Потрібне «Переміщувати оверлеї»;
+	}
+
+[Needs update checks]
+	{
+	uk=Потрібна перевірка оновлень;
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	uk=Не перевірено командою OA. Додавай лише реєстри, яким довіряєш. OA перевіряє кожен завантажений пакет.;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	uk=OA не шукає новішого Open Annihilation.;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	uk=OA шукає новіший Open Annihilation лише тоді, коли ти натискаєш «Перевірити зараз».;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	uk=OA запускає гру з файлів там, де вони лежать, і не змінює їх.;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	uk=Екрани OA чітким сучасним шрифтом.;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	uk=Екрани OA растровими шрифтами самої гри. У них немає літер цієї мови, тож ці літери лишаються в сучасних шрифтах.;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	uk=На цьому компʼютері має такий самий вигляд, як «Програмний».;
+	}
+
+[Open the Library…]
+	{
+	uk=Відкрити Бібліотеку…;
+	}
+
+[Open the check]
+	{
+	uk=Відкрити перевірку;
+	}
+
+[Packages]
+	{
+	uk=Пакети;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	uk=Панелі й наближене зображення рівні.;
+	}
+
+[Play music]
+	{
+	uk=Грати музику;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	uk=Читає вголос рядок новин, що біжить по екрану. Він повторює те саме знову й знову.;
+	}
+
+[SET BY THE GAME]
+	{
+	uk=ЗАДАНО ГРОЮ;
+	}
+
+[SET BY THE MOD]
+	{
+	uk=ЗАДАНО МОДОМ;
+	}
+
+[SOUND]
+	{
+	uk=ЗВУК;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	uk=Лише активні ({active}/{total});
+	}
+
+[Show the files]
+	{
+	uk=Показати файли;
+	}
+
+[Sides at most]
+	{
+	uk=Сторін щонайбільше;
+	}
+
+[Sound effects]
+	{
+	uk=Звукові ефекти;
+	}
+
+[Takes effect when you press OK.]
+	{
+	uk=Діє після натискання OK.;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	uk=Власні тексти гри й назви підрозділів, якщо в її даних вони є цією мовою. Більшість слів на її картинках лишається англійською.;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	uk=Список клавіш, рядок чату й написи закріплених клавіш стоять там, де ти їх ставиш.;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	uk=Зображення рівне, а віддалене — згладжене.;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	uk=Система малює вказівник гри як власний, у його початковому розмірі. Якщо вимкнути, його малює гра.;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	uk=Це власна копія OA. Встановлена гра не використовується й не змінюється.;
+	}
+
+[This lasts until you close the game.]
+	{
+	uk=Це діє, доки ти не закриєш гру.;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	uk=Повертай і нахиляй вигляд далі за кути, під які намальовано зображення гри.;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	uk=Вимкни, щоб віддавати накази правим кліком.;
+	}
+
+[Unit Set]
+	{
+	uk=Набір підрозділів;
+	}
+
+[Unit speech]
+	{
+	uk=Репліки підрозділів;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	uk=Далекі підрозділи малюються повністю. Якщо увімкнути, вони простіші, і великі битви в Покращеному режимі йдуть швидше.;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	uk=Далекі підрозділи малюються простіше, тож великі битви в Покращеному режимі йдуть швидше. Вигляд у них трохи інший.;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	uk=Без підпису · приймається лише в режимі розробника;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	uk=До 10,000 підрозділів на гравця й більші битви, ніж дозволяє оригінал, в іграх, які ти починаєш або створюєш. Діє з наступної гри.;
+	}
+
+[Version {version}]
+	{
+	uk=Версія {version};
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	uk=Очікування перевірки. Сторінка оновиться сама.;
+	}
+
+[Weapon types at most]
+	{
+	uk=Видів зброї щонайбільше;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	uk=Працює в 3D: відеокарта малює зображення детальніше для гладших країв.;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	uk=Поки це увімкнено, діють твої власні зміни до моду.;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	uk=Віддаляється до 1/6 звичайного розміру з 3D-рендерером або до 1/2 без нього.;
+	}
+
+// The Library: Games, graphics packs, registries and the state of a package.
+
+[Core Prime is unavailable.]
+	{
+	uk=Core Prime недоступний.;
+	}
+
+[Could not read the side definitions.]
+	{
+	uk=Не вдалося прочитати опис сторін.;
+	}
+
+[Could not save the demo.]
+	{
+	uk=Не вдалося зберегти демоверсію.;
+	}
+
+[Couldn't reach]
+	{
+	uk=Недоступний;
+	}
+
+[Demo download failed. Try again.]
+	{
+	uk=Не вдалося завантажити демоверсію. Спробуй ще раз.;
+	}
+
+[Demo file failed verification.]
+	{
+	uk=Файл демоверсії не пройшов перевірку.;
+	}
+
+[Download cancelled.]
+	{
+	uk=Завантаження скасовано.;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	uk=Те, чим ти ділишся, може дивитися й завантажувати кожен. Чат, навіть лише для союзників, лишається в записі. У ньому названо всіх, хто був у кімнаті, зокрема глядачів і тих, хто вийшов до бою. Core Prime вилучає приватні повідомлення про зʼєднання, мережеві адреси, пароль кімнати й натиснуті тобою клавіші.;
+	}
+
+[Everything is up to date.]
+	{
+	uk=Усе актуальне.;
+	}
+
+[Files not found]
+	{
+	uk=Файли не знайдено;
+	}
+
+[Installed with the game, and always on.]
+	{
+	uk=Встановлюється разом із грою й завжди увімкнено.;
+	}
+
+[Menus and game text.]
+	{
+	uk=Меню й тексти гри.;
+	}
+
+[Needs {names} · not installed]
+	{
+	uk=Потребує {names} · не встановлено;
+	}
+
+[Never refreshed]
+	{
+	uk=Ще не оновлювався;
+	}
+
+[No expansion is installed.]
+	{
+	uk=Не встановлено жодного доповнення.;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	uk=Для цієї гри немає встановлених або пропонованих наборів графіки.;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	uk=Для цієї гри немає встановлених або пропонованих мутаторів.;
+	}
+
+[Not enough space for the demo.]
+	{
+	uk=Недостатньо місця для демоверсії.;
+	}
+
+[Not installed]
+	{
+	uk=Не встановлено;
+	}
+
+[Not installed · version {version}]
+	{
+	uk=Не встановлено · версія {version};
+	}
+
+[OA couldn't reach the registries.]
+	{
+	uk=OA не вдалося звʼязатися з реєстрами.;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	uk=OA не вдалося звʼязатися з {names}.;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	uk=Власний компʼютерний гравець Open Annihilation. Грає так само, як компʼютер оригінальної гри.;
+	}
+
+[Refreshed {age}]
+	{
+	uk=Оновлено {age};
+	}
+
+[Rolling back]
+	{
+	uk=Відкат;
+	}
+
+[Search]
+	{
+	uk=Шукати;
+	}
+
+[Search graphics packs]
+	{
+	uk=Пошук наборів графіки;
+	}
+
+[Sharing cancelled.]
+	{
+	uk=Надсилання скасовано.;
+	}
+
+[Sign-in cancelled.]
+	{
+	uk=Вхід скасовано.;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	uk=Ти в Core Prime як {handle}.;
+	}
+
+[Signed out of Core Prime.]
+	{
+	uk=Вихід із Core Prime виконано.;
+	}
+
+[Switch games from the main menu.]
+	{
+	uk=Гру можна змінити в головному меню.;
+	}
+
+[The command line chose this run's game.]
+	{
+	uk=Гру для цього запуску задано в командному рядку.;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	uk=Поточну гру буде закрито, і почнеться {demo}.;
+	}
+
+[The demo is unavailable.]
+	{
+	uk=Демоверсія недоступна.;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	uk=Не вдалося прочитати мутатор або те, що йому потрібне.;
+	}
+
+[Total Annihilation Demo]
+	{
+	uk=Демоверсія Total Annihilation;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	uk=Демоверсія Total Annihilation: Kingdoms;
+	}
+
+[Uninstalling]
+	{
+	uk=Видалення;
+	}
+
+[Verification expired. Try again.]
+	{
+	uk=Термін перевірки минув. Спробуй ще раз.;
+	}
+
+[by the developer]
+	{
+	uk=від розробника;
+	}
+
+[the developer]
+	{
+	uk=розробник гри;
+	}
+
+[{count} graphics pack]
+	{
+	uk={count} набір графіки;
+	}
+
+[{count} graphics packs]
+	{
+	uk=Наборів графіки: {count};
+	}
+
+// Installing a graphics pack or a shader from a file.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	uk=Інша копія Open Annihilation змінює твою папку Graphics. Спробуй ще раз, коли вона завершить.;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	uk=Інша копія Open Annihilation змінює твою папку Shaders.;
+	}
+
+[Check oashader.yaml.]
+	{
+	uk=Перевір oashader.yaml.;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	uk=НАБІР ГРАФІКИ ВСТАНОВЛЕНО;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	uk=НАБІР ГРАФІКИ НЕ ВСТАНОВЛЕНО;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	uk=НАБІР ГРАФІКИ ОНОВЛЕНО;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	uk=ВСТАНОВИТИ НАБІР ГРАФІКИ;
+	}
+
+[INSTALL SHADER]
+	{
+	uk=ВСТАНОВИТИ ШЕЙДЕР;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	uk=ВСТАНОВЛЕННЯ НАБОРУ ГРАФІКИ;
+	}
+
+[INSTALLING SHADER]
+	{
+	uk=ВСТАНОВЛЕННЯ ШЕЙДЕРА;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	uk=Встановити набір графіки {name} {version}?;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	uk=Встановити шейдер {name} {version}?;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	uk=Кількість папок у ньому перевищує {limit} — це більше, ніж дозволено набору графіки.;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	uk=В архіві немає oagfx.yaml ні в корені, ні в єдиній папці в корені.;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	uk=Потрібно {size} вільного місця, а на диску з твоєю папкою Graphics вільно {free}.;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	uk=Після розпакування з {packed} він займає {size} — набагато більше, ніж потрібно файлам набору графіки.;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	uk=Після розпакування він займає {size}, а набір графіки може займати щонайбільше {limit}.;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	uk=Його oagfx.yaml містить помилки:;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	uk=Його oagfx.yaml більший за 8 МіБ.;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	uk=У пакеті мають бути лише oashader.yaml і файл його коду. Вилучи {file}.;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	uk=ПЕРЕВСТАНОВИТИ НАБІР ГРАФІКИ;
+	}
+
+[REINSTALL SHADER]
+	{
+	uk=ПЕРЕВСТАНОВИТИ ШЕЙДЕР;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	uk=ЗАМІНИТИ НАБІР ГРАФІКИ;
+	}
+
+[REPLACE SHADER]
+	{
+	uk=ЗАМІНИТИ ШЕЙДЕР;
+	}
+
+[SHADER INSTALLED]
+	{
+	uk=ШЕЙДЕР ВСТАНОВЛЕНО;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	uk=ШЕЙДЕР НЕ ВСТАНОВЛЕНО;
+	}
+
+[SHADER UPDATED]
+	{
+	uk=ШЕЙДЕР ОНОВЛЕНО;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	uk=Папка {name} не містить цього набору графіки. Її залишено як є.;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	uk=Папка {name} не містить цього шейдера. Її залишено як є.;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	uk=У наборі вказано {name}, але цього файлу в ньому немає.;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	uk=Пакет містить {name} — файл, якого не може бути в наборі графіки.;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	uk=У пакеті має бути oashader.yaml: у корені або в єдиній папці в корені.;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	uk=Шейдер змінився під час встановлення. Відкрий файл знову.;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	uk=Файл опису шейдера більший за 64 КіБ.;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	uk=Пакет шейдера завеликий, щоб його розпакувати.;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	uk=На диску з твоєю папкою Shaders замало місця.;
+	}
+
+[This pack has problems:]
+	{
+	uk=У цього набору є проблеми:;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	uk=Цьому шейдеру потрібне доповнення {name}.;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	uk=ОНОВИТИ НАБІР ГРАФІКИ;
+	}
+
+[UPDATE SHADER]
+	{
+	uk=ОНОВИТИ ШЕЙДЕР;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	uk=Твоя папка Graphics змінилася під час встановлення цього набору графіки. Нічого не змінено. Відкрий файл ще раз.;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	uk=У твоїй папці Graphics немає вільної назви папки для нього.;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	uk=У твоїй папці Shaders немає вільної назви папки для нього.;
+	}
+
+[{name} is installed.]
+	{
+	uk={name} встановлено.;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	uk={name} встановлено. Це змінює вигляд підрозділів, але не саму гру.;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	uk=Уже встановлено {title} {version}. Знову встановити його файли з {file}?;
+	}
+
+// The key editor: Kingdoms' actions and the mouse table.
+
+[Double-click: {role}]
+	{
+	uk=Подвійний клік: {role};
+	}
+
+[Hold: {role}]
+	{
+	uk=Утримання: {role};
+	}
+
+[Megamap and whiteboard]
+	{
+	uk=Мегамапа й маркерна дошка;
+	}
+
+[On the megamap]
+	{
+	uk=На мегамапі;
+	}
+
+[Select attackers]
+	{
+	uk=Виділити бойові підрозділи;
+	}
+
+[Select ballistic units]
+	{
+	uk=Виділити стрільців;
+	}
+
+[Select boats]
+	{
+	uk=Виділити човни;
+	}
+
+[Select builder units]
+	{
+	uk=Виділити будівельників;
+	}
+
+[Select factory units]
+	{
+	uk=Виділити будівлі, що творять військо;
+	}
+
+[Select flying units]
+	{
+	uk=Виділити літунів;
+	}
+
+[Select magic units]
+	{
+	uk=Виділити магів;
+	}
+
+[Select melee units]
+	{
+	uk=Виділити бійців ближнього бою;
+	}
+
+[Select monarch]
+	{
+	uk=Виділити монарха;
+	}
+
+[Select naval units]
+	{
+	uk=Виділити флот;
+	}
+
+[Select troops]
+	{
+	uk=Виділити військо;
+	}
+
+[Special weapon]
+	{
+	uk=Особлива зброя;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	uk=Виділені підрозділи переходять на свою особливу зброю;
+	}
+
+[select all of that type]
+	{
+	uk=виділити всі цього типу;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	uk={name} у власній таблиці клавіш гри втратить {chord}.;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	uk={name} приймає лише кнопку миші.;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	uk={name} приймає лише оберт коліщатка.;
+	}
+
+// The touch controls Kingdoms adds.
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	uk=Група: торкнися, щоб виділити її, утримуй, щоб запамʼятати в ній виділення.;
+	}
+
+[HEAL]
+	{
+	uk=ЗЦІЛЕННЯ;
+	}
+
+[MONARCH]
+	{
+	uk=МОНАРХ;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	uk=МОНАРХ: виділяє твого монарха.;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	uk=БІЛЬШЕ: відкриває кільце наказів.;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	uk=Наказ: торкнися, щоб обрати, потім торкнися цілі.;
+	}
+
+[SPECIAL]
+	{
+	uk=ОСОБЛИВА;
+	}
+
+// Copying the games, the check of their files, replays and what stops a network battle.
+
+[Answer Later]
+	{
+	uk=Відповісти пізніше;
+	}
+
+[Cannot use this folder]
+	{
+	uk=Цю папку не можна використати;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	uk=Перевірено. Усі скопійовані файли правильні.;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	uk=Перевірено. Деякі файли відрізняються, скопіюй їх ще раз.;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	uk=Перевірка файлів Kingdoms…;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	uk=Пошук новішого Open Annihilation…;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	uk=Обери встановлену Kingdoms, у якій читається data.hpi.;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	uk=Обери встановлену Total Annihilation, у яку можна грати.;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	uk=Обери програму або образ диска Kingdoms від GOG.;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	uk=Обери папку Kingdoms;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	uk=Обери папку Total Annihilation;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	uk=Обери папку або інсталятор Kingdoms;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	uk=Обери папку або інсталятор Total Annihilation;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	uk=Обери папку, де лежить Kingdoms або її інсталятор;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	uk=Обери папку, де лежить Total Annihilation або її інсталятор;
+	}
+
+[Could not save {name}]
+	{
+	uk=Не вдалося зберегти {name};
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	uk=Якщо ви заснуєте власний дім, запрошення втратить силу.;
+	}
+
+[Decline]
+	{
+	uk=Відмовитися;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	uk=Режим розробника змінює правила цієї битви. Вимкни режим розробника в розділі Налаштування › Для розробників.;
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	uk=Unicode у мережевому чаті;
+	}
+
+[Enable developer mode]
+	{
+	uk=Увімкнути режим розробника;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	uk=Отримання Boneyards… {percent}%;
+	}
+
+[File type registration]
+	{
+	uk=Привʼязка типів файлів;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	uk=«Повний 3D» не зміг розставляти моделі на цій відеокарті, тож тепер, коли вигляд повернуто, їх розставляє процесор. Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	uk=«Повний 3D» не зміг використати цю відеокарту для поверненого вигляду, тож повертати вигляд не можна. Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	uk=Щоб грати на мапі {map}, встанови набір мап {pack}.;
+	}
+
+[Installed · not checked]
+	{
+	uk=Встановлено · не перевірено;
+	}
+
+[Its champion becomes its leader.]
+	{
+	uk=Главою стане чемпіон дому.;
+	}
+
+[Join the House]
+	{
+	uk=Вступити до дому;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	uk=Для Kingdoms потрібен файл data.hpi, який можна прочитати.;
+	}
+
+[Leave the house {house}?]
+	{
+	uk=Покинути дім {house}?;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	uk=Пошук ігрових файлів Total Annihilation: Kingdoms;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	uk=Поставити гравця {player} главою вашого дому? Ви лишитеся в ньому звичайним членом.;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	uk=OA не має власної копії, яку можна перевірити. Гра запускається зі своєї папки.;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	uk=Відтворення буде зупинено. Запис збережеться.;
+	}
+
+[Quit Open Annihilation?]
+	{
+	uk=Вийти з Open Annihilation?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	uk=Відмовити всім, хто чекає на прийом до вашого дому?;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	uk=Перезапусти гру, щоб завершити виправлення.;
+	}
+
+[Starting {game}…]
+	{
+	uk=Запускається {game}…;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	uk=Вимкни свій мод. Військова зала запускає й реєструє битви лише в Kingdoms та «Залізній чумі».;
+	}
+
+[THE GAMES]
+	{
+	uk=ІГРИ;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	uk=У Boneyards грають у Kingdoms без модів. Вимкнути {mod} і увійти в Boneyards?;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	uk=У папці Kingdoms уже є гра.;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	uk=Військовій залі не вдалося перевірити файли й правила гри.;
+	}
+
+[The copy could not be read]
+	{
+	uk=Не вдалося прочитати копію;
+	}
+
+[The copy could not be stored]
+	{
+	uk=Не вдалося зберегти копію;
+	}
+
+[The copy could not be written]
+	{
+	uk=Не вдалося записати копію;
+	}
+
+[The disk filled while the game was copied]
+	{
+	uk=Під час копіювання гри закінчилося місце на диску;
+	}
+
+[The disk image could not be read]
+	{
+	uk=Не вдалося прочитати образ диска;
+	}
+
+[The file could not be found]
+	{
+	uk=Файл не знайдено;
+	}
+
+[The file could not be read]
+	{
+	uk=Не вдалося прочитати файл;
+	}
+
+[The file could not be read.]
+	{
+	uk=Не вдалося прочитати файл.;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	uk=Гру не можна скопіювати з цього місця:;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	uk=Не вдалося скопіювати гру в Open Annihilation.;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	uk=Не вдалося скопіювати гру в Open Annihilation: {problem}.;
+	}
+
+[The game module could not be read.]
+	{
+	uk=Не вдалося прочитати модуль гри.;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	uk=Папка чи диск гри або програма, образ диска чи інсталятор Kingdoms від GOG.;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	uk=Папка чи диск гри або інсталятор Commander Pack.;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	uk=Не вдалося очистити папку для нової гри.;
+	}
+
+[The incoming game folder is a link.]
+	{
+	uk=Папка для нової гри є посиланням.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	uk=Главою стане той, хто вступив до дому раніше за інших.;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	uk=В іншого гравця оригінальна гра, а вона не підтримує наборів мап. Обери іншу мапу.;
+	}
+
+[The package could not be installed.]
+	{
+	uk=Не вдалося встановити пакет.;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	uk=Бракує вільного місця, щоб скопіювати гру в Open Annihilation. Звільни трохи місця й запусти гру знову.;
+	}
+
+[This disk image does not contain the game files]
+	{
+	uk=У цьому образі диска немає файлів гри;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	uk=Цей файл не є образом диска для старіших Mac;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	uk=У цій папці немає встановленої Kingdoms.;
+	}
+
+[This installer could not be read.]
+	{
+	uk=Не вдалося прочитати цей інсталятор.;
+	}
+
+[This installer is not recognised.]
+	{
+	uk=Цей інсталятор не розпізнано.;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	uk=Це не той випуск Kingdoms від GOG, який відомий OA.;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	uk=Вимкни Покращений режим, щоб грати у Військовій залі.;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	uk=Щоб повертати вигляд, потрібні графічні можливості, яких цей компʼютер не має.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	uk=Зараз не вдалося відхилити це запрошення. Можливо, воно вже втратило силу.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	uk=Зараз не вдалося вступити до цього дому. Можливо, запрошення вже втратило силу.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	uk=Зараз не вдалося покинути дім. Спробуйте пізніше.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	uk=Зараз не вдалося поставити главу дому. Спробуйте пізніше.;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	uk=Налаштування > Вміст гри > Скопіювати знову з… копіює й додаткові мапи.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	uk=Крім вас, у ньому нікого немає, тож дім буде розпущено.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	uk=Вас запрошують до дому {house}.;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	uk=Ти покинеш мережеву битву й втратиш владу над своїм військом.;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	uk=Незбережений поступ у цій місії буде втрачено.;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	uk=Незбережений поступ у цій сутичці буде втрачено.;
+	}
+
+[Your answer:]
+	{
+	uk=Ваша відповідь:;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	uk=Твої файли гри відрізняються від файлів Kingdoms, тож цю битву не можна почати. Вийди з неї й виправ файли в налаштуваннях.;
+	}
+
+[a bundle could not be found]
+	{
+	uk=не знайдено один із наборів файлів;
+	}
+
+[a copied file could not be stored]
+	{
+	uk=не вдалося зберегти скопійований файл;
+	}
+
+[a file could not be copied]
+	{
+	uk=не вдалося скопіювати файл;
+	}
+
+[a file name cannot be stored]
+	{
+	uk=назву одного з файлів не можна зберегти;
+	}
+
+[the copied file could not be read]
+	{
+	uk=не вдалося прочитати скопійований файл;
+	}
+
+[the copied file's time could not be set]
+	{
+	uk=не вдалося задати час скопійованого файлу;
+	}
+
+[the copy could not be read]
+	{
+	uk=не вдалося прочитати копію;
+	}
+
+[the copy could not be stored]
+	{
+	uk=не вдалося зберегти копію;
+	}
+
+[the copy could not be written]
+	{
+	uk=не вдалося записати копію;
+	}
+
+[the disk filled while the game was copied]
+	{
+	uk=під час копіювання гри закінчилося місце на диску;
+	}
+
+[the file could not be found]
+	{
+	uk=файл не знайдено;
+	}
+
+[the file could not be read]
+	{
+	uk=не вдалося прочитати файл;
+	}
+
+[the file is not a known installer]
+	{
+	uk=цей файл не є відомим інсталятором;
+	}
+
+[the folder could not be created]
+	{
+	uk=не вдалося створити папку;
+	}
+
+[the folder could not be read]
+	{
+	uk=не вдалося прочитати папку;
+	}
+
+[the folder holds a link]
+	{
+	uk=у папці є посилання;
+	}
+
+[the folder holds more files than an installation]
+	{
+	uk=у папці більше файлів, ніж у встановленій грі;
+	}
+
+[the folder is far larger than an installation]
+	{
+	uk=папка значно більша за встановлену гру;
+	}
+
+[the installer could not be read]
+	{
+	uk=не вдалося прочитати інсталятор;
+	}
+
+[the record could not be read]
+	{
+	uk=не вдалося прочитати запис про копію;
+	}
+
+[the record could not be updated]
+	{
+	uk=не вдалося оновити запис про копію;
+	}
+
+[the record could not be written]
+	{
+	uk=не вдалося зробити запис про копію;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	uk=цей файл не є відомим інсталятором для macOS;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	uk={file} у папці {folder} не збігається з файлом Kingdoms, тож до Boneyards не можна увійти. Щоб увійти, скопіюй гру ще раз зі свого встановлення чи компакт-диска.;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	uk={file} у папці {folder} не збігається з файлом Kingdoms. Boneyards працює лише з власною копією гри Open Annihilation: щоб увійти, скопіюй її зі свого встановлення чи компакт-диска.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	uk={file} у папці {folder} не є файлом Kingdoms, тож до Boneyards не можна увійти. Щоб увійти, видали його.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	uk={file} у папці {folder} не є файлом Kingdoms. Boneyards працює лише з власною копією гри Open Annihilation: щоб увійти, скопіюй її зі свого встановлення чи компакт-диска.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	uk={file} у папці {folder} не є оригінальним файлом Kingdoms. Вийди з Військової зали й виправ його в розділі Налаштування › Вміст гри.;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	uk=Ігрові файли гравця {player} відрізняються від файлів Kingdoms. Гравець має виправити їх, перш ніж цю битву можна буде почати.;
+	}
+
+// Titles of hacks and expansions, and the words left over: the demo, the mutators and shared recordings.
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	uk=Core Prime поки не пропонує повторів Kingdoms.;
+	}
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	uk=Не вдалося запустити {name} {version} для місця {n}.;
+	}
+
+[F]
+	{
+	uk=F;
+	}
+
+[Keep both]
+	{
+	uk=Залишити обидва;
+	}
+
+[Select Commander at Start]
+	{
+	uk=Виділяти Командира на початку;
+	}
+
+[Self-Destruct Countdown]
+	{
+	uk=Відлік самознищення;
+	}
+
+[The recording is incomplete.]
+	{
+	uk=Запис неповний.;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	uk=Цим записом поки не можна поділитися. Core Prime не знає його версії.;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	uk=Це збереження для {saved}, а ця гра — {now}, тож завантажити його не можна.;
+	}
+
+[Tilesets from the developer]
+	{
+	uk=Набори тайлів від розробника;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	uk=Демоверсія Total Annihilation: Kingdoms;
+	}
+
+[Units already in the game]
+	{
+	uk=Підрозділи вже в грі;
+	}
+
+[Units from the developer]
+	{
+	uk=Підрозділи від розробника;
+	}
