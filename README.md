@@ -19,7 +19,8 @@ The five languages Total Annihilation 3.1c ships with (English, German, Spanish,
 - `bn/` holds the Bengali sources, laid out the same way. Bengali's letters join, so the pack needs shaping and is offered only on a build that shapes. Its letters come from the pack's own face.
 - `fonts/` holds the CJK fonts' recipes, the Bengali face's recipe, their licences and the pinned fontTools requirements, and `engine-faces.json`, the record of the characters the engine's own faces draw. The built fonts are not stored here.
 - `tools/check.py` checks a pack. `tools/coverage.py` lists the engine's interface words a pack does not translate. `tools/build.py` builds a `.oalang`. `tools/fonts.py` builds the fonts. `tools/translate.py` prepares, checks and merges a new pack's translation from an existing pack. `tools/screens.py` takes pictures of a built pack's screens with an engine build.
-- `docs/` holds the guides: [adding a language](docs/new-language.md), [updating the packs for an engine release](docs/updating-a-pack.md), and each pack's glossary under `docs/glossaries/`.
+- `text.tdf`, `speech.tdf`, and `missions/`, `maps/` and `kmap/` under a pack's `files/` hold Total Annihilation: Kingdoms' texts, which Total Annihilation does not read. The Russian pack has them. `tools/kingdoms.py` lists the game's own texts for the other tools ([Kingdoms' texts](docs/new-language.md#kingdoms-texts)).
+- `docs/` holds the guides: [adding a language](docs/new-language.md), [updating the packs for an engine release](docs/updating-a-pack.md), and each pack's glossary under `docs/glossaries/`, with the names and terms of Kingdoms in [kingdoms.md](docs/glossaries/kingdoms.md).
 - `dist/` receives the built pack and its build info. `local/` holds downloads, the fontTools environment and the build stage. Neither directory is committed.
 
 ## Add a language, or update the packs

@@ -433,3 +433,52 @@ python3 -m publish run coreprime
 The run signs and uploads the next catalogue, pushes the content library
 and makes this repository's release `<tag>-r<revision>` with the pack
 attached.
+
+## Kingdoms' texts
+
+A pack holds Total Annihilation: Kingdoms' texts beside Total Annihilation's,
+in files of their own that Total Annihilation does not read. They can be made
+at the same time or later, by somebody else.
+
+- `text.tdf`: the game's texts by string id. An id with no English wording of
+  its own is itself the English, so a text in none of the game's tables is
+  replaced the same way.
+- `speech.tdf`: one entry, `[line]`, the name of the language the speech is
+  heard in.
+- `files/missions/`, `files/maps/` and `files/kmap/`: the briefings and the
+  maps' descriptions, each under its own name.
+
+1. Read the game's texts once, where a Kingdoms install with The Iron Plague
+   is. The listing holds the game's own text: keep it in `local/`.
+
+   ```sh
+   python3 tools/kingdoms.py --game-dir /path/to/kingdoms \
+     --oa-tool /path/to/oa-tool --out local/kingdoms.json
+   ```
+
+2. Write the "Kingdoms" section of `docs/glossaries/<tag>.md`, from the rules
+   in [glossaries/kingdoms.md](glossaries/kingdoms.md).
+3. Prepare a work folder of its own, not the one of steps 3 to 6:
+
+   ```sh
+   python3 tools/translate.py prepare ru --work local/work/ru-kingdoms \
+     --kingdoms local/kingdoms.json --references uk
+   ```
+
+   An item gives the string id (`ID`), the English, the game's four other
+   languages, what the pack already says for the same English (`OURS`), and,
+   where they are known, the caption's box (`BOX`) and the bytes the game
+   keeps (`BYTES`). `--references` adds packs that already have Kingdoms.
+4. Translate the chunks and the files as in step 5, with the same rules. `\n`
+   and `\%` are the game's own marks and stay as many as in the English. A
+   file keeps its number of lines, its blank lines and its numbers.
+   `validate`, `status` and `merge` take the work folder as before.
+5. Check and measure:
+
+   ```sh
+   python3 tools/check.py ru --source --kingdoms local/kingdoms.json --strict
+   python3 tools/coverage.py ru --kingdoms local/kingdoms.json
+   ```
+
+   `--strict` fails on a text or a file the pack misses. A unit's name longer
+   than the game keeps is noted.

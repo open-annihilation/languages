@@ -629,3 +629,52 @@ word `Игрок` in front of the slot, so the verb has a gender
   предыдущего места, Вся карта в Лаборатории мозгов, Рисунки в Лаборатории
   мозгов, Редактор Лаборатории мозгов. A count takes the colon (`Стартовых
   позиций: {count}`, `Ещё пауз: {count}`).
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+Russian words. The voice is fantasy war: plain imperatives in the briefings
+(Уничтожьте, Берегите, Сохраните жизнь), a little solemn in the maps'
+stories, ё always written.
+
+- **Sides:** Арамон, Тарос, Веруна, Жон, Креон; Дариен. Adjectives
+  арамонский, таросский, верунский, жонский, креонский; people арамонцы,
+  таросцы, верунцы, жонцы, креонцы. All five sides decline.
+- **People:** Элсин, Киренна, Тирша, Локкен, Мудрец; Джорет, Эмен, Айла,
+  лорд Буриаш, лорд Дернхест, барон Леймар, Дума Го, Солан Рикс decline;
+  Мирази Хекет and Хелигрин do not. Хелигрин's gender is not known: write no
+  form that shows it.
+- **Gods:** Ану (does not decline), Белиал, Лир, Таммуз, Гаракай.
+- **Places:** Абиад, Лотол, Шекелеш, Закум, Элам, Нармер, М'хари, Каора,
+  Кувера, Калуэн, Переам, Лендра, Сердце Теша, Пальцы Уллина. Кандраны,
+  кандранский.
+- **Mana:** мана; Lodestone камень маны, Divine Lodestone Священный камень,
+  Sacred Stone камень святилища, sacred site священное место.
+- **Making:** сотворить, сотворение for units and buildings by magic;
+  призвать for soldiers; построить where hands build. Intangible Mass
+  Бесплотная масса.
+- **Monarch** монарх. **Crusades** Крестовые походы, Darien Crusades
+  Крестовые походы Дариена. The Iron Plague «Железная чума».
+- **The Boneyards** stays; House дом, House Creed кредо дома, War Room
+  Военный зал, Gathering собрание, Order of Honor Орден Чести, Council of
+  Terror Совет Ужаса, Territory территория, page вызов. Novice, Seasoned,
+  Expert: Новичок, Бывалый, Знаток.
+- **Buildings:** Keep Замок, Stronghold Твердыня, Citadel Цитадель, Bastion
+  Бастион, Barracks Казармы, Cabal Капище, Abyss Бездна, Enclave Анклав, Sea
+  Fort Морской форт, Watch Tower Дозорная башня, Guard Tower Сторожевая
+  башня, Floating Tower Плавучая башня.
+- **Mages and priests:** Маг-лучник, Маг-строитель, Маг огня, Маг разума,
+  Башня магов; Послушник, Жрец, Жрица, Тёмный жрец, Темнейший жрец.
+- **Beasts and their masters:** Зверовод (Handler), Укротитель (Tamer),
+  Владыка зверей (Lord), Наездник (Rider); Рух, Дрейк, Огонёк (Wisp),
+  Паук-засадник, Волк-призрак.
+- **Unit names** have the first letter alone in capitals and at most 31 bytes:
+  fifteen letters and a space. Воз с бутылью is short for that reason, and
+  the briefings call it воз too.
+- **What a unit leaves:** труп of a person or a demon, туша of a beast, each
+  with the genitive; Окаменевший and Замёрзший agree with the unit's gender
+  (Окаменевшая гарпия).
+- **A map's size** is `6 x 6, игроков: 2-4, 32 МБ`, in the Crusades followed by
+  `, карта Крестовых походов Дариена.` and the story.
+- **Results:** Kills Убито (Total Annihilation's is Уничтожено: its units are
+  machines), Losses Потери. A seat's Empty is Пусто, Blocked Закрыто.

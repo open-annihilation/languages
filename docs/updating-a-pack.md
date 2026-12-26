@@ -41,6 +41,19 @@ comment that names what they are for:
 	}
 ```
 
+Kingdoms' texts change only when the engine reads more of them, or when the
+listing is made from another edition of the game. Compare the pack with the
+listing, and prepare the missing texts alone; `merge` keeps the others:
+
+```sh
+python3 tools/coverage.py ru --kingdoms local/kingdoms.json
+python3 tools/translate.py prepare ru --work local/work/ru-kingdoms \
+  --kingdoms local/kingdoms.json --missing
+```
+
+[Kingdoms' texts](new-language.md#kingdoms-texts) has the rest, and how a pack
+that has none of them yet gets its first.
+
 ## 3. Raise the revision
 
 In each changed pack's `language.yaml`, set `packaging.revision` to the
