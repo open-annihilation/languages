@@ -193,12 +193,12 @@
 
 [Go]
 	{
-	Polish=Got.;
+	Polish=OK;
 	}
 
 [_MPGo_]
 	{
-	Polish=Got.;
+	Polish=OK;
 	}
 
 [LOCALLY_HOSTED_AI]
@@ -9400,6 +9400,11 @@
 	Polish=10 x 10, graczy: 4, 32 MB;
 	}
 
+[berms of glyn]
+	{
+	Polish=Wały Glyn;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Polish=10 x 10, graczy: 4, 32 MB;
@@ -9500,9 +9505,19 @@
 	Polish=8 x 9, graczy: 2-4, 32 MB;
 	}
 
+[icy peaks]
+	{
+	Polish=Lodowe Szczyty;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Polish=14 x 14, graczy: 2-8, 64 MB;
+	}
+
+[kingmaker isle]
+	{
+	Polish=Wyspa Twórcy Królów;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Polish=12 x 14, graczy: 2-4, 32 MB;
 	}
 
+[signal pointe]
+	{
+	Polish=Sygnałowy Cypel;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Polish=14 x 12, graczy: 2-5, 32 MB;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Polish=18 x 4, graczy: 2, 32 MB;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Polish=Dla dwóch;
+	}
+
+[Three Player]
+	{
+	Polish=Dla trzech;
+	}
+
+[Clash of Nations]
+	{
+	Polish=Starcie narodów;
+	}
+
+[Duel]
+	{
+	Polish=Pojedynek;
+	}
+
+[Winner Takes All]
+	{
+	Polish=Zwycięzca bierze wszystko;
+	}
+
+[About You ...]
+	{
+	Polish=O sobie...;
+	}
+
+[Ladder Standings]
+	{
+	Polish=Miejsca w rankingu;
+	}
+
+[Your Profile]
+	{
+	Polish=Twój profil;
+	}
+
+[Winner Take All]
+	{
+	Polish=Zwycięzca bierze wszystko;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Polish=Naciśnij „s” na mapie Darienu, a nie pożałujesz!;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Polish=Klawisz „~” na mapie Darienu przełącza rodzaje informacji;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Polish=Denerwuje cię dźwięk paska wiadomości? Włącza go i wyłącza „+marqueesound”;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Polish=Kto jest na szczycie? Wpisz na czacie „+sortpeoplebyrank”;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Polish=Rada: gracza wyciszysz w menu pod prawym przyciskiem na liście ludzi;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Polish=Rada: wpisz „+w <gracz>”, by szybko coś szepnąć;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Polish=Mysz jest dla ciebie za wolna? Użyj Ctrl-Enter;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Polish=Rada: loguj się na najbliższym serwerze, a unikniesz kłopotów z połączeniem;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Polish=Nie możesz kogoś znaleźć? Poszukaj go albo wezwij;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Polish=Ułatw sobie życie: korzystaj z menu pod prawym przyciskiem;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Polish=Chcesz lepiej grać w Kingdoms? Ćwicz z zawiązanymi oczami;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Polish=Rada: kliknij mnie, a dostaniesz następną;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Polish=Ułatw sobie życie: Ctrl 1-4 przełącza panele;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Polish=Szukaj ludzi i dołączaj do ich gier. Czekamy na ciebie;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Polish=Jak zdobywać rangi? Zajrzyj do pomocy;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Polish=Obejrzyj swój profil. Zmień swój profil. To wszystko i więcej w dziale „Nowości i informacje”;
+	}
+
+[Disco is down, but not out]
+	{
+	Polish=Disco leży, ale jeszcze dycha;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Polish=Rada: zawsze najpierw skacz, a potem patrz dokąd;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Polish=Wierz lub nie, ale i ty możesz zmienić zgromadzenie;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Polish=Najświeższe wieści znajdziesz w dziale „Nowości i informacje”;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Polish=Znasz ten o kamiennym olbrzymie i złotym smoku? Zajrzyj do pomocy;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Polish=Sprawdzanie aktualizacji...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Polish=boneyards.hpi: początek weryfikacji (rozmiar pliku: 460225);
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Polish=boneyards2.hpi: początek weryfikacji (rozmiar pliku: 48535);
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Polish=Jersey.hpi: początek weryfikacji (rozmiar pliku: 67469);
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Polish=V2Rocket.hpi: początek weryfikacji (rozmiar pliku: 486289);
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Polish=V3Rocket.hpi: początek weryfikacji (rozmiar pliku: 2735599);
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Polish=meta.hpi: początek weryfikacji (rozmiar pliku: 2105720);
+	}
+
+[Update sequence complete]
+	{
+	Polish=Aktualizacja zakończona;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Polish=Witaj w Boneyards.;
+	}
+
+[Enter your username and]
+	{
+	Polish=Wpisz nazwę użytkownika;
+	}
+
+[password, or press the]
+	{
+	Polish=i hasło albo naciśnij przycisk;
+	}
+
+[Register button at the]
+	{
+	Polish=„Rejestracja” w prawym;
+	}
+
+[upper right corner to]
+	{
+	Polish=górnym rogu, by się;
+	}
+
+[register.]
+	{
+	Polish=zarejestrować.;
+	}
+
+[If this is your first time]
+	{
+	Polish=Jeśli jesteś tu pierwszy raz,;
+	}
+
+[here, press the Register]
+	{
+	Polish=naciśnij „Rejestracja”;
+	}
+
+[button at the upper right]
+	{
+	Polish=w prawym górnym rogu, by się;
+	}
+
+[corner to register.]
+	{
+	Polish=zarejestrować.;
+	}
+
+[Searching for a Server]
+	{
+	Polish=Szukanie serwera;
+	}
+
+[Server System Found...]
+	{
+	Polish=Znaleziono serwer...;
+	}
+
+[Requesting Permission]
+	{
+	Polish=Prośba o zezwolenie;
+	}
+
+[Permission Granted]
+	{
+	Polish=Zezwolenie przyznane;
+	}
+
+[PERMISSION DENIED]
+	{
+	Polish=ODMOWA ZEZWOLENIA;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Polish=Jeśli masz już konto, sprawdź, czy nazwa użytkownika i hasło są bez błędów.;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Polish=Jeśli nie, naciśnij przycisk „Rejestracja”.;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Polish=Bez gości. Przycisk „Rejestracja” zakłada konto.;
+	}
+
+[Type your username and password]
+	{
+	Polish=Wpisz nazwę użytkownika i hasło;
+	}
+
+[Signing in...]
+	{
+	Polish=Logowanie...;
+	}
+
+[Contacting Central Command]
+	{
+	Polish=Łączenie z kwaterą główną;
+	}
+
+[Contact Established]
+	{
+	Polish=Połączenie nawiązane;
+	}
+
+[Verifying Clearance]
+	{
+	Polish=Sprawdzanie przepustki;
+	}
+
+[Transimision aborted by request.]
+	{
+	Polish=Transmisja przerwana na żądanie.;
+	}
+
+[Server Not responding]
+	{
+	Polish=Serwer nie odpowiada;
+	}
+
+[Try a different server or come back later]
+	{
+	Polish=Spróbuj innego serwera albo wróć później;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Polish=Akta niedostępne, logowanie przerwane;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Polish=Nie udało się zalogować do Boneyards, spróbuj później.;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Polish=Nieprawidłowa nazwa użytkownika (dozwolone są litery, cyfry i znak podkreślenia).;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Polish=Tej nazwy (gościa) używa już inny gracz, wybierz inną.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Polish=Hasło nie pasuje do tej nazwy użytkownika.  Sprawdź je i spróbuj ponownie.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Polish=Hasło nie pasuje do tej nazwy użytkownika.  Sprawdź je i spróbuj ponownie. Nie pamiętasz hasła? Ustaw nowe na coreprime.net/forgot;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Polish=Ktoś już jest zalogowany pod tą (zarejestrowaną) nazwą.;
+	}
+
+[The registered username provided was not found.]
+	{
+	Polish=Nie znaleziono takiej zarejestrowanej nazwy użytkownika.;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Polish=Logowanie gości jest teraz wyłączone.;
+	}
+
+[Please choose another username and try again.]
+	{
+	Polish=Wybierz inną nazwę użytkownika i spróbuj ponownie.;
+	}
+
+[Open this page in your browser]
+	{
+	Polish=Otwórz tę stronę w przeglądarce;
+	}
+
+[Register here for the]
+	{
+	Polish=Tu zarejestrujesz się;
+	}
+
+[Boneyards. If you've already]
+	{
+	Polish=w Boneyards. Jeśli masz już;
+	}
+
+[registered for TA97 you]
+	{
+	Polish=rejestrację z TA97, możesz;
+	}
+
+[may register with the same]
+	{
+	Polish=użyć tej samej nazwy;
+	}
+
+[username and password.]
+	{
+	Polish=użytkownika i hasła.;
+	}
+
+[Submitting Registration Request]
+	{
+	Polish=Wysyłanie zgłoszenia rejestracji;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Polish=ZACIĄG W SIECI;
+	}
+
+[Scan the code, or open]
+	{
+	Polish=Zeskanuj kod albo otwórz;
+	}
+
+[the address in a browser]
+	{
+	Polish=ten adres w przeglądarce;
+	}
+
+[Then log in here]
+	{
+	Polish=Potem zaloguj się tutaj;
+	}
+
+[with your new name]
+	{
+	Polish=nową nazwą;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Polish=BEZ KLUCZA CD;
+	}
+
+[No proof of ownership is asked]
+	{
+	Polish=Nikt nie pyta o dowód zakupu;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Polish=ZESKANUJ, BY SIĘ ZAPISAĆ;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Polish=Jeden adres dla wszystkich serwerów Core Prime.;
+	}
+
+[IN-GAME FORM]
+	{
+	Polish=FORMULARZ W GRZE;
+	}
+
+[Back to login]
+	{
+	Polish=Wróć do logowania;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Polish=Hasło wędruje jako skrót, nigdy jawnym tekstem.;
+	}
+
+[Ready to enlist.]
+	{
+	Polish=Wszystko gotowe do zaciągu.;
+	}
+
+[Enter a name.]
+	{
+	Polish=Wpisz nazwę.;
+	}
+
+[The passwords do not match.]
+	{
+	Polish=Hasła się różnią.;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Polish=Hasło nie może zawierać apostrofu.;
+	}
+
+[Enter a password.]
+	{
+	Polish=Wpisz hasło.;
+	}
+
+[Enter an e-mail address.]
+	{
+	Polish=Wpisz adres e-mail.;
+	}
+
+[This server does not take]
+	{
+	Polish=Ten serwer nie przyjmuje;
+	}
+
+[registrations from the game yet.]
+	{
+	Polish=jeszcze rejestracji z gry.;
+	}
+
+[Please use the web page.]
+	{
+	Polish=Skorzystaj ze strony w sieci.;
+	}
+
+[That name is taken.]
+	{
+	Polish=Ta nazwa jest zajęta.;
+	}
+
+[Please choose another.]
+	{
+	Polish=Wybierz inną.;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Polish=Nie udało się wczytać Sali wojennej.;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Polish=Nie udało się podłączyć Sali wojennej. Zamknij inne programy i spróbuj ponownie.;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Polish=Nie udało się uruchomić Sali wojennej. Zamknij inne programy i spróbuj ponownie.;
+	}
+
+[An unexpected network]
+	{
+	Polish=Niespodziewanie zerwało się;
+	}
+
+[disconnect has occurred.]
+	{
+	Polish=połączenie z siecią.;
+	}
+
+[Unable to connect to]
+	{
+	Polish=Nie udało się połączyć z;
+	}
+
+[login server.]
+	{
+	Polish=serwerem logowania.;
+	}
+
+[Boneyards server.]
+	{
+	Polish=serwerem Boneyards.;
+	}
+
+[Please try again later.]
+	{
+	Polish=Spróbuj później.;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Polish=<Witaj w OTWARTEJ BECIE Boneyards gry TA Kingdoms. W razie kłopotów otwórz pomoc w prawym dolnym rogu ekranu.>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Polish=<Witaj na Krucjatach Darienu.>;
+	}
+
+[War Room: {gathering}]
+	{
+	Polish=Sala wojenna: {gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Polish=<Wchodzisz do zgromadzenia: {gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Polish=<Nie udało się wrócić do zgromadzenia. Czat jest chwilowo wyłączony>;
+	}
+
+[<Game: {text}>]
+	{
+	Polish=<Gra: {text}>;
+	}
+
+[<Whispered>]
+	{
+	Polish=<Szept>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Polish=<Szept do gracza {player}> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Polish=<Wezwanie do gracza {player}> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Polish=<Odpowiedź na wezwanie>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Polish=<Lista ludzi ułożona według nazwy>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Polish=<Lista ludzi ułożona według rangi>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Polish=<Lista ludzi ułożona według czasu w sieci>;
+	}
+
+[No Battles]
+	{
+	Polish=Brak bitew;
+	}
+
+[{count} Battle]
+	{
+	Polish={count} bitwa;
+	}
+
+[{count} Battles]
+	{
+	Polish=Bitwy: {count};
+	}
+
+[View Profile]
+	{
+	Polish=Pokaż profil;
+	}
+
+[Whisper Lock]
+	{
+	Polish=Przypnij szept;
+	}
+
+[Whisper UnLock]
+	{
+	Polish=Odepnij szept;
+	}
+
+[Mute User]
+	{
+	Polish=Wycisz gracza;
+	}
+
+[Un-Mute User]
+	{
+	Polish=Cofnij wyciszenie;
+	}
+
+[Invite into House]
+	{
+	Polish=Zaproś do rodu;
+	}
+
+[View Gathering]
+	{
+	Polish=O zgromadzeniu;
+	}
+
+[Enter Gathering]
+	{
+	Polish=Wejdź do zgromadzenia;
+	}
+
+[Hide Gathering]
+	{
+	Polish=Ukryj zgromadzenie;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Polish=Nie udało się wejść do zgromadzenia.;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Polish=Powrót do poprzedniego zgromadzenia.;
+	}
+
+[Returning to default gathering.]
+	{
+	Polish=Powrót do głównego zgromadzenia.;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Polish=W Boneyards jest teraz zbyt tłoczno.;
+	}
+
+[Please try again, later.]
+	{
+	Polish=Spróbuj później.;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Polish=W tej wersji nie można przejść na inny serwer.;
+	}
+
+[The gathering could not be created.]
+	{
+	Polish=Nie udało się zwołać zgromadzenia.;
+	}
+
+[Persistent]
+	{
+	Polish=Stałe;
+	}
+
+[Debriefing]
+	{
+	Polish=Omówienie bitwy;
+	}
+
+[User Created]
+	{
+	Polish=Zwołane przez gracza;
+	}
+
+[Invalid]
+	{
+	Polish=Nieprawidłowe;
+	}
+
+[Required]
+	{
+	Polish=Wymagane;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Polish=Wielka bitwa honoru i terroru, Krucjaty Darienu, właśnie się zaczyna. Do broni!;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Polish=Rody (wkrótce);
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Polish=Szybka gra (wkrótce);
+	}
+
+[Map of Darien]
+	{
+	Polish=Mapa Darienu;
+	}
+
+[Entered '{gathering}']
+	{
+	Polish=Wchodzisz do zgromadzenia „{gathering}”;
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Polish=Nie udało się wejść do zgromadzenia „{gathering}”;
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Polish=Nie udało się wejść do zgromadzenia „{gathering}” — próba wejścia do głównego;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Polish=Nie udało się wejść do zgromadzenia „{gathering}” — już nie istnieje;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Polish=Nie udało się wejść na czat w tej krainie. Spróbuj w innej.;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Polish=Nie udało się zwołać nowego zgromadzenia;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Polish=Szept odpięty;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Polish=Szept przypięty do gracza „{player}”;
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Polish=Szept się nie udał — wiadomości nie wysłano;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Polish=<<<< Lista poleceń >>>>>;
+	}
+
+[Show this list:]
+	{
+	Polish=Pokaż tę listę:;
+	}
+
+[Whisper msg to user:]
+	{
+	Polish=Szepnij do gracza:;
+	}
+
+[Lock whisper on user:]
+	{
+	Polish=Przypnij szept do gracza:;
+	}
+
+[Clear whisper lock:]
+	{
+	Polish=Odepnij szept:;
+	}
+
+[Page msg to user:]
+	{
+	Polish=Wezwij gracza:;
+	}
+
+[Muzzle user:]
+	{
+	Polish=Wycisz gracza:;
+	}
+
+[Stop muzzling user:]
+	{
+	Polish=Cofnij wyciszenie gracza:;
+	}
+
+[Locate user:]
+	{
+	Polish=Znajdź gracza:;
+	}
+
+[Create frequency:]
+	{
+	Polish=Zwołaj zgromadzenie:;
+	}
+
+[Create private frequency:]
+	{
+	Polish=Zwołaj zamknięte zgromadzenie:;
+	}
+
+[Go to frequency:]
+	{
+	Polish=Przejdź do zgromadzenia:;
+	}
+
+[Usage:]
+	{
+	Polish=Użycie:;
+	}
+
+[User name too long]
+	{
+	Polish=Nazwa gracza jest za długa;
+	}
+
+[Room name too long]
+	{
+	Polish=Nazwa zgromadzenia jest za długa;
+	}
+
+[Room password too long]
+	{
+	Polish=Hasło zgromadzenia jest za długie;
+	}
+
+[Room description too long]
+	{
+	Polish=Opis zgromadzenia jest za długi;
+	}
+
+[Room creation failed]
+	{
+	Polish=Nie udało się zwołać zgromadzenia;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Polish=W tym zgromadzeniu nie ma gracza „{player}”.;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Polish=W tej krainie nie ma zgromadzenia „{gathering}”.;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Polish=Zgromadzenie „{gathering}” wymaga hasła.;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Polish=To już zgromadzenie „{gathering}”;
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Polish=Przejście do zgromadzenia „{gathering}” już trwa;
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Polish=To jest tylko dla zarejestrowanych graczy.;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Polish=Zarejestrujesz się w dziale „Rejestracja”.;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Polish=Gracza {player} nie ma teraz w sieci.;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Polish=Gracz {player} jest teraz na czacie: kraina {area}, zgromadzenie {gathering}.;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Polish=Gracz {player} przegląda teraz bitwy: kraina {area}.;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Polish=Gracz {player} walczy teraz: bitwa {game}, kraina {area}.;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Polish=Gracz {player} jest teraz na serwerze {server}.;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Polish=Gracz {player} nie istnieje.  Sprawdź pisownię i spróbuj ponownie.;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Polish=Gracz {player} ogląda teraz mapę, nowości, pomoc, rankingi albo zwiad.;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Polish=Wystąpił błąd wyszukiwarki.  Spróbuj później.;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Polish=Naciśnij przycisk wyszukiwarki tuż poniżej, by znaleźć gracza lub grę.;
+	}
+
+[Right click for quick access.]
+	{
+	Polish=Prawy przycisk otwiera szybkie menu.;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Polish=Nie znaleziono gracza: {player}.;
+	}
+
+[Unable to find game: {game}.]
+	{
+	Polish=Nie znaleziono gry: {game}.;
+	}
+
+[This person is chatting.]
+	{
+	Polish=Ten gracz jest na czacie.;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Polish=Ten gracz jest na Krucjatach Darienu.;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Polish=Ten gracz walczy na Krucjatach Darienu.;
+	}
+
+[This person is engaged in battle.]
+	{
+	Polish=Ten gracz walczy.;
+	}
+
+[This person is logged in on another server:]
+	{
+	Polish=Ten gracz jest na innym serwerze:;
+	}
+
+[This person is reading news or help.]
+	{
+	Polish=Ten gracz czyta nowości albo pomoc.;
+	}
+
+[This person does not exist.]
+	{
+	Polish=Taki gracz nie istnieje.;
+	}
+
+[This person could not be found.]
+	{
+	Polish=Nie znaleziono tego gracza.;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Polish=To bitwa Krucjat Darienu.;
+	}
+
+[Area: {area}]
+	{
+	Polish=Kraina: {area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Polish=Zgromadzenie: {gathering};
+	}
+
+[Go to]
+	{
+	Polish=Przejdź;
+	}
+
+[Go to Server]
+	{
+	Polish=Na serwer;
+	}
+
+[Page]
+	{
+	Polish=Wezwij;
+	}
+
+[Page Person]
+	{
+	Polish=Wezwij gracza;
+	}
+
+[Find Battle]
+	{
+	Polish=Znajdź bitwę;
+	}
+
+[View Battle]
+	{
+	Polish=Pokaż bitwę;
+	}
+
+[Join Battle]
+	{
+	Polish=Dołącz do bitwy;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Polish=Dla zabawy;
+	}
+
+[Crusades Units Testing]
+	{
+	Polish=Próba jednostek Krucjat;
+	}
+
+[Revised Balance]
+	{
+	Polish=Nowy balans;
+	}
+
+[Creon Game]
+	{
+	Polish=Gra z Creonem;
+	}
+
+[Unknown]
+	{
+	Polish=Nieznane;
+	}
+
+[DeathMatch]
+	{
+	Polish=Walka na śmierć i życie;
+	}
+
+[Game Time: Not Available]
+	{
+	Polish=Czas gry: brak danych;
+	}
+
+[{count} Minutes]
+	{
+	Polish={count} min;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Polish=Gra znana niegdyś jako „{game}” zniknęła;
+	}
+
+[User already in game]
+	{
+	Polish=Gracz jest już w grze;
+	}
+
+[Wrong password for game]
+	{
+	Polish=Złe hasło gry;
+	}
+
+[Game is full]
+	{
+	Polish=Gra jest pełna;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Polish=Nie możesz dołączyć do tej bitwy. Terror nie walczy z Terrorem, a Honor z Honorem.;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Polish=Nie możesz dołączyć do tej gry. Jest w niej już zbyt wielu krzyżowców twojej strony.;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Polish=BŁĄD WEWNĘTRZNY:  gracz nie ma właściwego typu, by zacząć taką grę w tej krainie lub do niej dołączyć;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Polish=BŁĄD WEWNĘTRZNY:  zły numer krainy albo gracz jest w niewłaściwej krainie;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Polish=BŁĄD WEWNĘTRZNY:  nie udało się utworzyć opisu gry albo dodać go do słownika gier;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Polish=BŁĄD WEWNĘTRZNY:  niektóre opcje gracza nie pasują do wybranego typu gry;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Polish=BŁĄD WEWNĘTRZNY:  nieznana usterka;
+	}
+
+[Favourite map]
+	{
+	Polish=Ulubiona mapa;
+	}
+
+[Any side]
+	{
+	Polish=Dowolna strona;
+	}
+
+[Any map]
+	{
+	Polish=Dowolna mapa;
+	}
+
+[Stop searching]
+	{
+	Polish=Przerwij szukanie;
+	}
+
+[Searching for a battle...]
+	{
+	Polish=Szukanie bitwy...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Polish=Szybka gra nie jest dostępna dla tego konta.;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Polish=Taka bitwa jest w tej krainie zabroniona.;
+	}
+
+[You are already in a battle.]
+	{
+	Polish=Bierzesz już udział w bitwie.;
+	}
+
+[That battle has filled.]
+	{
+	Polish=W tej bitwie nie ma już miejsc.;
+	}
+
+[That battle was abandoned.]
+	{
+	Polish=Ta bitwa została porzucona.;
+	}
+
+[The queue dropped this search.]
+	{
+	Polish=Kolejka odrzuciła to wyszukiwanie.;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Polish=Z takimi ustawieniami nie można stanąć w kolejce.;
+	}
+
+[The search could not be started.]
+	{
+	Polish=Nie udało się rozpocząć szukania.;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Polish=Przegląd;
+	}
+
+[Achievements]
+	{
+	Polish=Osiągnięcia;
+	}
+
+[Page Member]
+	{
+	Polish=Wezwij członka rodu;
+	}
+
+[Set Champion]
+	{
+	Polish=Mianuj czempiona;
+	}
+
+[Boot Member]
+	{
+	Polish=Wyrzuć z rodu;
+	}
+
+[Pledge Fealty]
+	{
+	Polish=Złóż przysięgę;
+	}
+
+[Set Leader]
+	{
+	Polish=Mianuj głowę rodu;
+	}
+
+[Reject User]
+	{
+	Polish=Odrzuć gracza;
+	}
+
+[Leave House]
+	{
+	Polish=Opuść ród;
+	}
+
+[Boot User: {player}?]
+	{
+	Polish=Wyrzucić gracza {player}?;
+	}
+
+[Make {player} the house champion?]
+	{
+	Polish=Mianować gracza {player} czempionem rodu?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Polish=Mianować gracza {player} głową twojego rodu? Zachowasz w nim zwykłe członkostwo.;
+	}
+
+[Reject {player} from your house?]
+	{
+	Polish=Nie przyjąć gracza {player} do twojego rodu?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Polish=Odrzucić wszystkich, którzy czekają na przyjęcie do twojego rodu?;
+	}
+
+[Invite {player} into your House?]
+	{
+	Polish=Zaprosić gracza {player} do twojego rodu?;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Polish=Dostaniesz wiadomość, gdy {player} przyjmie lub odrzuci zaproszenie.;
+	}
+
+[Leave the house {house}?]
+	{
+	Polish=Opuścić ród {house}?;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Polish=Głową rodu zostanie jego czempion.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Polish=Głową rodu zostanie ten, kto wstąpił do niego najwcześniej.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Polish=Poza tobą nie ma w nim nikogo, więc ród zostanie rozwiązany.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Polish=Zaproszono cię do rodu {house}.;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Polish=Jeśli założysz własny ród, zaproszenie wygaśnie.;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Polish=Gracz {player} dostąpił zaszczytu bycia czempionem rodu.;
+	}
+
+[Your answer:]
+	{
+	Polish=Twoja odpowiedź:;
+	}
+
+[Join the House]
+	{
+	Polish=Wstąp do rodu;
+	}
+
+[Decline]
+	{
+	Polish=Odmów;
+	}
+
+[Answer Later]
+	{
+	Polish=Odpowiedz później;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Polish=Twoje przyjęcie do rodu czeka na decyzję. Możesz założyć własny ród, ale wtedy to zgłoszenie przepadnie.;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Polish=Twoje przyjęcie do rodu czeka na decyzję. Aby założyć własny ród, musisz zdobyć 4. rangę.;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Polish=Do rodu wstępuje się tylko na zaproszenie jego członka. Możesz założyć własny ród.;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Polish=Do rodu wstępuje się tylko na zaproszenie jego członka. Aby założyć własny ród, musisz zdobyć 4. rangę.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Polish=Nie udało się teraz wstąpić do tego rodu. Zaproszenie mogło już wygasnąć.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Polish=Nie udało się teraz odrzucić tego zaproszenia. Mogło już wygasnąć.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Polish=Nie udało się teraz opuścić rodu. Spróbuj później.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Polish=Nie udało się teraz mianować głowy rodu. Spróbuj później.;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Polish=Nie udało się teraz mianować czempiona rodu. Spróbuj później.;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Polish=Nie udało się teraz odrzucić tego gracza. Spróbuj później.;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Polish=Nie udało się teraz złożyć przysięgi. Spróbuj później.;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Polish=Nie udało się teraz wyrzucić gracza. Bez obaw — zdążysz to zrobić później.;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Polish=Nie udało się teraz wysunąć kandydatury tego gracza. Spróbuj później.;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Polish=Nie udało się zapisać danych członka rodu. Spróbuj później.;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Polish=Wybrany herb jest już zajęty. Wybierz inny.;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Polish=Podana nazwa rodu jest już zajęta, wybierz inną.;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Polish=Nazwa rodu i herb są już zajęte. Wybierz inną nazwę i inny herb.;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Polish=Nie udało się założyć rodu. Spróbuj później.;
+	}
+
+[Could not find a valid default house]
+	{
+	Polish=Nie znaleziono prawidłowego rodu domyślnego;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Polish=Uwaga: nie udało się zapisać informacji o rodzie. Spróbuj podać je ponownie później.;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Polish=W tej wersji nie można wezwać całego rodu.;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Polish=W tej wersji nie można wezwać członka rodu.;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Polish=Gracza „{player}” nie ma w tym rankingu.;
+	}
+
+[{player}'s Profile]
+	{
+	Polish=Profil gracza {player};
+	}
+
+[Edit Profile]
+	{
+	Polish=Edytuj profil;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Polish=Zmieniono stronę.;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Polish=Nie udało się zmienić strony.;
+	}
+
+[Profile updated successfully.]
+	{
+	Polish=Zaktualizowano profil.;
+	}
+
+[Profile could not be updated.]
+	{
+	Polish=Nie udało się zaktualizować profilu.;
+	}
+
+[Registration updated successfully.]
+	{
+	Polish=Zaktualizowano rejestrację.;
+	}
+
+[Registration could not be updated.]
+	{
+	Polish=Nie udało się zaktualizować rejestracji.;
+	}
+
+[Try again later.]
+	{
+	Polish=Spróbuj później.;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Polish=Zmiana strony kosztuje jedną rangę. Naciśnij OK, by kontynuować.;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Polish=Należysz do rodu. Dopóki w nim jesteś, nie możesz zmienić strony. Aby opuścić ród, naciśnij OK.;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Polish=Opuszczasz swój ród. Naciśnij OK, by potwierdzić.;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Polish=Gratulacje, daleko cię zaniosło! Tylko że ta część nie jest jeszcze gotowa. Nie martw się, pogadaj z Jeffem — postawi ci kawę;
+	}
+
+[Search News]
+	{
+	Polish=Szukaj w nowościach;
+	}
+
+[Search Ladders]
+	{
+	Polish=Szukaj w rankingach;
+	}
+
+[Help Keyword]
+	{
+	Polish=Szukane hasło pomocy;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Polish=Oczekiwanie na spis treści.;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Polish=Oczekiwanie na spis treści z internetu.;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Polish=Nie udało się wczytać spisu treści.;
+	}
+
+[The page could not be loaded.]
+	{
+	Polish=Nie udało się wczytać strony.;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Polish=Wybierz ród z listy, by zobaczyć szczegóły.;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Polish=Przycisk filtra zawęzi wyszukiwanie.;
+	}
+
+[You must enter a ladder name]
+	{
+	Polish=Podaj nazwę rankingu;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Polish=Nie znaleziono hasła: {word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Polish=Od twojej ostatniej wizyty;
+	}
+
+[begun anew since your last]
+	{
+	Polish=Krucjaty Darienu zaczęły;
+	}
+
+[visit. Click this button to]
+	{
+	Polish=się od nowa. Kliknij tutaj,;
+	}
+
+[see what you missed.]
+	{
+	Polish=by nadrobić zaległości.;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Polish=To terytorium jest sporne. Tylko na takich;
+	}
+
+[only place where battles may be fought.]
+	{
+	Polish=można toczyć bitwy. Twoje zwycięstwa;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Polish=i porażki decydują o tym, kto będzie;
+	}
+
+[control of this land. Right click on the]
+	{
+	Polish=władał tą ziemią. Kliknij terytorium;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Polish=prawym przyciskiem, by tu walczyć.;
+	}
+
+[cycle through additional information]
+	{
+	Polish=Klawisz ~ pokazuje po kolei dodatkowe;
+	}
+
+[about the territories.]
+	{
+	Polish=informacje o terytoriach.;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Polish=To terytorium nie jest sporne. Dziś nie;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Polish=można tu walczyć. Zielone i niebieskie;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Polish=ziemie należą do Zakonu Honoru,;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Polish=a brązowe i beżowe;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Polish=do Rady Terroru.;
+	}
+
+[This gives additional information about the contested]
+	{
+	Polish=Tu znajdziesz więcej informacji o wybranym spornym;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Polish=terytorium. Skala na dole pokazuje, jak niewiele;
+	}
+
+[measures how close the territory is from being]
+	{
+	Polish=brakuje, by zdobył je Honor (kolor zielony);
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Polish=albo Terror (kolor brązowy).;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Polish=Krucjaty nie są dostępne w tej wersji.;
+	}
+
+[Land]
+	{
+	Polish=Ląd;
+	}
+
+[Coastal]
+	{
+	Polish=Wybrzeże;
+	}
+
+[Enter Territory]
+	{
+	Polish=Wejdź na terytorium;
+	}
+
+[Details]
+	{
+	Polish=Szczegóły;
+	}
+
+[Go to Battles]
+	{
+	Polish=Do bitew;
+	}
+
+[Contested]
+	{
+	Polish=Sporne;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Polish=Przewagę ma {side} ( {lead} / {all} );
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Polish=Sporne: {days} d {hours} godz. {minutes} min;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Polish=dni: {days}, godziny: {hours}, minuty: {minutes};
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Polish=Terytorium {territory} należy teraz do strony {side}. Najwyższe zaszczyty na tej ziemi ma {holder}.;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Polish=Wojna skończona — zwyciężył Honor.;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Polish=Wojna skończona — zwyciężył Terror.;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Polish=Nie udało się zalogować do Krucjat Darienu. Spróbuj później;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Polish=Nie udało się wylogować z Krucjat. Spróbuj później;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Polish=Uwaga: przy logowaniu do Krucjat okazało się, że już w nich jesteś;
+	}
+
+[Peace]
+	{
+	Polish=Pokój;
+	}
+
+[Not Today]
+	{
+	Polish=Nie dziś;
+	}
+
+[Not in Darien]
+	{
+	Polish=Nie w Darienie;
+	}
+
+[Darien]
+	{
+	Polish=Darien;
+	}
+
+[Darien is at War]
+	{
+	Polish=Darien w ogniu wojny;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Polish=Linie frontu wytyczone;
+	}
+
+[Sir, News from the East...]
+	{
+	Polish=Panie, wieści ze wschodu...;
+	}
+
+[The Dead Walk]
+	{
+	Polish=Martwi powstali;
+	}
+
+[My Lord, they are Coming]
+	{
+	Polish=Mój panie, nadchodzą;
+	}
+
+[They are Here]
+	{
+	Polish=Są tutaj;
+	}
+
+[The end will come...]
+	{
+	Polish=Koniec nadejdzie...;
+	}
+
+[Choose your side wisely]
+	{
+	Polish=Mądrze wybierz stronę;
+	}
+
+[Welcome to the]
+	{
+	Polish=Zaczynają się;
+	}
+
+[Silence]
+	{
+	Polish=Cisza;
+	}
+
+[The War is Over]
+	{
+	Polish=Wojna skończona;
+	}
+
+[The Order of Honor]
+	{
+	Polish=Zakon Honoru;
+	}
+
+[Lies in Ruins!]
+	{
+	Polish=Legł w gruzach!;
+	}
+
+[The Council of Terror]
+	{
+	Polish=Rada Terroru;
+	}
+
+[Reigns Supreme]
+	{
+	Polish=Włada niepodzielnie;
+	}
+
+[Has been Crushed!]
+	{
+	Polish=Rozgromiona!;
+	}
+
+[Downloading {file}...]
+	{
+	Polish=Pobieranie {file}...;
+	}
+
+[No replay is available for this war.]
+	{
+	Polish=Z tej wojny nie ma powtórki.;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Polish=Błąd HTTP: spróbuj później;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Polish=Pulpit;
+	}
+
+[Custom]
+	{
+	Polish=Własny;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Polish=Darmowa gra przez internet w Boneyards. Myślisz, że dobrze grasz? Udowodnij to.;
+	}
+
+[A game is already open.]
+	{
+	Polish=Gra jest już otwarta.;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Polish=Nie udało się ogłosić gry Kingdoms.;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Polish=Nie udało się poprosić gospodarza o mapę.;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Polish=Nie udało się zamknąć gry Kingdoms dla nowych graczy.;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Polish=Nie udało się potwierdzić ustawień gościa.;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Polish=Nie udało się dołączyć do gry Kingdoms.;
+	}
+
+[Could not open the network connection.]
+	{
+	Polish=Nie udało się otworzyć połączenia sieciowego.;
+	}
+
+[Could not register the local player.]
+	{
+	Polish=Nie udało się zarejestrować lokalnego gracza.;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Polish=Nie udało się ustalić adresu własnego lub gospodarza.;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Polish=Nie udało się wyszukać gier Kingdoms.;
+	}
+
+[Could not send the changed setting.]
+	{
+	Polish=Nie udało się wysłać zmienionego ustawienia.;
+	}
+
+[Could not send the chat line.]
+	{
+	Polish=Nie udało się wysłać wiadomości czatu.;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Polish=Nie udało się wysłać wyniku sprawdzenia plików gry gościa.;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Polish=Nie udało się wysłać ustawień gościa.;
+	}
+
+[Could not send the mission settings.]
+	{
+	Polish=Nie udało się wysłać ustawień misji.;
+	}
+
+[Could not send the player's settings.]
+	{
+	Polish=Nie udało się wysłać ustawień gracza.;
+	}
+
+[Could not send the selected colour.]
+	{
+	Polish=Nie udało się wysłać wybranego koloru.;
+	}
+
+[Could not send the selected map.]
+	{
+	Polish=Nie udało się wysłać wybranej mapy.;
+	}
+
+[Could not send the selected side.]
+	{
+	Polish=Nie udało się wysłać wybranej strony.;
+	}
+
+[Could not send the selected team.]
+	{
+	Polish=Nie udało się wysłać wybranej drużyny.;
+	}
+
+[Could not send the unit limit.]
+	{
+	Polish=Nie udało się wysłać największej liczby jednostek.;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Polish=Nie udało się wysłać danych jednostek tego komputera.;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Polish=Nie udało się powiadomić graczy, kogo wyrzucono z pokoju.;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Polish=Nie udało się wymienić nazw wybranych jednostek.;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Polish=Nie udało się wymienić danych jednostek.;
+	}
+
+[Invalid network unit name.]
+	{
+	Polish=Nieprawidłowa nazwa sieciowa jednostki.;
+	}
+
+[Invalid team selection.]
+	{
+	Polish=Nieprawidłowy wybór drużyny.;
+	}
+
+[Missing starting commander.]
+	{
+	Polish=Brak początkowego monarchy.;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Polish=Brak listy jednostek dla tej misji.;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Polish=Tylko gospodarz może zmieniać ustawienia przed grą.;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Polish=Tylko gospodarz może wybrać mapę przed grą.;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Polish=Tylko gospodarz może ustalić największą liczbę jednostek przed grą.;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Polish=Gotowość może zmienić tylko gość, który zajął miejsce.;
+	}
+
+[The battle room was not kept.]
+	{
+	Polish=Pokój bitwy nie został zachowany.;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Polish=Hasło gry ma więcej niż 15 znaków.;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Polish=Gospodarz nie zdołał rozpocząć uruchomionej bitwy.;
+	}
+
+[The host did not send the map.]
+	{
+	Polish=Gospodarz nie wysłał mapy.;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Polish=Gospodarz ma oryginalną grę, a ta nie obsługuje profili modów.;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Polish=Gospodarz wyrzucił tego gracza z pokoju bitwy.;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Polish=Gospodarz zaczął, zanim dotarły jego mod, profil i mutatory.;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Polish=Lista mutatorów gospodarza nie dotarła w całości.;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Polish=Nie udało się wysłać ostatnich danych wczytywania.;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Polish=Nazwa mapy uruchomienia jest za długa dla pokoju.;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Polish=Nazwy uruchomienia są za długie dla pokoju.;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Polish=Hasło uruchomienia jest za długie dla pokoju.;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Polish=Zasady uruchomienia dotarły po otwarciu pokoju.;
+	}
+
+[The network match did not finish loading.]
+	{
+	Polish=Gra sieciowa nie wczytała się do końca.;
+	}
+
+[The network mission is not selected.]
+	{
+	Polish=Nie wybrano misji sieciowej.;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Polish=Drugi gracz Kingdoms nie zaczął wczytywania.;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Polish=Drugi gracz ma oryginalną grę, a ta nie obsługuje profili modów.;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Polish=Drugi gracz ma oryginalną grę, a ta nie obsługuje mutatorów.;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Polish=Nie udało się postawić monarchy drugiego gracza.;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Polish=Imię gracza ma więcej niż 12 znaków.;
+	}
+
+[The players selected different unit files.]
+	{
+	Polish=Gracze wybrali różne pliki jednostek.;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Polish=Nagranie dostanie nazwę od daty, godziny i mapy.;
+	}
+
+[The recording will be named {name}.]
+	{
+	Polish=Nagranie dostanie nazwę {name}.;
+	}
+
+[The room has no such setting.]
+	{
+	Polish=W pokoju nie ma takiego ustawienia.;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Polish=Wybrana mapa nie jest dostępna w tym pokoju.;
+	}
+
+[There is no chat line to send.]
+	{
+	Polish=Nie ma wiadomości czatu do wysłania.;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Polish=W pokoju bitwy nie ma drugiego gracza.;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Polish=Ta gra jest nagrywana jako {name}.;
+	}
+
+[This game is not being recorded.]
+	{
+	Polish=Ta gra nie jest nagrywana.;
+	}
+
+[This installation has no online battle room.]
+	{
+	Polish=Ta instalacja nie ma sieciowego pokoju bitwy.;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Polish=Nie udało się wysłać modu, profilu lub mutatorów tego komputera.;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Polish=Minął czas oczekiwania na mapę gospodarza.;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Polish=Minął czas oczekiwania na drugiego gracza Kingdoms.;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Polish=Minął czas oczekiwania na dane jednostek drugiego gracza.;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Polish=Minął czas oczekiwania na listę jednostek drugiego gracza.;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Polish=N;
 	}

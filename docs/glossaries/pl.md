@@ -783,3 +783,30 @@ the player's gender (`gotów`, `przegrałeś`).
   are machines), Losses Straty. A seat's Empty is Puste, Blocked Zablok.; the
   doors are Otwarte and Zamknięte.
 - **Chapter** is Rozdział, divided R and OZDZIAŁ.
+- **Narrow captions:** Ready is OK, Side Strona, Optional Opcjonalne. A unit's
+  name is drawn whole, however long it is.
+- **The War Room:** ty, as in the briefings. A frequency and a chat room are
+  zgromadzenie, a planet or an area is kraina. Whisper szept (szepnąć),
+  Whisper Lock przypnij szept, Mute wycisz, Boot wyrzuć, crest herb, rank
+  ranga, affiliation strona, ladder ranking. A house's leader is głowa rodu,
+  its champion czempion, Pledge Fealty Złóż przysięgę. Contested is sporne
+  (terytorium), Land Ląd, Coastal Wybrzeże. A user is gracz, at the login
+  console nazwa użytkownika.
+- **MESG_BOX_NO** is the key N, not a word to translate.
+
+## The words of 0.9.13
+
+These serve both games.
+
+- Graphics pack: paczka grafiki, beside paczka map. Shader: shader, shadera.
+- The developer (of the game): twórcy gry, by the developer: od twórców gry.
+- Set up a game: skonfigurować, Locate…: Wskaż…, a copy: kopia, disk image:
+  obraz dysku.
+- The strengths of an effect end in `100% to norma, 200% to najwięcej.`
+- Special weapon: broń specjalna, its button SPECJALNA. HEAL: LECZENIE. The
+  latched keys' labels: napisy zatrzaśniętych klawiszy. Even (a scaled
+  picture): równy.
+- Speech, the language the units speak: Język głosów. Unit speech: Głosy
+  jednostek.
+- Kingdoms is masculine, as Total Annihilation: `Twój Kingdoms został
+  zmieniony`.
