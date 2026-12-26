@@ -193,12 +193,12 @@
 
 [Go]
 	{
-	Bengali=তৈরি;
+	Bengali=ঠিক;
 	}
 
 [_MPGo_]
 	{
-	Bengali=তৈরি;
+	Bengali=ঠিক;
 	}
 
 [LOCALLY_HOSTED_AI]
@@ -2846,7 +2846,7 @@
 
 [Flying Builder]
 	{
-	Bengali=উড়ো কারিগর;
+	Bengali=উড়ন্ত কারিগর;
 	}
 
 [Builder Corpse]
@@ -3161,7 +3161,7 @@
 
 [Giant Boar]
 	{
-	Bengali=বুনো শুয়োর;
+	Bengali=বিশাল শুয়োর;
 	}
 
 [Boar Carcass]
@@ -3196,7 +3196,7 @@
 
 [Joreth of Heldain]
 	{
-	Bengali=জোরেথ;
+	Bengali=হেলডেইনের জোরেথ;
 	}
 
 [Joreth]
@@ -3216,7 +3216,7 @@
 
 [Baron Leimar]
 	{
-	Bengali=লাইমার;
+	Bengali=ব্যারন লাইমার;
 	}
 
 [Leim Corpse]
@@ -3231,7 +3231,7 @@
 
 [Lord Buriash]
 	{
-	Bengali=বুরিয়াশ;
+	Bengali=লর্ড বুরিয়াশ;
 	}
 
 [Lord Buriash Corpse]
@@ -3246,7 +3246,7 @@
 
 [Lordling Dernhest]
 	{
-	Bengali=ডার্নহেস্ট;
+	Bengali=তরুণ লর্ড ডার্নহেস্ট;
 	}
 
 [Dernhest Corpse]
@@ -3301,12 +3301,12 @@
 
 [Nyrian Hunter]
 	{
-	Bengali=নিরি শিকারি;
+	Bengali=নিরীয় শিকারি;
 	}
 
 [Nyrian Corpse]
 	{
-	Bengali=নিরি শিকারির লাশ;
+	Bengali=নিরীয় শিকারির লাশ;
 	}
 
 [Stone Hunter]
@@ -3526,7 +3526,7 @@
 
 [Solan Rixx Flagship]
 	{
-	Bengali=সোলান রিক্স;
+	Bengali=সোলান রিক্সের পতাকাতরী;
 	}
 
 [Stone Solan Rixx]
@@ -3576,7 +3576,7 @@
 
 [Zhonian Tribesman]
 	{
-	Bengali=ঝোন উপজাতি;
+	Bengali=ঝোনীয় উপজাতি যোদ্ধা;
 	}
 
 [Zhonian Corpse]
@@ -3631,17 +3631,17 @@
 
 [Mage Archer]
 	{
-	Bengali=জাদু তিরবাজ;
+	Bengali=জাদু তিরন্দাজ;
 	}
 
 [Mage Archer Corpse]
 	{
-	Bengali=জাদু তিরবাজের লাশ;
+	Bengali=জাদু তিরন্দাজের লাশ;
 	}
 
 [Stone Mage Archer]
 	{
-	Bengali=পাথর হওয়া জাদু তিরবাজ;
+	Bengali=পাথর হওয়া জাদু তিরন্দাজ;
 	}
 
 [Barbarian]
@@ -3686,7 +3686,7 @@
 
 [Gold Dragon]
 	{
-	Bengali=সোনা ড্রাগন;
+	Bengali=সোনালি ড্রাগন;
 	}
 
 [Dragon Carcass]
@@ -3696,7 +3696,7 @@
 
 [Stone Gold Dragon]
 	{
-	Bengali=পাথর হওয়া সোনা ড্রাগন;
+	Bengali=পাথর হওয়া সোনালি ড্রাগন;
 	}
 
 [Spyhawk]
@@ -3761,7 +3761,7 @@
 
 [Divine Lodestone]
 	{
-	Bengali=দিব্য পাথর;
+	Bengali=দিব্য মানাপাথর;
 	}
 
 [Gate]
@@ -3886,7 +3886,7 @@
 
 [Skeleton Archer]
 	{
-	Bengali=কঙ্কালসেনা;
+	Bengali=কঙ্কাল তিরন্দাজ;
 	}
 
 [Bones]
@@ -3931,7 +3931,7 @@
 
 [Caged Demon]
 	{
-	Bengali=বন্দি দানব;
+	Bengali=খাঁচাবন্দি দানব;
 	}
 
 [Cabal]
@@ -3966,17 +3966,17 @@
 
 [Fire Demon]
 	{
-	Bengali=আগুন দানব;
+	Bengali=আগুনের দানব;
 	}
 
 [Fire Demon Carcass]
 	{
-	Bengali=আগুন দানবের লাশ;
+	Bengali=আগুনের দানবের লাশ;
 	}
 
 [Stone Fire Demon]
 	{
-	Bengali=পাথর হওয়া আগুন দানব;
+	Bengali=পাথর হওয়া আগুনের দানব;
 	}
 
 [Gargoyle]
@@ -3996,12 +3996,12 @@
 
 [Spawn of Belial]
 	{
-	Bengali=নরকজাত;
+	Bengali=বেলিয়ালের সন্তান;
 	}
 
 [Spawn Corpse]
 	{
-	Bengali=নরকজাতের লাশ;
+	Bengali=বেলিয়ালের সন্তানের লাশ;
 	}
 
 [Sky Knight]
@@ -4036,7 +4036,7 @@
 
 [Fire Mage]
 	{
-	Bengali=আগুন জাদুকর;
+	Bengali=আগুনের জাদুকর;
 	}
 
 [Mage Carcass]
@@ -4046,7 +4046,7 @@
 
 [Stone Fire Mage]
 	{
-	Bengali=পাথর হওয়া আগুন জাদুকর;
+	Bengali=পাথর হওয়া আগুনের জাদুকর;
 	}
 
 [Mind Mage]
@@ -4106,17 +4106,17 @@
 
 [Fire Spout]
 	{
-	Bengali=অগ্নিমুখ;
+	Bengali=অগ্নিবর্ষক;
 	}
 
 [Fire Spout Carcass]
 	{
-	Bengali=অগ্নিমুখের লাশ;
+	Bengali=অগ্নিবর্ষকের লাশ;
 	}
 
 [Stone Fire Spout]
 	{
-	Bengali=পাথর হওয়া অগ্নিমুখ;
+	Bengali=পাথর হওয়া অগ্নিবর্ষক;
 	}
 
 [Dark Mason]
@@ -4271,12 +4271,12 @@
 
 [Angel of Lihr]
 	{
-	Bengali=লিরের দূত;
+	Bengali=লিরের দেবদূত;
 	}
 
 [Angel of Lihr Corpse]
 	{
-	Bengali=লিরের দূতের লাশ;
+	Bengali=লিরের দেবদূতের লাশ;
 	}
 
 [Harpoon Ship]
@@ -4426,7 +4426,7 @@
 
 [Trebuchet Ship]
 	{
-	Bengali=গোলাতরী;
+	Bengali=ট্রেবুশেট তরী;
 	}
 
 [Basilisk]
@@ -4921,7 +4921,7 @@
 
 [Giant Barracuda]
 	{
-	Bengali=ব্যারাকুডা;
+	Bengali=বিশাল ব্যারাকুডা;
 	}
 
 [Barracuda Carcass]
@@ -4936,12 +4936,12 @@
 
 [Trapdoor Spider]
 	{
-	Bengali=ফাঁদ মাকড়;
+	Bengali=ফাঁদ মাকড়সা;
 	}
 
 [Spider Carcass]
 	{
-	Bengali=মরা মাকড়;
+	Bengali=মরা মাকড়সা;
 	}
 
 [Swamp Beast]
@@ -4961,12 +4961,12 @@
 
 [Spirit Wolf]
 	{
-	Bengali=ভূত নেকড়ে;
+	Bengali=প্রেত নেকড়ে;
 	}
 
 [Stone Spirit Wolf]
 	{
-	Bengali=পাথর হওয়া ভূত নেকড়ে;
+	Bengali=পাথর হওয়া প্রেত নেকড়ে;
 	}
 
 [Risen Wolf]
@@ -5051,7 +5051,7 @@
 
 [Aerial Juggernaut]
 	{
-	Bengali=আকাশ দৈত্য;
+	Bengali=উড়ন্ত মহাদৈত্য;
 	}
 
 [anti-air arrows]
@@ -5086,7 +5086,7 @@
 
 [Chief Engineer]
 	{
-	Bengali=প্রকৌশলী;
+	Bengali=প্রধান প্রকৌশলী;
 	}
 
 [Taser]
@@ -5126,7 +5126,7 @@
 
 [Fire Wagon]
 	{
-	Bengali=আগুনগাড়ি;
+	Bengali=আগুনের গাড়ি;
 	}
 
 [Real fire]
@@ -5136,12 +5136,12 @@
 
 [Gatling Crossbow]
 	{
-	Bengali=চক্র ক্রসবো;
+	Bengali=গ্যাটলিং ক্রসবো;
 	}
 
 [Ghost of Garacaius]
 	{
-	Bengali=গারাকায়াস;
+	Bengali=গারাকায়াসের ভূত;
 	}
 
 [Supernatural Staff]
@@ -5166,7 +5166,7 @@
 
 [Mana Refinery]
 	{
-	Bengali=মানাশোধক;
+	Bengali=মানা শোধনাগার;
 	}
 
 [Mana Amplifier]
@@ -5191,7 +5191,7 @@
 
 [Prismatic Mirror]
 	{
-	Bengali=প্রিজম আরশি;
+	Bengali=প্রিজমের আয়না;
 	}
 
 [Lightbeam]
@@ -5341,7 +5341,7 @@
 
 [Cult of Lokken Ship]
 	{
-	Bengali=লকেনের তরী;
+	Bengali=লকেনের উপাসকদের তরী;
 	}
 
 [Fire Ball of Gloom]
@@ -5371,7 +5371,7 @@
 
 [Kamikaze Rat]
 	{
-	Bengali=বোমা ইঁদুর;
+	Bengali=আত্মঘাতী ইঁদুর;
 	}
 
 [Bite]
@@ -5988,7 +5988,7 @@
 
 [Temple of Belial]
 	{
-	Bengali=কালো মন্দির;
+	Bengali=বেলিয়ালের মন্দির;
 	}
 
 [Tent]
@@ -6038,7 +6038,7 @@
 
 [Frozen Mage Archer]
 	{
-	Bengali=জমে যাওয়া জাদু তিরবাজ;
+	Bengali=জমে যাওয়া জাদু তিরন্দাজ;
 	}
 
 [Frozen Barbarian]
@@ -6093,17 +6093,17 @@
 
 [Stone Chief Engineer]
 	{
-	Bengali=পাথর হওয়া প্রকৌশলী;
+	Bengali=পাথর হওয়া প্রধান প্রকৌশলী;
 	}
 
 [Frozen Fire Wagon]
 	{
-	Bengali=জমে যাওয়া আগুনগাড়ি;
+	Bengali=জমে যাওয়া আগুনের গাড়ি;
 	}
 
 [Stone Fire Wagon]
 	{
-	Bengali=পাথর হওয়া আগুনগাড়ি;
+	Bengali=পাথর হওয়া আগুনের গাড়ি;
 	}
 
 [Frozen Mechanic]
@@ -6253,7 +6253,7 @@
 
 [Frozen Fire Demon]
 	{
-	Bengali=জমে যাওয়া আগুন দানব;
+	Bengali=জমে যাওয়া আগুনের দানব;
 	}
 
 [Stone Dark Hand]
@@ -6263,12 +6263,12 @@
 
 [Frozen Kamikaze Rat]
 	{
-	Bengali=জমে যাওয়া বোমা ইঁদুর;
+	Bengali=জমে যাওয়া আত্মঘাতী ইঁদুর;
 	}
 
 [Stone Kamikaze Rat]
 	{
-	Bengali=পাথর হওয়া বোমা ইঁদুর;
+	Bengali=পাথর হওয়া আত্মঘাতী ইঁদুর;
 	}
 
 [Frozen Lich]
@@ -6278,7 +6278,7 @@
 
 [Frozen Fire Mage]
 	{
-	Bengali=জমে যাওয়া আগুন জাদুকর;
+	Bengali=জমে যাওয়া আগুনের জাদুকর;
 	}
 
 [Frozen Mind Mage]
@@ -6288,7 +6288,7 @@
 
 [Frozen Fire Spout]
 	{
-	Bengali=জমে যাওয়া অগ্নিমুখ;
+	Bengali=জমে যাওয়া অগ্নিবর্ষক;
 	}
 
 [Frozen Dark Mason]
@@ -6393,7 +6393,7 @@
 
 [Frozen Spirit Wolf]
 	{
-	Bengali=জমে যাওয়া ভূত নেকড়ে;
+	Bengali=জমে যাওয়া প্রেত নেকড়ে;
 	}
 
 [Stone Tribal Wolf]
@@ -6458,7 +6458,7 @@
 
 [Chief Engineer Corpse]
 	{
-	Bengali=প্রকৌশলীর লাশ;
+	Bengali=প্রধান প্রকৌশলীর লাশ;
 	}
 
 [Mechanic Corpse]
@@ -7425,7 +7425,7 @@
 
 [Map Type:]
 	{
-	Bengali=ম্যাপ:;
+	Bengali=ধরন:;
 	}
 
 [Darien History]
@@ -9400,6 +9400,11 @@
 	Bengali=10 x 10, 4 খেলোয়াড়, 32 MB;
 	}
 
+[berms of glyn]
+	{
+	Bengali=গ্লিনের বাঁধ;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Bengali=10 x 10, 4 খেলোয়াড়, 32 MB;
@@ -9500,9 +9505,19 @@
 	Bengali=8 x 9, 2-4 খেলোয়াড়, 32 MB;
 	}
 
+[icy peaks]
+	{
+	Bengali=বরফের চূড়া;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Bengali=14 x 14, 2-8 খেলোয়াড়, 64 MB;
+	}
+
+[kingmaker isle]
+	{
+	Bengali=রাজা গড়ার দ্বীপ;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Bengali=12 x 14, 2-4 খেলোয়াড়, 32 MB;
 	}
 
+[signal pointe]
+	{
+	Bengali=সংকেত অন্তরীপ;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Bengali=14 x 12, 2-5 খেলোয়াড়, 32 MB;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Bengali=18 x 4, 2 খেলোয়াড়, 32 MB;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Bengali=দুই খেলোয়াড়;
+	}
+
+[Three Player]
+	{
+	Bengali=তিন খেলোয়াড়;
+	}
+
+[Clash of Nations]
+	{
+	Bengali=জাতিদের সংঘর্ষ;
+	}
+
+[Duel]
+	{
+	Bengali=দ্বন্দ্বযুদ্ধ;
+	}
+
+[Winner Takes All]
+	{
+	Bengali=বিজয়ী পাবে সব;
+	}
+
+[About You ...]
+	{
+	Bengali=তোমার কথা ...;
+	}
+
+[Ladder Standings]
+	{
+	Bengali=মর্যাদাক্রমে অবস্থান;
+	}
+
+[Your Profile]
+	{
+	Bengali=তোমার প্রোফাইল;
+	}
+
+[Winner Take All]
+	{
+	Bengali=বিজয়ী পাবে সব;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Bengali=দারিয়েনের ম্যাপে 's' চাপো, পস্তাবে না!;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Bengali=দারিয়েনের ম্যাপে '~' চাপলে ম্যাপের অন্য তথ্যগুলো একে একে আসে;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Bengali=চলন্ত লেখার শব্দে বিরক্ত? "+marqueesound" লিখে সেটা চালু বা বন্ধ করো;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Bengali=সবার উপরে কে? চ্যাটে "+sortpeoplebyrank" লেখো;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Bengali=পরামর্শ: লোকজনের তালিকায় ডান ক্লিকের মেনু থেকে কাউকে নীরব করতে পারো;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Bengali=পরামর্শ: ঝটপট ফিসফিস করতে "+w <user>" লেখো;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Bengali=মাউস কি তোমার কাছে ধীর লাগে? চটপট কাজের জন্য CTRL-Enter চাপো;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Bengali=পরামর্শ: সংযোগের ঝামেলা কমাতে সবচেয়ে কাছের সার্ভারে লগইন করো;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Bengali=কাউকে পাচ্ছ না? খোঁজো বা ডাক পাঠাও;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Bengali=জীবন সহজ করো, ডান ক্লিকের মেনু ব্যবহার করো;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Bengali=Kingdoms-এ হাত পাকাও: চোখ বেঁধে অভ্যাস করো;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Bengali=পরামর্শ: আরও জানতে আমাকে ক্লিক করো;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Bengali=জীবন সহজ করো, প্যানেল বদলাতে CTRL 1-4 চাপো;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Bengali=লোকজনকে খুঁজে তাদের লড়াইয়ে যোগ দাও। আমরা তোমার অপেক্ষায়;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Bengali=মর্যাদা বাড়ে কীভাবে? সাহায্য দেখো;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Bengali=প্রোফাইল দেখো। প্রোফাইল বদলাও। সবই আর তার চেয়েও বেশি আছে “খবর আর তথ্য”-এ;
+	}
+
+[Disco is down, but not out]
+	{
+	Bengali=ডিস্কো পড়ে গেছে, তবে হারেনি;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Bengali=পরামর্শ: দেখার আগে সবসময় লাফ দাও;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Bengali=বিশ্বাস করো বা না করো, আসর তুমিও বদলাতে পারো;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Bengali=টাটকা সব খবর “খবর আর তথ্য”-এ;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Bengali=পাথর দৈত্য আর সোনালি ড্রাগনের গল্পটা শুনেছ? সাহায্য দেখো;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Bengali=আপডেট খোঁজা হচ্ছে...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Bengali=boneyards.hpi: যাচাই শুরু (ফাইলের মাপ: 460225);
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Bengali=boneyards2.hpi: যাচাই শুরু (ফাইলের মাপ: 48535);
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Bengali=Jersey.hpi: যাচাই শুরু (ফাইলের মাপ: 67469);
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Bengali=V2Rocket.hpi: যাচাই শুরু (ফাইলের মাপ: 486289);
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Bengali=V3Rocket.hpi: যাচাই শুরু (ফাইলের মাপ: 2735599);
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Bengali=meta.hpi: যাচাই শুরু (ফাইলের মাপ: 2105720);
+	}
+
+[Update sequence complete]
+	{
+	Bengali=আপডেট শেষ;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Bengali=Boneyards-এ স্বাগতম।;
+	}
+
+[Enter your username and]
+	{
+	Bengali=খেলোয়াড়ের নাম আর;
+	}
+
+[password, or press the]
+	{
+	Bengali=পাসওয়ার্ড লেখো, নয়তো;
+	}
+
+[Register button at the]
+	{
+	Bengali=নিবন্ধনের জন্য উপরে ডান;
+	}
+
+[upper right corner to]
+	{
+	Bengali=কোণের “নিবন্ধন করো”;
+	}
+
+[register.]
+	{
+	Bengali=বোতাম চাপো।;
+	}
+
+[If this is your first time]
+	{
+	Bengali=এখানে প্রথমবার এলে;
+	}
+
+[here, press the Register]
+	{
+	Bengali=নিবন্ধনের জন্য উপরে ডান;
+	}
+
+[button at the upper right]
+	{
+	Bengali=কোণের “নিবন্ধন করো”;
+	}
+
+[corner to register.]
+	{
+	Bengali=বোতাম চাপো।;
+	}
+
+[Searching for a Server]
+	{
+	Bengali=সার্ভার খোঁজা হচ্ছে;
+	}
+
+[Server System Found...]
+	{
+	Bengali=সার্ভার পাওয়া গেছে...;
+	}
+
+[Requesting Permission]
+	{
+	Bengali=অনুমতি চাওয়া হচ্ছে;
+	}
+
+[Permission Granted]
+	{
+	Bengali=অনুমতি পাওয়া গেছে;
+	}
+
+[PERMISSION DENIED]
+	{
+	Bengali=অনুমতি মেলেনি;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Bengali=নিবন্ধন করা থাকলে নাম আর পাসওয়ার্ডে ভুল আছে কি না দেখো।;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Bengali=না থাকলে “নিবন্ধন করো” বোতাম চেপে নিবন্ধন করো।;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Bengali=অতিথি লগইন নেই। “নিবন্ধন করো” একটা অ্যাকাউন্ট খোলে।;
+	}
+
+[Type your username and password]
+	{
+	Bengali=খেলোয়াড়ের নাম আর পাসওয়ার্ড লেখো;
+	}
+
+[Signing in...]
+	{
+	Bengali=সাইন ইন হচ্ছে...;
+	}
+
+[Contacting Central Command]
+	{
+	Bengali=কেন্দ্রীয় কমান্ডে যোগাযোগ;
+	}
+
+[Contact Established]
+	{
+	Bengali=যোগাযোগ হয়েছে;
+	}
+
+[Verifying Clearance]
+	{
+	Bengali=অনুমতি যাচাই হচ্ছে;
+	}
+
+[Transimision aborted by request.]
+	{
+	Bengali=অনুরোধে পাঠানো বন্ধ করা হয়েছে।;
+	}
+
+[Server Not responding]
+	{
+	Bengali=সার্ভার সাড়া দিচ্ছে না;
+	}
+
+[Try a different server or come back later]
+	{
+	Bengali=অন্য সার্ভার চেষ্টা করো বা পরে এসো;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Bengali=তোমার নথি পাওয়া যায়নি, লগইন বাতিল;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Bengali=Boneyards-এ লগইন হয়নি, পরে আবার চেষ্টা করো।;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Bengali=এই নাম চলে না (অক্ষর, সংখ্যা আর আন্ডারস্কোর চলে)।;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Bengali=এই (অতিথি) নাম অন্য একজন ব্যবহার করছে, আরেকটা বেছে নাও।;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Bengali=এই নামের সঙ্গে পাসওয়ার্ডটা মেলে না।  লেখা দেখে নিয়ে আবার চেষ্টা করো।;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Bengali=এই নামের সঙ্গে পাসওয়ার্ডটা মেলে না।  লেখা দেখে নিয়ে আবার চেষ্টা করো। ভুলে গেছ? নতুন করে বসাও এখানে: coreprime.net/forgot;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Bengali=এই (নিবন্ধিত) নামে একজন আগে থেকেই লগইন করে আছে।;
+	}
+
+[The registered username provided was not found.]
+	{
+	Bengali=এই নামে কোনো নিবন্ধন মেলেনি।;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Bengali=অতিথি লগইন এখন বন্ধ।;
+	}
+
+[Please choose another username and try again.]
+	{
+	Bengali=অন্য একটা নাম বেছে আবার চেষ্টা করো।;
+	}
+
+[Open this page in your browser]
+	{
+	Bengali=এই পাতা তোমার ব্রাউজারে খোলো;
+	}
+
+[Register here for the]
+	{
+	Bengali=Boneyards-এর জন্য এখানে;
+	}
+
+[Boneyards. If you've already]
+	{
+	Bengali=নিবন্ধন করো। আগে যদি;
+	}
+
+[registered for TA97 you]
+	{
+	Bengali=TA97-এ নিবন্ধন করে থাকো,;
+	}
+
+[may register with the same]
+	{
+	Bengali=সেই একই নাম আর পাসওয়ার্ডে;
+	}
+
+[username and password.]
+	{
+	Bengali=এখানেও নিবন্ধন করতে পারো।;
+	}
+
+[Submitting Registration Request]
+	{
+	Bengali=নিবন্ধনের অনুরোধ যাচ্ছে;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Bengali=ওয়েবে নাম লেখাও;
+	}
+
+[Scan the code, or open]
+	{
+	Bengali=কোডটা স্ক্যান করো, অথবা;
+	}
+
+[the address in a browser]
+	{
+	Bengali=ঠিকানাটা ব্রাউজারে খোলো;
+	}
+
+[Then log in here]
+	{
+	Bengali=তারপর নতুন নামে;
+	}
+
+[with your new name]
+	{
+	Bengali=এখানে লগইন করো;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Bengali=CD কী লাগবে না;
+	}
+
+[No proof of ownership is asked]
+	{
+	Bengali=মালিকানার প্রমাণ চাওয়া হয় না;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Bengali=নিবন্ধনের জন্য স্ক্যান করো;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Bengali=Core Prime-এর সব সার্ভারের জন্য একটাই ঠিকানা।;
+	}
+
+[IN-GAME FORM]
+	{
+	Bengali=গেমের ভেতরের ফর্ম;
+	}
+
+[Back to login]
+	{
+	Bengali=লগইনে ফেরো;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Bengali=তোমার পাসওয়ার্ড কখনো খোলা যায় না, যায় শুধু তার সংক্ষেপ।;
+	}
+
+[Ready to enlist.]
+	{
+	Bengali=নিবন্ধনের জন্য তৈরি।;
+	}
+
+[Enter a name.]
+	{
+	Bengali=একটা নাম লেখো।;
+	}
+
+[The passwords do not match.]
+	{
+	Bengali=পাসওয়ার্ড দুটো মেলে না।;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Bengali=পাসওয়ার্ডে ঊর্ধ্বকমা থাকতে পারে না।;
+	}
+
+[Enter a password.]
+	{
+	Bengali=একটা পাসওয়ার্ড লেখো।;
+	}
+
+[Enter an e-mail address.]
+	{
+	Bengali=একটা ইমেইল ঠিকানা লেখো।;
+	}
+
+[This server does not take]
+	{
+	Bengali=এই সার্ভার এখনো গেম থেকে;
+	}
+
+[registrations from the game yet.]
+	{
+	Bengali=নিবন্ধন নেয় না।;
+	}
+
+[Please use the web page.]
+	{
+	Bengali=ওয়েব পাতা ব্যবহার করো।;
+	}
+
+[That name is taken.]
+	{
+	Bengali=এই নাম নেওয়া হয়ে গেছে।;
+	}
+
+[Please choose another.]
+	{
+	Bengali=অন্য একটা বেছে নাও।;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Bengali=যুদ্ধকক্ষ খোলা যায়নি।;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Bengali=যুদ্ধকক্ষে যুক্ত হওয়া যায়নি। অন্য প্রোগ্রাম বন্ধ করে আবার চেষ্টা করো।;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Bengali=যুদ্ধকক্ষ চালু করা যায়নি। অন্য প্রোগ্রাম বন্ধ করে আবার চেষ্টা করো।;
+	}
+
+[An unexpected network]
+	{
+	Bengali=নেটওয়ার্কের সংযোগ;
+	}
+
+[disconnect has occurred.]
+	{
+	Bengali=হঠাৎ কেটে গেছে।;
+	}
+
+[Unable to connect to]
+	{
+	Bengali=সংযোগ করা যায়নি:;
+	}
+
+[login server.]
+	{
+	Bengali=লগইন সার্ভার।;
+	}
+
+[Boneyards server.]
+	{
+	Bengali=Boneyards সার্ভার।;
+	}
+
+[Please try again later.]
+	{
+	Bengali=পরে আবার চেষ্টা করো।;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Bengali=<TA Kingdoms Boneyards-এর উন্মুক্ত বিটায় স্বাগতম। আটকে গেলে পর্দার নিচে ডান কোণের সাহায্য দেখো।>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Bengali=<দারিয়েনের ক্রুসেডে স্বাগতম।>;
+	}
+
+[War Room: {gathering}]
+	{
+	Bengali=যুদ্ধকক্ষ: {gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Bengali=<যে আসরে ঢুকেছ: {gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Bengali=<আসরে আবার ঢোকা যায়নি। চ্যাট আপাতত বন্ধ>;
+	}
+
+[<Game: {text}>]
+	{
+	Bengali=<গেম: {text}>;
+	}
+
+[<Whispered>]
+	{
+	Bengali=<ফিসফিস>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Bengali=<তুমি {player}-কে ফিসফিস করে বলেছ> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Bengali=<তুমি {player}-কে ডাক পাঠিয়েছ> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Bengali=<ডাকের জবাব দাও>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Bengali=<লোকজনের তালিকা নাম অনুযায়ী সাজানো হচ্ছে>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Bengali=<লোকজনের তালিকা মর্যাদা অনুযায়ী সাজানো হচ্ছে>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Bengali=<লোকজনের তালিকা যুক্ত থাকার সময় অনুযায়ী সাজানো হচ্ছে>;
+	}
+
+[No Battles]
+	{
+	Bengali=যুদ্ধ নেই;
+	}
+
+[{count} Battle]
+	{
+	Bengali={count}টি যুদ্ধ;
+	}
+
+[{count} Battles]
+	{
+	Bengali={count}টি যুদ্ধ;
+	}
+
+[View Profile]
+	{
+	Bengali=প্রোফাইল দেখো;
+	}
+
+[Whisper Lock]
+	{
+	Bengali=ফিসফিস আটকাও;
+	}
+
+[Whisper UnLock]
+	{
+	Bengali=ফিসফিসের আটক খোলো;
+	}
+
+[Mute User]
+	{
+	Bengali=নীরব করো;
+	}
+
+[Un-Mute User]
+	{
+	Bengali=আবার কথা শোনো;
+	}
+
+[Invite into House]
+	{
+	Bengali=বংশে আমন্ত্রণ জানাও;
+	}
+
+[View Gathering]
+	{
+	Bengali=আসর দেখো;
+	}
+
+[Enter Gathering]
+	{
+	Bengali=আসরে ঢোকো;
+	}
+
+[Hide Gathering]
+	{
+	Bengali=আসর লুকাও;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Bengali=আসরে ঢোকা যায়নি।;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Bengali=আগের আসরে ফেরা হচ্ছে।;
+	}
+
+[Returning to default gathering.]
+	{
+	Bengali=ডিফল্ট আসরে ফেরা হচ্ছে।;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Bengali=Boneyards-এ এখন খুব ভিড়।;
+	}
+
+[Please try again, later.]
+	{
+	Bengali=পরে আবার চেষ্টা করো।;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Bengali=অন্য সার্ভারে যাওয়া এই বিল্ডে নেই।;
+	}
+
+[The gathering could not be created.]
+	{
+	Bengali=আসর গড়া যায়নি।;
+	}
+
+[Persistent]
+	{
+	Bengali=স্থায়ী;
+	}
+
+[Debriefing]
+	{
+	Bengali=যুদ্ধের পরের;
+	}
+
+[User Created]
+	{
+	Bengali=খেলোয়াড়ের গড়া;
+	}
+
+[Invalid]
+	{
+	Bengali=ভুল;
+	}
+
+[Required]
+	{
+	Bengali=লাগবে;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Bengali=সম্মান আর ত্রাসের মহাযুদ্ধ, দারিয়েনের ক্রুসেড, এবার শুরুর জন্য তৈরি। এসো, নেমে পড়ো!;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Bengali=বংশ (শিগগির আসছে);
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Bengali=ঝটপট খেলা (শিগগির আসছে);
+	}
+
+[Map of Darien]
+	{
+	Bengali=দারিয়েনের ম্যাপ;
+	}
+
+[Entered '{gathering}']
+	{
+	Bengali=যে আসরে ঢুকেছ: '{gathering}';
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Bengali=আসরে ঢোকা যায়নি: '{gathering}';
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Bengali=আসরে ঢোকা যায়নি: '{gathering}' - ডিফল্ট আসরে চেষ্টা হচ্ছে;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Bengali=আসরে ঢোকা যায়নি: '{gathering}' - আসরটা আর নেই;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Bengali=এই গ্রহের চ্যাটে ঢোকা যায়নি। অন্য গ্রহ চেষ্টা করো।;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Bengali=নতুন আসর গড়া যায়নি;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Bengali=ফিসফিসের আটক খোলা হয়েছে;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Bengali=ফিসফিস আটকানো হয়েছে এর সঙ্গে: '{player}';
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Bengali=ফিসফিস হয়নি - বার্তা যায়নি;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Bengali=<<<< কমান্ডের তালিকা >>>>>;
+	}
+
+[Show this list:]
+	{
+	Bengali=এই তালিকা দেখাও:;
+	}
+
+[Whisper msg to user:]
+	{
+	Bengali=কাউকে ফিসফিস করে বলো:;
+	}
+
+[Lock whisper on user:]
+	{
+	Bengali=কারো সঙ্গে ফিসফিস আটকাও:;
+	}
+
+[Clear whisper lock:]
+	{
+	Bengali=ফিসফিসের আটক খোলো:;
+	}
+
+[Page msg to user:]
+	{
+	Bengali=কাউকে ডাক পাঠাও:;
+	}
+
+[Muzzle user:]
+	{
+	Bengali=কাউকে নীরব করো:;
+	}
+
+[Stop muzzling user:]
+	{
+	Bengali=আবার কথা শোনো:;
+	}
+
+[Locate user:]
+	{
+	Bengali=কাউকে খোঁজো:;
+	}
+
+[Create frequency:]
+	{
+	Bengali=আসর গড়ো:;
+	}
+
+[Create private frequency:]
+	{
+	Bengali=গোপন আসর গড়ো:;
+	}
+
+[Go to frequency:]
+	{
+	Bengali=আসরে যাও:;
+	}
+
+[Usage:]
+	{
+	Bengali=নিয়ম:;
+	}
+
+[User name too long]
+	{
+	Bengali=খেলোয়াড়ের নাম বেশি লম্বা;
+	}
+
+[Room name too long]
+	{
+	Bengali=আসরের নাম বেশি লম্বা;
+	}
+
+[Room password too long]
+	{
+	Bengali=আসরের পাসওয়ার্ড বেশি লম্বা;
+	}
+
+[Room description too long]
+	{
+	Bengali=আসরের বর্ণনা বেশি লম্বা;
+	}
+
+[Room creation failed]
+	{
+	Bengali=আসর গড়া যায়নি;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Bengali=এই চ্যাটের ঘরে এই নামে কেউ নেই: '{player}'।;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Bengali=এই চ্যাটের এলাকায় এই আসর নেই: '{gathering}'।;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Bengali=এই আসরে পাসওয়ার্ড লাগে: '{gathering}'।;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Bengali=তুমি আগে থেকেই এই আসরে: '{gathering}';
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Bengali=এই আসরে ঢোকার চেষ্টা আগে থেকেই চলছে: '{gathering}';
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Bengali=শুধু নিবন্ধিত খেলোয়াড়রা এটা ব্যবহার করতে পারে।;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Bengali=নিবন্ধন করতে নিবন্ধনের কনসোলে যাও।;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Bengali={player} এখন লগইন করে নেই।;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Bengali={player} এখন চ্যাট করছে। গ্রহ: {area}, আসর: {gathering}।;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Bengali={player} এখন যুদ্ধের তালিকা দেখছে। গ্রহ: {area}।;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Bengali={player} এখন যুদ্ধ করছে। যুদ্ধ: {game}, গ্রহ: {area}।;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Bengali={player} এখন এই সার্ভারে আছে: {server}।;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Bengali={player} নামে কেউ নেই।  বানান দেখে আবার চেষ্টা করো।;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Bengali={player} এখন ম্যাপ, খবর, সাহায্য, মর্যাদাক্রম বা রেকি দেখছে।;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Bengali=খোঁজের ব্যবস্থায় ত্রুটি হয়েছে।  পরে আবার চেষ্টা করো।;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Bengali=খেলোয়াড় বা লড়াই খুঁজতে ঠিক নিচের খোঁজ বোতাম চাপো।;
+	}
+
+[Right click for quick access.]
+	{
+	Bengali=ঝটপট মেনুর জন্য ডান ক্লিক করো।;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Bengali=খেলোয়াড়কে পাওয়া যায়নি: {player}।;
+	}
+
+[Unable to find game: {game}.]
+	{
+	Bengali=লড়াই পাওয়া যায়নি: {game}।;
+	}
+
+[This person is chatting.]
+	{
+	Bengali=এই খেলোয়াড় চ্যাট করছে।;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Bengali=এই খেলোয়াড় দারিয়েনের ক্রুসেডে আছে।;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Bengali=এই খেলোয়াড় দারিয়েনের ক্রুসেডে আছে এবং যুদ্ধ করছে।;
+	}
+
+[This person is engaged in battle.]
+	{
+	Bengali=এই খেলোয়াড় যুদ্ধ করছে।;
+	}
+
+[This person is logged in on another server:]
+	{
+	Bengali=এই খেলোয়াড় অন্য সার্ভারে লগইন করে আছে:;
+	}
+
+[This person is reading news or help.]
+	{
+	Bengali=এই খেলোয়াড় খবর বা সাহায্য পড়ছে।;
+	}
+
+[This person does not exist.]
+	{
+	Bengali=এই নামে কেউ নেই।;
+	}
+
+[This person could not be found.]
+	{
+	Bengali=এই খেলোয়াড়কে পাওয়া যায়নি।;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Bengali=এটা দারিয়েনের ক্রুসেডের যুদ্ধ।;
+	}
+
+[Area: {area}]
+	{
+	Bengali=এলাকা: {area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Bengali=আসর: {gathering};
+	}
+
+[Go to]
+	{
+	Bengali=যাও;
+	}
+
+[Go to Server]
+	{
+	Bengali=সার্ভারে যাও;
+	}
+
+[Page]
+	{
+	Bengali=ডাকো;
+	}
+
+[Page Person]
+	{
+	Bengali=খেলোয়াড়কে ডাকো;
+	}
+
+[Find Battle]
+	{
+	Bengali=যুদ্ধ খোঁজো;
+	}
+
+[View Battle]
+	{
+	Bengali=যুদ্ধ দেখো;
+	}
+
+[Join Battle]
+	{
+	Bengali=যুদ্ধে যোগ দাও;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Bengali=মজার জন্য;
+	}
+
+[Crusades Units Testing]
+	{
+	Bengali=ক্রুসেডের ইউনিট পরীক্ষা;
+	}
+
+[Revised Balance]
+	{
+	Bengali=নতুন ভারসাম্য;
+	}
+
+[Creon Game]
+	{
+	Bengali=ক্রিয়নের লড়াই;
+	}
+
+[Unknown]
+	{
+	Bengali=অজানা;
+	}
+
+[DeathMatch]
+	{
+	Bengali=মৃত্যু পর্যন্ত লড়াই;
+	}
+
+[Game Time: Not Available]
+	{
+	Bengali=লড়াইয়ের সময়: জানা নেই;
+	}
+
+[{count} Minutes]
+	{
+	Bengali={count} মিনিট;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Bengali='{game}' নামে যে লড়াই ছিল, সেটা আর নেই;
+	}
+
+[User already in game]
+	{
+	Bengali=খেলোয়াড় আগে থেকেই লড়াইয়ে আছে;
+	}
+
+[Wrong password for game]
+	{
+	Bengali=লড়াইয়ের পাসওয়ার্ড ভুল;
+	}
+
+[Game is full]
+	{
+	Bengali=লড়াইয়ে আর জায়গা নেই;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Bengali=তুমি এই যুদ্ধে যোগ দিতে পারো না। ত্রাসের সঙ্গে ত্রাসের বা সম্মানের সঙ্গে সম্মানের যুদ্ধ চলে না।;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Bengali=তুমি এই লড়াইয়ে যোগ দিতে পারো না। তোমার পক্ষের ক্রুসেডার এতে আগে থেকেই বেশি।;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Bengali=ভেতরের ত্রুটি:  এই যুদ্ধের এলাকায় চাওয়া ধরনের লড়াই শুরু করতে বা তাতে যোগ দিতে খেলোয়াড়ের ধরন ঠিক নয়;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Bengali=ভেতরের ত্রুটি:  এলাকার id ভুল, অথবা খেলোয়াড় ভুল এলাকায়;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Bengali=ভেতরের ত্রুটি:  লড়াইয়ের তথ্যের কাঠামো বানানো বা তালিকায় যোগ করা যায়নি;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Bengali=ভেতরের ত্রুটি:  খেলোয়াড়ের দেওয়া কিছু অপশন চাওয়া লড়াইয়ের ধরনের সঙ্গে মেলে না;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Bengali=ভেতরের ত্রুটি:  অজানা ব্যর্থতা;
+	}
+
+[Favourite map]
+	{
+	Bengali=প্রিয় ম্যাপ;
+	}
+
+[Any side]
+	{
+	Bengali=যেকোনো পক্ষ;
+	}
+
+[Any map]
+	{
+	Bengali=যেকোনো ম্যাপ;
+	}
+
+[Stop searching]
+	{
+	Bengali=খোঁজা থামাও;
+	}
+
+[Searching for a battle...]
+	{
+	Bengali=যুদ্ধ খোঁজা হচ্ছে...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Bengali=এই অ্যাকাউন্টের জন্য ঝটপট খেলা খোলা নেই।;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Bengali=এই গ্রহে ওই যুদ্ধ চলে না।;
+	}
+
+[You are already in a battle.]
+	{
+	Bengali=তুমি আগে থেকেই একটা যুদ্ধে আছ।;
+	}
+
+[That battle has filled.]
+	{
+	Bengali=ওই যুদ্ধে জায়গা ভরে গেছে।;
+	}
+
+[That battle was abandoned.]
+	{
+	Bengali=ওই যুদ্ধ ছেড়ে দেওয়া হয়েছে।;
+	}
+
+[The queue dropped this search.]
+	{
+	Bengali=এই খোঁজটা সারি থেকে বাদ পড়েছে।;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Bengali=এই সেটিংসে সারিতে দাঁড়ানো যায় না।;
+	}
+
+[The search could not be started.]
+	{
+	Bengali=খোঁজা শুরু করা যায়নি।;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Bengali=পরিচয়;
+	}
+
+[Achievements]
+	{
+	Bengali=অর্জন;
+	}
+
+[Page Member]
+	{
+	Bengali=সদস্যকে ডাকো;
+	}
+
+[Set Champion]
+	{
+	Bengali=চ্যাম্পিয়ন করো;
+	}
+
+[Boot Member]
+	{
+	Bengali=সদস্যকে তাড়াও;
+	}
+
+[Pledge Fealty]
+	{
+	Bengali=আনুগত্যের শপথ নাও;
+	}
+
+[Set Leader]
+	{
+	Bengali=নেতা করো;
+	}
+
+[Reject User]
+	{
+	Bengali=খেলোয়াড়কে বাদ দাও;
+	}
+
+[Leave House]
+	{
+	Bengali=বংশ ছাড়ো;
+	}
+
+[Boot User: {player}?]
+	{
+	Bengali=খেলোয়াড়কে তাড়াবে: {player}?;
+	}
+
+[Make {player} the house champion?]
+	{
+	Bengali={player}-কে বংশের চ্যাম্পিয়ন করবে?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Bengali={player}-কে তোমার বংশের নেতা করবে? তুমি বংশে সদস্য হয়ে থাকবে।;
+	}
+
+[Reject {player} from your house?]
+	{
+	Bengali={player}-কে তোমার বংশ থেকে বাদ দেবে?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Bengali=তোমার বংশের অপেক্ষায় থাকা সবাইকে বাদ দেবে?;
+	}
+
+[Invite {player} into your House?]
+	{
+	Bengali={player}-কে তোমার বংশে আমন্ত্রণ জানাবে?;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Bengali={player} আমন্ত্রণ নিলে বা ফিরিয়ে দিলে তোমাকে জানানো হবে।;
+	}
+
+[Leave the house {house}?]
+	{
+	Bengali={house} বংশ ছাড়বে?;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Bengali=এর চ্যাম্পিয়ন নেতা হবে।;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Bengali=যে সদস্য সবার আগে যোগ দিয়েছে, সে নেতা হবে।;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Bengali=তুমিই এর একমাত্র সদস্য, তাই বংশটা ভেঙে যাবে।;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Bengali=তোমাকে একটা বংশে আমন্ত্রণ জানানো হয়েছে: {house}।;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Bengali=নিজের বংশ গড়লে এই আমন্ত্রণ শেষ হয়ে যাবে।;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Bengali={player} পেয়েছে বংশের চ্যাম্পিয়নের সম্মান।;
+	}
+
+[Your answer:]
+	{
+	Bengali=তোমার উত্তর:;
+	}
+
+[Join the House]
+	{
+	Bengali=বংশে যোগ দাও;
+	}
+
+[Decline]
+	{
+	Bengali=ফিরিয়ে দাও;
+	}
+
+[Answer Later]
+	{
+	Bengali=পরে উত্তর দাও;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Bengali=তোমার সদস্যপদ অপেক্ষায় আছে। তুমি নিজের বংশ গড়তে পারো। গড়লে অপেক্ষায় থাকা সদস্যপদ বাতিল হবে।;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Bengali=তোমার সদস্যপদ অপেক্ষায় আছে। নিজের বংশ গড়তে হলে আগে 4 নম্বর মর্যাদায় পৌঁছাতে হবে।;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Bengali=কোনো বংশে যোগ দিতে হলে তার একজন সদস্যের আমন্ত্রণ লাগবে। তুমি নিজের বংশ গড়তে পারো।;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Bengali=কোনো বংশে যোগ দিতে হলে তার একজন সদস্যের আমন্ত্রণ লাগবে। বংশ গড়তে হলে আগে 4 নম্বর মর্যাদায় পৌঁছাতে হবে।;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Bengali=এখন এই বংশে যোগ দেওয়া যাচ্ছে না। আমন্ত্রণটা হয়তো শেষ হয়ে গেছে।;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Bengali=এখন এই আমন্ত্রণ ফিরিয়ে দেওয়া যাচ্ছে না। সেটা হয়তো শেষ হয়ে গেছে।;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Bengali=এখন বংশ ছাড়া যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Bengali=এখন বংশের নেতা ঠিক করা যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Bengali=এখন বংশের চ্যাম্পিয়ন ঠিক করা যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Bengali=এখন এই খেলোয়াড়কে তোমার বংশ থেকে বাদ দেওয়া যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Bengali=এখন আনুগত্যের শপথ নেওয়া যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Bengali=এখন খেলোয়াড়কে তাড়ানো যাচ্ছে না। চিন্তা নেই, পরেও তাড়াতে পারবে।;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Bengali=এখন এই খেলোয়াড়কে মনোনয়ন দেওয়া যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Bengali=বংশের সদস্যের তথ্য রাখা যায়নি। পরে আবার চেষ্টা করো।;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Bengali=তোমার বাছা বংশচিহ্ন আগে থেকেই নেওয়া। অন্য একটা বেছে নাও।;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Bengali=তোমার লেখা বংশের নাম আগে থেকেই নেওয়া, অন্য একটা নাম বেছে নাও।;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Bengali=তোমার বংশের নাম আর চিহ্ন দুটোই আগে থেকে নেওয়া। অন্য নাম আর চিহ্ন বেছে নাও।;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Bengali=বংশ গড়া যায়নি। পরে আবার চেষ্টা করো।;
+	}
+
+[Could not find a valid default house]
+	{
+	Bengali=চলার মতো ডিফল্ট বংশ পাওয়া যায়নি;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Bengali=সতর্কতা: বংশের তথ্য রাখা যায়নি। পরে আবার রাখার চেষ্টা করো।;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Bengali=বংশের সবাইকে ডাকা এই বিল্ডে নেই।;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Bengali=সদস্যকে ডাকা এই বিল্ডে নেই।;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Bengali=“{player}” নামের খেলোয়াড় এই মর্যাদাক্রমে নেই।;
+	}
+
+[{player}'s Profile]
+	{
+	Bengali={player}-এর প্রোফাইল;
+	}
+
+[Edit Profile]
+	{
+	Bengali=প্রোফাইল বদলাও;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Bengali=পক্ষ বদলেছে।;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Bengali=পক্ষ বদলানো যায়নি।;
+	}
+
+[Profile updated successfully.]
+	{
+	Bengali=প্রোফাইল আপডেট হয়েছে।;
+	}
+
+[Profile could not be updated.]
+	{
+	Bengali=প্রোফাইল আপডেট হয়নি।;
+	}
+
+[Registration updated successfully.]
+	{
+	Bengali=নিবন্ধন আপডেট হয়েছে।;
+	}
+
+[Registration could not be updated.]
+	{
+	Bengali=নিবন্ধন আপডেট হয়নি।;
+	}
+
+[Try again later.]
+	{
+	Bengali=পরে আবার চেষ্টা করো।;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Bengali=পক্ষ বদলালে তোমার মর্যাদা এক ধাপ কমবে। এগোতে “ঠিক” চাপো।;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Bengali=তুমি এখন একটা বংশের সদস্য। বংশের সদস্য থাকা অবস্থায় পক্ষ বদলানো যায় না। বংশ ছাড়তে “ঠিক” চাপো।;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Bengali=তুমি তোমার বংশ ছাড়তে চলেছ। নিশ্চিত করতে “ঠিক” চাপো।;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Bengali=অভিনন্দন, এত দূর এসেছ। কিন্তু দুঃখিত, এই অংশটা এখনো শেষ হয়নি। মন খারাপ কোরো না, Jeff-এর সঙ্গে কথা বলো, সে তোমাকে কফি খাওয়াবে;
+	}
+
+[Search News]
+	{
+	Bengali=খবর খোঁজো;
+	}
+
+[Search Ladders]
+	{
+	Bengali=মর্যাদাক্রম খোঁজো;
+	}
+
+[Help Keyword]
+	{
+	Bengali=সাহায্যের বিষয়;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Bengali=সূচিপত্র আসার অপেক্ষা।;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Bengali=ইন্টারনেট থেকে সূচিপত্র আসার অপেক্ষা।;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Bengali=সূচিপত্র খোলা যায়নি।;
+	}
+
+[The page could not be loaded.]
+	{
+	Bengali=পাতা খোলা যায়নি।;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Bengali=কোনো বংশের বিবরণ দেখতে তালিকা থেকে সেটা বাছো।;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Bengali=খোঁজ ছোট করতে ফিল্টার বোতাম ব্যবহার করো।;
+	}
+
+[You must enter a ladder name]
+	{
+	Bengali=মর্যাদাক্রমের একটা নাম লিখতে হবে;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Bengali=এই শব্দ মেলেনি: {word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Bengali=তুমি শেষবার আসার পর;
+	}
+
+[begun anew since your last]
+	{
+	Bengali=দারিয়েনের ক্রুসেড নতুন করে;
+	}
+
+[visit. Click this button to]
+	{
+	Bengali=শুরু হয়েছে। যা দেখোনি তা;
+	}
+
+[see what you missed.]
+	{
+	Bengali=দেখতে এই বোতামে ক্লিক করো।;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Bengali=এই এলাকার দখল নিয়ে লড়াই চলছে।;
+	}
+
+[only place where battles may be fought.]
+	{
+	Bengali=শুধু এমন এলাকাতেই যুদ্ধ করা যায়।;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Bengali=এই ভূমি কার দখলে যাবে, তা ঠিক করবে;
+	}
+
+[control of this land. Right click on the]
+	{
+	Bengali=তোমার জয় আর পরাজয়। এখানে যুদ্ধ;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Bengali=করতে এলাকায় ডান ক্লিক করো। ~ কী;
+	}
+
+[cycle through additional information]
+	{
+	Bengali=চাপলে এলাকাগুলোর আরও তথ্য;
+	}
+
+[about the territories.]
+	{
+	Bengali=একে একে দেখা যায়।;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Bengali=এই এলাকার দখল নিয়ে লড়াই নেই। আজ;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Bengali=এখানে যুদ্ধ করা যাবে না। সবুজ আর;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Bengali=নীল এলাকা সম্মান সংঘের দখলে।;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Bengali=বাদামি আর ঘিয়ে এলাকা;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Bengali=ত্রাস পরিষদের দখলে।;
+	}
+
+[This gives additional information about the contested]
+	{
+	Bengali=তোমার বাছা এলাকার আরও তথ্য এখানে আছে।;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Bengali=নিচের দাঁড়ি দেখায়, সম্মান (সবুজ) বা;
+	}
+
+[measures how close the territory is from being]
+	{
+	Bengali=ত্রাস (বাদামি) এলাকাটা দখল করার;
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Bengali=কত কাছে পৌঁছেছে।;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Bengali=ক্রুসেডের সেবা এই বিল্ডে নেই।;
+	}
+
+[Land]
+	{
+	Bengali=স্থল;
+	}
+
+[Coastal]
+	{
+	Bengali=উপকূল;
+	}
+
+[Enter Territory]
+	{
+	Bengali=এলাকায় ঢোকো;
+	}
+
+[Details]
+	{
+	Bengali=বিবরণ;
+	}
+
+[Go to Battles]
+	{
+	Bengali=যুদ্ধের তালিকায় যাও;
+	}
+
+[Contested]
+	{
+	Bengali=দখলের লড়াই;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Bengali=এগিয়ে আছে: {side} ( {lead} / {all} );
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Bengali=দখলের লড়াই: {days} দিন {hours} ঘ. {minutes} মি.;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Bengali={days} দিন {hours} ঘণ্টা আর {minutes} মিনিট;
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Bengali={territory} এখন {side}-এর দখলে। এই ভূমিতে সবচেয়ে বড় সম্মান পেয়েছে {holder}।;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Bengali=যুদ্ধ শেষ - সম্মান জয়ী।;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Bengali=যুদ্ধ শেষ - ত্রাস জয়ী।;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Bengali=দারিয়েনের ক্রুসেডে লগইন হয়নি। পরে আবার চেষ্টা করো;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Bengali=ক্রুসেড থেকে লগআউট হয়নি। পরে আবার চেষ্টা করো;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Bengali=সতর্কতা: ক্রুসেডে লগইন করতে গিয়ে দেখা গেল তুমি আগে থেকেই লগইন করে আছ;
+	}
+
+[Peace]
+	{
+	Bengali=শান্তি;
+	}
+
+[Not Today]
+	{
+	Bengali=আজ নয়;
+	}
+
+[Not in Darien]
+	{
+	Bengali=দারিয়েনে নয়;
+	}
+
+[Darien]
+	{
+	Bengali=দারিয়েন;
+	}
+
+[Darien is at War]
+	{
+	Bengali=দারিয়েনে যুদ্ধ চলছে;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Bengali=যুদ্ধরেখা টানা হয়ে গেছে;
+	}
+
+[Sir, News from the East...]
+	{
+	Bengali=প্রভু, পূর্ব থেকে খবর এসেছে...;
+	}
+
+[The Dead Walk]
+	{
+	Bengali=মৃতেরা হাঁটছে;
+	}
+
+[My Lord, they are Coming]
+	{
+	Bengali=হুজুর, ওরা আসছে;
+	}
+
+[They are Here]
+	{
+	Bengali=ওরা এসে গেছে;
+	}
+
+[The end will come...]
+	{
+	Bengali=শেষ ঘনিয়ে আসছে...;
+	}
+
+[Choose your side wisely]
+	{
+	Bengali=ভেবেচিন্তে পক্ষ বাছো;
+	}
+
+[Welcome to the]
+	{
+	Bengali=স্বাগতম, এই হলো;
+	}
+
+[Silence]
+	{
+	Bengali=নীরবতা;
+	}
+
+[The War is Over]
+	{
+	Bengali=যুদ্ধ শেষ;
+	}
+
+[The Order of Honor]
+	{
+	Bengali=সম্মান সংঘ;
+	}
+
+[Lies in Ruins!]
+	{
+	Bengali=ধূলিসাৎ!;
+	}
+
+[The Council of Terror]
+	{
+	Bengali=ত্রাস পরিষদ;
+	}
+
+[Reigns Supreme]
+	{
+	Bengali=সর্বেসর্বা;
+	}
+
+[Has been Crushed!]
+	{
+	Bengali=চূর্ণবিচূর্ণ!;
+	}
+
+[Downloading {file}...]
+	{
+	Bengali={file} নামছে...;
+	}
+
+[No replay is available for this war.]
+	{
+	Bengali=এই যুদ্ধের কোনো রিপ্লে নেই।;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Bengali=HTTP ত্রুটি: পরে আবার চেষ্টা করো;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Bengali=ডেস্কটপ;
+	}
+
+[Custom]
+	{
+	Bengali=নিজের মতো;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Bengali=Boneyards-এ বিনামূল্যে ইন্টারনেটে খেলো। নিজেকে খুব ভালো ভাবো? প্রমাণ দাও।;
+	}
+
+[A game is already open.]
+	{
+	Bengali=একটা লড়াই আগে থেকেই খোলা আছে।;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Bengali=Kingdoms-এর লড়াইয়ের খবর ছড়ানো যায়নি।;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Bengali=হোস্টের কাছে ম্যাপ চাওয়া যায়নি।;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Bengali=Kingdoms-এর লড়াইয়ে নতুন খেলোয়াড় ঢোকা বন্ধ করা যায়নি।;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Bengali=অতিথির সেটিংস নিশ্চিত করা যায়নি।;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Bengali=Kingdoms-এর লড়াইয়ে যোগ দেওয়া যায়নি।;
+	}
+
+[Could not open the network connection.]
+	{
+	Bengali=নেটওয়ার্কের সংযোগ খোলা যায়নি।;
+	}
+
+[Could not register the local player.]
+	{
+	Bengali=এই মেশিনের খেলোয়াড়কে যোগ করা যায়নি।;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Bengali=নিজের বা হোস্টের ঠিকানা বের করা যায়নি।;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Bengali=Kingdoms-এর লড়াই খোঁজা যায়নি।;
+	}
+
+[Could not send the changed setting.]
+	{
+	Bengali=বদলানো সেটিং পাঠানো যায়নি।;
+	}
+
+[Could not send the chat line.]
+	{
+	Bengali=চ্যাটের লাইন পাঠানো যায়নি।;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Bengali=অতিথির গেমের ফাইলের যাচাই পাঠানো যায়নি।;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Bengali=অতিথির সেটিংস পাঠানো যায়নি।;
+	}
+
+[Could not send the mission settings.]
+	{
+	Bengali=মিশনের সেটিংস পাঠানো যায়নি।;
+	}
+
+[Could not send the player's settings.]
+	{
+	Bengali=খেলোয়াড়ের সেটিংস পাঠানো যায়নি।;
+	}
+
+[Could not send the selected colour.]
+	{
+	Bengali=বাছাই করা রং পাঠানো যায়নি।;
+	}
+
+[Could not send the selected map.]
+	{
+	Bengali=বাছাই করা ম্যাপ পাঠানো যায়নি।;
+	}
+
+[Could not send the selected side.]
+	{
+	Bengali=বাছাই করা পক্ষ পাঠানো যায়নি।;
+	}
+
+[Could not send the selected team.]
+	{
+	Bengali=বাছাই করা দল পাঠানো যায়নি।;
+	}
+
+[Could not send the unit limit.]
+	{
+	Bengali=ইউনিট সীমা পাঠানো যায়নি।;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Bengali=এই মেশিনের ইউনিটের তথ্য পাঠানো যায়নি।;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Bengali=কাকে ঘর থেকে বের করা হয়েছে, তা খেলোয়াড়দের জানানো যায়নি।;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Bengali=বাছাই করা ইউনিটের নাম আদান-প্রদান হয়নি।;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Bengali=ইউনিটের তথ্য আদান-প্রদান হয়নি।;
+	}
+
+[Invalid network unit name.]
+	{
+	Bengali=নেটওয়ার্ক থেকে আসা ইউনিটের নাম ভুল।;
+	}
+
+[Invalid team selection.]
+	{
+	Bengali=দল বাছাই ভুল।;
+	}
+
+[Missing starting commander.]
+	{
+	Bengali=শুরুর অধিপতি নেই।;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Bengali=এই মিশনের ইউনিটের তালিকা নেই।;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Bengali=খেলার আগে সেটিংস শুধু হোস্ট বদলাতে পারে।;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Bengali=খেলার আগে ম্যাপ শুধু হোস্ট বাছতে পারে।;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Bengali=খেলার আগে ইউনিট সীমা শুধু হোস্ট বসাতে পারে।;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Bengali=তৈরি কি না, তা শুধু আসনে বসা অতিথি বদলাতে পারে।;
+	}
+
+[The battle room was not kept.]
+	{
+	Bengali=লড়াইয়ের ঘর রাখা হয়নি।;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Bengali=লড়াইয়ের পাসওয়ার্ড 15 অক্ষরের চেয়ে লম্বা।;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Bengali=হোস্ট লড়াইটা শুরু করতে পারেনি।;
+	}
+
+[The host did not send the map.]
+	{
+	Bengali=হোস্ট ম্যাপ পাঠায়নি।;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Bengali=হোস্ট মূল গেম খেলছে, যেটা মোডের প্রোফাইল নিয়ে খেলা যায় না।;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Bengali=হোস্ট এই খেলোয়াড়কে লড়াইয়ের ঘর থেকে বের করে দিয়েছে।;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Bengali=মোড, প্রোফাইল আর মিউটেটর আসার আগেই হোস্ট শুরু করে দিয়েছে।;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Bengali=হোস্টের মিউটেটরের তালিকা পুরো আসেনি।;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Bengali=লোডের শেষ রেকর্ডগুলো পাঠানো যায়নি।;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Bengali=লঞ্চ ফাইলের ম্যাপের নাম ঘরের জন্য বেশি লম্বা।;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Bengali=লঞ্চ ফাইলের নামগুলো ঘরের জন্য বেশি লম্বা।;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Bengali=লঞ্চ ফাইলের পাসওয়ার্ড ঘরের জন্য বেশি লম্বা।;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Bengali=লঞ্চ ফাইলের নিয়ম এসেছে ঘর খোলার পরে।;
+	}
+
+[The network match did not finish loading.]
+	{
+	Bengali=নেটওয়ার্কের লড়াই পুরো লোড হয়নি।;
+	}
+
+[The network mission is not selected.]
+	{
+	Bengali=নেটওয়ার্কের মিশন বাছা হয়নি।;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Bengali=Kingdoms-এর অন্য খেলোয়াড় লোড শুরু করেনি।;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Bengali=অন্য খেলোয়াড় মূল গেম খেলছে, যেটা মোডের প্রোফাইল নিয়ে খেলা যায় না।;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Bengali=অন্য খেলোয়াড় মূল গেম খেলছে, যেটা মিউটেটর নিয়ে খেলা যায় না।;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Bengali=অন্য খেলোয়াড়ের অধিপতিকে বসানো যায়নি।;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Bengali=খেলোয়াড়ের নাম 12 অক্ষরের চেয়ে লম্বা।;
+	}
+
+[The players selected different unit files.]
+	{
+	Bengali=খেলোয়াড়দের বাছা ইউনিটের ফাইল আলাদা।;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Bengali=রেকর্ডিংয়ের নাম হবে তারিখ, সময় আর ম্যাপ দিয়ে।;
+	}
+
+[The recording will be named {name}.]
+	{
+	Bengali=রেকর্ডিংয়ের নাম হবে {name}।;
+	}
+
+[The room has no such setting.]
+	{
+	Bengali=ঘরে এমন কোনো সেটিং নেই।;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Bengali=বাছাই করা ম্যাপ এই ঘরে নেই।;
+	}
+
+[There is no chat line to send.]
+	{
+	Bengali=পাঠানোর মতো কোনো চ্যাটের লাইন নেই।;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Bengali=লড়াইয়ের ঘরে অন্য কোনো খেলোয়াড় নেই।;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Bengali=এই লড়াই রেকর্ড হচ্ছে, নাম {name}।;
+	}
+
+[This game is not being recorded.]
+	{
+	Bengali=এই লড়াই রেকর্ড হচ্ছে না।;
+	}
+
+[This installation has no online battle room.]
+	{
+	Bengali=এই ইনস্টলে অনলাইন লড়াইয়ের ঘর নেই।;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Bengali=এই মেশিনের মোড, প্রোফাইল বা মিউটেটর পাঠানো যায়নি।;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Bengali=হোস্টের ম্যাপের অপেক্ষায় সময় শেষ।;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Bengali=Kingdoms-এর অন্য খেলোয়াড়ের অপেক্ষায় সময় শেষ।;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Bengali=অন্য খেলোয়াড়ের ইউনিটের তথ্যের অপেক্ষায় সময় শেষ।;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Bengali=অন্য খেলোয়াড়ের ইউনিটের তালিকার অপেক্ষায় সময় শেষ।;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Bengali=N;
 	}

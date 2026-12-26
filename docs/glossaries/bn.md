@@ -680,14 +680,15 @@ of the pack.
   people are আরামনীয়, টারোসীয়, ভেরুনীয়, ঝোনীয়, ক্রিয়নীয়.
 - **People:** এলসিন, কিরেন্না, থিরশা, লকেন; ঋষি (the Sage), হেলিগ্রিন, এমেন,
   জোরেথ, আয়লা, বুরিয়াশ, ডার্নহেস্ট, লাইমার, ডুমা গো, মিরাজি হেকট, সোলান
-  রিক্স. A unit's name leaves the title out, for the 31 bytes; a briefing
-  keeps it (লর্ড, তরুণ লর্ড, ব্যারন).
+  রিক্স. A title stays, in a unit's name as in a briefing (লর্ড বুরিয়াশ, তরুণ
+  লর্ড ডার্নহেস্ট, ব্যারন লাইমার, হেলডেইনের জোরেথ). The game draws a name whole,
+  so none is cut short.
 - **Gods:** আনু, বেলিয়াল, লির, তামুজ, গারাকায়াস.
 - **Places** are written by their sound: আবিয়াদ, লোথল, শেকেলেশ, জাকুম, এলাম,
   নার্মার, মহারি, কাওরা, কুভেরা, কালুয়েন, পেরিয়াম, লেন্ড্রা, উলাসেম. An
   ordinary word beside one is translated (নার্মার বন্দর, উলিনের আঙুল, থেশের
   হৃদয়). The Kandrans are কান্দ্রান.
-- **Mana:** মানা. Lodestone মানাপাথর, Divine Lodestone দিব্য পাথর, Sacred
+- **Mana:** মানা. Lodestone মানাপাথর, Divine Lodestone দিব্য মানাপাথর, Sacred
   Stone পবিত্র পাথর, sacred site পবিত্র স্থান.
 - **Making:** সৃষ্টি করা for units and buildings by magic (সৃষ্টি হচ্ছে), ডাকা
   for soldiers, গড়া for a base or an army. Intangible Mass নিরাকার পিণ্ড.
@@ -701,14 +702,14 @@ of the pack.
   Castle রাজদুর্গ, Sea Fort সাগর দুর্গ, Barracks ব্যারাক, Cabal গুপ্তসভা, Abyss
   অতল গহ্বর, Enclave মঠ, Watch Tower নজরমিনার, Guard Tower রক্ষীমিনার,
   Floating Tower ভাসা মিনার, Navy Yard and shipyard জাহাজঘাট. Temple is
-  মন্দির; Belial's is কালো মন্দির. A garrison is সেনাছাউনি, an outpost চৌকি,
+  মন্দির; Belial's is বেলিয়ালের মন্দির. A garrison is সেনাছাউনি, an outpost চৌকি,
   a camp শিবির, a base ঘাঁটি.
-- **Mages and priests:** জাদুকর (আগুন জাদুকর, মনের জাদুকর), জাদু before
-  another trade (জাদু তিরবাজ, জাদু কারিগর), witch ডাইনি; শিষ্য, যাজক, যাজিকা,
+- **Mages and priests:** জাদুকর (আগুনের জাদুকর, মনের জাদুকর), জাদু before
+  another trade (জাদু তিরন্দাজ, জাদু কারিগর), witch ডাইনি; শিষ্য, যাজক, যাজিকা,
   কালো যাজক, আঁধার যাজক. A builder is কারিগর.
 - **Beasts and their masters:** পশুপালক (Handler), পশু বশকারী (Tamer), পশুর
   প্রভু (Lord), পশুর সওয়ার (Rider). Roc রক পাখি, Dragon ড্রাগন, Drake ড্রেক,
-  Wisp আলেয়া, Trapdoor Spider ফাঁদ মাকড়, Spirit Wolf ভূত নেকড়ে. A demon is
+  Wisp আলেয়া, Trapdoor Spider ফাঁদ মাকড়সা, Spirit Wolf প্রেত নেকড়ে. A demon is
   দানব, a giant দৈত্য, a ghoul পিশাচ.
 - **Soldiers and ships:** Archer তিরন্দাজ, Swordsman তলোয়ারবাজ, Musketeer
   বন্দুকধারী, Grenadier বোমারু, Shock Trooper ঝটিকা সেনা, scout সন্ধানী. A
@@ -717,10 +718,49 @@ of the pack.
 - **What a unit leaves:** the genitive and লাশ of a person, a demon or an
   undead (`তিরন্দাজের লাশ`), মরা before a beast (`মরা নেকড়ে`). Petrified is
   `পাথর হওয়া`, frozen `জমে যাওয়া`, before the name.
-- **Bytes:** য়, ড় and ঢ় are two code points here, six bytes each, so a unit's
-  name with one of them has room for nine letters and signs, not ten.
 - **A map's size** is `6 x 6, 2-4 খেলোয়াড়, 32 MB`, in the Crusades followed
   by `, দারিয়েনের ক্রুসেডের ম্যাপ।` and the story.
 - **Results:** Kills নিহত (Total Annihilation's is ধ্বংস: its units are
-  machines), Losses ক্ষয়. The ready mark is তৈরি.
+  machines), Losses ক্ষয়. The ready mark is ঠিক, which
+  fits its small box whole; the word for Ready elsewhere is তৈরি.
 - **Chapter** অধ্যায়: the large letter is অ and the rest ধ্যায়.
+- **Map: and Map Type:** are ম্যাপ: and ধরন: on the Crusades' map, where they
+  stand together and the room is small. The types are স্থল (Land) and উপকূল
+  (Coastal).
+
+### The War Room and the network messages
+
+- **A frequency** in a typed command or its answer is the War Room's gathering,
+  so it is আসর too. A planet is গ্রহ. A name that fills a place goes after a
+  colon (`আসরে ঢোকা যায়নি: '{gathering}'`) or takes its ending with a hyphen
+  (`{player}-কে`).
+- **User** is খেলোয়াড়, **username** খেলোয়াড়ের নাম, **guest** অতিথি.
+  Register is নিবন্ধন করো, registration নিবন্ধন, log in লগইন (the Boneyards)
+  and sign in সাইন ইন (Core Prime).
+- **Whisper** ফিসফিস; a whisper lock is ফিসফিসের আটক. Mute and muzzle are both
+  নীরব করা, unmute আবার কথা শোনো. The locator is খোঁজ, Recon রেকি.
+- **House:** champion চ্যাম্পিয়ন, leader নেতা, member সদস্য, crest বংশচিহ্ন,
+  fealty আনুগত্যের শপথ, boot তাড়াও, reject বাদ দাও, decline ফিরিয়ে দাও, rank
+  মর্যাদা, ladder মর্যাদাক্রম. An affiliation is পক্ষ, a crusader ক্রুসেডার.
+- **Battles:** Duel দ্বন্দ্বযুদ্ধ, Winner Takes All বিজয়ী পাবে সব, Clash of
+  Nations জাতিদের সংঘর্ষ, For Fun মজার জন্য, Quick Play ঝটপট খেলা. A battle of
+  the Boneyards is যুদ্ধ, a game লড়াই. Contested is দখলের লড়াই.
+- **Network:** host হোস্ট, guest অতিথি, peer অন্য খেলোয়াড়, the original game
+  মূল গেম, a unit catalogue ইউনিটের তথ্য, a launch লঞ্চ ফাইল.
+- `MESG_BOX_NO` is `N`, the key that answers No, not a word.
+
+## Both games
+
+- **The two games** keep their names: Total Annihilation, Total Annihilation:
+  Kingdoms, TA: Kingdoms. An ending follows a hyphen (`Kingdoms-এর`).
+- **Graphics pack** গ্রাফিক্স প্যাক, **shader** শেডার, tileset টাইলসেট, renderer
+  রেন্ডারার. The folders Graphics and Shaders keep their names.
+- **Disk image** ডিস্ক ইমেজ, installer ইনস্টলার, game folder গেমের ফোল্ডার.
+  Locate… is জায়গা দেখাও…, Set up… সাজাও…, Not set up সাজানো হয়নি.
+- **The developer** as an author is ডেভেলপার: ডেভেলপারের ইউনিট, ডেভেলপারের
+  টাইলসেট.
+- **On a touch screen:** MONARCH অধিপতি, SPECIAL বিশেষ, HEAL সারিয়ে তোলো.
+- **Effects:** a wreck's glow is জ্বলা, the nanolathe's spray ছিটা, foam ফেনা.
+  100% স্বাভাবিক, 200% সবচেয়ে বেশি.
+- Unit Set (the standard units or the Crusades') is ইউনিটের সেট. Speech is
+  কথার ভাষা, Unit speech ইউনিটের কথা.

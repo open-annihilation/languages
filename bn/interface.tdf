@@ -20372,3 +20372,2398 @@
 	{
 	bn=%d সেকেন্ডে বের করা হবে;
 	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	bn=ডিফল্টে ফেরো;
+	}
+
+[More maps…]
+	{
+	bn=আরও ম্যাপ…;
+	}
+
+[Sound]
+	{
+	bn=শব্দ;
+	}
+
+[Left-click orders]
+	{
+	bn=বাঁ ক্লিকে আদেশ;
+	}
+
+[Open Annihilation settings]
+	{
+	bn=Open Annihilation সেটিংস;
+	}
+
+// The choice between Total Annihilation and Kingdoms, and each game's row in the settings.
+
+[Atlas]
+	{
+	bn=মানচিত্রাবলি;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	bn=দুটো গেমই, আর সেগুলোতে তোমার যোগ করা মোড, ম্যাপ ও অন্য বাড়তি জিনিস।;
+	}
+
+[Choose a game]
+	{
+	bn=একটা গেম বেছে নাও;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	bn=দুটো গেমই খেলতে Total Annihilation যে ফোল্ডারে আছে সেটা বেছে নাও।;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	bn=ক্রিয়ন, লৌহ মহামারির অভিযান আর তার ম্যাপ খেলা যাবে।;
+	}
+
+[Demo only]
+	{
+	bn=শুধু ডেমো;
+	}
+
+[Exit to the system]
+	{
+	bn=সিস্টেমে বেরোও;
+	}
+
+[Found]
+	{
+	bn=পাওয়া গেছে;
+	}
+
+[Found at {folder}]
+	{
+	bn={folder}-এ পাওয়া গেছে;
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	bn=Kingdoms বন্ধ হয়। Total Annihilation তার মূল মেনুতে শুরু হয়। প্রতিটি গেম নিজের সেটিংস, সেভ করা গেম আর রেকর্ডিং রাখে।;
+	}
+
+[Kingdoms folder]
+	{
+	bn=Kingdoms ফোল্ডার;
+	}
+
+[Kingdoms key bindings]
+	{
+	bn=Kingdoms-এর কী;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	bn=Kingdoms-এর নিজের কী-এর তালিকা, যা তার আদেশ আর মেনুর কী ঠিক করে।;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	bn=লড়াই চলাকালীন আটকানো। মূল মেনু থেকে গেম বদলাও।;
+	}
+
+[MODS]
+	{
+	bn=মোড;
+	}
+
+[Mods folder]
+	{
+	bn=মোডের ফোল্ডার;
+	}
+
+[Not installed]
+	{
+	bn=ইনস্টল নেই;
+	}
+
+[Not set up]
+	{
+	bn=সাজানো হয়নি;
+	}
+
+[Off or Basic]
+	{
+	bn=বন্ধ বা মৌলিক;
+	}
+
+[Play Total Annihilation]
+	{
+	bn=Total Annihilation খেলো;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	bn=Total Annihilation: Kingdoms খেলো;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	bn=Total Annihilation-এর অন্য কপি খেলো।;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	bn=গেমের অন্য কপি খেলো। তোমার বাছা ফোল্ডার থেকে Kingdoms আবার চালু হয়।;
+	}
+
+[Play the Demo]
+	{
+	bn=ডেমো খেলো;
+	}
+
+[Play this game]
+	{
+	bn=এই গেম খেলো;
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	bn=তোমার ইনস্টল করা গেমের ফোল্ডার দেখাও, অথবা ডেমো খেলো।;
+	}
+
+[Record network games]
+	{
+	bn=নেটওয়ার্কের লড়াই রেকর্ড করো;
+	}
+
+[Recordings]
+	{
+	bn=রেকর্ডিং;
+	}
+
+[Set up…]
+	{
+	bn=সাজাও…;
+	}
+
+[Speech]
+	{
+	bn=কথার ভাষা;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	bn=যখন খুশি লাইব্রেরির গেম পাতা থেকে গেম বদলাতে পারো।;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	bn=Total Annihilation: Kingdoms-এ যাবে?;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	bn=Total Annihilation-এ যাবে?;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	bn=এই TA: Kingdoms ফোল্ডারে লৌহ মহামারি ইনস্টল নেই। ক্রিয়ন, লৌহ মহামারির অভিযান আর তার ম্যাপ খেলা যাবে না, আর যে লড়াইয়ে ক্রিয়ন চলে তাতে যোগ দেওয়া যাবে না।;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	bn=এই ফোল্ডারের Kingdoms মোডগুলোই “নিয়ম”-এর পছন্দ।;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	bn=দারিয়েন, তার রাজ্য আর জায়গা নিয়ে গেমের নিজের পাতা।;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	bn=গেমের নিজের নিয়ম, 4.0BB যেভাবে খেলে।;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	bn=তোমার গেমের কপি যে ভাষায় কথা বলে।;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	bn=তোমার গেমের কপি যে ভাষায় কথা বলে। যা নেই তা ইংরেজিতে।;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	bn=কোন ফোল্ডার থেকে খেলবে, তা এইবার চালু করার সময়ই বলে দেওয়া হয়েছে। অন্যটা বাছতে Open Annihilation তার নিজের আইকন থেকে চালাও।;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	bn=এটা সাজাতে মূল মেনুতে যাও এবং সেটিংসে গেমের ফোল্ডার বেছে নাও।;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	bn=এটা সাজাতে Open Annihilation তার নিজের আইকন থেকে চালাও এবং এখানে গেমের ফোল্ডার বেছে নাও।;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	bn=Total Annihilation বন্ধ হয়। Total Annihilation: Kingdoms তার মূল মেনুতে শুরু হয়। প্রতিটি গেম নিজের সেটিংস, সেভ করা গেম আর রেকর্ডিং রাখে।;
+	}
+
+[Total Annihilation folder]
+	{
+	bn=Total Annihilation ফোল্ডার;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	bn=রেজিস্ট্রি আর মিরর যোগ হয় Total Annihilation-এর লাইব্রেরিতে। দুটো গেমই একই তালিকা ব্যবহার করে।;
+	}
+
+[You already have this version or a later one.]
+	{
+	bn=তোমার কাছে এই ভার্সন বা তার পরেরটা আগে থেকেই আছে।;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	bn=তুমি {name} খেলছ। আগে “বন্ধ করো” চাপো, তারপর আপডেট করো।;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	bn=তোমার কাছে অন্য জায়গা থেকে আনা একটা কপি আছে। সেটা আনইনস্টল করে আবার চেষ্টা করো।;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	bn=তোমার নেটওয়ার্কের লড়াই, রেকর্ড করা যাতে আবার দেখতে পারো।;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	bn=v4.0BB · GOG 30BB, যে বিল্ড ধরে মেলানো হয়;
+	}
+
+// The first start: the games, where their files come from, and the demo.
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	bn=একটা এলোমেলো সংখ্যা, প্রথমবার কিছু নামানোর সময় বানানো। যে সাইট থেকে নামাও, তার প্রতিটার সংখ্যা আলাদা, আর সেটা যায় শুধু সেই সাইট থেকে নামানোর সময়। সেটিংসে বন্ধ করলে OA সেটা ভুলে যায় এবং ওই সাইট থেকে নামানো থেমে যায়।;
+	}
+
+[Add another…]
+	{
+	bn=আরেকটা যোগ করো…;
+	}
+
+[Application]
+	{
+	bn=অ্যাপ;
+	}
+
+[Checking the files… {percent}%]
+	{
+	bn=ফাইল যাচাই হচ্ছে… {percent}%;
+	}
+
+[Choose Your Games]
+	{
+	bn=তোমার গেম বেছে নাও;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	bn=যে ডিস্ক, ইনস্টলার বা ফোল্ডার থেকে কপি হবে সেটা বেছে নাও।;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	bn=গেম যে ফোল্ডারে ইনস্টল করা আছে সেটা বেছে নাও।;
+	}
+
+[Choose where to copy from…]
+	{
+	bn=কোথা থেকে কপি হবে বেছে নাও…;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	bn=কপি যায় নথি › Open Annihilation-এ · মোট {size};
+	}
+
+[Copy from a disc or installer]
+	{
+	bn=ডিস্ক বা ইনস্টলার থেকে কপি করো;
+	}
+
+[Copy the games]
+	{
+	bn=গেমগুলো কপি করো;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	bn=Total Annihilation: Kingdoms কপি হচ্ছে;
+	}
+
+[Copying {name}]
+	{
+	bn={name} কপি হচ্ছে;
+	}
+
+[Demo installer]
+	{
+	bn=ডেমোর ইনস্টলার;
+	}
+
+[Disk image]
+	{
+	bn=ডিস্ক ইমেজ;
+	}
+
+[Downloads and updates]
+	{
+	bn=নামানো আর আপডেট;
+	}
+
+[Every file was checked.]
+	{
+	bn=প্রতিটি ফাইল যাচাই হয়েছে।;
+	}
+
+[Folder]
+	{
+	bn=ফোল্ডার;
+	}
+
+[GOG installer]
+	{
+	bn=GOG ইনস্টলার;
+	}
+
+[Game {n} of {count}]
+	{
+	bn=গেম {n} / {count};
+	}
+
+[Installer]
+	{
+	bn=ইনস্টলার;
+	}
+
+[Library › Games can set it up later.]
+	{
+	bn=লাইব্রেরি › গেম থেকে এটা পরে সাজানো যায়।;
+	}
+
+[Locate…]
+	{
+	bn=জায়গা দেখাও…;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	bn=OA নিজেই আপডেট দেখে, আর তুমি Core Prime থেকে নামাতে পারো।;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	bn=OA আপডেট দেখে চালু হওয়ার সময় আর লাইব্রেরি খুললে।;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	bn=OA আপডেট দেখে না, আর Core Prime থেকে নামানো বন্ধ। সেটিংসে এগুলো চালু করতে পারো।;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	bn=নিজের কপি সাজাতে Open Annihilation-এর মোড ছাড়া নতুন Kingdoms ইনস্টল লাগে। কিছু কপি হয়নি। কপি করতে অন্য জায়গা বেছে নাও।;
+	}
+
+[Opening {place}…]
+	{
+	bn={place} খোলা হচ্ছে…;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	bn=অন্য ভাষা Core Prime থেকে নামে।;
+	}
+
+[Play the demo]
+	{
+	bn=ডেমো খেলো;
+	}
+
+[Plays from {folder}]
+	{
+	bn={folder} থেকে খেলে;
+	}
+
+[Press Locate… to find {game}.]
+	{
+	bn={game} খুঁজতে “জায়গা দেখাও…” চাপো।;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	bn={game}-এর ডেমো পেতে “ডেমো খেলো” চাপো।;
+	}
+
+[Press {button} to find {game}.]
+	{
+	bn={game} খুঁজতে “{button}” চাপো।;
+	}
+
+[Reading the list of languages…]
+	{
+	bn=ভাষার তালিকা পড়া হচ্ছে…;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	bn=কিছু ফাইলের মাপ Kingdoms 4.0 আর লৌহ মহামারির মতো নয়। কোনো মোড বা অন্য প্রোগ্রাম বদলে থাকতে পারে।;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	bn=এখানে গেম বদলাও। মোড, ম্যাপ প্যাক আর ভাষা নাও, আপডেট করো আর বদলাও। সংখ্যাটা দেখায় তুমি কতগুলো প্যাকেজ যোগ করেছ, গেমের সঙ্গে কপি হওয়া এক্সপানশন বাদে।;
+	}
+
+[The copy is starting.]
+	{
+	bn=কপি শুরু হচ্ছে।;
+	}
+
+[The demo is ready to play.]
+	{
+	bn=ডেমো খেলার জন্য তৈরি।;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	bn=প্রথম নামানো একটা এলোমেলো ইনস্টল ID বানায়। পরের ধাপে তার ব্যাখ্যা আছে।;
+	}
+
+[Tick a game to go on.]
+	{
+	bn=এগোতে একটা গেমে টিক দাও।;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	bn=যে গেমগুলো সাজাবে তার প্রতিটিতে টিক দাও। বাদ দেওয়া গেম পরে যোগ করা যায়।;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	bn=নথি › Open Annihilation › Kingdoms-এ;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	bn=নথি › Open Annihilation-এর Games and Expansions-এ;
+	}
+
+[Total Annihilation is ready]
+	{
+	bn=Total Annihilation তৈরি;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	bn=Total Annihilation: Kingdoms তৈরি;
+	}
+
+[Wait for the check of the copy.]
+	{
+	bn=কপি যাচাই হওয়া পর্যন্ত অপেক্ষা করো।;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	bn={game}-এর ডেমো নামা পর্যন্ত অপেক্ষা করো।;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	bn=ভাষা নামা পর্যন্ত অপেক্ষা করো, অথবা বাতিল করো।;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	bn=তোমার Kingdoms বদলেছে;
+	}
+
+[{game} is next.]
+	{
+	bn=এরপর {game}।;
+	}
+
+[{size} copied]
+	{
+	bn={size} কপি হয়েছে;
+	}
+
+// A game's files: the choice of a folder or an installer, the copy, and what stopped it.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	bn=পুরো কপিতে প্রায় 1 GB লাগে। চলচ্চিত্র ঐচ্ছিক।;
+	}
+
+[Add your TA: Kingdoms files]
+	{
+	bn=তোমার TA: Kingdoms ফাইল যোগ করো;
+	}
+
+[Atlas of Darien]
+	{
+	bn=দারিয়েনের মানচিত্রাবলি;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	bn=GOG-এর Mac ডিস্ক ইমেজ বা অ্যাপ, অথবা ডেমোর ইনস্টলার বেছে নাও।;
+	}
+
+[Choose a game folder]
+	{
+	bn=একটা গেমের ফোল্ডার বেছে নাও;
+	}
+
+[Choose an installer]
+	{
+	bn=একটা ইনস্টলার বেছে নাও;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	bn=যে Kingdoms ফোল্ডারে data.hpi আছে সেটা বেছে নাও: {places}।;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	bn=যে Kingdoms ফোল্ডারে data.hpi আছে সেটা বেছে নাও।;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	bn=তোমার গেমের ফোল্ডার Open Annihilation-এর ফোল্ডারে কপি করো এবং তার নাম দাও Kingdoms। কপি শেষ হওয়া পর্যন্ত অপেক্ষা করো।;
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	bn={size} কপি হচ্ছে। কপি শেষ না হওয়া পর্যন্ত Open Annihilation খোলা রাখো।;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	bn=Core Prime-এ পৌঁছানো যায়নি। একটা ফোল্ডার বা ইনস্টলার বেছে নাও, অথবা পরে আবার চেষ্টা করো।;
+	}
+
+[Demo downloads are off.]
+	{
+	bn=ডেমো নামানো বন্ধ।;
+	}
+
+[Download demo]
+	{
+	bn=ডেমো নামাও;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	bn=Core Prime থেকে {demo} নামাও ({size})।;
+	}
+
+[Downloading the demo]
+	{
+	bn=ডেমো নামছে;
+	}
+
+[Enter this code on the verification page.]
+	{
+	bn=যাচাইয়ের পাতায় এই কোড লেখো।;
+	}
+
+[Extra maps]
+	{
+	bn=বাড়তি ম্যাপ;
+	}
+
+[Game folder found]
+	{
+	bn=গেমের ফোল্ডার মিলেছে;
+	}
+
+[Iron Plague]
+	{
+	bn=লৌহ মহামারি;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	bn=Kingdoms-এর ইনস্টলার এখনো খোলা যায় না। তার বদলে ইনস্টল করা গেমের ফোল্ডার বেছে নাও।;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	bn=Open Annihilation কপি না করে তোমার ইনস্টল করা ফোল্ডার থেকেই খেলে।;
+	}
+
+[TA: Kingdoms]
+	{
+	bn=TA: Kingdoms;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	bn=Boneyards আর দারিয়েনের ক্রুসেড;
+	}
+
+[The demo download could not start.]
+	{
+	bn=ডেমো নামানো শুরু করা যায়নি।;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	bn=যে ফোল্ডারে data.hpi আছে: {places}।;
+	}
+
+[The game files are checked at every start.]
+	{
+	bn=প্রতিবার চালু হওয়ার সময় গেমের ফাইল যাচাই হয়।;
+	}
+
+[Tilesets from the developer]
+	{
+	bn=ডেভেলপারের টাইলসেট;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	bn=Total Annihilation আর TA: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	bn=Total Annihilation: Kingdoms;
+	}
+
+[Unavailable]
+	{
+	bn=পাওয়া যায় না;
+	}
+
+[Units from the developer]
+	{
+	bn=ডেভেলপারের ইউনিট;
+	}
+
+[Unpacking the demo…]
+	{
+	bn=ডেমো খোলা হচ্ছে…;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	bn=আপাতত ইনস্টল করা Kingdoms ফোল্ডার ব্যবহার করো।;
+	}
+
+[extra maps]
+	{
+	bn=বাড়তি ম্যাপ;
+	}
+
+[the Atlas of Darien]
+	{
+	bn=দারিয়েনের মানচিত্রাবলি;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	bn=Boneyards আর দারিয়েনের ক্রুসেড;
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	bn={steps}, নাম Kingdoms।;
+	}
+
+// Notices: the games and their files, recordings, and entering the Boneyards of Kingdoms.
+
+[Cannot use this folder]
+	{
+	bn=এই ফোল্ডার ব্যবহার করা যায় না;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	bn=যাচাই শেষ। OA-এর কপি করা প্রতিটি ফাইল ঠিক আছে।;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	bn=যাচাই শেষ। কিছু ফাইল আলাদা। সেগুলো আবার কপি করো।;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	bn=Kingdoms-এর ফাইল যাচাই হচ্ছে…;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	bn=নতুন Open Annihilation আছে কি না দেখা হচ্ছে…;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	bn=এমন একটা Kingdoms ইনস্টল বেছে নাও যার data.hpi পড়া যায়।;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	bn=খেলা যায় এমন একটা Total Annihilation ইনস্টল বেছে নাও।;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	bn=GOG-এর Kingdoms অ্যাপ বা ডিস্ক ইমেজ বেছে নাও।;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	bn=Kingdoms ফোল্ডার বেছে নাও;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	bn=Total Annihilation ফোল্ডার বেছে নাও;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	bn=Kingdoms-এর ফোল্ডার বা ইনস্টলার বেছে নাও;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	bn=Total Annihilation-এর ফোল্ডার বা ইনস্টলার বেছে নাও;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	bn=যে ফোল্ডারে Kingdoms বা তার ইনস্টলার আছে সেটা বেছে নাও;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	bn=যে ফোল্ডারে Total Annihilation বা তার ইনস্টলার আছে সেটা বেছে নাও;
+	}
+
+[Could not save {name}]
+	{
+	bn={name} সেভ করা যায়নি;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	bn=ডেভেলপার মোড এই লড়াইয়ের নিয়ম বদলে দেয়। সেটিংস › ডেভেলপার থেকে ডেভেলপার মোড বন্ধ করো।;
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	bn=ইউনিকোড মাল্টিপ্লেয়ার চ্যাট চালু করো;
+	}
+
+[Enable developer mode]
+	{
+	bn=ডেভেলপার মোড চালু;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	bn=Boneyards আনা হচ্ছে… {percent}%;
+	}
+
+[File type registration]
+	{
+	bn=ফাইল ধরন যুক্ত;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	bn=এই গ্রাফিক্স কার্ডে পূর্ণ 3D মডেল বসাতে পারেনি, তাই দৃশ্য ঘোরালে এখন প্রসেসর সেগুলো বসায়। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	bn=ঘোরানো দৃশ্যের জন্য পূর্ণ 3D এই গ্রাফিক্স কার্ড ব্যবহার করতে পারেনি, তাই দৃশ্য ঘোরানো যায় না। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	bn={map} খেলতে ম্যাপ প্যাক {pack} ইনস্টল করো।;
+	}
+
+[Installed · not checked]
+	{
+	bn=ইনস্টল হয়েছে · যাচাই হয়নি;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	bn=Kingdoms-এর এমন data.hpi লাগে যা পড়া যায়।;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	bn=Total Annihilation: Kingdoms-এর গেমের ফাইল খুঁজো;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	bn=OA-এর যাচাই করার মতো নিজের কপি নেই। গেম নিজের ফোল্ডার থেকে চলে।;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	bn=চালানো থামবে। রেকর্ডিং রাখা হবে।;
+	}
+
+[Quit Open Annihilation?]
+	{
+	bn=Open Annihilation থেকে বেরোবে?;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	bn=মেরামত শেষ করতে গেম আবার চালাও।;
+	}
+
+[Starting {game}…]
+	{
+	bn={game} চালু হচ্ছে…;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	bn=তোমার মোড বন্ধ করো। যুদ্ধকক্ষ শুধু Kingdoms আর লৌহ মহামারিতে যুদ্ধ শুরু করে এবং তার খবর জানায়।;
+	}
+
+[THE GAMES]
+	{
+	bn=গেম;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	bn=Boneyards মোড ছাড়া Kingdoms খেলে। {mod} বন্ধ করে Boneyards-এ ঢুকবে?;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	bn=Kingdoms ফোল্ডারে আগে থেকেই একটা গেম আছে।;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	bn=যুদ্ধকক্ষ গেমের ফাইল আর নিয়ম যাচাই করতে পারেনি।;
+	}
+
+[The copy could not be read]
+	{
+	bn=কপি পড়া যায়নি;
+	}
+
+[The copy could not be stored]
+	{
+	bn=কপি রাখা যায়নি;
+	}
+
+[The copy could not be written]
+	{
+	bn=কপি লেখা যায়নি;
+	}
+
+[The disk filled while the game was copied]
+	{
+	bn=গেম কপি হওয়ার সময় ডিস্ক ভরে গেছে;
+	}
+
+[The disk image could not be read]
+	{
+	bn=ডিস্ক ইমেজ পড়া যায়নি;
+	}
+
+[The file could not be found]
+	{
+	bn=ফাইল পাওয়া যায়নি;
+	}
+
+[The file could not be read]
+	{
+	bn=ফাইল পড়া যায়নি;
+	}
+
+[The file could not be read.]
+	{
+	bn=ফাইল পড়া যায়নি।;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	bn=এই জায়গা থেকে গেম কপি করা যায় না:;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	bn=Open Annihilation-এ গেম কপি করা যায়নি।;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	bn=Open Annihilation-এ গেম কপি করা যায়নি: {problem}।;
+	}
+
+[The game module could not be read.]
+	{
+	bn=গেমের মডিউল পড়া যায়নি।;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	bn=গেমের ফোল্ডার বা ডিস্ক, অথবা GOG-এর Kingdoms অ্যাপ, ডিস্ক ইমেজ বা ইনস্টলার।;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	bn=গেমের ফোল্ডার বা ডিস্ক, অথবা Commander Pack-এর ইনস্টলার।;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	bn=যে ফোল্ডারে গেম আসছে সেটা খালি করা যায়নি।;
+	}
+
+[The incoming game folder is a link.]
+	{
+	bn=যে ফোল্ডারে গেম আসছে সেটা একটা লিংক।;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	bn=অন্য খেলোয়াড় মূল গেম খেলছে, যেটায় ম্যাপ প্যাক চলে না। অন্য ম্যাপ বেছে নাও।;
+	}
+
+[The package could not be installed.]
+	{
+	bn=প্যাকেজ ইনস্টল করা যায়নি।;
+	}
+
+[The recording is incomplete.]
+	{
+	bn=রেকর্ডিং অসম্পূর্ণ।;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	bn=Open Annihilation-এ গেম কপি করার মতো যথেষ্ট জায়গা নেই। কিছু জায়গা খালি করে গেম আবার চালাও।;
+	}
+
+[This disk image does not contain the game files]
+	{
+	bn=এই ডিস্ক ইমেজে গেমের ফাইল নেই;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	bn=এই ফাইল পুরোনো Mac-এর ডিস্ক ইমেজ নয়;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	bn=এই ফোল্ডারে Kingdoms-এর ইনস্টল নেই।;
+	}
+
+[This installer could not be read.]
+	{
+	bn=এই ইনস্টলার পড়া যায়নি।;
+	}
+
+[This installer is not recognised.]
+	{
+	bn=এই ইনস্টলার চেনা নয়।;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	bn=এটা Kingdoms-এর চেনা GOG রিলিজ নয়।;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	bn=এই সেভ {saved}-এর জন্য, আর এই গেম {now}, তাই এটা খোলা যায় না।;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	bn=যুদ্ধকক্ষে খেলতে উন্নত মোড বন্ধ করো।;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	bn=দৃশ্য ঘোরাতে এমন গ্রাফিক্স ক্ষমতা লাগে যা এই মেশিনে নেই।;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	bn=বাড়তি ম্যাপ কপি করতে সেটিংস > গেমের বিষয় > “আবার কপি করো এখান থেকে...” ব্যবহার করো।;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	bn=তুমি নেটওয়ার্কের লড়াই ছেড়ে যাবে এবং তোমার বাহিনীর নিয়ন্ত্রণ হারাবে।;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	bn=এই মিশনে যতটুকু সেভ করা হয়নি তা হারিয়ে যাবে।;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	bn=এই লড়াইয়ে যতটুকু সেভ করা হয়নি তা হারিয়ে যাবে।;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	bn=তোমার গেমের ফাইল Kingdoms-এর থেকে আলাদা, তাই এই যুদ্ধ শুরু হতে পারে না। যুদ্ধ ছেড়ে সেটিংসে ফাইল মেরামত করো।;
+	}
+
+[a bundle could not be found]
+	{
+	bn=একটা প্যাকেজ পাওয়া যায়নি;
+	}
+
+[a copied file could not be stored]
+	{
+	bn=কপি করা একটা ফাইল রাখা যায়নি;
+	}
+
+[a file could not be copied]
+	{
+	bn=একটা ফাইল কপি করা যায়নি;
+	}
+
+[a file name cannot be stored]
+	{
+	bn=একটা ফাইলের নাম রাখা যায় না;
+	}
+
+[the copied file could not be read]
+	{
+	bn=কপি করা ফাইল পড়া যায়নি;
+	}
+
+[the copied file's time could not be set]
+	{
+	bn=কপি করা ফাইলের সময় বসানো যায়নি;
+	}
+
+[the copy could not be read]
+	{
+	bn=কপি পড়া যায়নি;
+	}
+
+[the copy could not be stored]
+	{
+	bn=কপি রাখা যায়নি;
+	}
+
+[the copy could not be written]
+	{
+	bn=কপি লেখা যায়নি;
+	}
+
+[the disk filled while the game was copied]
+	{
+	bn=গেম কপি হওয়ার সময় ডিস্ক ভরে গেছে;
+	}
+
+[the file could not be found]
+	{
+	bn=ফাইল পাওয়া যায়নি;
+	}
+
+[the file could not be read]
+	{
+	bn=ফাইল পড়া যায়নি;
+	}
+
+[the file is not a known installer]
+	{
+	bn=ফাইলটা চেনা কোনো ইনস্টলার নয়;
+	}
+
+[the folder could not be created]
+	{
+	bn=ফোল্ডার বানানো যায়নি;
+	}
+
+[the folder could not be read]
+	{
+	bn=ফোল্ডার পড়া যায়নি;
+	}
+
+[the folder holds a link]
+	{
+	bn=ফোল্ডারে একটা লিংক আছে;
+	}
+
+[the folder holds more files than an installation]
+	{
+	bn=ফোল্ডারে একটা ইনস্টলের চেয়ে বেশি ফাইল আছে;
+	}
+
+[the folder is far larger than an installation]
+	{
+	bn=ফোল্ডার একটা ইনস্টলের চেয়ে অনেক বড়;
+	}
+
+[the installer could not be read]
+	{
+	bn=ইনস্টলার পড়া যায়নি;
+	}
+
+[the record could not be read]
+	{
+	bn=রেকর্ড পড়া যায়নি;
+	}
+
+[the record could not be updated]
+	{
+	bn=রেকর্ড আপডেট করা যায়নি;
+	}
+
+[the record could not be written]
+	{
+	bn=রেকর্ড লেখা যায়নি;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	bn=এই ফাইল চেনা macOS ইনস্টলার নয়;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	bn={folder}-এ {file} Kingdoms-এর সঙ্গে মেলে না, তাই Boneyards-এ ঢোকা যায় না। ঢুকতে তোমার নিজের ইনস্টল বা CD থেকে গেম আবার কপি করো।;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	bn={folder}-এ {file} Kingdoms-এর সঙ্গে মেলে না। Boneyards শুধু Open Annihilation-এর নিজের কপির গেম খেলে: ঢুকতে তোমার নিজের ইনস্টল বা CD থেকে সেটা কপি করো।;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	bn={folder}-এ {file} Kingdoms-এর ফাইল নয়, তাই Boneyards-এ ঢোকা যায় না। ঢুকতে এটা সরাও।;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	bn={folder}-এ {file} Kingdoms-এর ফাইল নয়। Boneyards শুধু Open Annihilation-এর নিজের কপির গেম খেলে: ঢুকতে তোমার নিজের ইনস্টল বা CD থেকে সেটা কপি করো।;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	bn={folder}-এ {file} Kingdoms-এর নিজের ফাইল নয়। যুদ্ধকক্ষ ছেড়ে সেটিংস › গেমের বিষয় থেকে এটা মেরামত করো।;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	bn={player}-এর গেমের ফাইল Kingdoms-এর থেকে আলাদা। এই যুদ্ধ শুরুর আগে তাকে সেগুলো মেরামত করতে হবে।;
+	}
+
+// Settings: Graphics, the interface, sound, downloads, registries, and the battles' limits.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	bn=যে কী আটকে থাকে সেটা সুইচের মতো কাজ করে: একবার চাপলে চালু, আবার চাপলে বন্ধ। লড়াইয়ে একটা লেবেল দেখায় কোনগুলো চালু।;
+	}
+
+[A zoomed-out view looks smooth.]
+	{
+	bn=জুম-আউট দৃশ্য মসৃণ দেখায়।;
+	}
+
+[Add mirror]
+	{
+	bn=মিরর যোগ করো;
+	}
+
+[Add registry]
+	{
+	bn=রেজিস্ট্রি যোগ করো;
+	}
+
+[Address]
+	{
+	bn=ঠিকানা;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	bn=বিমানের ছায়া আরও নরম হয় এবং কখনো কোনো ইউনিট বা গাছ ঢাকে না। পূর্ণ 3D লাগে।;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	bn=আরও নামানোর আগে {registry} দেখে নিতে চায় যে এটা কোনো স্বয়ংক্রিয় প্রোগ্রাম নয়। অন্য ডিভাইসে {address}-এ যাও এবং এটা লেখো:;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	bn=আরও নামানোর আগে {registry} দেখে নিতে চায় যে এটা কোনো স্বয়ংক্রিয় প্রোগ্রাম নয়। এই কম্পিউটারে যাচাই খোলো, অথবা যেকোনো ডিভাইসে {address}-এ যাও এবং এটা লেখো:;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	bn=জুমের পর সীমা পেরোলে ইউনিট তার খেলোয়াড়ের রঙের বিন্দু হয়ে দেখা যায়।;
+	}
+
+[Check]
+	{
+	bn=যাচাই করো;
+	}
+
+[Check that you're a person]
+	{
+	bn=তুমি যে মানুষ, তা যাচাই করো;
+	}
+
+[Check the files]
+	{
+	bn=ফাইল যাচাই করো;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	bn=গেমের লেখার জন্য আরও পরিষ্কার অক্ষর। এতে সব ভাষা দেখানো যায়।;
+	}
+
+[Copy the files]
+	{
+	bn=ফাইল কপি করো;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	bn=সাধারণ মাপের চেয়ে দূরে বিন্দু। কাছে ইউনিট মডেল হিসেবে আঁকা হয়।;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	bn=সাধারণ মাপের দ্বিগুণের চেয়ে দূরে বিন্দু। কাছে ইউনিট মডেল হিসেবে আঁকা হয়।;
+	}
+
+[Every player in a game has the same.]
+	{
+	bn=এক লড়াইয়ের সব খেলোয়াড়ের একই।;
+	}
+
+[Fog of war]
+	{
+	bn=যুদ্ধের কুয়াশা;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	bn=পূর্ণ 3D চালু: প্রসেসর মডেল বসায়।;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	bn=পূর্ণ 3D চালু: এখানে দৃশ্য ঘোরে না।;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	bn=পূর্ণ 3D: গ্রাফিক্স কার্ড যুদ্ধক্ষেত্র আঁকে।;
+	}
+
+[GRAPHICS PACKS]
+	{
+	bn=গ্রাফিক্স প্যাক;
+	}
+
+[Game folder]
+	{
+	bn=গেমের ফোল্ডার;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	bn=হার্ডওয়্যার 2D চালু। জুম আউট করলে বেশি খসখসে দেখায়।;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	bn=বড় উইন্ডোতে হার্ডওয়্যার 2D আরও সমান দেখায়।;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	bn=হার্ডওয়্যার 2D: গ্রাফিক্স কার্ড ছবির মাপ বদলায়।;
+	}
+
+[Hardware cursor]
+	{
+	bn=হার্ডওয়্যার পয়েন্টার;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	bn=সদ্য ভাঙা ধ্বংসাবশেষ কত উজ্জ্বল জ্বলে। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	bn=বানানোর সময় ন্যানোলেদের ছিটা কত উজ্জ্বল জ্বলে। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	bn=পানিতে জাহাজের প্রতিফলন কত স্পষ্ট। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	bn=গরম বাতাসে ছবি কত কাঁপে। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	bn=ধরা ক্যামেরা, গতি বা পাতার কী কত দ্রুত পুনরাবৃত্তি হয়।;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	bn=ক্যামেরা, গতি বা পাতার কী কতক্ষণ ধরে রাখলে পুনরাবৃত্তি শুরু হয়।;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	bn=তীরে আছড়ে পড়া ফেনা কত ঘন। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	bn=গোলা নিজের রঙে মাটি কত জোরালো আলো করে। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	bn=বড় আর ছোট ঢেউ পানি কত জোরে নাড়ায়। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	bn=পানি তার নিচের জিনিসে কতটা রং আর আলো দেয়। 100% স্বাভাবিক, 200% সবচেয়ে বেশি।;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	bn=প্রতীক এখনো বাছা যায় না।;
+	}
+
+[KB]
+	{
+	bn=KB;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	bn=পুরোনো 3D এখন পূর্ণ 3D, যা পুরোনো 3D-এর আঁকা সবকিছুই আঁকে। OA সেটিংসে গ্রাফিক্সের নিচে অন্য রেন্ডারার বেছে নিতে পারো।;
+	}
+
+[Made at your first download.]
+	{
+	bn=প্রথম নামানোর সময় বানানো।;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	bn=যেকোনো মাপের উইন্ডোতে মেনু আর প্যানেল সমান দেখায়।;
+	}
+
+[More languages]
+	{
+	bn=আরও ভাষা;
+	}
+
+[Needs Full 3D]
+	{
+	bn=পূর্ণ 3D লাগে;
+	}
+
+[Needs Move overlays]
+	{
+	bn=“ওভারলে সরাও” লাগে;
+	}
+
+[Needs update checks]
+	{
+	bn=আপডেট দেখা লাগে;
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	bn=OA দল দেখেনি। শুধু বিশ্বস্ত রেজিস্ট্রি যোগ করো। OA নামানো প্রতিটি প্যাকেজ যাচাই করে।;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	bn=OA নতুন Open Annihilation খোঁজে না।;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	bn=“এখন দেখো” চাপলে তবেই OA নতুন Open Annihilation খোঁজে।;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	bn=ফাইল যেখানে আছে OA সেখান থেকেই খেলে, আর সেগুলো বদলায় না।;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	bn=OA-এর পর্দা পরিষ্কার আধুনিক অক্ষরে।;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	bn=OA-এর পর্দা গেমের নিজের বিটম্যাপ ফন্টে। তাতে এই ভাষার অক্ষর নেই, সেগুলো আধুনিক ফন্টেই থাকে।;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	bn=এই কম্পিউটারে এটা সফটওয়্যারের মতোই দেখায়।;
+	}
+
+[Open the Library…]
+	{
+	bn=লাইব্রেরি খোলো…;
+	}
+
+[Open the check]
+	{
+	bn=যাচাই খোলো;
+	}
+
+[Packages]
+	{
+	bn=প্যাকেজ;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	bn=প্যানেল আর জুম-ইন দৃশ্য সমান দেখায়।;
+	}
+
+[Play music]
+	{
+	bn=সঙ্গীত বাজাও;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	bn=পর্দা জুড়ে চলা খবরের লাইন জোরে পড়ে শোনায়। একই কথা বারবার বলে।;
+	}
+
+[SET BY THE GAME]
+	{
+	bn=গেম বসিয়েছে;
+	}
+
+[SET BY THE MOD]
+	{
+	bn=মোড বসিয়েছে;
+	}
+
+[SOUND]
+	{
+	bn=শব্দ;
+	}
+
+[Select Commander at Start]
+	{
+	bn=শুরুতে কমান্ডার বাছো;
+	}
+
+[Self-Destruct Countdown]
+	{
+	bn=আত্মধ্বংসের উল্টো গোনা;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	bn=শুধু সক্রিয় ({active}/{total});
+	}
+
+[Show the files]
+	{
+	bn=ফাইল দেখাও;
+	}
+
+[Sides at most]
+	{
+	bn=পক্ষ সবচেয়ে বেশি;
+	}
+
+[Sound effects]
+	{
+	bn=শব্দের ইফেক্ট;
+	}
+
+[Takes effect when you press OK.]
+	{
+	bn=“ঠিক” চাপলে কার্যকর হয়।;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	bn=গেমের নিজের লেখা আর ইউনিটের নাম, যেখানে তার ডেটায় সেগুলো এই ভাষায় আছে। ছবির ভেতরের বেশির ভাগ লেখা ইংরেজিতেই থাকে।;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	bn=কী-এর তালিকা, চ্যাটের লাইন আর আটকানো কী-এর লেবেল তুমি যেখানে বসাও সেখানে দেখায়।;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	bn=ছবি সমান দেখায়, আর জুম আউট করলে মসৃণ।;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	bn=সিস্টেম গেমের পয়েন্টার নিজের পয়েন্টার হিসেবে তার আসল মাপে আঁকে। বন্ধ থাকলে গেম সেটা আঁকে।;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	bn=এটা OA-এর নিজের কপি। ইনস্টল ব্যবহার হয় না, বদলায়ও না।;
+	}
+
+[This lasts until you close the game.]
+	{
+	bn=গেম বন্ধ করা পর্যন্ত এটা থাকে।;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	bn=গেমের ছবি যেসব কোণের জন্য আঁকা, দৃশ্য তার বাইরেও ঘোরাও আর কাত করো।;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	bn=ডান ক্লিকে আদেশ দিতে এটা বন্ধ করো।;
+	}
+
+[Unit Set]
+	{
+	bn=ইউনিটের সেট;
+	}
+
+[Unit speech]
+	{
+	bn=ইউনিটের কথা;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	bn=দূরের ইউনিট পুরো আঁকা হয়। চালু করলে সেগুলো সরল করে আঁকা হয়, তাই উন্নত মোডের বড় লড়াই দ্রুত চলে।;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	bn=দূরের ইউনিট সরল করে আঁকা হয়, তাই উন্নত মোডের বড় লড়াই দ্রুত চলে। সেগুলো একটু আলাদা দেখায়।;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	bn=সই নেই · শুধু ডেভেলপার মোডে চলে;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	bn=তোমার শুরু বা হোস্ট করা খেলায় প্রতি খেলোয়াড়ের 10,000 পর্যন্ত ইউনিট, আর মূল গেম যতটা দেয় তার চেয়ে বড় লড়াই। পরের খেলা থেকে কাজ করে।;
+	}
+
+[Version {version}]
+	{
+	bn=ভার্সন {version};
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	bn=যাচাইয়ের অপেক্ষা। এটা নিজে থেকেই আপডেট হয়।;
+	}
+
+[Weapon types at most]
+	{
+	bn=অস্ত্রের ধরন সবচেয়ে বেশি;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	bn=3D-তে কাজ করে: মসৃণ কিনারার জন্য গ্রাফিক্স কার্ড দৃশ্য আরও সূক্ষ্ম আঁকে।;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	bn=এটা চালু থাকলে মোডে তোমার নিজের বদল কাজ করে।;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	bn=3D রেন্ডারারে সাধারণ মাপের 1/6 পর্যন্ত জুম আউট হয়, নাহলে 1/2 পর্যন্ত।;
+	}
+
+// The Library, the mutator picker, the key editor, and sharing a recording.
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	bn=Core Prime এখনো Kingdoms-এর রিপ্লে দেয় না।;
+	}
+
+[Core Prime is unavailable.]
+	{
+	bn=Core Prime এখন পাওয়া যাচ্ছে না।;
+	}
+
+[Could not read the side definitions.]
+	{
+	bn=পক্ষের বিবরণ পড়া যায়নি।;
+	}
+
+[Could not save the demo.]
+	{
+	bn=ডেমো সেভ করা যায়নি।;
+	}
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	bn=আসন {n}-এর জন্য {name} {version} চালু করা যায়নি।;
+	}
+
+[Couldn't reach]
+	{
+	bn=পৌঁছানো যায়নি;
+	}
+
+[Demo download failed. Try again.]
+	{
+	bn=ডেমো নামানো যায়নি। আবার চেষ্টা করো।;
+	}
+
+[Demo file failed verification.]
+	{
+	bn=ডেমোর ফাইল যাচাইয়ে টেকেনি।;
+	}
+
+[Double-click: {role}]
+	{
+	bn=ডবল ক্লিক: {role};
+	}
+
+[Download cancelled.]
+	{
+	bn=নামানো বাতিল হয়েছে।;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	bn=তুমি যা শেয়ার করো তা সবাই দেখতে ও নামাতে পারে। চ্যাট রেকর্ডিংয়ে থেকে যায়, শুধু মিত্রদের চ্যাটও। ঘরের সবার নাম থাকে, দর্শক আর যারা লড়াইয়ের আগে চলে গেছে তাদেরও। Core Prime সরিয়ে দেয় সংযোগের ব্যক্তিগত বার্তা, নেটওয়ার্ক ঠিকানা, ঘরের পাসওয়ার্ড আর তোমার চাপা কী।;
+	}
+
+[Everything is up to date.]
+	{
+	bn=সবকিছু হাল আছে।;
+	}
+
+[F]
+	{
+	bn=F;
+	}
+
+[Files not found]
+	{
+	bn=ফাইল মেলেনি;
+	}
+
+[Hold: {role}]
+	{
+	bn=চেপে রাখো: {role};
+	}
+
+[Installed with the game, and always on.]
+	{
+	bn=গেমের সঙ্গে ইনস্টল হয়, আর সবসময় চালু।;
+	}
+
+[Keep both]
+	{
+	bn=দুটোই রাখো;
+	}
+
+[Megamap and whiteboard]
+	{
+	bn=মেগাম্যাপ আর সাদা বোর্ড;
+	}
+
+[Menus and game text.]
+	{
+	bn=মেনু আর গেমের লেখা।;
+	}
+
+[Needs {names} · not installed]
+	{
+	bn={names} লাগে · ইনস্টল নেই;
+	}
+
+[Never refreshed]
+	{
+	bn=কখনো রিফ্রেশ হয়নি;
+	}
+
+[No expansion is installed.]
+	{
+	bn=কোনো এক্সপানশন ইনস্টল নেই।;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	bn=এই গেমের জন্য কোনো গ্রাফিক্স প্যাক ইনস্টল নেই, পাওয়াও যায় না।;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	bn=এই গেমের জন্য কোনো মিউটেটর ইনস্টল নেই, পাওয়াও যায় না।;
+	}
+
+[Not enough space for the demo.]
+	{
+	bn=ডেমোর জন্য যথেষ্ট জায়গা নেই।;
+	}
+
+[Not installed · version {version}]
+	{
+	bn=ইনস্টল নেই · ভার্সন {version};
+	}
+
+[OA couldn't reach the registries.]
+	{
+	bn=OA রেজিস্ট্রিতে পৌঁছাতে পারেনি।;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	bn=OA {names}-এ পৌঁছাতে পারেনি।;
+	}
+
+[On the megamap]
+	{
+	bn=মেগাম্যাপে;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	bn=Open Annihilation-এর নিজের কম্পিউটার খেলোয়াড়। এটা মূল গেমেরটার মতোই খেলে।;
+	}
+
+[Refreshed {age}]
+	{
+	bn={age} রিফ্রেশ হয়েছে;
+	}
+
+[Rolling back]
+	{
+	bn=ফিরিয়ে নেওয়া হচ্ছে;
+	}
+
+[Search graphics packs]
+	{
+	bn=গ্রাফিক্স প্যাক খোঁজো;
+	}
+
+[Select attackers]
+	{
+	bn=আক্রমণকারীদের বাছো;
+	}
+
+[Select ballistic units]
+	{
+	bn=ব্যালিস্টিক ইউনিট বাছো;
+	}
+
+[Select boats]
+	{
+	bn=নৌকা বাছো;
+	}
+
+[Select builder units]
+	{
+	bn=নির্মাতা ইউনিট বাছো;
+	}
+
+[Select factory units]
+	{
+	bn=কারখানা ইউনিট বাছো;
+	}
+
+[Select flying units]
+	{
+	bn=উড়ন্ত ইউনিট বাছো;
+	}
+
+[Select magic units]
+	{
+	bn=জাদুর ইউনিট বাছো;
+	}
+
+[Select melee units]
+	{
+	bn=হাতাহাতির ইউনিট বাছো;
+	}
+
+[Select monarch]
+	{
+	bn=অধিপতিকে বাছো;
+	}
+
+[Select naval units]
+	{
+	bn=নৌ ইউনিট বাছো;
+	}
+
+[Select troops]
+	{
+	bn=সেনাদের বাছো;
+	}
+
+[Sharing cancelled.]
+	{
+	bn=শেয়ার বাতিল হয়েছে।;
+	}
+
+[Sign-in cancelled.]
+	{
+	bn=সাইন ইন বাতিল হয়েছে।;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	bn=Core Prime-এ {handle} নামে সাইন ইন হয়েছে।;
+	}
+
+[Signed out of Core Prime.]
+	{
+	bn=Core Prime থেকে সাইন আউট হয়েছে।;
+	}
+
+[Special weapon]
+	{
+	bn=বিশেষ অস্ত্র;
+	}
+
+[Switch games from the main menu.]
+	{
+	bn=মূল মেনু থেকে গেম বদলাও।;
+	}
+
+[The command line chose this run's game.]
+	{
+	bn=কমান্ড লাইন এই চালের গেম বেছেছে।;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	bn=এখনকার গেম বন্ধ হয়ে {demo} চালু হবে।;
+	}
+
+[The demo is unavailable.]
+	{
+	bn=ডেমো পাওয়া যাচ্ছে না।;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	bn=মিউটেটর বা তার দরকারি কিছু পড়া যায়নি।;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	bn=বাছাই করা ইউনিট তাদের বিশেষ অস্ত্র নেয়;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	bn=এই রেকর্ডিং এখনো শেয়ার করা যায় না। Core Prime এর ভার্সন চেনে না।;
+	}
+
+[Total Annihilation Demo]
+	{
+	bn=Total Annihilation ডেমো;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	bn=Total Annihilation: Kingdoms ডেমো;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	bn=Total Annihilation: Kingdoms ডেমো;
+	}
+
+[Uninstalling]
+	{
+	bn=আনইনস্টল হচ্ছে;
+	}
+
+[Units already in the game]
+	{
+	bn=যে ইউনিট গেমে আগে থেকেই আছে;
+	}
+
+[Verification expired. Try again.]
+	{
+	bn=যাচাইয়ের সময় শেষ। আবার চেষ্টা করো।;
+	}
+
+[by the developer]
+	{
+	bn=ডেভেলপারের বানানো;
+	}
+
+[select all of that type]
+	{
+	bn=ওই ধরনের সব বাছো;
+	}
+
+[the developer]
+	{
+	bn=ডেভেলপার;
+	}
+
+[{count} graphics pack]
+	{
+	bn={count}টি গ্রাফিক্স প্যাক;
+	}
+
+[{count} graphics packs]
+	{
+	bn={count}টি গ্রাফিক্স প্যাক;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	bn=গেমের নিজের কী-এর তালিকায় {name} হারায় {chord}।;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	bn={name}-এ শুধু মাউসের বোতাম চলে।;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	bn={name}-এ শুধু চাকা ঘোরানো চলে।;
+	}
+
+// Installing a graphics pack or a shader from its file.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	bn=Open Annihilation-এর অন্য কপি তোমার Graphics ফোল্ডার বদলাচ্ছে। শেষ হলে আবার চেষ্টা করো।;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	bn=Open Annihilation-এর অন্য কপি তোমার Shaders ফোল্ডার বদলাচ্ছে।;
+	}
+
+[Check oashader.yaml.]
+	{
+	bn=oashader.yaml দেখে নাও।;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	bn=গ্রাফিক্স প্যাক ইনস্টল হয়েছে;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	bn=গ্রাফিক্স প্যাক ইনস্টল হয়নি;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	bn=গ্রাফিক্স প্যাক আপডেট হয়েছে;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	bn=গ্রাফিক্স প্যাক ইনস্টল;
+	}
+
+[INSTALL SHADER]
+	{
+	bn=শেডার ইনস্টল;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	bn=গ্রাফিক্স প্যাক ইনস্টল হচ্ছে;
+	}
+
+[INSTALLING SHADER]
+	{
+	bn=শেডার ইনস্টল হচ্ছে;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	bn=গ্রাফিক্স প্যাক {name} {version} ইনস্টল করবে?;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	bn=শেডার {name} {version} ইনস্টল করবে?;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	bn=এতে {limit}-এর বেশি ফোল্ডার, গ্রাফিক্স প্যাকে যতটা নেওয়া যায় তার বেশি।;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	bn=মূলে oagfx.yaml নেই, মূলের একমাত্র ফোল্ডারেও নেই।;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	bn={size} ফাঁকা লাগে, আর তোমার Graphics ফোল্ডারের ডিস্কে {free} আছে।;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	bn={packed} থেকে খুললে {size} হয়, গ্রাফিক্স প্যাকের ফাইলের চেয়ে অনেক বেশি।;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	bn=খুললে এটা {size} হয়, গ্রাফিক্স প্যাকের সীমা {limit}-এর বেশি।;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	bn=এর oagfx.yaml-এ ভুল আছে:;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	bn=এর oagfx.yaml 8 MiB-এর চেয়ে বড়।;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	bn=প্যাকেজে শুধু oashader.yaml আর তার সোর্স ফাইল থাকে। {file} সরাও।;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	bn=গ্রাফিক্স প্যাক আবার ইনস্টল;
+	}
+
+[REINSTALL SHADER]
+	{
+	bn=শেডার আবার ইনস্টল;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	bn=গ্রাফিক্স প্যাক বদলাও;
+	}
+
+[REPLACE SHADER]
+	{
+	bn=শেডার বদলাও;
+	}
+
+[SHADER INSTALLED]
+	{
+	bn=শেডার ইনস্টল হয়েছে;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	bn=শেডার ইনস্টল হয়নি;
+	}
+
+[SHADER UPDATED]
+	{
+	bn=শেডার আপডেট হয়েছে;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	bn=ফোল্ডার {name}-এ এই গ্রাফিক্স প্যাক নেই। ফোল্ডার আগের মতোই থাকে।;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	bn=ফোল্ডার {name}-এ এই শেডার নেই। ফোল্ডার আগের মতোই থাকে।;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	bn=প্যাকে {name}-এর নাম আছে, কিন্তু ফাইলটা এর ভিতরে নেই।;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	bn=প্যাকেজে {name} আছে, গ্রাফিক্স প্যাক যেসব ফাইল রাখতে পারে তার বাইরে।;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	bn=প্যাকেজের মূলে বা মূলের একমাত্র ফোল্ডারে oashader.yaml লাগে।;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	bn=ইনস্টল হওয়ার সময় শেডার বদলেছে। ফাইল আবার খোলো।;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	bn=শেডারের বিবরণ ফাইল 64 KiB-এর চেয়ে বড়।;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	bn=শেডারের প্যাকেজ এত বড় যে খোলা যায় না।;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	bn=তোমার Shaders ফোল্ডারের ডিস্কে জায়গা খুব কম।;
+	}
+
+[This pack has problems:]
+	{
+	bn=এই প্যাকে সমস্যা আছে:;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	bn=এই শেডারের {name} এক্সপানশন লাগে।;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	bn=গ্রাফিক্স প্যাক আপডেট;
+	}
+
+[UPDATE SHADER]
+	{
+	bn=শেডার আপডেট;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	bn=এই গ্রাফিক্স প্যাক ইনস্টল হওয়ার সময় তোমার Graphics ফোল্ডার বদলেছে। কিছু বদলানো হয়নি। ফাইল আবার খোলো।;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	bn=তোমার Graphics ফোল্ডারে এর জন্য অব্যবহৃত ফোল্ডারের নাম নেই।;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	bn=তোমার Shaders ফোল্ডারে এর জন্য অব্যবহৃত ফোল্ডারের নাম নেই।;
+	}
+
+[{name} is installed.]
+	{
+	bn={name} ইনস্টল হয়েছে।;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	bn={name} ইনস্টল হয়েছে। এটা ইউনিট আঁকার ধরন বদলায়। গেম বদলায় না।;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	bn={title} {version} আগেই ইনস্টল আছে। {file} থেকে ফাইল আবার ইনস্টল করবে?;
+	}
+
+// The buttons over the battle on a touch screen.
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	bn=দল: চাপলে সেটা বাছে, ধরে রাখলে বাছাই সেখানে রাখে।;
+	}
+
+[HEAL]
+	{
+	bn=সারিয়ে তোলো;
+	}
+
+[MONARCH]
+	{
+	bn=অধিপতি;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	bn=অধিপতি: তোমার অধিপতিকে বাছে।;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	bn=আরও: আদেশের রিং খোলে।;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	bn=আদেশ: চাপলে সশস্ত্র হয়, তারপর যেখানে যাবে সেখানে চাপো।;
+	}
+
+[SPECIAL]
+	{
+	bn=বিশেষ;
+	}
+
+// The houses of Kingdoms' Boneyards, and its War Room.
+
+[Answer Later]
+	{
+	bn=পরে উত্তর দাও;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	bn=নিজের বংশ গড়লে এই আমন্ত্রণ শেষ হয়ে যাবে।;
+	}
+
+[Decline]
+	{
+	bn=ফিরিয়ে দাও;
+	}
+
+[Downloading {file}...]
+	{
+	bn={file} নামছে...;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	bn=HTTP ত্রুটি: পরে আবার চেষ্টা করো;
+	}
+
+[Its champion becomes its leader.]
+	{
+	bn=এর চ্যাম্পিয়ন নেতা হবে।;
+	}
+
+[Join the House]
+	{
+	bn=বংশে যোগ দাও;
+	}
+
+[Leave the house {house}?]
+	{
+	bn={house} বংশ ছাড়বে?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	bn={player}-কে তোমার বংশের নেতা করবে? তুমি বংশে সদস্য হয়ে থাকবে।;
+	}
+
+[No replay is available for this war.]
+	{
+	bn=এই যুদ্ধের কোনো রিপ্লে নেই।;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	bn=তোমার বংশের অপেক্ষায় থাকা সবাইকে বাদ দেবে?;
+	}
+
+[Search]
+	{
+	bn=খোঁজো;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	bn=যে সদস্য সবার আগে যোগ দিয়েছে, সে নেতা হবে।;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	bn=এখন এই আমন্ত্রণ ফিরিয়ে দেওয়া যাচ্ছে না। সেটা হয়তো শেষ হয়ে গেছে।;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	bn=এখন এই বংশে যোগ দেওয়া যাচ্ছে না। আমন্ত্রণটা হয়তো শেষ হয়ে গেছে।;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	bn=এখন বংশ ছাড়া যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	bn=এখন বংশের নেতা ঠিক করা যাচ্ছে না। পরে আবার চেষ্টা করো।;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	bn=তুমিই এর একমাত্র সদস্য, তাই বংশটা ভেঙে যাবে।;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	bn=তোমাকে একটা বংশে আমন্ত্রণ জানানো হয়েছে: {house}।;
+	}
+
+[Your answer:]
+	{
+	bn=তোমার উত্তর:;
+	}
