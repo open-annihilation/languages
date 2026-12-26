@@ -473,3 +473,51 @@ Caps Lock, F1–F12 and Win stay Latin. 한/영 stays 한/영.
 - Keys: 브레인 연구소 일시 정지, 한 틱 진행 (as the clock's Step), 브레인 연구소
   패널, 다음 자리 시점, 이전 자리 시점, 브레인 연구소 맵 전체, 브레인 연구소 그림,
   브레인 연구소 편집기, 다시 불러오기; descriptions end in `.`.
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+Korean words. The voice is fantasy war. The briefings and the maps' stories
+are in 합쇼체, with orders in -하십시오; the screens keep the pack's -하세요 and
+nominal status words; units and buildings are plain nouns.
+
+- **Sides:** 아라몬, 타로스, 베루나, 존, 크레온; 다리엔. 존 (Zhon) is also an
+  everyday word: give it a noun after it where the sentence could be misread
+  (존의 군대, 존의 정글).
+- **People:** 엘신, 키레나, 티르샤, 로켄, 현자 (the Sage); 조레스, 에멘, 아일라,
+  부리아시 경, 데른헤스트 경 (어린 영주 for the Lordling), 레이마르 남작, 두마 고,
+  미라지 헤케트, 솔란 릭스, 헬라그린. Lord after a name is 경, Baron 남작,
+  Baroness 여남작.
+- **Gods:** 아누, 벨리알, 리르, 탐무즈, 가라카이우스.
+- **Places:** 아비아드, 로솔, 셰켈레시, 자쿰, 엘람, 나르메르, 므하리, 카오라,
+  쿠베라, 칼루엔, 페레암, 렌드라, 테시의 심장, 울린의 손가락. 칸드란 for the
+  Kandrans.
+- **Mana:** 마나; Lodestone 마나석, Divine Lodestone 신성한 마나석, Sacred Stone
+  성지의 돌, sacred site 성지.
+- **Making:** 창조 for units and buildings by magic; 소환 for soldiers; 짓다 or
+  세우다 where hands build. Intangible Mass 무형의 덩어리.
+- **Monarch** 군주, Monarch Expendable 군주 없이 계속. **Crusades** 성전, Darien
+  Crusades 다리엔 성전. The Iron Plague 강철 역병, The Book of Darien 다리엔의
+  서. "Book of" before a player's name is 모험의 서.
+- **The Boneyards** stays; House 가문, House Creed 가훈, War Room 작전실,
+  Gathering 모임, Order of Honor 명예 기사단, Council of Terror 공포 평의회,
+  Territory 영토, page 호출. Novice, Seasoned, Expert: 초보, 숙련자, 달인.
+- **Buildings:** Keep 내성, Stronghold 요새, Citadel 성채, Bastion 보루, Castle 성,
+  Barracks 병영, Cabal 암흑 교단, Abyss 심연, Enclave 성역, Sea Fort 바다 요새,
+  Watch Tower 감시탑, Guard Tower 경비탑, Floating Tower 수상탑, Navy Yard 해군
+  공창. A gate is 열림 or 닫힘; Clear is 정리.
+- **Mages and priests:** 마법사: 궁수 마법사, 건축 마법사, 화염 마법사, 정신
+  마법사, 마법사의 탑; 수련 사제, 사제, 여사제, 어둠의 사제, 칠흑의 사제.
+- **Beasts and their masters:** 야수 사육사 (Handler), 야수 조련사 (Tamer), 야수
+  군주 (Lord), 야수 기수 (Rider); 로크새, 드레이크, 오르므, 포식수 (Devourer),
+  불뿜는 짐승 (Fire Spout).
+- **Unit names** have at most 31 bytes: ten syllables, spaces counting one byte.
+- **What a unit leaves:** 시체 of a person, 사체 of a beast; 석화된 and 얼어붙은
+  before the unit's name.
+- **A map's size** is `6 x 6, 2-4인, 32 MB`, in the Crusades followed by
+  `, 다리엔 성전 맵.` and the story.
+- **Particles** after a slot: a counter or 님 stands between (`%s 님은`,
+  `%d명까지`), or the slot stands before a colon, so no pair is needed. After a
+  fixed name write the one form that fits.
+- **Narrow captions:** the Ready mark is OK. The big first letter of Chapter is
+  챕 and the rest 터.

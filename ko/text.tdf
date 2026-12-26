@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Korean, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Korean=%s 님이 쓰러졌습니다.;
+	}
+
+[DEATH2]
+	{
+	Korean=%s 님이 무릎을 꿇었습니다.;
+	}
+
+[DEATH3]
+	{
+	Korean=%s 님은 이제 없습니다.;
+	}
+
+[DEATH4]
+	{
+	Korean=%s 님이 패배했습니다.;
+	}
+
+[Activate]
+	{
+	Korean=활성화;
+	}
+
+[Attack]
+	{
+	Korean=공격;
+	}
+
+[Clear]
+	{
+	Korean=정리;
+	}
+
+[Cloak]
+	{
+	Korean=은폐;
+	}
+
+[Closed]
+	{
+	Korean=닫힘;
+	}
+
+[Deactivate]
+	{
+	Korean=비활성화;
+	}
+
+[Defensive]
+	{
+	Korean=방어적;
+	}
+
+[Game Speed Normal]
+	{
+	Korean=게임 속도: 보통;
+	}
+
+[Game Time]
+	{
+	Korean=게임 시간;
+	}
+
+[Guard]
+	{
+	Korean=호위;
+	}
+
+[Heal]
+	{
+	Korean=치료;
+	}
+
+[Load]
+	{
+	Korean=탑재;
+	}
+
+[Move]
+	{
+	Korean=이동;
+	}
+
+[Offensive]
+	{
+	Korean=공격적;
+	}
+
+[Open]
+	{
+	Korean=열림;
+	}
+
+[Passive]
+	{
+	Korean=소극적;
+	}
+
+[Patrol]
+	{
+	Korean=순찰;
+	}
+
+[Stop]
+	{
+	Korean=정지;
+	}
+
+[UnCloak]
+	{
+	Korean=은폐 해제;
+	}
+
+[Unload]
+	{
+	Korean=하역;
+	}
+
+[Adjust maximum number of units]
+	{
+	Korean=최대 유닛 수 조절;
+	}
+
+[Allow non-playing observers]
+	{
+	Korean=플레이하지 않는 관전자 허용;
+	}
+
+[Blocked]
+	{
+	Korean=막힘;
+	}
+
+[Click to create teams]
+	{
+	Korean=클릭하여 팀 구성;
+	}
+
+[Click to select color]
+	{
+	Korean=클릭하여 색상 선택;
+	}
+
+[Click to select side]
+	{
+	Korean=클릭하여 진영 선택;
+	}
+
+[Click when ready to play]
+	{
+	Korean=준비가 되면 클릭;
+	}
+
+[Color]
+	{
+	Korean=색상;
+	}
+
+[_MPColor_]
+	{
+	Korean=색상;
+	}
+
+[Empty]
+	{
+	Korean=빈자리;
+	}
+
+[Fog of War]
+	{
+	Korean=전장의 안개;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Korean=군주가 죽어도 게임 계속;
+	}
+
+[Game Information]
+	{
+	Korean=게임 정보;
+	}
+
+[Go]
+	{
+	Korean=OK;
+	}
+
+[_MPGo_]
+	{
+	Korean=OK;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Korean=로컬 AI;
+	}
+
+[Line of Sight]
+	{
+	Korean=시야;
+	}
+
+[Map Revealed]
+	{
+	Korean=맵 공개;
+	}
+
+[Maximum number of units]
+	{
+	Korean=최대 유닛 수;
+	}
+
+[Monarch Expendable]
+	{
+	Korean=군주 없이 계속;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Korean=군주를 맵의 무작위 위치에 배치;
+	}
+
+[Name]
+	{
+	Korean=이름;
+	}
+
+[_MPName_]
+	{
+	Korean=이름;
+	}
+
+[Network latency]
+	{
+	Korean=네트워크 지연 시간;
+	}
+
+[Options]
+	{
+	Korean=옵션;
+	}
+
+[Permanent alliances]
+	{
+	Korean=깰 수 없는 동맹;
+	}
+
+[Ping]
+	{
+	Korean=핑;
+	}
+
+[_MPPing_]
+	{
+	Korean=핑;
+	}
+
+[Play custom scenario]
+	{
+	Korean=맵 전용 시나리오로 플레이;
+	}
+
+[Player]
+	{
+	Korean=플레이어;
+	}
+
+[Previous Screen]
+	{
+	Korean=이전 화면;
+	}
+
+[Random Start Locations]
+	{
+	Korean=무작위 시작 위치;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Korean=원격 AI;
+	}
+
+[Select Map]
+	{
+	Korean=맵 선택;
+	}
+
+[Select map]
+	{
+	Korean=맵 선택;
+	}
+
+[Selected map]
+	{
+	Korean=선택한 맵;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Korean=플레이어 또는 AI 선택;
+	}
+
+[Select player or AI]
+	{
+	Korean=플레이어 또는 AI 선택;
+	}
+
+[Side]
+	{
+	Korean=진영;
+	}
+
+[_MPSide_]
+	{
+	Korean=진영;
+	}
+
+[Start Game]
+	{
+	Korean=게임 시작;
+	}
+
+[Team]
+	{
+	Korean=팀;
+	}
+
+[Team 1]
+	{
+	Korean=팀 1;
+	}
+
+[Team 2]
+	{
+	Korean=팀 2;
+	}
+
+[Team 3]
+	{
+	Korean=팀 3;
+	}
+
+[Team 4]
+	{
+	Korean=팀 4;
+	}
+
+[_MPTeam_]
+	{
+	Korean=팀;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Korean=게임 시작부터 지형이 보임;
+	}
+
+[Unbreakable Teams]
+	{
+	Korean=팀 고정;
+	}
+
+[Unit los reveals map]
+	{
+	Korean=유닛의 시야로 맵이 드러남;
+	}
+
+[Units]
+	{
+	Korean=유닛;
+	}
+
+[_MPUnits_]
+	{
+	Korean=유닛;
+	}
+
+[Use Map Script]
+	{
+	Korean=맵 시나리오 사용;
+	}
+
+[View Map]
+	{
+	Korean=맵 보기;
+	}
+
+[Watching]
+	{
+	Korean=관전;
+	}
+
+[_SPColor_]
+	{
+	Korean=색상;
+	}
+
+[Map description]
+	{
+	Korean=맵 설명;
+	}
+
+[Map Name]
+	{
+	Korean=맵 이름;
+	}
+
+[Map view]
+	{
+	Korean=맵 보기;
+	}
+
+[_SPName_]
+	{
+	Korean=이름;
+	}
+
+[Power Codes]
+	{
+	Korean=치트 코드;
+	}
+
+[Power codes are allowed]
+	{
+	Korean=치트 코드 사용 가능;
+	}
+
+[_SPSide_]
+	{
+	Korean=진영;
+	}
+
+[_SPTeam_]
+	{
+	Korean=팀;
+	}
+
+[Book of]
+	{
+	Korean=모험의 서;
+	}
+
+[C]
+	{
+	Korean=챕;
+	}
+
+[HAPTER]
+	{
+	Korean=터;
+	}
+
+[Change User Name]
+	{
+	Korean=플레이어 이름 변경;
+	}
+
+[Load Game]
+	{
+	Korean=불러오기;
+	}
+
+[Next Chapter]
+	{
+	Korean=다음 챕터;
+	}
+
+[Player Name]
+	{
+	Korean=플레이어 이름;
+	}
+
+[Previous Chapter]
+	{
+	Korean=이전 챕터;
+	}
+
+[Map]
+	{
+	Korean=맵;
+	}
+
+[Kills]
+	{
+	Korean=처치;
+	}
+
+[Losses]
+	{
+	Korean=손실;
+	}
+
+[Main Menu]
+	{
+	Korean=메인 메뉴;
+	}
+
+[Score]
+	{
+	Korean=점수;
+	}
+
+[Time]
+	{
+	Korean=시간;
+	}
+
+[Defeat]
+	{
+	Korean=패배;
+	}
+
+[Paused]
+	{
+	Korean=일시 정지됨;
+	}
+
+[Reject]
+	{
+	Korean=추방;
+	}
+
+[Victory]
+	{
+	Korean=승리;
+	}
+
+[Chat]
+	{
+	Korean=채팅;
+	}
+
+[Mana]
+	{
+	Korean=마나;
+	}
+
+[None]
+	{
+	Korean=없음;
+	}
+
+[Share]
+	{
+	Korean=공유;
+	}
+
+[Team Victory]
+	{
+	Korean=팀 승리;
+	}
+
+[_DIPUnits_]
+	{
+	Korean=유닛;
+	}
+
+[Vision]
+	{
+	Korean=시야;
+	}
+
+[Cancel]
+	{
+	Korean=취소;
+	}
+
+[Enter Password]
+	{
+	Korean=비밀번호 입력;
+	}
+
+[OK]
+	{
+	Korean=확인;
+	}
+
+[Enter IP Address]
+	{
+	Korean=IP 주소 입력;
+	}
+
+[Leave blank to search subnet]
+	{
+	Korean=비워 두면 내부망 검색;
+	}
+
+[Control]
+	{
+	Korean=조작;
+	}
+
+[Diplomacy]
+	{
+	Korean=외교;
+	}
+
+[Quit Game]
+	{
+	Korean=게임 종료;
+	}
+
+[Resume Game]
+	{
+	Korean=게임 재개;
+	}
+
+[Exit]
+	{
+	Korean=종료;
+	}
+
+[Exit/Restart Game]
+	{
+	Korean=게임 종료/재시작;
+	}
+
+[Save Game]
+	{
+	Korean=게임 저장;
+	}
+
+[Briefing]
+	{
+	Korean=브리핑;
+	}
+
+[Fixed]
+	{
+	Korean=고정;
+	}
+
+[Game Attribute]
+	{
+	Korean=게임 항목;
+	}
+
+[Game Settings]
+	{
+	Korean=게임 설정;
+	}
+
+[Line of Sight:]
+	{
+	Korean=시야:;
+	}
+
+[Map Revealed:]
+	{
+	Korean=맵 공개:;
+	}
+
+[Max Units:]
+	{
+	Korean=최대 유닛:;
+	}
+
+[Monarch Expendable:]
+	{
+	Korean=군주 없이 계속:;
+	}
+
+[Random]
+	{
+	Korean=무작위;
+	}
+
+[Setting]
+	{
+	Korean=설정;
+	}
+
+[Start Locations:]
+	{
+	Korean=시작 위치:;
+	}
+
+[Game Name]
+	{
+	Korean=게임 이름;
+	}
+
+[Password]
+	{
+	Korean=비밀번호;
+	}
+
+[Default Settings]
+	{
+	Korean=기본 설정;
+	}
+
+[Game Speed]
+	{
+	Korean=게임 속도;
+	}
+
+[Right-Click Interface]
+	{
+	Korean=오른쪽 클릭 조작;
+	}
+
+[Scroll Speed]
+	{
+	Korean=스크롤 속도;
+	}
+
+[Text Delay]
+	{
+	Korean=글자 표시 시간;
+	}
+
+[Text Lines]
+	{
+	Korean=텍스트 줄 수;
+	}
+
+[Unit Chat On]
+	{
+	Korean=유닛 보고;
+	}
+
+[Delete selected game]
+	{
+	Korean=선택한 게임 삭제;
+	}
+
+[Game Time:]
+	{
+	Korean=게임 시간:;
+	}
+
+[Map:]
+	{
+	Korean=맵:;
+	}
+
+[Side:]
+	{
+	Korean=진영:;
+	}
+
+[Exit to Windows]
+	{
+	Korean=시스템으로 나가기;
+	}
+
+[Play an Opponent]
+	{
+	Korean=다른 플레이어와 대전;
+	}
+
+[Play the Adventure]
+	{
+	Korean=모험 시작;
+	}
+
+[Play the Machine]
+	{
+	Korean=컴퓨터와 대전;
+	}
+
+[v]
+	{
+	Korean=v;
+	}
+
+[Allow Watching]
+	{
+	Korean=관전 허용;
+	}
+
+[Boot]
+	{
+	Korean=내보내기;
+	}
+
+[Exit Battle]
+	{
+	Korean=전투 나가기;
+	}
+
+[Exit Program]
+	{
+	Korean=프로그램 종료;
+	}
+
+[Music On]
+	{
+	Korean=음악 켜기;
+	}
+
+[Music Volume]
+	{
+	Korean=음악 볼륨;
+	}
+
+[Interface]
+	{
+	Korean=인터페이스;
+	}
+
+[Music]
+	{
+	Korean=음악;
+	}
+
+[Sound]
+	{
+	Korean=사운드;
+	}
+
+[Visual]
+	{
+	Korean=화면;
+	}
+
+[Chapter]
+	{
+	Korean=챕터;
+	}
+
+[Delete user name]
+	{
+	Korean=플레이어 이름 삭제;
+	}
+
+[Enter Your Name]
+	{
+	Korean=이름 입력;
+	}
+
+[List of user names]
+	{
+	Korean=플레이어 이름 목록;
+	}
+
+[Game Name:]
+	{
+	Korean=게임 이름:;
+	}
+
+[Connect to Boneyards]
+	{
+	Korean=Cavedog의 무료 인터넷 플레이;
+	}
+
+[Death:]
+	{
+	Korean=사망:;
+	}
+
+[Find Game Using IP Address]
+	{
+	Korean=IP 주소로 게임 찾기;
+	}
+
+[Game:]
+	{
+	Korean=게임:;
+	}
+
+[Game Continues]
+	{
+	Korean=게임 계속;
+	}
+
+[Game Ends]
+	{
+	Korean=게임 종료;
+	}
+
+[Host]
+	{
+	Korean=호스트;
+	}
+
+[Host:]
+	{
+	Korean=호스트:;
+	}
+
+[Host a Game]
+	{
+	Korean=게임 호스트;
+	}
+
+[Join Selected Game]
+	{
+	Korean=선택한 게임에 참가;
+	}
+
+[LoS:]
+	{
+	Korean=시야:;
+	}
+
+[Mapping:]
+	{
+	Korean=지형:;
+	}
+
+[Mplayer.com]
+	{
+	Korean=Mplayer.com의 무료 인터넷 플레이;
+	}
+
+[Off]
+	{
+	Korean=꺼짐;
+	}
+
+[On]
+	{
+	Korean=켜짐;
+	}
+
+[Players:]
+	{
+	Korean=플레이어:;
+	}
+
+[Scripted:]
+	{
+	Korean=시나리오:;
+	}
+
+[Status:]
+	{
+	Korean=상태:;
+	}
+
+[Update List]
+	{
+	Korean=목록 새로 고침;
+	}
+
+[Restart]
+	{
+	Korean=재시작;
+	}
+
+[Sound On]
+	{
+	Korean=사운드 켜기;
+	}
+
+[Master Volume]
+	{
+	Korean=전체 볼륨;
+	}
+
+[Unit Sounds]
+	{
+	Korean=유닛 효과음;
+	}
+
+[Anti-Aliasing]
+	{
+	Korean=안티에일리어싱;
+	}
+
+[Hardware Cursor]
+	{
+	Korean=하드웨어 커서;
+	}
+
+[Health Bars]
+	{
+	Korean=체력 막대;
+	}
+
+[Screen Size]
+	{
+	Korean=화면 크기;
+	}
+
+[Shading]
+	{
+	Korean=음영;
+	}
+
+[Shadows]
+	{
+	Korean=그림자;
+	}
+
+[Show Blood]
+	{
+	Korean=출혈 표현;
+	}
+
+[No]
+	{
+	Korean=아니요;
+	}
+
+[Yes]
+	{
+	Korean=예;
+	}
+
+[Campaign]
+	{
+	Korean=캠페인;
+	}
+
+[List of campaign names]
+	{
+	Korean=캠페인 이름 목록;
+	}
+
+[List of campaigns]
+	{
+	Korean=캠페인 목록;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Korean=플레이어 이름/캠페인 변경;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Korean=‘강철 역병’ CD-ROM을 넣고 다시 시도하세요.;
+	}
+
+[book of darien.tdf]
+	{
+	Korean=다리엔의 서;
+	}
+
+[the iron plague.tdf]
+	{
+	Korean=강철 역병;
+	}
+
+[Creon:]
+	{
+	Korean=크레온:;
+	}
+
+[Allow Creon]
+	{
+	Korean=크레온 허용;
+	}
+
+[Allowed]
+	{
+	Korean=허용;
+	}
+
+[Not Allowed]
+	{
+	Korean=허용 안 함;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Korean=크레온을 허용하는 게임에 참가하려면 확장팩 ‘강철 역병’이 설치되어 있어야 합니다.;
+	}
+
+[Crusades Balance]
+	{
+	Korean=성전 밸런스;
+	}
+
+[Use Crusades Units]
+	{
+	Korean=성전 유닛 사용;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Korean=이름;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Korean=점수;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Korean=처치;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Korean=손실;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Korean=유닛;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Korean=님이 선두에 나섰습니다;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Korean=유닛 목록을 받는 중;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Korean=맵 다운로드 중;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Korean=텍스처;
+	}
+
+[LOAD_POCKY]
+	{
+	Korean=게임 데이터;
+	}
+
+[LOAD_MAP]
+	{
+	Korean=맵;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Korean=지형;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Korean=맵 데이터;
+	}
+
+[LOAD_UNITS]
+	{
+	Korean=유닛;
+	}
+
+[LOAD_FEATURES]
+	{
+	Korean=지형지물;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Korean=이동 데이터;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Korean=응답 대기 중:;
+	}
+
+[SLOWING DOWN]
+	{
+	Korean=속도를 늦추고 대기 중:;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Korean=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Korean=알 수 없는 호스트;
+	}
+
+[MESG_BOX_YES]
+	{
+	Korean=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Korean=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Korean=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Korean=Kingdoms를 플레이하려면 올바른 버전의 DirectX가 필요합니다.  DX 6.1을 설치하세요.;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Korean=설치 오류;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Korean=TA: Kingdoms 게임 CD를 찾을 수 없습니다.  CD-ROM 드라이브에 CD를 넣으세요.;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Korean=게임 데이터 없음;
+	}
+
+[Slow Game]
+	{
+	Korean=게임 속도 저하;
+	}
+
+[Degrade Performance]
+	{
+	Korean=게임이 느려질 수 있음;
+	}
+
+[Map Description]
+	{
+	Korean=맵 설명;
+	}
+
+[Unit LOS reveals map]
+	{
+	Korean=유닛의 시야로 맵이 드러남;
+	}
+
+[Select Map to Play]
+	{
+	Korean=플레이할 맵 선택;
+	}
+
+[Game]
+	{
+	Korean=게임;
+	}
+
+[Searching for games...]
+	{
+	Korean=게임 찾는 중...;
+	}
+
+[Host Name]
+	{
+	Korean=호스트 이름;
+	}
+
+[Max Velocity]
+	{
+	Korean=최고 속도;
+	}
+
+[Acceleration]
+	{
+	Korean=가속도;
+	}
+
+[Turn Rate]
+	{
+	Korean=선회 속도;
+	}
+
+[Unit Info]
+	{
+	Korean=유닛 정보;
+	}
+
+[Bilinear Filter]
+	{
+	Korean=이중선형 필터;
+	}
+
+[Bilinear Filtering]
+	{
+	Korean=이중선형 필터링;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Korean=%s 님은 %d초 후 추방됩니다;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Korean=이 맵의 버전이 다른 플레이어가 있습니다;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Korean=호스트가 게임에서 추방했습니다.;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Korean=이 맵에서는 최대 %d명까지 플레이할 수 있습니다.;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Korean=대기실에 사람 플레이어가 없습니다.;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Korean=대기실에 상대가 없습니다.;
+	}
+
+[INSERT_CD]
+	{
+	Korean=TA: Kingdoms CD-ROM을 넣고 다시 시도하세요.;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Korean=꺼짐;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Korean=입력한 파일 이름이 올바르지 않습니다.;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Korean=하드웨어 커서로 전환했습니다.  커서가 보이지 않거나 움직임이 이상하면 ESC를 눌러 되돌리세요.  문제가 없으면 확인을 클릭하여 계속하세요.;
+	}
+
+[AI_NAME]
+	{
+	Korean=AI %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Korean=설정 파일에 알 수 없는 맵이 지정되어 있습니다.  기본 맵을 선택했습니다.;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Korean=플레이어 ‘%s’: 정말 삭제하시겠습니까?;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Korean=모든 플레이어가 같은 팀이므로 게임을 시작할 수 없습니다.;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Korean=멀티플레이어 게임 선택;
+	}
+
+[GAME_LAUNCH]
+	{
+	Korean=게임 실행 시스템;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Korean=스커미시 대기실;
+	}
+
+[REPLAY_MISSION]
+	{
+	Korean=미션 다시 하기;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Korean=다음 미션 시작;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Korean=승리 동영상 재생;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Korean=플레이어 수가 바뀌어 조작 메뉴가 초기화되었습니다.;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Korean=플레이어 수가 바뀌어 외교 메뉴가 초기화되었습니다.;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Korean=조건에 맞는 맵이 없습니다.;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Korean=게임 찾는 중...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Korean=TCP/IP 주소 %s에서 게임을 찾는 중...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Korean=패배했습니다!  게임을 관전하시겠습니까?;
+	}
+
+[WATCH_MODE]
+	{
+	Korean=호스트 중인 AI 플레이어가 아직 살아 있어 관전 모드로 전환되었습니다.  나가면 이 AI 플레이어들도 종료됩니다.;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Korean=이 전투에서 항복하고 메인 메뉴로 나가시겠습니까?;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Korean=전투에서 나가시겠습니까?;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Korean=이 전투에서 항복하고 시스템으로 나가시겠습니까?;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Korean=이전 TED 형식은 더 이상 지원하지 않습니다!;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Korean=저장된 게임이 없습니다.;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Korean=저장된 게임 파일이 손상되었습니다.;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Korean=플레이하기 전에 새 모험의 서를 만들어야 합니다.;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Korean=선택할 수 있는 맵이 없습니다.;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Korean=선택할 수 있는 캠페인이 없습니다.;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Korean=%s 미션이 없습니다.;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Korean=Quickstart.tdf 파일을 열 수 없습니다.  죄송합니다!;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Korean=이 플레이어를 정말 추방하시겠습니까?;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Korean=게임 이름을 입력해야 합니다.;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Korean=이름을 입력해야 합니다.;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Korean=자신의 이름을 입력해야 합니다.;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Korean=게임에 참가하는 중 오류가 발생했습니다.;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Korean=이 게임과 호환되는 버전이 아닙니다.\n내 버전 = %s (%i).\n호스트 버전 = %s (%i).;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Korean=%s 맵이 없습니다.;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Korean=가지고 있지 않은 맵입니다: %s;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Korean=플레이어 %d에게 이 맵이 없습니다.;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Korean=요청한 캠페인 파일이 없습니다: %s;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Korean=요청한 미션 파일이 없습니다: %s;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Korean=%s 미션의 정의가 없습니다.;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Korean=미션 파일이 손상되었습니다(헤더 없음): %s;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Korean=이것은 크고 긴 외국어 메시지를 시험하기 위한 잉그리드의 상상 속 문자열입니다.;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Korean=호스트가 게임을 떠났습니다.  선택 화면으로 돌아갑니다.;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Korean=호스트를 기다리다가 시간이 초과되었습니다.  선택 화면으로 돌아갑니다.;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Korean=게임 호스트의 응답을 기다리는 중입니다.;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Korean=TCP/IP 주소의 형식이 잘못되었습니다.;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Korean=예약된 TCP/IP 주소로 보입니다.;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Korean=올바른 TCP/IP 주소입니다.;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Korean=게임이 잠겨 있거나 이미 진행 중입니다.;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Korean=입력한 비밀번호가 올바르지 않습니다.;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Korean=비용;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Korean=수송 중;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Korean=마나;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Korean=사운드 시스템을 초기화하지 못하여 사운드를 사용하지 않습니다. 다른 프로그램을 모두 종료하고 게임을 다시 시작해 보세요. 오류 코드:;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Korean=TA: Kingdoms 오류;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Korean=사용 %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Korean=효율 %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Korean=%s 님을 정말 추방하시겠습니까?  이 작업은 취소할 수 없습니다.;
+	}
+
+[ZON]
+	{
+	Korean=존;
+	}
+
+[Zon]
+	{
+	Korean=존;
+	}
+
+[No Narration]
+	{
+	Korean=내레이션 없음;
+	}
+
+[Narration]
+	{
+	Korean=내레이션;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Korean=%d초 후 추방됨;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Korean=이 게임과 호환되는 버전이 없습니다.;
+	}
+
+[is not responding]
+	{
+	Korean=응답하지 않음;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Korean=DirectPlay 로비 연결 시간이 초과되었습니다!;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Korean=버튼 동작을 실행하는 중 오류가 발생했습니다.;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Korean=“%s” 서비스가 실패했거나%s시간이 너무 오래 걸렸습니다. 자세한 내용은%sreadme 파일을 참조하세요.;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Korean=DirectPlay 로비에 연결할 수 없습니다.;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Korean=URL을 열 수 없습니다: %s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Korean=DLL을 호출할 수 없습니다: %s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Korean=명령을 실행할 수 없습니다: %s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Korean=동기화용 무기 유형 “%s”에 일치하는 항목이 없습니다!;
+	}
+
+[Updating...]
+	{
+	Korean=업데이트 중...;
+	}
+
+[You must enter a game name]
+	{
+	Korean=게임 이름을 입력해야 합니다;
+	}
+
+[You must enter your name]
+	{
+	Korean=이름을 입력해야 합니다;
+	}
+
+[You were rejected from the game]
+	{
+	Korean=게임에서 추방되었습니다;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Korean=%s 서비스가 실패했거나%s시간이 너무 오래 걸렸습니다. 자세한 내용은%sreadme 파일을 참조하세요.;
+	}
+
+[Direct Connections]
+	{
+	Korean=직접 연결;
+	}
+
+[Internet Access]
+	{
+	Korean=인터넷 접속;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Korean=선택할 수 있는 멀티플레이어 게임이 없습니다;
+	}
+
+[Player has left the game]
+	{
+	Korean=플레이어가 게임을 떠났습니다;
+	}
+
+[Player is joining the game]
+	{
+	Korean=플레이어가 게임에 참가하는 중입니다;
+	}
+
+[Player has disconnected]
+	{
+	Korean=플레이어의 연결이 끊어졌습니다;
+	}
+
+[Player %s has disconnected]
+	{
+	Korean=플레이어 %s의 연결이 끊어졌습니다;
+	}
+
+[You did not have the correct password]
+	{
+	Korean=비밀번호가 올바르지 않습니다;
+	}
+
+[Waiting for other players]
+	{
+	Korean=다른 플레이어를 기다리는 중;
+	}
+
+[10 seconds]
+	{
+	Korean=10초;
+	}
+
+[Please Select Provider]
+	{
+	Korean=연결 방식을 선택하세요;
+	}
+
+[Select Provider]
+	{
+	Korean=연결 방식 선택;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Korean=경고!\n\n%1: DirectPlay에 등록할 수 없습니다.;
+	}
+
+[Unidentified object]
+	{
+	Korean=미확인 물체;
+	}
+
+[Error]
+	{
+	Korean=오류;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Korean=이 맵에 비해 활성화된 플레이어가 너무 많습니다;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Korean=최소한 사람 플레이어 한 명과 AI 상대 한 명이 있어야 합니다;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Korean=최소한 플레이어 한 명과 컴퓨터 상대 한 명이 있어야 합니다;
+	}
+
+[You have lost connection with the game]
+	{
+	Korean=게임과의 연결이 끊어졌습니다;
+	}
+
+[Lost connection with game]
+	{
+	Korean=게임 연결 끊김;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Korean=이 게임에 필요한 유닛이 없습니다;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Korean=참가하려면 더 높은 버전의 게임이 필요합니다;
+	}
+
+[No watching is allowed for this game]
+	{
+	Korean=이 게임은 관전할 수 없습니다;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Korean=메모리 부족! 하드 디스크가 가득 찼을 수 있습니다.;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Korean=요청한 캠페인 파일이 없습니다: %s;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Korean=오류 -- 이름 없는 미션;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Korean=요청한 미션 파일이 없습니다: %s;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Korean=미션 파일에 GlobalHeader 블록이 없습니다!;
+	}
+
+[No description available]
+	{
+	Korean=설명 없음;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Korean=미션 파일에 알맞은 스키마 유형이 없습니다!;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Korean=아주 나쁜 소식입니다!  MSG가 없습니다!;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Korean=이봐, 얼간이!  기본 유성우 데이터가 엉터리잖아!;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Korean=동영상 파일을 열 수 없습니다. INI의 파일 이름을 확인하세요.;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Korean=동영상 재생을 위한 Direct Draw를 설정할 수 없습니다.;
+	}
+
+[Unsupported pixel format.]
+	{
+	Korean=지원하지 않는 픽셀 형식입니다.;
+	}
+
+[Smacker Error]
+	{
+	Korean=Smacker 오류;
+	}
+
+[Summary]
+	{
+	Korean=요약;
+	}
+
+[getbuilt]
+	{
+	Korean=건설되는 중;
+	}
+
+[TransportDrop]
+	{
+	Korean=수송 하역;
+	}
+
+[QueryTransport]
+	{
+	Korean=수송 요청;
+	}
+
+[EndTransport]
+	{
+	Korean=수송 종료;
+	}
+
+[QueryLandingPad]
+	{
+	Korean=착륙장 요청;
+	}
+
+[Landing aborted]
+	{
+	Korean=착륙 중단;
+	}
+
+[Invalid logo setting]
+	{
+	Korean=잘못된 로고 설정;
+	}
+
+[Unable to start the thread!]
+	{
+	Korean=스레드를 시작할 수 없습니다!;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Korean=지형지물 파일에 “%s” 레코드가 없습니다;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Korean=이 서비스를 사용하는 중 오류가 발생했습니다;
+	}
+
+[expecting int]
+	{
+	Korean=정수가 필요함;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Korean=AI 프로필 %s 읽기 중 구문 분석 오류\n%s\n마지막 문자열 =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Korean=호환되지 않는 유닛이 있습니다.  해당 유닛은 무시됩니다.  게임 최신 버전을 다운로드하세요.;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Korean=MOVEINFO.TDF를 불러올 수 없습니다;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Korean=GAMEDATA.TDF를 불러올 수 없습니다;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Korean=연결 중  (ESC로 중단);
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Korean=플레이에 필요한 게임 CD가 부족합니다;
+	}
+
+[You must select a map before starting]
+	{
+	Korean=시작하기 전에 맵을 선택해야 합니다;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Korean=\n시작하기 전에 맵을 선택해야 합니다\n\n;
+	}
+
+[n/a]
+	{
+	Korean=없음;
+	}
+
+[N/A]
+	{
+	Korean=없음;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Korean=멀티플레이어 맵을 찾을 수 없습니다!!;
+	}
+
+[does not have this map]
+	{
+	Korean=이 맵이 없습니다;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Korean=선택할 수 있는 저장된 목록이 없습니다;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Korean=TIMEOUT_SECS 초과로 플레이어 연결을 끊는 중;
+	}
+
+[%s is joining the game...]
+	{
+	Korean=%s 님이 게임에 참가하는 중...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Korean=플레이어 연결 끊김: DPSYS_;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Korean=플레이어 ‘%s’의 시작 위치를 %d번으로 설정\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Korean=탈락했습니다!  계속 관전하시겠습니까?;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Korean=선택할 수 있는 스커미시 맵이 없습니다;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Korean=선택할 수 있는 멀티플레이어 맵이 없습니다;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Korean=선택한 맵의 지형이 없습니다.;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Korean=모든 플레이어가 같은 동맹 그룹에 속할 수는 없습니다.;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Korean=오류:  사운드 시스템을 초기화하지 못했습니다.;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Korean=%s 님이 처치 %d회로 선두에 나섰습니다;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Korean=님이 처치 %d회로 선두에 나섰습니다;
+	}
+
+[has taken the lead with]
+	{
+	Korean=님이 선두에 나섰습니다. 기록:;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Korean=유효하지 않은 플레이어 번호 %d (유닛 %s);
+	}
+
+[deg/s]
+	{
+	Korean=도/초;
+	}
+
+[Invalid savegame file]
+	{
+	Korean=잘못된 저장 파일;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Korean=로딩 스레드를 시작할 수 없습니다!;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Korean=DirectPlay 등록에 실패했습니다.;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Korean=경고!  Revision.GPF의 버전이 이 실행 파일과 맞지 않습니다.  계속 플레이하면 문제가 생길 수 있습니다.  www.cavedog.com에서 최신 TA 패치를 다운로드하여 다시 설치하세요.;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Korean=닫힌 게임에는 플레이어를 더 추가할 수 없습니다.;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Korean=Direct Play가 새 플레이어를 추가하지 못했습니다.\n\n이전 화면으로 돌아가 게임 세션을 다시 만드는 것이 좋습니다.\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Korean=Direct Play가 새 플레이어를 추가하지 못했습니다.\n\n이전 화면으로 돌아가 게임 세션에 다시 참가하는 것이 좋습니다.\n;
+	}
+
+[has joined the]
+	{
+	Korean=님이 합류한 그룹:;
+	}
+
+[has left the]
+	{
+	Korean=님이 떠난 그룹:;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Korean=호스트 중인 AI 플레이어가 아직 살아 있어 관전 모드로 전환되었습니다.  나가면 이 AI 플레이어들도 종료됩니다.;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Korean=점수 보고를 초기화할 수 없습니다.;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Korean=사용할 수 있는 사운드 드라이버가 없습니다.\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Korean=디버그:  동영상을 재생하려면 전체 화면 모드여야 합니다.;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Korean=이전 TED 형식은 더 이상 지원하지 않습니다!;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Korean=모든 플레이어가 같은 팀이면 게임을 시작할 수 없습니다.;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Korean=수리 중단;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Korean=수리 실패;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Korean=수리 임무 실패;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Korean=창조 중지됨;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Korean=창조 중단됨;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Korean=유닛 한도에 도달하여 더 이상 창조할 수 없습니다;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Korean=창조할 장소에 도달할 수 없습니다;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Korean=목표 구역이 빌 때까지 대기 중;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Korean=목표 지점이 막혀 있습니다;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Korean=그곳으로 갈 수 없습니다;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Korean=정리 실패;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Korean=부활 실패;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Korean=수송 임무 실패;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Korean=목표를 수송할 수 없습니다;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Korean=대기;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Korean=배회;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Korean=대형을 이루어 이동 중;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Korean=이동 중;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Korean=수송 유닛을 찾는 중;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Korean=호위 중;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Korean=제압 사격 중;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Korean=공격 중;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Korean=내려앉는 중;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Korean=순찰 중;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Korean=탑재 중;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Korean=하역 중;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Korean=창조 중;
+	}
+
+[Being Conjured]
+	{
+	Korean=창조되는 중;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Korean=수리 중;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Korean=망자를 되살리는 중;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Korean=정리 중;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Korean=구역 정리 중;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Korean=방향 전환 중;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Korean=정지 중;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Korean=활성화;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Korean=비활성화;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Korean=은폐 중;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Korean=은폐 해제 중;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Korean=명령 확인;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Korean=지휘를 떠나는 중;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Korean=지휘를 떠나는 중;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Korean=마비됨;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Korean=무형의 덩어리;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Korean=수송되는 중;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Korean=유닛 사용 가능;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Korean=대기 중;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Korean=공격 대기 중;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Korean=준비 완료;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Korean=명령 수행 준비 완료;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Korean=공습;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Korean=목표와 교전 중;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Korean=회피 중;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Korean=공격하러 가는 중;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Korean=호위하러 가는 중;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Korean=착륙할 곳을 찾는 중;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Korean=다른 비행 유닛을 피하는 중;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Korean=챕터;
+	}
+
+[takx01_dh]
+	{
+	Korean=피와 황금;
+	}
+
+[takx02_ph]
+	{
+	Korean=검은 선체;
+	}
+
+[takx03_ph]
+	{
+	Korean=우리와 함께하라;
+	}
+
+[takx04_ph]
+	{
+	Korean=국가의 죄;
+	}
+
+[takx05_ph]
+	{
+	Korean=거짓된 신들;
+	}
+
+[takx06_dh]
+	{
+	Korean=적의 손아귀;
+	}
+
+[takx07_ph]
+	{
+	Korean=대열을 좁혀라;
+	}
+
+[takx08_ph]
+	{
+	Korean=어둠의 폭풍;
+	}
+
+[takx09_mt]
+	{
+	Korean=시험;
+	}
+
+[takx10_mt]
+	{
+	Korean=전쟁 장난감;
+	}
+
+[takx11_mt]
+	{
+	Korean=킹스배로 언덕;
+	}
+
+[takx12_mt]
+	{
+	Korean=드러난 비밀;
+	}
+
+[takx13_mt]
+	{
+	Korean=대담하고 위험한 계획;
+	}
+
+[takx14_mt]
+	{
+	Korean=말벌 떼;
+	}
+
+[takx15_dh]
+	{
+	Korean=동맹;
+	}
+
+[takx16_mt]
+	{
+	Korean=한밤의 공포;
+	}
+
+[takx17_ph]
+	{
+	Korean=마법 위의 과학;
+	}
+
+[takx18_ph]
+	{
+	Korean=빛나는 희망;
+	}
+
+[takx19_dh]
+	{
+	Korean=변덕스러운 상승 기류;
+	}
+
+[takx20_dh]
+	{
+	Korean=끔찍한 유린;
+	}
+
+[takx21_dh]
+	{
+	Korean=돌아온 강령술사;
+	}
+
+[takx22_mt]
+	{
+	Korean=가라카이우스의 아들;
+	}
+
+[takx23_ph]
+	{
+	Korean=새벽의 진군;
+	}
+
+[takx24_mt]
+	{
+	Korean=결의에 찬 현자;
+	}
+
+[takx25_dh]
+	{
+	Korean=위태로운 균형;
+	}
+
+[takx26_dh]
+	{
+	Korean=아버지의 날;
+	}
+
+[takmission01_mt]
+	{
+	Korean=지옥문이 열리다;
+	}
+
+[takmission02_mt]
+	{
+	Korean=승자 없는 희생;
+	}
+
+[takmission03_mt]
+	{
+	Korean=뒤집힌 질서;
+	}
+
+[takmission04_ph]
+	{
+	Korean=쐐기;
+	}
+
+[takmission05_dh]
+	{
+	Korean=검은 평화;
+	}
+
+[takmission06_ph]
+	{
+	Korean=정글의 비명;
+	}
+
+[takmission07_ph]
+	{
+	Korean=정화;
+	}
+
+[takmission08_dh]
+	{
+	Korean=자비는 없다;
+	}
+
+[takmission09_dh]
+	{
+	Korean=보이지 않는 손;
+	}
+
+[takmission10_dh]
+	{
+	Korean=악몽의 군단;
+	}
+
+[takmission11_dh]
+	{
+	Korean=불경한 탐색;
+	}
+
+[takmission12_mt]
+	{
+	Korean=하늘의 분노;
+	}
+
+[takmission13_ph]
+	{
+	Korean=광기와 질병;
+	}
+
+[takmission14_ph]
+	{
+	Korean=불청객;
+	}
+
+[takmission15_ph]
+	{
+	Korean=들끓는 바다;
+	}
+
+[takmission16_mt]
+	{
+	Korean=새로운 함대;
+	}
+
+[takmission17_mt]
+	{
+	Korean=걸어다니는 탑;
+	}
+
+[takmission18_ph]
+	{
+	Korean=전쟁;
+	}
+
+[takmission19_ph]
+	{
+	Korean=하나의 검;
+	}
+
+[takmission20_ph]
+	{
+	Korean=상륙;
+	}
+
+[takmission21_ph]
+	{
+	Korean=파멸의 함선;
+	}
+
+[takmission22_ph]
+	{
+	Korean=사격 연습;
+	}
+
+[takmission23_ph]
+	{
+	Korean=자쿰의 도살자;
+	}
+
+[takmission24_mt]
+	{
+	Korean=끔찍한 발견;
+	}
+
+[takmission25_dh]
+	{
+	Korean=배신;
+	}
+
+[takmission26_dh]
+	{
+	Korean=우리가 곧 미래다;
+	}
+
+[takmission27_mt]
+	{
+	Korean=인간이 살 수 없는 땅;
+	}
+
+[takmission28_dh]
+	{
+	Korean=죽은 자를 묻어라;
+	}
+
+[takmission29_dh]
+	{
+	Korean=텅 빈 거리;
+	}
+
+[takmission30_dh]
+	{
+	Korean=죽음의 부대;
+	}
+
+[takmission31_dh]
+	{
+	Korean=셰켈레시의 학살;
+	}
+
+[takmission32_mt]
+	{
+	Korean=미끼;
+	}
+
+[takmission33_mt]
+	{
+	Korean=조용한 한 남자;
+	}
+
+[takmission34_mt]
+	{
+	Korean=복수;
+	}
+
+[takmission35_mt]
+	{
+	Korean=에멘의 전갈;
+	}
+
+[takmission36_mt]
+	{
+	Korean=평범한 백성들;
+	}
+
+[takmission37_mt]
+	{
+	Korean=테시의 심장;
+	}
+
+[takmission38_mt]
+	{
+	Korean=하나로 엮인 힘;
+	}
+
+[takmission39a_mt]
+	{
+	Korean=역사에 새긴 불길;
+	}
+
+[takmission39_mt]
+	{
+	Korean=찬란한 날개;
+	}
+
+[takmission40_dh]
+	{
+	Korean=붕괴;
+	}
+
+[takmission41_dh]
+	{
+	Korean=탈출;
+	}
+
+[takmission42_dh]
+	{
+	Korean=귀중한 화물;
+	}
+
+[takmission43_ph]
+	{
+	Korean=조여드는 올가미;
+	}
+
+[takmission44_dh]
+	{
+	Korean=사방의 위험;
+	}
+
+[takmission45_ph]
+	{
+	Korean=엘람의 심장부;
+	}
+
+[takmission46_dh]
+	{
+	Korean=바다 그림자호;
+	}
+
+[takmission47_ph]
+	{
+	Korean=하늘이 흔들리리라;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Korean=날아다니는 건축가;
+	}
+
+[Builder Corpse]
+	{
+	Korean=건축가 시체;
+	}
+
+[Stone Builder]
+	{
+	Korean=석화된 건축가;
+	}
+
+[Grenadier]
+	{
+	Korean=척탄병;
+	}
+
+[Grenadier Corpse]
+	{
+	Korean=척탄병 시체;
+	}
+
+[Stone Grenadier]
+	{
+	Korean=석화된 척탄병;
+	}
+
+[Explosive]
+	{
+	Korean=폭발;
+	}
+
+[Incendiary]
+	{
+	Korean=소이;
+	}
+
+[Stun]
+	{
+	Korean=기절;
+	}
+
+[Rolling Tower]
+	{
+	Korean=공성탑;
+	}
+
+[Ark]
+	{
+	Korean=방주;
+	}
+
+[Alchemist]
+	{
+	Korean=연금술사;
+	}
+
+[Alchemist Corpse]
+	{
+	Korean=연금술사 시체;
+	}
+
+[Stone Alchemist]
+	{
+	Korean=석화된 연금술사;
+	}
+
+[Ayla]
+	{
+	Korean=아일라;
+	}
+
+[Ayla Corpse]
+	{
+	Korean=아일라 시체;
+	}
+
+[Stone Ayla]
+	{
+	Korean=석화된 아일라;
+	}
+
+[Basic Demon]
+	{
+	Korean=하급 악마;
+	}
+
+[Demon Carcass]
+	{
+	Korean=악마 사체;
+	}
+
+[Stone Demon]
+	{
+	Korean=석화된 악마;
+	}
+
+[Beggar]
+	{
+	Korean=거지;
+	}
+
+[Beggar Corpse]
+	{
+	Korean=거지 시체;
+	}
+
+[Stone Beggar]
+	{
+	Korean=석화된 거지;
+	}
+
+[Bird]
+	{
+	Korean=새;
+	}
+
+[Bird Carcass]
+	{
+	Korean=새 사체;
+	}
+
+[Stone Bird]
+	{
+	Korean=석화된 새;
+	}
+
+[Bottle Wagon]
+	{
+	Korean=병 수레;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Korean=석화된 병 수레;
+	}
+
+[Buck]
+	{
+	Korean=수사슴;
+	}
+
+[Buck Carcass]
+	{
+	Korean=수사슴 사체;
+	}
+
+[Stone Buck]
+	{
+	Korean=석화된 수사슴;
+	}
+
+[Cow]
+	{
+	Korean=소;
+	}
+
+[Cow Carcass]
+	{
+	Korean=소 사체;
+	}
+
+[Stone Cow]
+	{
+	Korean=석화된 소;
+	}
+
+[Crow]
+	{
+	Korean=까마귀;
+	}
+
+[Crow Carcass]
+	{
+	Korean=까마귀 사체;
+	}
+
+[Stone Crow]
+	{
+	Korean=석화된 까마귀;
+	}
+
+[Deer]
+	{
+	Korean=사슴;
+	}
+
+[Deer Carcass]
+	{
+	Korean=사슴 사체;
+	}
+
+[Stone Deer]
+	{
+	Korean=석화된 사슴;
+	}
+
+[Devourer]
+	{
+	Korean=포식수;
+	}
+
+[Devourer Carcass]
+	{
+	Korean=포식수 사체;
+	}
+
+[Stone Devourer]
+	{
+	Korean=석화된 포식수;
+	}
+
+[Duma Goh]
+	{
+	Korean=두마 고;
+	}
+
+[Duma Goh Corpse]
+	{
+	Korean=두마 고 시체;
+	}
+
+[Stone Duma Goh]
+	{
+	Korean=석화된 두마 고;
+	}
+
+[Emen the Messenger]
+	{
+	Korean=전령 에멘;
+	}
+
+[Emen Corpse]
+	{
+	Korean=에멘 시체;
+	}
+
+[Stone Emen]
+	{
+	Korean=석화된 에멘;
+	}
+
+[Farmer]
+	{
+	Korean=농부;
+	}
+
+[Farmer Corpse]
+	{
+	Korean=농부 시체;
+	}
+
+[Stone Farmer]
+	{
+	Korean=석화된 농부;
+	}
+
+[Feral Kandran]
+	{
+	Korean=야생 칸드란;
+	}
+
+[Kandran Carcass]
+	{
+	Korean=칸드란 사체;
+	}
+
+[Stone Kandran]
+	{
+	Korean=석화된 칸드란;
+	}
+
+[Field Hand]
+	{
+	Korean=농장 일꾼;
+	}
+
+[Field Hand Corpse]
+	{
+	Korean=농장 일꾼 시체;
+	}
+
+[Stone Field Hand]
+	{
+	Korean=석화된 농장 일꾼;
+	}
+
+[Flag]
+	{
+	Korean=깃발;
+	}
+
+[Flag Corpse]
+	{
+	Korean=쓰러진 깃발;
+	}
+
+[Ghoul]
+	{
+	Korean=구울;
+	}
+
+[Ghoul Carcass]
+	{
+	Korean=구울 사체;
+	}
+
+[Stone Ghoul]
+	{
+	Korean=석화된 구울;
+	}
+
+[Giant Boar]
+	{
+	Korean=거대 멧돼지;
+	}
+
+[Boar Carcass]
+	{
+	Korean=멧돼지 사체;
+	}
+
+[Stone Boar]
+	{
+	Korean=석화된 멧돼지;
+	}
+
+[Gryphon]
+	{
+	Korean=그리핀;
+	}
+
+[Gryphon Carcass]
+	{
+	Korean=그리핀 사체;
+	}
+
+[Stone Gryphon]
+	{
+	Korean=석화된 그리핀;
+	}
+
+[Heart of Thesh]
+	{
+	Korean=테시의 심장;
+	}
+
+[Joreth of Heldain]
+	{
+	Korean=헬데인의 조레스;
+	}
+
+[Joreth]
+	{
+	Korean=조레스;
+	}
+
+[Joreth Corpse]
+	{
+	Korean=조레스 시체;
+	}
+
+[Stone Joreth]
+	{
+	Korean=석화된 조레스;
+	}
+
+[Baron Leimar]
+	{
+	Korean=레이마르 남작;
+	}
+
+[Leim Corpse]
+	{
+	Korean=레이마르 시체;
+	}
+
+[Stone Leim]
+	{
+	Korean=석화된 레이마르;
+	}
+
+[Lord Buriash]
+	{
+	Korean=부리아시 경;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Korean=부리아시 경 시체;
+	}
+
+[Stone Buriash]
+	{
+	Korean=석화된 부리아시;
+	}
+
+[Lordling Dernhest]
+	{
+	Korean=어린 영주 데른헤스트;
+	}
+
+[Dernhest Corpse]
+	{
+	Korean=데른헤스트 시체;
+	}
+
+[Stone Dernhest]
+	{
+	Korean=석화된 데른헤스트;
+	}
+
+[Merchant]
+	{
+	Korean=상인;
+	}
+
+[Merchant Corpse]
+	{
+	Korean=상인 시체;
+	}
+
+[Stone Merchant]
+	{
+	Korean=석화된 상인;
+	}
+
+[Mirazi Heket]
+	{
+	Korean=미라지 헤케트;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Korean=미라지 헤케트 시체;
+	}
+
+[Stone Heket]
+	{
+	Korean=석화된 헤케트;
+	}
+
+[Non-human Farmer]
+	{
+	Korean=아인종 농부;
+	}
+
+[Non-human Corpse]
+	{
+	Korean=아인종 시체;
+	}
+
+[Nyrian Hunter]
+	{
+	Korean=니리아 사냥꾼;
+	}
+
+[Nyrian Corpse]
+	{
+	Korean=니리아인 시체;
+	}
+
+[Stone Hunter]
+	{
+	Korean=석화된 사냥꾼;
+	}
+
+[Peasant]
+	{
+	Korean=농민;
+	}
+
+[Peasant Corpse]
+	{
+	Korean=농민 시체;
+	}
+
+[Stone Peasant]
+	{
+	Korean=석화된 농민;
+	}
+
+[Piranha]
+	{
+	Korean=피라냐;
+	}
+
+[Piranha Carcass]
+	{
+	Korean=피라냐 사체;
+	}
+
+[Stone Piranha]
+	{
+	Korean=석화된 피라냐;
+	}
+
+[Prisoner I]
+	{
+	Korean=죄수 I;
+	}
+
+[Prisoner Corpse]
+	{
+	Korean=죄수 시체;
+	}
+
+[Stone Prisoner]
+	{
+	Korean=석화된 죄수;
+	}
+
+[Prisoner]
+	{
+	Korean=죄수;
+	}
+
+[Refugee]
+	{
+	Korean=피난민;
+	}
+
+[Refugee Corpse]
+	{
+	Korean=피난민 시체;
+	}
+
+[Stone Refugee]
+	{
+	Korean=석화된 피난민;
+	}
+
+[Restless Spirit]
+	{
+	Korean=떠도는 영혼;
+	}
+
+[Dead Spirit]
+	{
+	Korean=사그라진 영혼;
+	}
+
+[Stone Spirit]
+	{
+	Korean=석화된 영혼;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Korean=검치호;
+	}
+
+[Tiger Carcass]
+	{
+	Korean=호랑이 사체;
+	}
+
+[Stone Tiger]
+	{
+	Korean=석화된 호랑이;
+	}
+
+[Sailor]
+	{
+	Korean=선원;
+	}
+
+[Sailor Corpse]
+	{
+	Korean=선원 시체;
+	}
+
+[Stone Sailor]
+	{
+	Korean=석화된 선원;
+	}
+
+[Satyr]
+	{
+	Korean=사티로스;
+	}
+
+[Satyr Carcass]
+	{
+	Korean=사티로스 사체;
+	}
+
+[Stone Satyr]
+	{
+	Korean=석화된 사티로스;
+	}
+
+[Seagull]
+	{
+	Korean=갈매기;
+	}
+
+[Seagull Carcass]
+	{
+	Korean=갈매기 사체;
+	}
+
+[Stone Seagull]
+	{
+	Korean=석화된 갈매기;
+	}
+
+[Sea Shadow]
+	{
+	Korean=바다 그림자호;
+	}
+
+[Serf]
+	{
+	Korean=농노;
+	}
+
+[Serf Corpse]
+	{
+	Korean=농노 시체;
+	}
+
+[Stone Serf]
+	{
+	Korean=석화된 농노;
+	}
+
+[Ship Eater]
+	{
+	Korean=배 포식자;
+	}
+
+[Ship Eater Carcass]
+	{
+	Korean=배 포식자 사체;
+	}
+
+[Stone Ship Eater]
+	{
+	Korean=석화된 배 포식자;
+	}
+
+[Shopkeeper]
+	{
+	Korean=상점 주인;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Korean=상점 주인 시체;
+	}
+
+[Stone Shopkeeper]
+	{
+	Korean=석화된 상점 주인;
+	}
+
+[Small Livestock]
+	{
+	Korean=작은 가축;
+	}
+
+[Dead Livestock]
+	{
+	Korean=가축 사체;
+	}
+
+[Stone Livestock]
+	{
+	Korean=석화된 가축;
+	}
+
+[Smuggler Ship]
+	{
+	Korean=밀수선;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Korean=솔란 릭스의 기함;
+	}
+
+[Stone Solan Rixx]
+	{
+	Korean=석화된 솔란 릭스;
+	}
+
+[Temple]
+	{
+	Korean=신전;
+	}
+
+[Vagrant]
+	{
+	Korean=부랑자;
+	}
+
+[Vagrant Corpse]
+	{
+	Korean=부랑자 시체;
+	}
+
+[Stone Vagrant]
+	{
+	Korean=석화된 부랑자;
+	}
+
+[Wolf]
+	{
+	Korean=늑대;
+	}
+
+[Wolf Carcass]
+	{
+	Korean=늑대 사체;
+	}
+
+[Stone Wolf]
+	{
+	Korean=석화된 늑대;
+	}
+
+[Wreckage]
+	{
+	Korean=잔해;
+	}
+
+[Zhonian Tribesman]
+	{
+	Korean=존 부족민;
+	}
+
+[Zhonian Corpse]
+	{
+	Korean=존 부족민 시체;
+	}
+
+[Stone Tribesman]
+	{
+	Korean=석화된 부족민;
+	}
+
+[Rictus]
+	{
+	Korean=릭투스;
+	}
+
+[Stone Rictus]
+	{
+	Korean=석화된 릭투스;
+	}
+
+[Dark Hand]
+	{
+	Korean=어둠의 손;
+	}
+
+[Dark Hand Corpse]
+	{
+	Korean=어둠의 손 시체;
+	}
+
+[Archer]
+	{
+	Korean=궁수;
+	}
+
+[Archer Corpse]
+	{
+	Korean=궁수 시체;
+	}
+
+[Stone Archer]
+	{
+	Korean=석화된 궁수;
+	}
+
+[Watch Tower]
+	{
+	Korean=감시탑;
+	}
+
+[Mage Archer]
+	{
+	Korean=궁수 마법사;
+	}
+
+[Mage Archer Corpse]
+	{
+	Korean=궁수 마법사 시체;
+	}
+
+[Stone Mage Archer]
+	{
+	Korean=석화된 궁수 마법사;
+	}
+
+[Barbarian]
+	{
+	Korean=야만인;
+	}
+
+[Barbarian Corpse]
+	{
+	Korean=야만인 시체;
+	}
+
+[Stone Barbarian]
+	{
+	Korean=석화된 야만인;
+	}
+
+[Mage Builder]
+	{
+	Korean=건축 마법사;
+	}
+
+[Mage Builder Corpse]
+	{
+	Korean=건축 마법사 시체;
+	}
+
+[Cannoneer]
+	{
+	Korean=포병;
+	}
+
+[Stone Cannoneer]
+	{
+	Korean=석화된 포병;
+	}
+
+[Keep]
+	{
+	Korean=내성;
+	}
+
+[Gold Dragon]
+	{
+	Korean=황금 용;
+	}
+
+[Dragon Carcass]
+	{
+	Korean=용 사체;
+	}
+
+[Stone Gold Dragon]
+	{
+	Korean=석화된 황금 용;
+	}
+
+[Spyhawk]
+	{
+	Korean=정찰매;
+	}
+
+[Spyhawk Carcass]
+	{
+	Korean=정찰매 사체;
+	}
+
+[Stone Spyhawk]
+	{
+	Korean=석화된 정찰매;
+	}
+
+[Avatar of Anu]
+	{
+	Korean=아누의 화신;
+	}
+
+[Avatar Corpse]
+	{
+	Korean=아누의 화신 시체;
+	}
+
+[Barracks]
+	{
+	Korean=병영;
+	}
+
+[Elsin]
+	{
+	Korean=엘신;
+	}
+
+[Elsin Corpse]
+	{
+	Korean=엘신 시체;
+	}
+
+[Horseman]
+	{
+	Korean=기병;
+	}
+
+[Horseman Corpse]
+	{
+	Korean=기병 시체;
+	}
+
+[Stone Horseman]
+	{
+	Korean=석화된 기병;
+	}
+
+[Lodestone]
+	{
+	Korean=마나석;
+	}
+
+[Divine Lodestone]
+	{
+	Korean=신성한 마나석;
+	}
+
+[Gate]
+	{
+	Korean=성문;
+	}
+
+[Knight]
+	{
+	Korean=기사;
+	}
+
+[Knight Corpse]
+	{
+	Korean=기사 시체;
+	}
+
+[Stone Knight]
+	{
+	Korean=석화된 기사;
+	}
+
+[Acolyte]
+	{
+	Korean=수련 사제;
+	}
+
+[Acolyte Corpse]
+	{
+	Korean=수련 사제 시체;
+	}
+
+[Stone Acolyte]
+	{
+	Korean=석화된 수련 사제;
+	}
+
+[Acolyte of Anu]
+	{
+	Korean=아누의 수련 사제;
+	}
+
+[Catapult]
+	{
+	Korean=투석기;
+	}
+
+[Stone Catapult]
+	{
+	Korean=석화된 투석기;
+	}
+
+[Titan]
+	{
+	Korean=타이탄;
+	}
+
+[Titan Corpse]
+	{
+	Korean=타이탄 시체;
+	}
+
+[Stone Titan]
+	{
+	Korean=석화된 타이탄;
+	}
+
+[Assassin]
+	{
+	Korean=암살자;
+	}
+
+[Assassin Corpse]
+	{
+	Korean=암살자 시체;
+	}
+
+[Stone Assassin]
+	{
+	Korean=석화된 암살자;
+	}
+
+[Stronghold]
+	{
+	Korean=요새;
+	}
+
+[Swordsman]
+	{
+	Korean=검사;
+	}
+
+[Swordsman Corpse]
+	{
+	Korean=검사 시체;
+	}
+
+[Stone Swordsman]
+	{
+	Korean=석화된 검사;
+	}
+
+[Trebuchet]
+	{
+	Korean=트레뷰셋;
+	}
+
+[Stone Trebuchet]
+	{
+	Korean=석화된 트레뷰셋;
+	}
+
+[Stone Wall]
+	{
+	Korean=돌벽;
+	}
+
+[War Galley]
+	{
+	Korean=전투 갤리선;
+	}
+
+[Skeleton Archer]
+	{
+	Korean=해골 궁수;
+	}
+
+[Bones]
+	{
+	Korean=뼈;
+	}
+
+[Stone Skeleton]
+	{
+	Korean=석화된 해골;
+	}
+
+[Iron Beak]
+	{
+	Korean=쇠부리;
+	}
+
+[Iron Beak Carcass]
+	{
+	Korean=쇠부리 사체;
+	}
+
+[Stone Iron Beak]
+	{
+	Korean=석화된 쇠부리;
+	}
+
+[Black Knight]
+	{
+	Korean=흑기사;
+	}
+
+[Black Knight Corpse]
+	{
+	Korean=흑기사 시체;
+	}
+
+[Stone Black Knight]
+	{
+	Korean=석화된 흑기사;
+	}
+
+[Caged Demon]
+	{
+	Korean=우리에 갇힌 악마;
+	}
+
+[Cabal]
+	{
+	Korean=암흑 교단;
+	}
+
+[Blade Demon]
+	{
+	Korean=칼날 악마;
+	}
+
+[Stone Blade Demon]
+	{
+	Korean=석화된 칼날 악마;
+	}
+
+[Black Dragon]
+	{
+	Korean=검은 용;
+	}
+
+[Stone Black Dragon]
+	{
+	Korean=석화된 검은 용;
+	}
+
+[Abyss]
+	{
+	Korean=심연;
+	}
+
+[Fire Demon]
+	{
+	Korean=화염 악마;
+	}
+
+[Fire Demon Carcass]
+	{
+	Korean=화염 악마 사체;
+	}
+
+[Stone Fire Demon]
+	{
+	Korean=석화된 화염 악마;
+	}
+
+[Gargoyle]
+	{
+	Korean=가고일;
+	}
+
+[Gargoyle Carcass]
+	{
+	Korean=가고일 사체;
+	}
+
+[Stone Gargoyle]
+	{
+	Korean=석화된 가고일;
+	}
+
+[Spawn of Belial]
+	{
+	Korean=벨리알의 자손;
+	}
+
+[Spawn Corpse]
+	{
+	Korean=벨리알의 자손 시체;
+	}
+
+[Sky Knight]
+	{
+	Korean=하늘 기사;
+	}
+
+[Sky Knight Corpse]
+	{
+	Korean=하늘 기사 시체;
+	}
+
+[Stone Sky Knight]
+	{
+	Korean=석화된 하늘 기사;
+	}
+
+[Lich]
+	{
+	Korean=리치;
+	}
+
+[Lich Carcass]
+	{
+	Korean=리치 사체;
+	}
+
+[Stone Lich]
+	{
+	Korean=석화된 리치;
+	}
+
+[Fire Mage]
+	{
+	Korean=화염 마법사;
+	}
+
+[Mage Carcass]
+	{
+	Korean=마법사 사체;
+	}
+
+[Stone Fire Mage]
+	{
+	Korean=석화된 화염 마법사;
+	}
+
+[Mind Mage]
+	{
+	Korean=정신 마법사;
+	}
+
+[Mind Mage Carcass]
+	{
+	Korean=정신 마법사 사체;
+	}
+
+[Stone Mind Mage]
+	{
+	Korean=석화된 정신 마법사;
+	}
+
+[Lokken]
+	{
+	Korean=로켄;
+	}
+
+[Lokken Corpse]
+	{
+	Korean=로켄 시체;
+	}
+
+[Dark Priest]
+	{
+	Korean=어둠의 사제;
+	}
+
+[Dark Priest Carcass]
+	{
+	Korean=어둠의 사제 사체;
+	}
+
+[Stone Dark Priest]
+	{
+	Korean=석화된 어둠의 사제;
+	}
+
+[Darkest Priest]
+	{
+	Korean=칠흑의 사제;
+	}
+
+[Mage Tower]
+	{
+	Korean=마법사의 탑;
+	}
+
+[Ghost Ship]
+	{
+	Korean=유령선;
+	}
+
+[Fire Spout]
+	{
+	Korean=불뿜는 짐승;
+	}
+
+[Fire Spout Carcass]
+	{
+	Korean=불뿜는 짐승 사체;
+	}
+
+[Stone Fire Spout]
+	{
+	Korean=석화된 불뿜는 짐승;
+	}
+
+[Dark Mason]
+	{
+	Korean=어둠의 석공;
+	}
+
+[Dark Mason Corpse]
+	{
+	Korean=어둠의 석공 시체;
+	}
+
+[Stone Dark Mason]
+	{
+	Korean=석화된 어둠의 석공;
+	}
+
+[Executioner]
+	{
+	Korean=처형인;
+	}
+
+[Executioner Corpse]
+	{
+	Korean=처형인 시체;
+	}
+
+[Stone Executioner]
+	{
+	Korean=석화된 처형인;
+	}
+
+[Weather Witch]
+	{
+	Korean=날씨 마녀;
+	}
+
+[Witch Corpse]
+	{
+	Korean=마녀 시체;
+	}
+
+[Stone Witch]
+	{
+	Korean=석화된 마녀;
+	}
+
+[Zombie]
+	{
+	Korean=좀비;
+	}
+
+[Zombie Carcass]
+	{
+	Korean=좀비 사체;
+	}
+
+[Stone Zombie]
+	{
+	Korean=석화된 좀비;
+	}
+
+[Crossbowman]
+	{
+	Korean=석궁병;
+	}
+
+[Crossbowman Corpse]
+	{
+	Korean=석궁병 시체;
+	}
+
+[Stone Crossbowman]
+	{
+	Korean=석화된 석궁병;
+	}
+
+[Sea Fort]
+	{
+	Korean=바다 요새;
+	}
+
+[Guard Tower]
+	{
+	Korean=경비탑;
+	}
+
+[Dirigible]
+	{
+	Korean=비행선;
+	}
+
+[Stone Dirigible]
+	{
+	Korean=석화된 비행선;
+	}
+
+[Berserker]
+	{
+	Korean=광전사;
+	}
+
+[Berserker Corpse]
+	{
+	Korean=광전사 시체;
+	}
+
+[Stone Berserker]
+	{
+	Korean=석화된 광전사;
+	}
+
+[Citadel]
+	{
+	Korean=성채;
+	}
+
+[Crusader]
+	{
+	Korean=성전사;
+	}
+
+[Crusader Corpse]
+	{
+	Korean=성전사 시체;
+	}
+
+[Stone Crusader]
+	{
+	Korean=석화된 성전사;
+	}
+
+[Sea Dragon]
+	{
+	Korean=바다 용;
+	}
+
+[Stone Dragon]
+	{
+	Korean=석화된 용;
+	}
+
+[Flagship]
+	{
+	Korean=기함;
+	}
+
+[Floating Tower]
+	{
+	Korean=수상탑;
+	}
+
+[Angel of Lihr]
+	{
+	Korean=리르의 천사;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Korean=리르의 천사 시체;
+	}
+
+[Harpoon Ship]
+	{
+	Korean=작살선;
+	}
+
+[Enclave]
+	{
+	Korean=성역;
+	}
+
+[Amazon Knight]
+	{
+	Korean=아마존 기사;
+	}
+
+[Amazon Corpse]
+	{
+	Korean=아마존 시체;
+	}
+
+[Stone Amazon]
+	{
+	Korean=석화된 아마존;
+	}
+
+[Priestess]
+	{
+	Korean=여사제;
+	}
+
+[Priestess Corpse]
+	{
+	Korean=여사제 시체;
+	}
+
+[Stone Priestess]
+	{
+	Korean=석화된 여사제;
+	}
+
+[Priest of Lihr]
+	{
+	Korean=리르의 사제;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Korean=리르의 사제 시체;
+	}
+
+[Stone Priest]
+	{
+	Korean=석화된 사제;
+	}
+
+[Kirenna]
+	{
+	Korean=키레나;
+	}
+
+[Kirenna Corpse]
+	{
+	Korean=키레나 시체;
+	}
+
+[Man of War]
+	{
+	Korean=전열함;
+	}
+
+[Mortar]
+	{
+	Korean=박격포;
+	}
+
+[Stone Mortar]
+	{
+	Korean=석화된 박격포;
+	}
+
+[Musketeer]
+	{
+	Korean=총사;
+	}
+
+[Musketeer Corpse]
+	{
+	Korean=총사 시체;
+	}
+
+[Stone Musketeer]
+	{
+	Korean=석화된 총사;
+	}
+
+[Parrot]
+	{
+	Korean=앵무새;
+	}
+
+[Parrot Carcass]
+	{
+	Korean=앵무새 사체;
+	}
+
+[Stone Parrot]
+	{
+	Korean=석화된 앵무새;
+	}
+
+[Pillar of Light]
+	{
+	Korean=빛의 기둥;
+	}
+
+[Skiff]
+	{
+	Korean=조각배;
+	}
+
+[Warrior]
+	{
+	Korean=전사;
+	}
+
+[Warrior Corpse]
+	{
+	Korean=전사 시체;
+	}
+
+[Stone Warrior]
+	{
+	Korean=석화된 전사;
+	}
+
+[Bastion]
+	{
+	Korean=보루;
+	}
+
+[Transport Ship]
+	{
+	Korean=수송선;
+	}
+
+[Trebuchet Ship]
+	{
+	Korean=투석선;
+	}
+
+[Basilisk]
+	{
+	Korean=바실리스크;
+	}
+
+[Basilisk Carcass]
+	{
+	Korean=바실리스크 사체;
+	}
+
+[Bat]
+	{
+	Korean=박쥐;
+	}
+
+[Bat Carcass]
+	{
+	Korean=박쥐 사체;
+	}
+
+[Stone Bat]
+	{
+	Korean=석화된 박쥐;
+	}
+
+[Ancient Dragon]
+	{
+	Korean=고대 용;
+	}
+
+[Drake]
+	{
+	Korean=드레이크;
+	}
+
+[Drake Carcass]
+	{
+	Korean=드레이크 사체;
+	}
+
+[Stone Drake]
+	{
+	Korean=석화된 드레이크;
+	}
+
+[Sacred Fire]
+	{
+	Korean=신성한 불꽃;
+	}
+
+[Wisp]
+	{
+	Korean=위습;
+	}
+
+[Wisp Carcass]
+	{
+	Korean=위습 사체;
+	}
+
+[Stone Wisp]
+	{
+	Korean=석화된 위습;
+	}
+
+[Stone Giant]
+	{
+	Korean=바위 거인;
+	}
+
+[Stone Giant Carcass]
+	{
+	Korean=바위 거인 사체;
+	}
+
+[Death Totem]
+	{
+	Korean=죽음의 토템;
+	}
+
+[Goblin]
+	{
+	Korean=고블린;
+	}
+
+[Goblin Carcass]
+	{
+	Korean=고블린 사체;
+	}
+
+[Stone Goblin]
+	{
+	Korean=석화된 고블린;
+	}
+
+[Wrath of Tammuz]
+	{
+	Korean=탐무즈의 분노;
+	}
+
+[Wrath Corpse]
+	{
+	Korean=탐무즈의 분노 시체;
+	}
+
+[Beast Handler]
+	{
+	Korean=야수 사육사;
+	}
+
+[Handler Corpse]
+	{
+	Korean=야수 사육사 시체;
+	}
+
+[Stone Handler]
+	{
+	Korean=석화된 야수 사육사;
+	}
+
+[Harpy]
+	{
+	Korean=하피;
+	}
+
+[Harpy Carcass]
+	{
+	Korean=하피 사체;
+	}
+
+[Stone Harpy]
+	{
+	Korean=석화된 하피;
+	}
+
+[Thirsha]
+	{
+	Korean=티르샤;
+	}
+
+[Thirsha Corpse]
+	{
+	Korean=티르샤 시체;
+	}
+
+[Injured Thirsha]
+	{
+	Korean=부상당한 티르샤;
+	}
+
+[Kraken]
+	{
+	Korean=크라켄;
+	}
+
+[Kraken Carcass]
+	{
+	Korean=크라켄 사체;
+	}
+
+[Stone Kraken]
+	{
+	Korean=석화된 크라켄;
+	}
+
+[Beast Lord]
+	{
+	Korean=야수 군주;
+	}
+
+[Beast Lord Corpse]
+	{
+	Korean=야수 군주 시체;
+	}
+
+[Stone Beast Lord]
+	{
+	Korean=석화된 야수 군주;
+	}
+
+[Jungle Orc]
+	{
+	Korean=정글 오크;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Korean=정글 오크 사체;
+	}
+
+[Stone Orc]
+	{
+	Korean=석화된 오크;
+	}
+
+[Roc]
+	{
+	Korean=로크새;
+	}
+
+[Roc Carcass]
+	{
+	Korean=로크새 사체;
+	}
+
+[Stone Roc]
+	{
+	Korean=석화된 로크새;
+	}
+
+[Shaman]
+	{
+	Korean=주술사;
+	}
+
+[Shaman Corpse]
+	{
+	Korean=주술사 시체;
+	}
+
+[Stone Shaman]
+	{
+	Korean=석화된 주술사;
+	}
+
+[Hunter]
+	{
+	Korean=사냥꾼;
+	}
+
+[Hunter Corpse]
+	{
+	Korean=사냥꾼 시체;
+	}
+
+[Beast Tamer]
+	{
+	Korean=야수 조련사;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Korean=야수 조련사 시체;
+	}
+
+[Stone Beast Tamer]
+	{
+	Korean=석화된 야수 조련사;
+	}
+
+[Troll]
+	{
+	Korean=트롤;
+	}
+
+[Troll Carcass]
+	{
+	Korean=트롤 사체;
+	}
+
+[Stone Troll]
+	{
+	Korean=석화된 트롤;
+	}
+
+[Standard Arrow]
+	{
+	Korean=일반 화살;
+	}
+
+[Tracking Arrow]
+	{
+	Korean=추적 화살;
+	}
+
+[Paralyze Arrow]
+	{
+	Korean=마비 화살;
+	}
+
+[Fire Breath]
+	{
+	Korean=화염 숨결;
+	}
+
+[Fire Ball]
+	{
+	Korean=화염구;
+	}
+
+[Earthquake]
+	{
+	Korean=지진;
+	}
+
+[Lightning]
+	{
+	Korean=번개;
+	}
+
+[Meteor]
+	{
+	Korean=운석;
+	}
+
+[Earthen Wave]
+	{
+	Korean=대지의 파도;
+	}
+
+[Hail Shower]
+	{
+	Korean=우박 세례;
+	}
+
+[Turn To Stone]
+	{
+	Korean=석화;
+	}
+
+[Ring of Fire]
+	{
+	Korean=화염 고리;
+	}
+
+[Death Breath]
+	{
+	Korean=죽음의 숨결;
+	}
+
+[Fire Swirl]
+	{
+	Korean=화염 소용돌이;
+	}
+
+[Fire Storm]
+	{
+	Korean=화염 폭풍;
+	}
+
+[Area Mind Control]
+	{
+	Korean=광역 정신 지배;
+	}
+
+[Individual Mind Control]
+	{
+	Korean=정신 지배;
+	}
+
+[Guided Fire Ball]
+	{
+	Korean=유도 화염구;
+	}
+
+[Fire Wave]
+	{
+	Korean=화염 파도;
+	}
+
+[Ball Lightning]
+	{
+	Korean=구전 광구;
+	}
+
+[Fire Bomb]
+	{
+	Korean=화염 폭탄;
+	}
+
+[Tornado]
+	{
+	Korean=회오리바람;
+	}
+
+[Thunderbolt]
+	{
+	Korean=벼락;
+	}
+
+[Ice Storm]
+	{
+	Korean=얼음 폭풍;
+	}
+
+[Water Ball]
+	{
+	Korean=물 구슬;
+	}
+
+[Tsunami]
+	{
+	Korean=해일;
+	}
+
+[Water Burst]
+	{
+	Korean=물 폭발;
+	}
+
+[Water Blast]
+	{
+	Korean=물 분사;
+	}
+
+[Lightning Ball]
+	{
+	Korean=번개 구슬;
+	}
+
+[Shockring]
+	{
+	Korean=충격 고리;
+	}
+
+[Wind Wave]
+	{
+	Korean=바람의 파도;
+	}
+
+[Ballista]
+	{
+	Korean=발리스타;
+	}
+
+[Stone Ballista]
+	{
+	Korean=석화된 발리스타;
+	}
+
+[Centaur]
+	{
+	Korean=켄타우로스;
+	}
+
+[Centaur Carcass]
+	{
+	Korean=켄타우로스 사체;
+	}
+
+[Stone Centaur]
+	{
+	Korean=석화된 켄타우로스;
+	}
+
+[Lighthouse]
+	{
+	Korean=등대;
+	}
+
+[Flame Beam]
+	{
+	Korean=화염 광선;
+	}
+
+[Paralyze Beam]
+	{
+	Korean=마비 광선;
+	}
+
+[Mer Warrior]
+	{
+	Korean=인어 전사;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Korean=인어 전사 시체;
+	}
+
+[Stone Mer Warrior]
+	{
+	Korean=석화된 인어 전사;
+	}
+
+[Giant Orm]
+	{
+	Korean=거대 오르므;
+	}
+
+[Orm Carcass]
+	{
+	Korean=오르므 사체;
+	}
+
+[Stone Orm]
+	{
+	Korean=석화된 오르므;
+	}
+
+[Giant Barracuda]
+	{
+	Korean=거대 창꼬치;
+	}
+
+[Barracuda Carcass]
+	{
+	Korean=창꼬치 사체;
+	}
+
+[Stone Barracuda]
+	{
+	Korean=석화된 창꼬치;
+	}
+
+[Trapdoor Spider]
+	{
+	Korean=문짝거미;
+	}
+
+[Spider Carcass]
+	{
+	Korean=거미 사체;
+	}
+
+[Swamp Beast]
+	{
+	Korean=늪 짐승;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Korean=늪 짐승 사체;
+	}
+
+[Stone Swamp Beast]
+	{
+	Korean=석화된 늪 짐승;
+	}
+
+[Spirit Wolf]
+	{
+	Korean=영혼 늑대;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Korean=석화된 영혼 늑대;
+	}
+
+[Risen Wolf]
+	{
+	Korean=되살아난 늑대;
+	}
+
+[Bow and Arrows]
+	{
+	Korean=활과 화살;
+	}
+
+[Arrow]
+	{
+	Korean=화살;
+	}
+
+[Sword]
+	{
+	Korean=검;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Korean=석공 신전의 망치;
+	}
+
+[Cannon]
+	{
+	Korean=대포;
+	}
+
+[Magical Sword]
+	{
+	Korean=마법의 검;
+	}
+
+[Flail]
+	{
+	Korean=도리깨;
+	}
+
+[Cannonball]
+	{
+	Korean=포탄;
+	}
+
+[Mounted Ballista]
+	{
+	Korean=거치식 발리스타;
+	}
+
+[Anti-Air Arrows]
+	{
+	Korean=대공 화살;
+	}
+
+[Hammer]
+	{
+	Korean=망치;
+	}
+
+[Deadly Dagger]
+	{
+	Korean=치명적인 단검;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Korean=ARASSH 포탄;
+	}
+
+[cannon]
+	{
+	Korean=대포;
+	}
+
+[Academy]
+	{
+	Korean=아카데미;
+	}
+
+[Aerial Juggernaut]
+	{
+	Korean=하늘의 거함;
+	}
+
+[anti-air arrows]
+	{
+	Korean=대공 화살;
+	}
+
+[Automaton]
+	{
+	Korean=자동인형;
+	}
+
+[Barnstormer]
+	{
+	Korean=곡예비행기;
+	}
+
+[Beast Rider]
+	{
+	Korean=야수 기수;
+	}
+
+[Beast Claws]
+	{
+	Korean=야수의 발톱;
+	}
+
+[Bomb Sprinkler]
+	{
+	Korean=폭탄 살포기;
+	}
+
+[Chief Engineer]
+	{
+	Korean=수석 기술자;
+	}
+
+[Taser]
+	{
+	Korean=전기 충격기;
+	}
+
+[Freeze Blast]
+	{
+	Korean=냉동 충격파;
+	}
+
+[Long Term Stun]
+	{
+	Korean=장시간 기절;
+	}
+
+[Neo Dragon]
+	{
+	Korean=네오 드래곤;
+	}
+
+[Blue Flame]
+	{
+	Korean=푸른 화염;
+	}
+
+[Freezing Breath]
+	{
+	Korean=얼어붙는 숨결;
+	}
+
+[Freezing Storm]
+	{
+	Korean=얼어붙는 폭풍;
+	}
+
+[Fire Wagon]
+	{
+	Korean=화염 수레;
+	}
+
+[Real fire]
+	{
+	Korean=진짜 불;
+	}
+
+[Gatling Crossbow]
+	{
+	Korean=개틀링 석궁;
+	}
+
+[Ghost of Garacaius]
+	{
+	Korean=가라카이우스의 유령;
+	}
+
+[Supernatural Staff]
+	{
+	Korean=초자연 지팡이;
+	}
+
+[Earthquakes]
+	{
+	Korean=지진;
+	}
+
+[Ice Storms]
+	{
+	Korean=얼음 폭풍;
+	}
+
+[Iron Clad]
+	{
+	Korean=철갑선;
+	}
+
+[Mana Refinery]
+	{
+	Korean=마나 정제소;
+	}
+
+[Mana Amplifier]
+	{
+	Korean=마나 증폭기;
+	}
+
+[Mechanic]
+	{
+	Korean=정비공;
+	}
+
+[Freeze Beam]
+	{
+	Korean=냉동 광선;
+	}
+
+[Navy Yard]
+	{
+	Korean=해군 공창;
+	}
+
+[Prismatic Mirror]
+	{
+	Korean=프리즘 거울;
+	}
+
+[Lightbeam]
+	{
+	Korean=빛줄기;
+	}
+
+[Sage]
+	{
+	Korean=현자;
+	}
+
+[Energy Blast]
+	{
+	Korean=힘의 일격;
+	}
+
+[Shock Trooper]
+	{
+	Korean=돌격병;
+	}
+
+[Smithy]
+	{
+	Korean=대장간;
+	}
+
+[Stern Wheeler]
+	{
+	Korean=외륜선;
+	}
+
+[Submersible]
+	{
+	Korean=잠수정;
+	}
+
+[Marine Mortar]
+	{
+	Korean=해상 박격포;
+	}
+
+[Tortoise]
+	{
+	Korean=땅거북;
+	}
+
+[Claws]
+	{
+	Korean=발톱;
+	}
+
+[Tusks]
+	{
+	Korean=엄니;
+	}
+
+[Arms]
+	{
+	Korean=팔;
+	}
+
+[Sea Serpent]
+	{
+	Korean=바다뱀;
+	}
+
+[Mummy]
+	{
+	Korean=미라;
+	}
+
+[Fist]
+	{
+	Korean=주먹;
+	}
+
+[Teeth]
+	{
+	Korean=이빨;
+	}
+
+[Staff]
+	{
+	Korean=지팡이;
+	}
+
+[Dagger]
+	{
+	Korean=단검;
+	}
+
+[Hoe]
+	{
+	Korean=괭이;
+	}
+
+[Chains]
+	{
+	Korean=사슬;
+	}
+
+[Gibberish]
+	{
+	Korean=횡설수설;
+	}
+
+[Axe]
+	{
+	Korean=도끼;
+	}
+
+[Fallen Angel]
+	{
+	Korean=타락 천사;
+	}
+
+[Death Sword]
+	{
+	Korean=죽음의 검;
+	}
+
+[Wrath]
+	{
+	Korean=분노;
+	}
+
+[Flame Arrow]
+	{
+	Korean=불화살;
+	}
+
+[Egg Bomb]
+	{
+	Korean=알 폭탄;
+	}
+
+[fireball]
+	{
+	Korean=화염구;
+	}
+
+[Fireball]
+	{
+	Korean=화염구;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Korean=로켄 교단의 배;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Korean=어둠의 화염구;
+	}
+
+[Claws of Belial]
+	{
+	Korean=벨리알의 발톱;
+	}
+
+[Fire Vortex]
+	{
+	Korean=화염 와류;
+	}
+
+[Swinging Melee]
+	{
+	Korean=휘둘러 치기;
+	}
+
+[Heligrin]
+	{
+	Korean=헬라그린;
+	}
+
+[Kamikaze Rat]
+	{
+	Korean=자폭 쥐;
+	}
+
+[Bite]
+	{
+	Korean=물어뜯기;
+	}
+
+[fire_breath]
+	{
+	Korean=화염 숨결;
+	}
+
+[Death Aura]
+	{
+	Korean=죽음의 오라;
+	}
+
+[lightning]
+	{
+	Korean=번개;
+	}
+
+[Ghost Cannon]
+	{
+	Korean=유령 대포;
+	}
+
+[Mean Swordy]
+	{
+	Korean=사나운 칼잡이;
+	}
+
+[Knuckle Samwich]
+	{
+	Korean=주먹 샌드위치;
+	}
+
+[Bolt]
+	{
+	Korean=석궁 화살;
+	}
+
+[dropped cannonball of love]
+	{
+	Korean=사랑으로 떨어뜨린 포탄;
+	}
+
+[Axe/Sword]
+	{
+	Korean=도끼와 검;
+	}
+
+[harpoon]
+	{
+	Korean=작살;
+	}
+
+[Trident of the Angel]
+	{
+	Korean=천사의 삼지창;
+	}
+
+[Water Vortex]
+	{
+	Korean=물 소용돌이;
+	}
+
+[Spear]
+	{
+	Korean=창;
+	}
+
+[Trident]
+	{
+	Korean=삼지창;
+	}
+
+[Musket]
+	{
+	Korean=머스킷;
+	}
+
+[Rocky in the Sky]
+	{
+	Korean=하늘을 나는 록키;
+	}
+
+[arrow]
+	{
+	Korean=화살;
+	}
+
+[trebuchet]
+	{
+	Korean=트레뷰셋;
+	}
+
+[Individual Turn To Stone]
+	{
+	Korean=단일 석화;
+	}
+
+[Flying Stones]
+	{
+	Korean=날아가는 돌;
+	}
+
+[Dead Guy Bone]
+	{
+	Korean=죽은 자의 뼈;
+	}
+
+[Hurricane]
+	{
+	Korean=허리케인;
+	}
+
+[Throwing spear]
+	{
+	Korean=투창;
+	}
+
+[Whip]
+	{
+	Korean=채찍;
+	}
+
+[bolo]
+	{
+	Korean=볼라;
+	}
+
+[South Paw Sally]
+	{
+	Korean=왼손잡이 샐리;
+	}
+
+[spear]
+	{
+	Korean=창;
+	}
+
+[Axe Thingy]
+	{
+	Korean=도끼 비슷한 것;
+	}
+
+[Blade]
+	{
+	Korean=칼날;
+	}
+
+[Aramon]
+	{
+	Korean=아라몬;
+	}
+
+[Taros]
+	{
+	Korean=타로스;
+	}
+
+[Veruna]
+	{
+	Korean=베루나;
+	}
+
+[Zhon]
+	{
+	Korean=존;
+	}
+
+[Creon]
+	{
+	Korean=크레온;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Korean=버려진 수레;
+	}
+
+[Ancient Temple]
+	{
+	Korean=고대 신전;
+	}
+
+[Bonfire]
+	{
+	Korean=모닥불;
+	}
+
+[Building]
+	{
+	Korean=건물;
+	}
+
+[Cart]
+	{
+	Korean=수레;
+	}
+
+[Cheese Factory]
+	{
+	Korean=치즈 공장;
+	}
+
+[Corn Stalks]
+	{
+	Korean=옥수숫대;
+	}
+
+[Damaged Building]
+	{
+	Korean=손상된 건물;
+	}
+
+[Damaged Factory]
+	{
+	Korean=손상된 공장;
+	}
+
+[Damaged Impaler]
+	{
+	Korean=손상된 말뚝 형틀;
+	}
+
+[Damaged Prison]
+	{
+	Korean=손상된 감옥;
+	}
+
+[Damaged Temple]
+	{
+	Korean=손상된 신전;
+	}
+
+[Damaged Tent]
+	{
+	Korean=손상된 천막;
+	}
+
+[Damaged Tower]
+	{
+	Korean=손상된 탑;
+	}
+
+[Damaged Wall]
+	{
+	Korean=손상된 벽;
+	}
+
+[Dead Fern]
+	{
+	Korean=시든 고사리;
+	}
+
+[Dead Groundcover]
+	{
+	Korean=시든 덤불;
+	}
+
+[Dead Ivy]
+	{
+	Korean=시든 담쟁이;
+	}
+
+[Dead Lettuce]
+	{
+	Korean=시든 상추;
+	}
+
+[Dead Plant]
+	{
+	Korean=시든 식물;
+	}
+
+[Dead Tree]
+	{
+	Korean=죽은 나무;
+	}
+
+[Debris]
+	{
+	Korean=파편;
+	}
+
+[Desert Fern]
+	{
+	Korean=사막 고사리;
+	}
+
+[Destroyed Building]
+	{
+	Korean=파괴된 건물;
+	}
+
+[Destroyed Cart]
+	{
+	Korean=파괴된 수레;
+	}
+
+[Destroyed Crops]
+	{
+	Korean=파괴된 농작물;
+	}
+
+[Destroyed Gibbet]
+	{
+	Korean=파괴된 교수대;
+	}
+
+[Destroyed Hovel]
+	{
+	Korean=파괴된 움막;
+	}
+
+[Destroyed Hut]
+	{
+	Korean=파괴된 오두막;
+	}
+
+[Destroyed Impaler]
+	{
+	Korean=파괴된 말뚝 형틀;
+	}
+
+[Destroyed Lamp]
+	{
+	Korean=파괴된 등불;
+	}
+
+[Destroyed Plant]
+	{
+	Korean=짓밟힌 식물;
+	}
+
+[Destroyed Shed]
+	{
+	Korean=파괴된 헛간;
+	}
+
+[Destroyed Stocks]
+	{
+	Korean=파괴된 차꼬;
+	}
+
+[Destroyed Tent]
+	{
+	Korean=파괴된 천막;
+	}
+
+[Destroyed Tomb]
+	{
+	Korean=파괴된 무덤;
+	}
+
+[Dock]
+	{
+	Korean=선착장;
+	}
+
+[Fence]
+	{
+	Korean=울타리;
+	}
+
+[Fir Tree]
+	{
+	Korean=전나무;
+	}
+
+[Fire Ring]
+	{
+	Korean=불구덩이;
+	}
+
+[Fountain]
+	{
+	Korean=분수;
+	}
+
+[Gibbet]
+	{
+	Korean=교수대;
+	}
+
+[Granary]
+	{
+	Korean=곡물 창고;
+	}
+
+[Grass]
+	{
+	Korean=풀;
+	}
+
+[Groundcover]
+	{
+	Korean=덤불;
+	}
+
+[Guillotine]
+	{
+	Korean=단두대;
+	}
+
+[Haystack]
+	{
+	Korean=건초 더미;
+	}
+
+[House]
+	{
+	Korean=집;
+	}
+
+[Hovel]
+	{
+	Korean=움막;
+	}
+
+[Hut]
+	{
+	Korean=오두막;
+	}
+
+[Impaler]
+	{
+	Korean=말뚝 형틀;
+	}
+
+[Ivy]
+	{
+	Korean=담쟁이;
+	}
+
+[Kandran Ruins]
+	{
+	Korean=칸드란 유적;
+	}
+
+[Kandran Tomb]
+	{
+	Korean=칸드란 무덤;
+	}
+
+[Lamp]
+	{
+	Korean=등불;
+	}
+
+[Lettuce]
+	{
+	Korean=상추;
+	}
+
+[Pillaged House]
+	{
+	Korean=약탈당한 집;
+	}
+
+[Plant]
+	{
+	Korean=식물;
+	}
+
+[Plundered Building]
+	{
+	Korean=약탈당한 건물;
+	}
+
+[Plundered Factory]
+	{
+	Korean=약탈당한 공장;
+	}
+
+[Prison]
+	{
+	Korean=감옥;
+	}
+
+[Pumpkin Patch]
+	{
+	Korean=호박밭;
+	}
+
+[Pumpkins]
+	{
+	Korean=호박;
+	}
+
+[Ransacked Building]
+	{
+	Korean=약탈당한 건물;
+	}
+
+[Rock]
+	{
+	Korean=바위;
+	}
+
+[Rubble]
+	{
+	Korean=돌무더기;
+	}
+
+[Ruined Building]
+	{
+	Korean=폐허가 된 건물;
+	}
+
+[Ruined Fence]
+	{
+	Korean=무너진 울타리;
+	}
+
+[Ruined Fountain]
+	{
+	Korean=폐허가 된 분수;
+	}
+
+[Ruined Granary]
+	{
+	Korean=폐허가 된 곡물 창고;
+	}
+
+[Ruined Guillotine]
+	{
+	Korean=부서진 단두대;
+	}
+
+[Ruined Haystack]
+	{
+	Korean=무너진 건초 더미;
+	}
+
+[Ruined House]
+	{
+	Korean=폐허가 된 집;
+	}
+
+[Ruined Hovel]
+	{
+	Korean=폐허가 된 움막;
+	}
+
+[Ruined Temple]
+	{
+	Korean=폐허가 된 신전;
+	}
+
+[Ruined Well]
+	{
+	Korean=무너진 우물;
+	}
+
+[Sacked Dock]
+	{
+	Korean=약탈당한 선착장;
+	}
+
+[Sacked Granary]
+	{
+	Korean=약탈당한 곡물 창고;
+	}
+
+[Sacked House]
+	{
+	Korean=약탈당한 집;
+	}
+
+[Sacred Stone]
+	{
+	Korean=성지의 돌;
+	}
+
+[Sand]
+	{
+	Korean=모래;
+	}
+
+[Shed]
+	{
+	Korean=헛간;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Korean=으깨진 호박;
+	}
+
+[Spire]
+	{
+	Korean=첨탑;
+	}
+
+[Standing Stones]
+	{
+	Korean=선돌;
+	}
+
+[Stocks]
+	{
+	Korean=차꼬;
+	}
+
+[Temple of Anu]
+	{
+	Korean=아누의 신전;
+	}
+
+[Temple of Belial]
+	{
+	Korean=벨리알의 신전;
+	}
+
+[Tent]
+	{
+	Korean=천막;
+	}
+
+[Termite Mound]
+	{
+	Korean=흰개미 둔덕;
+	}
+
+[Tower]
+	{
+	Korean=탑;
+	}
+
+[Tree]
+	{
+	Korean=나무;
+	}
+
+[Wall]
+	{
+	Korean=벽;
+	}
+
+[Waves]
+	{
+	Korean=파도;
+	}
+
+[Well]
+	{
+	Korean=우물;
+	}
+
+[Wretched Hovel]
+	{
+	Korean=초라한 움막;
+	}
+
+[Frozen Archer]
+	{
+	Korean=얼어붙은 궁수;
+	}
+
+[Frozen Mage Archer]
+	{
+	Korean=얼어붙은 궁수 마법사;
+	}
+
+[Frozen Barbarian]
+	{
+	Korean=얼어붙은 야만인;
+	}
+
+[Frozen Builder]
+	{
+	Korean=얼어붙은 건축가;
+	}
+
+[Frozen Grenadier]
+	{
+	Korean=얼어붙은 척탄병;
+	}
+
+[Frozen Acolyte]
+	{
+	Korean=얼어붙은 수련 사제;
+	}
+
+[Frozen Catapult]
+	{
+	Korean=얼어붙은 투석기;
+	}
+
+[Frozen Titan]
+	{
+	Korean=얼어붙은 타이탄;
+	}
+
+[Frozen Assassin]
+	{
+	Korean=얼어붙은 암살자;
+	}
+
+[Frozen Beast Rider]
+	{
+	Korean=얼어붙은 야수 기수;
+	}
+
+[Stone Beast Rider]
+	{
+	Korean=석화된 야수 기수;
+	}
+
+[Frozen Engineer]
+	{
+	Korean=얼어붙은 기술자;
+	}
+
+[Stone Chief Engineer]
+	{
+	Korean=석화된 수석 기술자;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Korean=얼어붙은 화염 수레;
+	}
+
+[Stone Fire Wagon]
+	{
+	Korean=석화된 화염 수레;
+	}
+
+[Frozen Mechanic]
+	{
+	Korean=얼어붙은 정비공;
+	}
+
+[Stone Mechanic]
+	{
+	Korean=석화된 정비공;
+	}
+
+[Frozen Trooper]
+	{
+	Korean=얼어붙은 돌격병;
+	}
+
+[Stone Shock Trooper]
+	{
+	Korean=석화된 돌격병;
+	}
+
+[Frozen Cow]
+	{
+	Korean=얼어붙은 소;
+	}
+
+[Frozen Deer]
+	{
+	Korean=얼어붙은 사슴;
+	}
+
+[Frozen Tiger]
+	{
+	Korean=얼어붙은 호랑이;
+	}
+
+[Frozen Wolf]
+	{
+	Korean=얼어붙은 늑대;
+	}
+
+[Frozen Boar]
+	{
+	Korean=얼어붙은 멧돼지;
+	}
+
+[Frozen Devourer]
+	{
+	Korean=얼어붙은 포식수;
+	}
+
+[Frozen Ghoul]
+	{
+	Korean=얼어붙은 구울;
+	}
+
+[Frozen Mummy]
+	{
+	Korean=얼어붙은 미라;
+	}
+
+[Stone Mummy]
+	{
+	Korean=석화된 미라;
+	}
+
+[Frozen Alchemist]
+	{
+	Korean=얼어붙은 연금술사;
+	}
+
+[Frozen Ayla]
+	{
+	Korean=얼어붙은 아일라;
+	}
+
+[Frozen Beggar]
+	{
+	Korean=얼어붙은 거지;
+	}
+
+[Frozen Farmer]
+	{
+	Korean=얼어붙은 농부;
+	}
+
+[Frozen Heket]
+	{
+	Korean=얼어붙은 헤케트;
+	}
+
+[Frozen Hunter]
+	{
+	Korean=얼어붙은 사냥꾼;
+	}
+
+[Frozen Leim]
+	{
+	Korean=얼어붙은 레이마르;
+	}
+
+[Frozen Peasant]
+	{
+	Korean=얼어붙은 농민;
+	}
+
+[Frozen Prisoner]
+	{
+	Korean=얼어붙은 죄수;
+	}
+
+[Frozen Refugee]
+	{
+	Korean=얼어붙은 피난민;
+	}
+
+[Frozen Sailor]
+	{
+	Korean=얼어붙은 선원;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Korean=얼어붙은 상점 주인;
+	}
+
+[Frozen Tribesman]
+	{
+	Korean=얼어붙은 부족민;
+	}
+
+[Frozen Skeleton]
+	{
+	Korean=얼어붙은 해골;
+	}
+
+[Frozen Rictus]
+	{
+	Korean=얼어붙은 릭투스;
+	}
+
+[Frozen Blade Demon]
+	{
+	Korean=얼어붙은 칼날 악마;
+	}
+
+[Frozen Fire Demon]
+	{
+	Korean=얼어붙은 화염 악마;
+	}
+
+[Stone Dark Hand]
+	{
+	Korean=석화된 어둠의 손;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Korean=얼어붙은 자폭 쥐;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Korean=석화된 자폭 쥐;
+	}
+
+[Frozen Lich]
+	{
+	Korean=얼어붙은 리치;
+	}
+
+[Frozen Fire Mage]
+	{
+	Korean=얼어붙은 화염 마법사;
+	}
+
+[Frozen Mind Mage]
+	{
+	Korean=얼어붙은 정신 마법사;
+	}
+
+[Frozen Fire Spout]
+	{
+	Korean=얼어붙은 불뿜는 짐승;
+	}
+
+[Frozen Dark Mason]
+	{
+	Korean=얼어붙은 어둠의 석공;
+	}
+
+[Frozen Witch]
+	{
+	Korean=얼어붙은 마녀;
+	}
+
+[Frozen Zombie]
+	{
+	Korean=얼어붙은 좀비;
+	}
+
+[Frozen Crossbowman]
+	{
+	Korean=얼어붙은 석궁병;
+	}
+
+[Frozen Ballista]
+	{
+	Korean=얼어붙은 발리스타;
+	}
+
+[Frozen Berserker]
+	{
+	Korean=얼어붙은 광전사;
+	}
+
+[Frozen Centaur]
+	{
+	Korean=얼어붙은 켄타우로스;
+	}
+
+[Frozen Priestess]
+	{
+	Korean=얼어붙은 여사제;
+	}
+
+[Frozen Priest]
+	{
+	Korean=얼어붙은 사제;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Korean=얼어붙은 인어 전사;
+	}
+
+[Frozen Musketeer]
+	{
+	Korean=얼어붙은 총사;
+	}
+
+[Frozen Orm]
+	{
+	Korean=얼어붙은 오르므;
+	}
+
+[Frozen Basilisk]
+	{
+	Korean=얼어붙은 바실리스크;
+	}
+
+[Frozen Goblin]
+	{
+	Korean=얼어붙은 고블린;
+	}
+
+[Frozen Handler]
+	{
+	Korean=얼어붙은 야수 사육사;
+	}
+
+[Frozen Beast Lord]
+	{
+	Korean=얼어붙은 야수 군주;
+	}
+
+[Frozen Orc]
+	{
+	Korean=얼어붙은 오크;
+	}
+
+[Frozen Shaman]
+	{
+	Korean=얼어붙은 주술사;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Korean=얼어붙은 늪 짐승;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Korean=얼어붙은 야수 조련사;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Korean=얼어붙은 영혼 늑대;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Korean=석화된 영혼 늑대;
+	}
+
+[Jungle Sound]
+	{
+	Korean=정글 소리;
+	}
+
+[Seatown Sound]
+	{
+	Korean=항구 마을 소리;
+	}
+
+[Spooky Sound]
+	{
+	Korean=으스스한 소리;
+	}
+
+[Town Sound]
+	{
+	Korean=마을 소리;
+	}
+
+[Waves Sound]
+	{
+	Korean=파도 소리;
+	}
+
+[Wind Sound]
+	{
+	Korean=바람 소리;
+	}
+
+[Woodland Sound]
+	{
+	Korean=숲 소리;
+	}
+
+[Stalagmite]
+	{
+	Korean=석순;
+	}
+
+[Chest of Gold]
+	{
+	Korean=황금 상자;
+	}
+
+[Automaton Corpse]
+	{
+	Korean=자동인형 시체;
+	}
+
+[Beast Rider Corpse]
+	{
+	Korean=야수 기수 시체;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Korean=수석 기술자 시체;
+	}
+
+[Mechanic Corpse]
+	{
+	Korean=정비공 시체;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Korean=바다뱀 사체;
+	}
+
+[Mummy Corpse]
+	{
+	Korean=미라 시체;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Korean=바다 그림자호 잔해;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Korean=멎어 버린 테시의 심장;
+	}
+
+[Helagrin Corpse]
+	{
+	Korean=헬라그린 시체;
+	}
+
+[Centaur Corpse]
+	{
+	Korean=켄타우로스 시체;
+	}
+
+[Palace]
+	{
+	Korean=궁전;
+	}
+
+[Damaged Palace]
+	{
+	Korean=손상된 궁전;
+	}
+
+[Destroyed Palace]
+	{
+	Korean=파괴된 궁전;
+	}
+
+[Great Hall]
+	{
+	Korean=대전당;
+	}
+
+[Damaged Great Hall]
+	{
+	Korean=손상된 대전당;
+	}
+
+[Destroyed Great Hall]
+	{
+	Korean=파괴된 대전당;
+	}
+
+[Senate]
+	{
+	Korean=원로원;
+	}
+
+[Damaged Senate]
+	{
+	Korean=손상된 원로원;
+	}
+
+[Destroyed Senate]
+	{
+	Korean=파괴된 원로원;
+	}
+
+[Institute]
+	{
+	Korean=연구소;
+	}
+
+[Damaged Institute]
+	{
+	Korean=손상된 연구소;
+	}
+
+[Destroyed Institute]
+	{
+	Korean=파괴된 연구소;
+	}
+
+[Coliseum]
+	{
+	Korean=원형 경기장;
+	}
+
+[Damaged Coliseum]
+	{
+	Korean=손상된 원형 경기장;
+	}
+
+[Destroyed Coliseum]
+	{
+	Korean=파괴된 원형 경기장;
+	}
+
+[Observatory]
+	{
+	Korean=천문대;
+	}
+
+[Hurt Observatory]
+	{
+	Korean=손상된 천문대;
+	}
+
+[Ruined Observatory]
+	{
+	Korean=폐허가 된 천문대;
+	}
+
+[Embassy]
+	{
+	Korean=대사관;
+	}
+
+[Damaged Embassy]
+	{
+	Korean=손상된 대사관;
+	}
+
+[Destroyed Embassy]
+	{
+	Korean=파괴된 대사관;
+	}
+
+[Stable]
+	{
+	Korean=마구간;
+	}
+
+[Ruined Stable]
+	{
+	Korean=폐허가 된 마구간;
+	}
+
+[Manor]
+	{
+	Korean=장원 저택;
+	}
+
+[Ruined Manor]
+	{
+	Korean=폐허가 된 장원 저택;
+	}
+
+[Villa]
+	{
+	Korean=별장;
+	}
+
+[Destroyed Villa]
+	{
+	Korean=파괴된 별장;
+	}
+
+[Destroyed House]
+	{
+	Korean=파괴된 집;
+	}
+
+[Distillery]
+	{
+	Korean=증류소;
+	}
+
+[Ruined Distillery]
+	{
+	Korean=폐허가 된 증류소;
+	}
+
+[Extractor]
+	{
+	Korean=추출기;
+	}
+
+[Destroyed Extractor]
+	{
+	Korean=파괴된 추출기;
+	}
+
+[Refinery]
+	{
+	Korean=정제소;
+	}
+
+[Destroyed Refinery]
+	{
+	Korean=파괴된 정제소;
+	}
+
+[Argus Generator]
+	{
+	Korean=아르고스 발생기;
+	}
+
+[Destroyed Generator]
+	{
+	Korean=파괴된 발생기;
+	}
+
+[Ruined Cart]
+	{
+	Korean=부서진 수레;
+	}
+
+[Destroyed Fence]
+	{
+	Korean=파괴된 울타리;
+	}
+
+[Ruined Shed]
+	{
+	Korean=폐허가 된 헛간;
+	}
+
+[Tomb of Garacaius]
+	{
+	Korean=가라카이우스의 무덤;
+	}
+
+[waves]
+	{
+	Korean=파도;
+	}
+
+[Kandran Altar]
+	{
+	Korean=칸드란 제단;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Korean=게임 이름;
+	}
+
+[BYName]
+	{
+	Korean=이름;
+	}
+
+[BYGame Continues]
+	{
+	Korean=게임 계속;
+	}
+
+[BYGame Ends]
+	{
+	Korean=게임 종료;
+	}
+
+[BYPassword]
+	{
+	Korean=비밀번호;
+	}
+
+[BYKills]
+	{
+	Korean=처치;
+	}
+
+[BYLosses]
+	{
+	Korean=손실;
+	}
+
+[BYPlayer]
+	{
+	Korean=플레이어;
+	}
+
+[BYGame]
+	{
+	Korean=게임;
+	}
+
+[BYStatus]
+	{
+	Korean=상태;
+	}
+
+[BYHouse]
+	{
+	Korean=가문;
+	}
+
+[BYPlayer Name]
+	{
+	Korean=플레이어 이름;
+	}
+
+[BYHost a Game]
+	{
+	Korean=게임 호스트;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Korean=Mplayer.com의 무료 인터넷 플레이;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Korean=업데이트 확인에 실패했습니다.  오류: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Korean=검증을 시작할 수 없습니다.;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Korean=%3.1fM바이트의 공간이 드라이브 %c:에 필요합니다;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Korean=업데이트가 있습니다(%3.1fM바이트);
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Korean=업데이트를 시작할 수 없습니다.  오류: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Korean=전체 업데이트를 시작할 수 없습니다;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Korean=ResetLocalVerifies에 실패했습니다.  오류: %d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Korean=내부 오류입니다.;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Korean=전체 업데이트가 필요합니다;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Korean=자동 재시작이 아직 실행 중입니다.;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Korean=업데이트에 심각한 문제가 있습니다.  다시 설치해야 할 수도 있습니다.  www.cavedog.com/boneyards/support를 방문하세요.;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Korean=“DLL 불러오기 실패”;
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Korean=버전 %d 인터페이스가 다음보다 최신입니다: %s (버전 %d);
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Korean=업데이트 프로그램을 업데이트할 수 없습니다(버전).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Korean=업데이트 프로그램을 업데이트할 수 없습니다(패키지 이름).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Korean=업데이트 프로그램을 업데이트할 수 없습니다(패키지 버전).;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Korean=DLL 없음: %s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Korean=DLL을 불러올 수 없음: %s (오류 코드 = %xh);
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Korean=번들 오류 %ld: %s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Korean=이동 오류 %d: %s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Korean=전송 오류 %d: %s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Korean=열기 오류 %d: %s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Korean=검증 오류 %d: %s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Korean=원본을 열 수 없음: %s;
+	}
+
+[READING_METAMAP...]
+	{
+	Korean=메타맵 읽는 중...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Korean=전송 중(크기 알 수 없음);
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Korean=전송 중(%ld바이트);
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Korean=%s (%ld바이트);
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Korean=%ld바이트 처리 중(%s);
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Korean=%ld%% 완료(%s);
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Korean=드라이브 %c의 디스크 공간이 부족합니다.;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Korean=디스크 공간 부족;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Korean=처리 오류 %d: %s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Korean=경고(코드 %d): %s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Korean=%s:%ld에 연결 중;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Korean=%s에 연결 중;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Korean=인터넷에 연결되어 있지 않은 것 같습니다.  연결된 것이 확실하면 ‘예’를 눌러 계속하세요.;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Korean=호스트의 초기화를 기다리다가 시간이 초과되었습니다.;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Korean=잘못된 사용자 이름(너무 김): %s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Korean=%s 님에게 호출을 보냈습니다.;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Korean=%s 님에게 호출을 보냈습니다(일부 생략).;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Korean=호출 명령은 Boneyards에서 시작한 게임에서만 쓸 수 있습니다.;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Korean=호출 명령 형식: +page <user> <text>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Korean=DirectPlay 로비 연결 시간이 초과되었습니다!;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Korean=외부 점수 보고를 초기화할 수 없습니다.  오류 %d.;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Korean=다운로드에 실패하여 종료합니다;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Korean=Direct Play가 새 플레이어를 추가하지 못했습니다.  이전 화면으로 돌아가 게임 세션에 다시 참가하는 것이 좋습니다.;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Korean=Direct Play가 새 플레이어를 추가하지 못했습니다.  이전 화면으로 돌아가 게임 세션을 다시 만드는 것이 좋습니다.;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Korean=호스트를 기다리는 중입니다.\n\n기다리지 않으려면 ‘확인’을 누르세요.;
+	}
+
+[Accept All]
+	{
+	Korean=모두 수락;
+	}
+
+[Reject All]
+	{
+	Korean=모두 거절;
+	}
+
+[Game Type]
+	{
+	Korean=게임 유형;
+	}
+
+[Players Connected]
+	{
+	Korean=접속한 플레이어;
+	}
+
+[Number of Players]
+	{
+	Korean=플레이어 수;
+	}
+
+[On Monarch Death]
+	{
+	Korean=군주 사망 시;
+	}
+
+[Novice]
+	{
+	Korean=초보;
+	}
+
+[Seasoned]
+	{
+	Korean=숙련자;
+	}
+
+[Expert]
+	{
+	Korean=달인;
+	}
+
+[Password (optional)]
+	{
+	Korean=비밀번호 (선택);
+	}
+
+[Player Skill]
+	{
+	Korean=플레이어 실력;
+	}
+
+[On Monarch Death:]
+	{
+	Korean=군주 사망 시:;
+	}
+
+[Public Chat]
+	{
+	Korean=공개 채팅;
+	}
+
+[In Gathering]
+	{
+	Korean=참여 중인 모임;
+	}
+
+[Order of Honor]
+	{
+	Korean=명예 기사단;
+	}
+
+[Council of Terror]
+	{
+	Korean=공포 평의회;
+	}
+
+[Login Password]
+	{
+	Korean=로그인 비밀번호;
+	}
+
+[Email Address]
+	{
+	Korean=이메일 주소;
+	}
+
+[Unfiltered]
+	{
+	Korean=필터 없음;
+	}
+
+[Houses of]
+	{
+	Korean=가문의 진영;
+	}
+
+[Less than]
+	{
+	Korean=다음 미만;
+	}
+
+[Greater than]
+	{
+	Korean=다음 초과;
+	}
+
+[Members]
+	{
+	Korean=구성원;
+	}
+
+[Win %]
+	{
+	Korean=승률 %;
+	}
+
+[Stability]
+	{
+	Korean=안정도;
+	}
+
+[Wins]
+	{
+	Korean=승리;
+	}
+
+[Terror]
+	{
+	Korean=공포;
+	}
+
+[Honor]
+	{
+	Korean=명예;
+	}
+
+[Gathering Name]
+	{
+	Korean=모임 이름;
+	}
+
+[Description of Gathering]
+	{
+	Korean=모임 설명;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Korean=직접 만든 모임에는 플레이어가 한 명 이상 있어야 합니다. 비게 된 모임은 다시 만들어야 합니다.;
+	}
+
+[House Creed]
+	{
+	Korean=가훈;
+	}
+
+[Orders of the Day]
+	{
+	Korean=오늘의 명령;
+	}
+
+[Creed]
+	{
+	Korean=가훈;
+	}
+
+[Optional]
+	{
+	Korean=선택 사항;
+	}
+
+[House Description]
+	{
+	Korean=가문 설명;
+	}
+
+[Contact Information]
+	{
+	Korean=연락처 정보;
+	}
+
+[Find Closest Match]
+	{
+	Korean=가장 비슷한 항목 찾기;
+	}
+
+[Previous]
+	{
+	Korean=이전;
+	}
+
+[Next]
+	{
+	Korean=다음;
+	}
+
+[Icon]
+	{
+	Korean=문장;
+	}
+
+[Icon Color]
+	{
+	Korean=문장 색상;
+	}
+
+[Secondary Color]
+	{
+	Korean=보조 색상;
+	}
+
+[Primary Color]
+	{
+	Korean=기본 색상;
+	}
+
+[Shield]
+	{
+	Korean=방패;
+	}
+
+[House Name]
+	{
+	Korean=가문 이름;
+	}
+
+[Exit Boneyards]
+	{
+	Korean=Boneyards 나가기;
+	}
+
+[Darien Crusades]
+	{
+	Korean=다리엔 성전;
+	}
+
+[War Room]
+	{
+	Korean=작전실;
+	}
+
+[News and Information]
+	{
+	Korean=소식과 정보;
+	}
+
+[Quickplay]
+	{
+	Korean=빠른 플레이;
+	}
+
+[Boneyards Help]
+	{
+	Korean=Boneyards 도움말;
+	}
+
+[Search]
+	{
+	Korean=검색;
+	}
+
+[Help]
+	{
+	Korean=도움말;
+	}
+
+[Crusades War Room]
+	{
+	Korean=성전 작전실;
+	}
+
+[Member List]
+	{
+	Korean=구성원 목록;
+	}
+
+[House Overview]
+	{
+	Korean=가문 개요;
+	}
+
+[Members Online]
+	{
+	Korean=접속 중인 구성원;
+	}
+
+[Members Pending]
+	{
+	Korean=승인 대기 중인 구성원;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Korean=소속된 가문이 없습니다. 가문 화면으로 가려면 기존 가문에 가입하거나 직접 가문을 만들어야 합니다.;
+	}
+
+[Take me to:]
+	{
+	Korean=이동할 곳:;
+	}
+
+[Recruitment]
+	{
+	Korean=가문 모집;
+	}
+
+[Lists of Houses]
+	{
+	Korean=가문 목록;
+	}
+
+[Help on Houses]
+	{
+	Korean=가문 도움말;
+	}
+
+[Create a House]
+	{
+	Korean=가문 만들기;
+	}
+
+[Search String]
+	{
+	Korean=검색어;
+	}
+
+[Server]
+	{
+	Korean=서버;
+	}
+
+[Register]
+	{
+	Korean=등록;
+	}
+
+[Guest Login]
+	{
+	Korean=손님 로그인;
+	}
+
+[Allow Persistant Units]
+	{
+	Korean=유닛 유지 허용;
+	}
+
+[Public War Room]
+	{
+	Korean=공개 작전실;
+	}
+
+[House Information]
+	{
+	Korean=가문 정보;
+	}
+
+[Territory Details]
+	{
+	Korean=영토 상세 정보;
+	}
+
+[Crusades Room]
+	{
+	Korean=성전의 방;
+	}
+
+[Crusades Overview]
+	{
+	Korean=성전 개요;
+	}
+
+[Checking Crusade Status...]
+	{
+	Korean=성전 현황 확인 중...;
+	}
+
+[Territory Name]
+	{
+	Korean=영토 이름;
+	}
+
+[Players in Chat:]
+	{
+	Korean=채팅 인원:;
+	}
+
+[Games Forming:]
+	{
+	Korean=모집 중인 게임:;
+	}
+
+[Games in Progress:]
+	{
+	Korean=진행 중인 게임:;
+	}
+
+[Map Type:]
+	{
+	Korean=맵 유형:;
+	}
+
+[Darien History]
+	{
+	Korean=다리엔의 역사;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Korean=다리엔 성전에서 나가려고 합니다.  정말 나가시겠습니까?;
+	}
+
+[Don't show me this again.]
+	{
+	Korean=다시 표시하지 않기;
+	}
+
+[Done]
+	{
+	Korean=완료;
+	}
+
+[People]
+	{
+	Korean=플레이어;
+	}
+
+[Gatherings]
+	{
+	Korean=모임;
+	}
+
+[Battles]
+	{
+	Korean=전투;
+	}
+
+[Locator]
+	{
+	Korean=플레이어 찾기;
+	}
+
+[Find Player/Game]
+	{
+	Korean=플레이어/게임 찾기;
+	}
+
+[Create a Gathering]
+	{
+	Korean=모임 만들기;
+	}
+
+[Page a Player]
+	{
+	Korean=플레이어 호출;
+	}
+
+[Play]
+	{
+	Korean=재생;
+	}
+
+[Pause]
+	{
+	Korean=일시 정지;
+	}
+
+[News Article]
+	{
+	Korean=소식 기사;
+	}
+
+[Ladders]
+	{
+	Korean=순위표;
+	}
+
+[News]
+	{
+	Korean=소식;
+	}
+
+[Profile]
+	{
+	Korean=프로필;
+	}
+
+[Reply to Page]
+	{
+	Korean=호출에 답장;
+	}
+
+[Contact Info]
+	{
+	Korean=연락처;
+	}
+
+[Biography]
+	{
+	Korean=자기소개;
+	}
+
+[Edit Registration]
+	{
+	Korean=등록 정보 수정;
+	}
+
+[In Game Pages Ok]
+	{
+	Korean=게임 중 호출 허용;
+	}
+
+[Obscenity Filter On]
+	{
+	Korean=욕설 필터 켜기;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Korean=이 사이트에서 수집한 정보는 내부 용도로만 사용합니다. Cavedog는 제공된 정보를 판매하거나 배포하지 않습니다.;
+	}
+
+[CD Key]
+	{
+	Korean=CD 키;
+	}
+
+[Boneyardian Update]
+	{
+	Korean=Boneyards 업데이트;
+	}
+
+[Cancel Update]
+	{
+	Korean=업데이트 취소;
+	}
+
+[Quick Play]
+	{
+	Korean=빠른 플레이;
+	}
+
+[Recipient]
+	{
+	Korean=받는 사람;
+	}
+
+[Message]
+	{
+	Korean=메시지;
+	}
+
+[Recipient of Message]
+	{
+	Korean=메시지를 받을 사람;
+	}
+
+[Message to Send]
+	{
+	Korean=보낼 메시지;
+	}
+
+[Page all House Members]
+	{
+	Korean=가문 구성원 모두 호출;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Korean=아브나르의 단구;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Korean=9 x 7, 4인, 32 MB;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Korean=9 x 7, 2-4인, 32 MB;
+	}
+
+[adamantine gate]
+	{
+	Korean=금강의 관문;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Korean=6 x 6, 2-4인, 32 MB;
+	}
+
+[aibel's seaport]
+	{
+	Korean=에이벨의 항구;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Korean=9 x 9, 2-4인, 32 MB;
+	}
+
+[alchemist glen]
+	{
+	Korean=연금술사의 골짜기;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Korean=5 x 5, 2인, 32 MB;
+	}
+
+[arches of zhon]
+	{
+	Korean=존의 아치;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Korean=12 x 10, 2-6인, 32 MB;
+	}
+
+[barb coast]
+	{
+	Korean=바브 해안;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Korean=8 x 8, 2인, 32 MB;
+	}
+
+[bay of mist]
+	{
+	Korean=안개의 만;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Korean=14 x 14, 2-4인, 32 MB;
+	}
+
+[bell toll]
+	{
+	Korean=종소리 요금소;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Korean=10 x 8, 2-4인, 32 MB;
+	}
+
+[black forest]
+	{
+	Korean=검은 숲;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Korean=8 x 8, 2-4인, 32 MB;
+	}
+
+[blood feud]
+	{
+	Korean=피의 원한;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Korean=12 x 12, 2-5인, 32 MB;
+	}
+
+[brandon's woods]
+	{
+	Korean=브랜던의 숲;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Korean=7 x 7, 2-4인, 32 MB;
+	}
+
+[burial mound]
+	{
+	Korean=고분 언덕;
+	}
+
+[caer conlin]
+	{
+	Korean=카에르 콘린;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Korean=11 x 11, 2-4인, 32 MB;
+	}
+
+[canal crossing]
+	{
+	Korean=운하 교차로;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Korean=10 x 10, 2-4인, 32 MB;
+	}
+
+[canal walls]
+	{
+	Korean=운하 성벽;
+	}
+
+[cauldron waters]
+	{
+	Korean=가마솥 물가;
+	}
+
+[clan village]
+	{
+	Korean=씨족 마을;
+	}
+
+[crab cove]
+	{
+	Korean=게의 만;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Korean=11 x 7, 2-4인, 32 MB;
+	}
+
+[crash barrens]
+	{
+	Korean=난파선 황무지;
+	}
+
+[crossings]
+	{
+	Korean=교차로;
+	}
+
+[cursed temple]
+	{
+	Korean=저주받은 신전;
+	}
+
+[dancing river]
+	{
+	Korean=춤추는 강;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Korean=9 x 7, 2인, 32 MB;
+	}
+
+[dan'gel ravine]
+	{
+	Korean=단겔 협곡;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Korean=6 x 8, 2-4인, 32 MB;
+	}
+
+[drake point]
+	{
+	Korean=드레이크 곶;
+	}
+
+[dreadrock canal]
+	{
+	Korean=드레드록 운하;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Korean=6 x 4, 2인, 32 MB;
+	}
+
+[drialia's cliffs]
+	{
+	Korean=드리알리아의 절벽;
+	}
+
+[dry ring]
+	{
+	Korean=메마른 고리;
+	}
+
+[east kaluen]
+	{
+	Korean=동부 칼루엔;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Korean=12 x 12, 2-4인, 64 MB;
+	}
+
+[edmont's field]
+	{
+	Korean=에드몬트의 들판;
+	}
+
+[endocott isle]
+	{
+	Korean=엔도콧 섬;
+	}
+
+[ensign's lament]
+	{
+	Korean=소위의 탄식;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Korean=12 x 10, 2-4인, 32 MB;
+	}
+
+[evergreen ridge]
+	{
+	Korean=상록 능선;
+	}
+
+[extinct volcano]
+	{
+	Korean=사화산;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Korean=9 x 8, 2-4인, 32 MB;
+	}
+
+[fallow fields]
+	{
+	Korean=휴경지;
+	}
+
+[fel doom]
+	{
+	Korean=펠의 최후;
+	}
+
+[fey citadel]
+	{
+	Korean=요정의 성채;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Korean=16 x 8, 2인 또는 2개 팀, 64 MB;
+	}
+
+[field of dasanko]
+	{
+	Korean=다산코의 들판;
+	}
+
+[fire ant field]
+	{
+	Korean=불개미 들판;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Korean=9 x 9, 2-8인, 32 MB;
+	}
+
+[fossil cleft]
+	{
+	Korean=화석 틈새;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Korean=11 x 11, 2-8인, 32 MB;
+	}
+
+[fountainhead]
+	{
+	Korean=샘의 근원;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Korean=14 x 14, 2-4인, 64 MB;
+	}
+
+[four barracks]
+	{
+	Korean=네 병영;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Korean=15 x 16, 2-4인, 32 MB;
+	}
+
+[gaerion wood]
+	{
+	Korean=가에리온 숲;
+	}
+
+[ghost shipping]
+	{
+	Korean=유령선 항로;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Korean=6 x 20, 2-4인, 32 MB;
+	}
+
+[green island]
+	{
+	Korean=초록 섬;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Korean=6 x 6, 2인, 32 MB;
+	}
+
+[greenstone point]
+	{
+	Korean=녹석 곶;
+	}
+
+[greenwater]
+	{
+	Korean=그린워터;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Korean=5 x 4, 2-4인, 32 MB;
+	}
+
+[grimm farms]
+	{
+	Korean=그림의 농장;
+	}
+
+[hall of heroes]
+	{
+	Korean=영웅의 전당;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Korean=10 x 11, 2-4인, 32 MB;
+	}
+
+[hallowed river]
+	{
+	Korean=신성한 강;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Korean=6 x 16, 2인, 32 MB;
+	}
+
+[hanging gardens]
+	{
+	Korean=공중 정원;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Korean=8 x 12, 2-4인, 32 MB;
+	}
+
+[harsh dunes]
+	{
+	Korean=혹독한 모래 언덕;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Korean=8 x 10, 2-4인, 32 MB;
+	}
+
+[highland village]
+	{
+	Korean=고원 마을;
+	}
+
+[hedgemaze]
+	{
+	Korean=산울타리 미로;
+	}
+
+[hillspire vista]
+	{
+	Korean=힐스파이어 전망;
+	}
+
+[human menagerie]
+	{
+	Korean=인간 동물원;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Korean=7 x 9, 2-4인, 32 MB;
+	}
+
+[Icy Peaks]
+	{
+	Korean=얼음 봉우리;
+	}
+
+[ihom coast]
+	{
+	Korean=이홈 해안;
+	}
+
+[ill fens]
+	{
+	Korean=병든 늪;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Korean=12 x 10, 2인, 32 MB;
+	}
+
+[inclined forest]
+	{
+	Korean=비탈 숲;
+	}
+
+[into the woods]
+	{
+	Korean=숲속으로;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Korean=10 x 10, 2-8인, 32 MB;
+	}
+
+[invasion bluffs]
+	{
+	Korean=침공의 절벽;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Korean=9 x 12, 2인, 32 MB;
+	}
+
+[inwaari temple]
+	{
+	Korean=인와리 신전;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Korean=14 x 14, 2-7인, 64 MB;
+	}
+
+[inzacata]
+	{
+	Korean=인자카타;
+	}
+
+[iobar's theatre]
+	{
+	Korean=이오바르의 극장;
+	}
+
+[irontaste lake]
+	{
+	Korean=쇠맛 호수;
+	}
+
+[isle of sand]
+	{
+	Korean=모래섬;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Korean=9 x 6, 2-3인, 32 MB;
+	}
+
+[ivy mountains]
+	{
+	Korean=담쟁이 산맥;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Korean=13 x 13, 2-4인, 32 MB;
+	}
+
+[jungle adventure]
+	{
+	Korean=정글 모험;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Korean=15 x 15, 2-4인, 64 MB;
+	}
+
+[jungle hunt]
+	{
+	Korean=정글 사냥;
+	}
+
+[jungle island]
+	{
+	Korean=정글 섬;
+	}
+
+[kandran moat]
+	{
+	Korean=칸드란 해자;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Korean=12 x 12, 2-4인, 32 MB;
+	}
+
+[kraken temple]
+	{
+	Korean=크라켄 신전;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Korean=7 x 6, 2-4인, 32 MB;
+	}
+
+[lantern district]
+	{
+	Korean=등불 구역;
+	}
+
+[lieber's project]
+	{
+	Korean=리버의 계획;
+	}
+
+[living wastes]
+	{
+	Korean=살아 있는 황무지;
+	}
+
+[lobster manor]
+	{
+	Korean=바닷가재 저택;
+	}
+
+[loch brynn]
+	{
+	Korean=브린 호수;
+	}
+
+[long canal]
+	{
+	Korean=긴 운하;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Korean=7 x 18, 2-6인, 32 MB;
+	}
+
+[lost river valley]
+	{
+	Korean=잃어버린 강 계곡;
+	}
+
+[mana quarry]
+	{
+	Korean=마나 채석장;
+	}
+
+[manorhome]
+	{
+	Korean=장원의 고향;
+	}
+
+[marina largo]
+	{
+	Korean=마리나 라르고;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Korean=16 x 9, 2-4인, 32 MB;
+	}
+
+[marlok bay]
+	{
+	Korean=말록 만;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Korean=15 x 15, 2-4인, 32 MB;
+	}
+
+[mateo grasslands]
+	{
+	Korean=마테오 초원;
+	}
+
+[m'hari outskirts]
+	{
+	Korean=므하리 외곽;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Korean=10 x 12, 2-4인, 64 MB;
+	}
+
+[mithril run]
+	{
+	Korean=미스릴 골짜기;
+	}
+
+[mogrium mound]
+	{
+	Korean=모그리움 언덕;
+	}
+
+[mountain madness]
+	{
+	Korean=산의 광기;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Korean=14 x 14, 2-6인, 32 MB;
+	}
+
+[mountain temple]
+	{
+	Korean=산속 신전;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Korean=8 x 8, 2-8인, 32 MB;
+	}
+
+[mud fern lakes]
+	{
+	Korean=진흙 고사리 호수;
+	}
+
+[mukiltrom valley]
+	{
+	Korean=무킬트롬 계곡;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Korean=6 x 10, 2-4인, 32 MB;
+	}
+
+[narmer harbor]
+	{
+	Korean=나르메르 항구;
+	}
+
+[navigator island]
+	{
+	Korean=항해사의 섬;
+	}
+
+[neegam's pass]
+	{
+	Korean=니감의 고개;
+	}
+
+[new hindigal]
+	{
+	Korean=뉴 힌디갈;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Korean=12 x 13, 2-4인, 32 MB;
+	}
+
+[oggin landing]
+	{
+	Korean=오긴 상륙지;
+	}
+
+[oldhenge]
+	{
+	Korean=올드헨지;
+	}
+
+[oracle at pentus]
+	{
+	Korean=펜투스의 신탁소;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Korean=11 x 11, 2-5인, 32 MB;
+	}
+
+[orc rocks]
+	{
+	Korean=오크 바위;
+	}
+
+[overseer island]
+	{
+	Korean=감독관의 섬;
+	}
+
+[overseer plateau]
+	{
+	Korean=감독관의 고원;
+	}
+
+[parched sea]
+	{
+	Korean=메마른 바다;
+	}
+
+[path of pardu]
+	{
+	Korean=파르두의 길;
+	}
+
+[peasant grove]
+	{
+	Korean=농민의 숲;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Korean=10 x 10, 2-4인, 64 MB;
+	}
+
+[peninsular vina]
+	{
+	Korean=비나 반도;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Korean=10 x 14, 2-6인, 32 MB;
+	}
+
+[peream land]
+	{
+	Korean=페레암 땅;
+	}
+
+[phantom crest]
+	{
+	Korean=환영의 봉우리;
+	}
+
+[plateau aerinarr]
+	{
+	Korean=에어리나르 고원;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Korean=10 x 8, 2-3인, 32 MB;
+	}
+
+[precipices]
+	{
+	Korean=벼랑;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Korean=8 x 6, 2-4인, 32 MB;
+	}
+
+[qinzi plazas]
+	{
+	Korean=친지 광장;
+	}
+
+[quartz springs]
+	{
+	Korean=수정 샘;
+	}
+
+[red rivers]
+	{
+	Korean=붉은 강;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Korean=12 x 12, 2-6인, 32 MB;
+	}
+
+[riverfork wood]
+	{
+	Korean=강 갈림목 숲;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Korean=7 x 7, 2인, 32 MB;
+	}
+
+[riverlook]
+	{
+	Korean=강이 보이는 곳;
+	}
+
+[robber road]
+	{
+	Korean=도적의 길;
+	}
+
+[rump's roost]
+	{
+	Korean=럼프의 둥지;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Korean=11 x 8, 2-6인, 32 MB;
+	}
+
+[rynn's valley]
+	{
+	Korean=린의 계곡;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Korean=15 x 6, 2인, 32 MB;
+	}
+
+[salt pillars]
+	{
+	Korean=소금 기둥;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Korean=10 x 6, 2인, 32 MB;
+	}
+
+[sandy shore]
+	{
+	Korean=모래 해변;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Korean=8 x 5, 2인, 32 MB;
+	}
+
+[sardonic isles]
+	{
+	Korean=냉소의 섬들;
+	}
+
+[savage isle]
+	{
+	Korean=야만의 섬;
+	}
+
+[scribe's slough]
+	{
+	Korean=서기의 늪;
+	}
+
+[sea castle]
+	{
+	Korean=바다의 성;
+	}
+
+[sea snake]
+	{
+	Korean=바다의 뱀;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Korean=15 x 15, 2-6인, 32 MB;
+	}
+
+[seas of flame]
+	{
+	Korean=불꽃의 바다;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Korean=9 x 10, 2-4인, 32 MB;
+	}
+
+[seygon canal]
+	{
+	Korean=세이곤 운하;
+	}
+
+[shiaugh lakes]
+	{
+	Korean=시아우 호수;
+	}
+
+[shifting sands]
+	{
+	Korean=흐르는 모래;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Korean=5 x 7, 2인, 32 MB;
+	}
+
+[sinibad's cove]
+	{
+	Korean=시니바드의 만;
+	}
+
+[siren rocks]
+	{
+	Korean=세이렌 바위;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Korean=14 x 12, 2-5인, 32 MB;
+	}
+
+[slaver den]
+	{
+	Korean=노예상의 소굴;
+	}
+
+[soulspit]
+	{
+	Korean=영혼을 뱉는 절벽;
+	}
+
+[sparkly bay]
+	{
+	Korean=반짝이는 만;
+	}
+
+[spectre keep]
+	{
+	Korean=망령의 내성;
+	}
+
+[still lake]
+	{
+	Korean=고요한 호수;
+	}
+
+[stone baths]
+	{
+	Korean=바위 목욕탕;
+	}
+
+[streets of pain]
+	{
+	Korean=고통의 거리;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Korean=4 x 7, 2인, 32 MB;
+	}
+
+[syphon channels]
+	{
+	Korean=사이펀 수로;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Korean=16 x 16, 2-6인, 64 MB;
+	}
+
+[talgath's toll]
+	{
+	Korean=탈가스의 요금소;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Korean=9 x 8, 2-6인, 32 MB;
+	}
+
+[tartaglia narrows]
+	{
+	Korean=타르탈리아 해협;
+	}
+
+[tarza's river]
+	{
+	Korean=타르자의 강;
+	}
+
+[temple of blood]
+	{
+	Korean=피의 신전;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Korean=시나리오가 있는 멀티플레이어 전용;
+	}
+
+[tenfinger road]
+	{
+	Korean=텐핑거 길;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Korean=12 x 9, 2-4인, 32 MB;
+	}
+
+[terror hamlet]
+	{
+	Korean=공포의 촌락;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Korean=7 x 7, 2-4인, 64 MB;
+	}
+
+[terror town]
+	{
+	Korean=공포의 마을;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Korean=9 x 9, 2-4인, 96 MB;
+	}
+
+[the glavnos]
+	{
+	Korean=글라브노스;
+	}
+
+[the lochs]
+	{
+	Korean=호수 지대;
+	}
+
+[the magic knot]
+	{
+	Korean=마법의 매듭;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Korean=5 x 5, 2-4인, 32 MB;
+	}
+
+[the muldoons]
+	{
+	Korean=멀둔 제도;
+	}
+
+[the quandary]
+	{
+	Korean=진퇴양난;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Korean=14 x 10, 2-3인, 32 MB;
+	}
+
+[the sea wood]
+	{
+	Korean=바다 숲;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Korean=10 x 8, 2-5인, 32 MB;
+	}
+
+[the vault]
+	{
+	Korean=보물고;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Korean=7 x 10, 2인, 32 MB;
+	}
+
+[theatre of cruelty]
+	{
+	Korean=잔혹 극장;
+	}
+
+[thorn boscage]
+	{
+	Korean=가시덤불 숲;
+	}
+
+[three jewels]
+	{
+	Korean=세 보석;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Korean=20 x 20, 2-4인, 32 MB;
+	}
+
+[toad river]
+	{
+	Korean=두꺼비 강;
+	}
+
+[treehenge]
+	{
+	Korean=나무헨지;
+	}
+
+[tribal shores]
+	{
+	Korean=부족의 해안;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Korean=10 x 12, 2-4인, 32 MB;
+	}
+
+[tribelands]
+	{
+	Korean=부족의 땅;
+	}
+
+[troubled waters]
+	{
+	Korean=험난한 물길;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Korean=5 x 4, 2인, 32 MB;
+	}
+
+[twisted grove]
+	{
+	Korean=뒤틀린 숲;
+	}
+
+[twitching rock]
+	{
+	Korean=꿈틀거리는 바위;
+	}
+
+[two sins]
+	{
+	Korean=두 죄악;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Korean=9 x 13, 2인, 32 MB;
+	}
+
+[ulasem]
+	{
+	Korean=울라셈;
+	}
+
+[unholy purpose]
+	{
+	Korean=불경한 목적;
+	}
+
+[urban riverside]
+	{
+	Korean=강변 도시;
+	}
+
+[valysia city]
+	{
+	Korean=발리시아 시;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Korean=15 x 15, 2-8인, 96 MB;
+	}
+
+[verdun cliffs]
+	{
+	Korean=베르됭 절벽;
+	}
+
+[volcanic isles]
+	{
+	Korean=화산섬들;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Korean=16 x 16, 2인, 32 MB;
+	}
+
+[volcanic stone]
+	{
+	Korean=화산암;
+	}
+
+[voyager isles]
+	{
+	Korean=항해자의 섬들;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Korean=15 x 15, 2인, 32 MB;
+	}
+
+[walls of carin vel]
+	{
+	Korean=카린 벨의 성벽;
+	}
+
+[walls of elam]
+	{
+	Korean=엘람의 성벽;
+	}
+
+[waterworks]
+	{
+	Korean=수로 시설;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Korean=18 x 4, 2인, 32 MB;
+	}
+
+[whispering wood]
+	{
+	Korean=속삭이는 숲;
+	}
+
+[windswept isle]
+	{
+	Korean=바람받이 섬;
+	}
+
+[worm wood]
+	{
+	Korean=벌레 숲;
+	}
+
+[yew wood]
+	{
+	Korean=주목 숲;
+	}
+
+[zhon highlands]
+	{
+	Korean=존 고원;
+	}
+
+[zhorl valley]
+	{
+	Korean=조를 계곡;
+	}
+
+[zirra channel]
+	{
+	Korean=지라 해협;
+	}
+
+[living dead]
+	{
+	Korean=살아 있는 시체;
+	}
+
+[trick or treat]
+	{
+	Korean=사탕 아니면 장난;
+	}
+
+[home cookin']
+	{
+	Korean=집밥;
+	}
+
+[pilgrims' passage]
+	{
+	Korean=순례자의 길;
+	}
+
+[black heart jungle]
+	{
+	Korean=검은 심장 정글;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Korean=10 x 10, 8인, 32 MB;
+	}
+
+[blood and roses]
+	{
+	Korean=피와 장미;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Korean=16 x 17, 4인, 32 MB;
+	}
+
+[crusader's keep]
+	{
+	Korean=성전사의 내성;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Korean=15 x 13, 6인, 32 MB;
+	}
+
+[eye of belial]
+	{
+	Korean=벨리알의 눈;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Korean=11 x 11, 4인, 32 MB;
+	}
+
+[gemini run]
+	{
+	Korean=쌍둥이의 길;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Korean=10 x 10, 4인, 32 MB;
+	}
+
+[haunted waterworks]
+	{
+	Korean=유령 들린 수로 시설;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Korean=12 x 12, 6인, 32 MB;
+	}
+
+[islands of the mer warrior]
+	{
+	Korean=인어 전사의 섬들;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Korean=13 x 13, 5인, 64 MB;
+	}
+
+[isle of palms]
+	{
+	Korean=야자수 섬;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Korean=10 x 10, 2인, 32 MB;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Korean=추모니와나킬랴 호수;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Korean=15 x 15, 5인, 64 MB;
+	}
+
+[lost lake]
+	{
+	Korean=잃어버린 호수;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Korean=10 x 10, 3인, 32 MB;
+	}
+
+[no zhonian is an island]
+	{
+	Korean=존 사람은 섬이 아니다;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Korean=12 x 12, 4인, 64 MB;
+	}
+
+[nobia's temple]
+	{
+	Korean=노비아의 신전;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Korean=12 x 12, 4인, 32 MB;
+	}
+
+[rival hill]
+	{
+	Korean=숙적의 언덕;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Korean=8 x 8, 2인, 32 MB;
+	}
+
+[sand river plain]
+	{
+	Korean=모래 강 평원;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Korean=14 x 14, 8인, 16 MB;
+	}
+
+[the gardens of atys]
+	{
+	Korean=아티스의 정원;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Korean=11 x 11, 6인, 16 MB;
+	}
+
+[ulasem arena]
+	{
+	Korean=울라셈 투기장;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Korean=20 x 20, 8인, 32 MB;
+	}
+
+[whisper hills pass]
+	{
+	Korean=속삭이는 언덕 고개;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Korean=10 x 7, 4인, 16 MB;
+	}
+
+[theion's island]
+	{
+	Korean=테이온의 섬;
+	}
+
+[yaviza]
+	{
+	Korean=야비자;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Korean=11 x 11, 3인, 32 MB;
+	}
+
+[moka's fingers]
+	{
+	Korean=모카의 손가락;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Korean=14 x 14, 5인, 32 MB;
+	}
+
+[alkhest quadrille]
+	{
+	Korean=알케스트 카드리유;
+	}
+
+[dinfrost pass]
+	{
+	Korean=딘프로스트 고개;
+	}
+
+[the drafis bridge]
+	{
+	Korean=드라피스 다리;
+	}
+
+[kaf's pit]
+	{
+	Korean=카프의 구덩이;
+	}
+
+[rift of grief]
+	{
+	Korean=비탄의 균열;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Korean=15 x 15, 4인, 32 MB;
+	}
+
+[angvir's maze]
+	{
+	Korean=앙비르의 미로;
+	}
+
+[athri cay]
+	{
+	Korean=아스리 산호섬;
+	}
+
+[cairbray coast landing]
+	{
+	Korean=케어브레이 해안 상륙;
+	}
+
+[castle]
+	{
+	Korean=성;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Korean=17 x 17, 8인, 128 MB;
+	}
+
+[fortresses of laingen]
+	{
+	Korean=라인겐의 요새;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Korean=12 x 12, 3인, 64 MB;
+	}
+
+[frey river plain]
+	{
+	Korean=프레이 강 평원;
+	}
+
+[ground war]
+	{
+	Korean=지상전;
+	}
+
+[iapur narrows]
+	{
+	Korean=야푸르 해협;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Korean=16 x 4, 3인, 32 MB;
+	}
+
+[increasing strength]
+	{
+	Korean=커져 가는 힘;
+	}
+
+[inner circle]
+	{
+	Korean=안쪽 고리;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Korean=6 x 6, 4인, 32 MB;
+	}
+
+[king of the hill]
+	{
+	Korean=언덕의 왕;
+	}
+
+[Multiplayer scripted map]
+	{
+	Korean=시나리오가 있는 멀티플레이어 전용;
+	}
+
+[lake ferrix_jm]
+	{
+	Korean=페릭스 호수;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Korean=15 x 12, 8인, 64 MB;
+	}
+
+[lake lokken]
+	{
+	Korean=로켄 호수;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Korean=15 x 15, 4인, 64 MB;
+	}
+
+[ladron's tarn]
+	{
+	Korean=라드론의 호수;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Korean=14 x 10, 8인, 64 MB;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Korean=레른 숲의 호수;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Korean=12 x 8, 6인, 32 MB;
+	}
+
+[meredoc keys_jm]
+	{
+	Korean=메레독 군도;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Korean=6 x 13, 5인, 32 MB;
+	}
+
+[muntil's ford guard]
+	{
+	Korean=먼틸의 여울목 수비;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Korean=11 x 7, 6인, 32 MB;
+	}
+
+[per mare per terras]
+	{
+	Korean=바다를 건너 땅을 건너;
+	}
+
+[riparian conflict]
+	{
+	Korean=강변의 분쟁;
+	}
+
+[savannah hunt]
+	{
+	Korean=사바나 사냥;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Korean=시나리오가 있는 멀티플레이어 전용;
+	}
+
+[sea dragon spine]
+	{
+	Korean=바다 용의 등뼈;
+	}
+
+[sewers of elam]
+	{
+	Korean=엘람의 하수도;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Korean=8 x 8, 8인, 32 MB;
+	}
+
+[tarosian plain]
+	{
+	Korean=타로스 평원;
+	}
+
+[the old riverbed]
+	{
+	Korean=옛 강바닥;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Korean=6 x 6, 3인, 32 MB;
+	}
+
+[threesacharm]
+	{
+	Korean=삼세번의 행운;
+	}
+
+[two castles]
+	{
+	Korean=두 성;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Korean=12 x 12, 2인, 32 MB;
+	}
+
+[ulin's folly]
+	{
+	Korean=울린의 어리석음;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Korean=12 x 10, 3인, 64 MB;
+	}
+
+[varro passage]
+	{
+	Korean=바로 수로;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Korean=시나리오가 있는 멀티플레이어 전용;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Korean=10 x 10, 4인, 32 MB;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Korean=10 x 10, 4인, 32 MB;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Korean=10 x 10, 8인, 32 MB;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Korean=16 x 17, 4인, 32 MB;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Korean=15 x 13, 6인, 32 MB;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Korean=11 x 11, 4인, 32 MB;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Korean=10 x 10, 2-4인, 32 MB;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Korean=12 x 12, 2-6인, 32 MB;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Korean=13 x 13, 4인, 64 MB;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Korean=10 x 10, 2인, 32 MB;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Korean=15 x 15, 4인, 32 MB;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Korean=10 x 10, 3인, 32 MB;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Korean=12 x 12, 2-4인, 64 MB;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Korean=12 x 12, 4인, 32 MB;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Korean=15 x 15, 4인, 32 MB;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Korean=8 x 8, 2인, 32 MB;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Korean=14 x 14, 2-8인, 16 MB;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Korean=11 x 11, 6인, 16 MB;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Korean=20 x 20, 8인, 128 MB;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Korean=10 x 7, 2-4인, 16 MB;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Korean=8 x 9, 2-4인, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Korean=14 x 14, 2-8인, 64 MB;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Korean=12 x 16, 2-7인, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Korean=14 x 14, 2-8인, 32 MB;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Korean=12 x 14, 2-4인, 32 MB;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Korean=14 x 12, 2-5인, 32 MB;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Korean=6 x 10, 2인, 32 MB;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Korean=18 x 4, 2인, 32 MB;
+	}
