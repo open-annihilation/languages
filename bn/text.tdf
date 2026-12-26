@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Bengali, keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Bengali=%s-এর পতন হয়েছে।;
+	}
+
+[DEATH2]
+	{
+	Bengali=%s ধরাশায়ী হয়েছে।;
+	}
+
+[DEATH3]
+	{
+	Bengali=%s আর নেই।;
+	}
+
+[DEATH4]
+	{
+	Bengali=%s হেরে গেছে।;
+	}
+
+[Activate]
+	{
+	Bengali=সক্রিয়;
+	}
+
+[Attack]
+	{
+	Bengali=আক্রমণ;
+	}
+
+[Clear]
+	{
+	Bengali=সাফ করো;
+	}
+
+[Cloak]
+	{
+	Bengali=আড়াল;
+	}
+
+[Closed]
+	{
+	Bengali=বন্ধ;
+	}
+
+[Deactivate]
+	{
+	Bengali=নিষ্ক্রিয়;
+	}
+
+[Defensive]
+	{
+	Bengali=রক্ষণাত্মক;
+	}
+
+[Game Speed Normal]
+	{
+	Bengali=গেমের গতি স্বাভাবিক;
+	}
+
+[Game Time]
+	{
+	Bengali=লড়াইয়ের সময়;
+	}
+
+[Guard]
+	{
+	Bengali=রক্ষা;
+	}
+
+[Heal]
+	{
+	Bengali=সারিয়ে তোলো;
+	}
+
+[Load]
+	{
+	Bengali=তোল;
+	}
+
+[Move]
+	{
+	Bengali=চল;
+	}
+
+[Offensive]
+	{
+	Bengali=আক্রমণাত্মক;
+	}
+
+[Open]
+	{
+	Bengali=খোলা;
+	}
+
+[Passive]
+	{
+	Bengali=শান্ত;
+	}
+
+[Patrol]
+	{
+	Bengali=টহল;
+	}
+
+[Stop]
+	{
+	Bengali=থাম;
+	}
+
+[UnCloak]
+	{
+	Bengali=দেখা দাও;
+	}
+
+[Unload]
+	{
+	Bengali=নামাও;
+	}
+
+[Adjust maximum number of units]
+	{
+	Bengali=ইউনিটের সর্বোচ্চ সংখ্যা বদলাও;
+	}
+
+[Allow non-playing observers]
+	{
+	Bengali=না খেলে দেখতে আসা দর্শকদের ঢুকতে দাও;
+	}
+
+[Blocked]
+	{
+	Bengali=আটকানো;
+	}
+
+[Click to create teams]
+	{
+	Bengali=দল গড়তে ক্লিক করো;
+	}
+
+[Click to select color]
+	{
+	Bengali=রং বাছতে ক্লিক করো;
+	}
+
+[Click to select side]
+	{
+	Bengali=পক্ষ বাছতে ক্লিক করো;
+	}
+
+[Click when ready to play]
+	{
+	Bengali=খেলতে তৈরি হলে ক্লিক করো;
+	}
+
+[Color]
+	{
+	Bengali=রং;
+	}
+
+[_MPColor_]
+	{
+	Bengali=রং;
+	}
+
+[Empty]
+	{
+	Bengali=খালি;
+	}
+
+[Fog of War]
+	{
+	Bengali=যুদ্ধের কুয়াশা;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Bengali=অধিপতি মারা গেলেও লড়াই চলে;
+	}
+
+[Game Information]
+	{
+	Bengali=লড়াইয়ের তথ্য;
+	}
+
+[Go]
+	{
+	Bengali=তৈরি;
+	}
+
+[_MPGo_]
+	{
+	Bengali=তৈরি;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Bengali=নিজের AI;
+	}
+
+[Line of Sight]
+	{
+	Bengali=দৃষ্টিসীমা;
+	}
+
+[Map Revealed]
+	{
+	Bengali=ম্যাপ খোলা;
+	}
+
+[Maximum number of units]
+	{
+	Bengali=ইউনিটের সর্বোচ্চ সংখ্যা;
+	}
+
+[Monarch Expendable]
+	{
+	Bengali=অধিপতি ছাড়াও চলে;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Bengali=অধিপতিরা ম্যাপের এলোমেলো জায়গায় শুরু করে;
+	}
+
+[Name]
+	{
+	Bengali=নাম;
+	}
+
+[_MPName_]
+	{
+	Bengali=নাম;
+	}
+
+[Network latency]
+	{
+	Bengali=নেটওয়ার্কের বিলম্ব;
+	}
+
+[Options]
+	{
+	Bengali=অপশন;
+	}
+
+[Permanent alliances]
+	{
+	Bengali=স্থায়ী জোট;
+	}
+
+[Ping]
+	{
+	Bengali=পিং;
+	}
+
+[_MPPing_]
+	{
+	Bengali=পিং;
+	}
+
+[Play custom scenario]
+	{
+	Bengali=ম্যাপের নিজস্ব কাহিনি খেলো;
+	}
+
+[Player]
+	{
+	Bengali=খেলোয়াড়;
+	}
+
+[Previous Screen]
+	{
+	Bengali=আগের পর্দা;
+	}
+
+[Random Start Locations]
+	{
+	Bengali=এলোমেলো শুরুর জায়গা;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Bengali=দূরের AI;
+	}
+
+[Select Map]
+	{
+	Bengali=ম্যাপ বাছো;
+	}
+
+[Select map]
+	{
+	Bengali=ম্যাপ বাছো;
+	}
+
+[Selected map]
+	{
+	Bengali=বাছাই করা ম্যাপ;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Bengali=খেলোয়াড় বা AI বাছো;
+	}
+
+[Select player or AI]
+	{
+	Bengali=খেলোয়াড় বা AI বাছো;
+	}
+
+[Side]
+	{
+	Bengali=পক্ষ;
+	}
+
+[_MPSide_]
+	{
+	Bengali=পক্ষ;
+	}
+
+[Start Game]
+	{
+	Bengali=লড়াই শুরু;
+	}
+
+[Team]
+	{
+	Bengali=দল;
+	}
+
+[Team 1]
+	{
+	Bengali=দল 1;
+	}
+
+[Team 2]
+	{
+	Bengali=দল 2;
+	}
+
+[Team 3]
+	{
+	Bengali=দল 3;
+	}
+
+[Team 4]
+	{
+	Bengali=দল 4;
+	}
+
+[_MPTeam_]
+	{
+	Bengali=দল;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Bengali=লড়াইয়ের শুরু থেকেই ভূমি দেখা যায়;
+	}
+
+[Unbreakable Teams]
+	{
+	Bengali=অটুট দল;
+	}
+
+[Unit los reveals map]
+	{
+	Bengali=ইউনিটের দৃষ্টিতে ম্যাপ খোলে;
+	}
+
+[Units]
+	{
+	Bengali=ইউনিট;
+	}
+
+[_MPUnits_]
+	{
+	Bengali=ইউনিট;
+	}
+
+[Use Map Script]
+	{
+	Bengali=ম্যাপের কাহিনি;
+	}
+
+[View Map]
+	{
+	Bengali=ম্যাপ দেখো;
+	}
+
+[Watching]
+	{
+	Bengali=দেখছে;
+	}
+
+[_SPColor_]
+	{
+	Bengali=রং;
+	}
+
+[Map description]
+	{
+	Bengali=ম্যাপের বর্ণনা;
+	}
+
+[Map Name]
+	{
+	Bengali=ম্যাপের নাম;
+	}
+
+[Map view]
+	{
+	Bengali=ম্যাপের ছবি;
+	}
+
+[_SPName_]
+	{
+	Bengali=নাম;
+	}
+
+[Power Codes]
+	{
+	Bengali=শক্তির কোড;
+	}
+
+[Power codes are allowed]
+	{
+	Bengali=শক্তির কোড চলবে;
+	}
+
+[_SPSide_]
+	{
+	Bengali=পক্ষ;
+	}
+
+[_SPTeam_]
+	{
+	Bengali=দল;
+	}
+
+[Book of]
+	{
+	Bengali=গ্রন্থ;
+	}
+
+[C]
+	{
+	Bengali=অ;
+	}
+
+[HAPTER]
+	{
+	Bengali=ধ্যায়;
+	}
+
+[Change User Name]
+	{
+	Bengali=খেলোয়াড়ের নাম বদলাও;
+	}
+
+[Load Game]
+	{
+	Bengali=গেম খোলো;
+	}
+
+[Next Chapter]
+	{
+	Bengali=পরের অধ্যায়;
+	}
+
+[Player Name]
+	{
+	Bengali=খেলোয়াড়ের নাম;
+	}
+
+[Previous Chapter]
+	{
+	Bengali=আগের অধ্যায়;
+	}
+
+[Map]
+	{
+	Bengali=ম্যাপ;
+	}
+
+[Kills]
+	{
+	Bengali=নিহত;
+	}
+
+[Losses]
+	{
+	Bengali=ক্ষয়;
+	}
+
+[Main Menu]
+	{
+	Bengali=মূল মেনু;
+	}
+
+[Score]
+	{
+	Bengali=স্কোর;
+	}
+
+[Time]
+	{
+	Bengali=সময়;
+	}
+
+[Defeat]
+	{
+	Bengali=হার;
+	}
+
+[Paused]
+	{
+	Bengali=বিরতি;
+	}
+
+[Reject]
+	{
+	Bengali=বের করো;
+	}
+
+[Victory]
+	{
+	Bengali=জয়;
+	}
+
+[Chat]
+	{
+	Bengali=চ্যাট;
+	}
+
+[Mana]
+	{
+	Bengali=মানা;
+	}
+
+[None]
+	{
+	Bengali=নেই;
+	}
+
+[Share]
+	{
+	Bengali=ভাগ;
+	}
+
+[Team Victory]
+	{
+	Bengali=দলের জয়;
+	}
+
+[_DIPUnits_]
+	{
+	Bengali=ইউনিট;
+	}
+
+[Vision]
+	{
+	Bengali=দৃষ্টি;
+	}
+
+[Cancel]
+	{
+	Bengali=বাতিল;
+	}
+
+[Enter Password]
+	{
+	Bengali=পাসওয়ার্ড লেখো;
+	}
+
+[OK]
+	{
+	Bengali=ঠিক;
+	}
+
+[Enter IP Address]
+	{
+	Bengali=IP ঠিকানা লেখো;
+	}
+
+[Leave blank to search subnet]
+	{
+	Bengali=নিজের নেটে খুঁজতে ফাঁকা রাখো;
+	}
+
+[Control]
+	{
+	Bengali=নিয়ন্ত্রণ;
+	}
+
+[Diplomacy]
+	{
+	Bengali=কূটনীতি;
+	}
+
+[Quit Game]
+	{
+	Bengali=লড়াই ছাড়ো;
+	}
+
+[Resume Game]
+	{
+	Bengali=লড়াই চালিয়ে যাও;
+	}
+
+[Exit]
+	{
+	Bengali=বেরোও;
+	}
+
+[Exit/Restart Game]
+	{
+	Bengali=লড়াই ছাড়ো / আবার শুরু করো;
+	}
+
+[Save Game]
+	{
+	Bengali=গেম সেভ;
+	}
+
+[Briefing]
+	{
+	Bengali=ব্রিফিং;
+	}
+
+[Fixed]
+	{
+	Bengali=স্থির;
+	}
+
+[Game Attribute]
+	{
+	Bengali=লড়াইয়ের বৈশিষ্ট্য;
+	}
+
+[Game Settings]
+	{
+	Bengali=লড়াইয়ের সেটিংস;
+	}
+
+[Line of Sight:]
+	{
+	Bengali=দৃষ্টিসীমা:;
+	}
+
+[Map Revealed:]
+	{
+	Bengali=ম্যাপ খোলা:;
+	}
+
+[Max Units:]
+	{
+	Bengali=ইউনিট সীমা:;
+	}
+
+[Monarch Expendable:]
+	{
+	Bengali=অধিপতি ছাড়াও চলে:;
+	}
+
+[Random]
+	{
+	Bengali=এলোমেলো;
+	}
+
+[Setting]
+	{
+	Bengali=সেটিংস;
+	}
+
+[Start Locations:]
+	{
+	Bengali=শুরুর জায়গা:;
+	}
+
+[Game Name]
+	{
+	Bengali=লড়াইয়ের নাম;
+	}
+
+[Password]
+	{
+	Bengali=পাসওয়ার্ড;
+	}
+
+[Default Settings]
+	{
+	Bengali=ডিফল্ট সেটিংস;
+	}
+
+[Game Speed]
+	{
+	Bengali=গেমের গতি;
+	}
+
+[Right-Click Interface]
+	{
+	Bengali=ডান ক্লিকে আদেশ;
+	}
+
+[Scroll Speed]
+	{
+	Bengali=স্ক্রলের গতি;
+	}
+
+[Text Delay]
+	{
+	Bengali=লেখার সময়;
+	}
+
+[Text Lines]
+	{
+	Bengali=লেখার লাইন;
+	}
+
+[Unit Chat On]
+	{
+	Bengali=ইউনিটের কথা;
+	}
+
+[Delete selected game]
+	{
+	Bengali=বাছাই করা সেভ মুছো;
+	}
+
+[Game Time:]
+	{
+	Bengali=লড়াইয়ের সময়:;
+	}
+
+[Map:]
+	{
+	Bengali=ম্যাপ:;
+	}
+
+[Side:]
+	{
+	Bengali=পক্ষ:;
+	}
+
+[Exit to Windows]
+	{
+	Bengali=সিস্টেমে বেরোও;
+	}
+
+[Play an Opponent]
+	{
+	Bengali=প্রতিপক্ষের সঙ্গে খেলো;
+	}
+
+[Play the Adventure]
+	{
+	Bengali=অভিযানে নামো;
+	}
+
+[Play the Machine]
+	{
+	Bengali=কম্পিউটারের সঙ্গে খেলো;
+	}
+
+[v]
+	{
+	Bengali=v;
+	}
+
+[Allow Watching]
+	{
+	Bengali=দর্শক ঢুকতে দাও;
+	}
+
+[Boot]
+	{
+	Bengali=তাড়াও;
+	}
+
+[Exit Battle]
+	{
+	Bengali=যুদ্ধ থেকে বেরোও;
+	}
+
+[Exit Program]
+	{
+	Bengali=প্রোগ্রাম থেকে বেরোও;
+	}
+
+[Music On]
+	{
+	Bengali=সঙ্গীত চালু;
+	}
+
+[Music Volume]
+	{
+	Bengali=সঙ্গীত;
+	}
+
+[Interface]
+	{
+	Bengali=ইন্টারফেস;
+	}
+
+[Music]
+	{
+	Bengali=সঙ্গীত;
+	}
+
+[Sound]
+	{
+	Bengali=শব্দ;
+	}
+
+[Visual]
+	{
+	Bengali=দৃশ্য;
+	}
+
+[Chapter]
+	{
+	Bengali=অধ্যায়;
+	}
+
+[Delete user name]
+	{
+	Bengali=খেলোয়াড়ের নাম মুছো;
+	}
+
+[Enter Your Name]
+	{
+	Bengali=তোমার নাম লেখো;
+	}
+
+[List of user names]
+	{
+	Bengali=খেলোয়াড়দের নামের তালিকা;
+	}
+
+[Game Name:]
+	{
+	Bengali=লড়াইয়ের নাম:;
+	}
+
+[Connect to Boneyards]
+	{
+	Bengali=ইন্টারনেটে বিনামূল্যে খেলো, Cavedog-এর সৌজন্যে;
+	}
+
+[Death:]
+	{
+	Bengali=মৃত্যু:;
+	}
+
+[Find Game Using IP Address]
+	{
+	Bengali=IP ঠিকানা দিয়ে লড়াই খোঁজো;
+	}
+
+[Game:]
+	{
+	Bengali=লড়াই:;
+	}
+
+[Game Continues]
+	{
+	Bengali=লড়াই চলবে;
+	}
+
+[Game Ends]
+	{
+	Bengali=লড়াই শেষ;
+	}
+
+[Host]
+	{
+	Bengali=হোস্ট;
+	}
+
+[Host:]
+	{
+	Bengali=হোস্ট:;
+	}
+
+[Host a Game]
+	{
+	Bengali=লড়াই হোস্ট করো;
+	}
+
+[Join Selected Game]
+	{
+	Bengali=বাছাই করা লড়াইয়ে যোগ দাও;
+	}
+
+[LoS:]
+	{
+	Bengali=দৃষ্টি:;
+	}
+
+[Mapping:]
+	{
+	Bengali=ভূমি:;
+	}
+
+[Mplayer.com]
+	{
+	Bengali=Mplayer.com-এ বিনামূল্যে ইন্টারনেটে খেলো;
+	}
+
+[Off]
+	{
+	Bengali=না;
+	}
+
+[On]
+	{
+	Bengali=হ্যাঁ;
+	}
+
+[Players:]
+	{
+	Bengali=খেলোয়াড়:;
+	}
+
+[Scripted:]
+	{
+	Bengali=কাহিনি:;
+	}
+
+[Status:]
+	{
+	Bengali=অবস্থা:;
+	}
+
+[Update List]
+	{
+	Bengali=তালিকা আপডেট করো;
+	}
+
+[Restart]
+	{
+	Bengali=আবার শুরু;
+	}
+
+[Sound On]
+	{
+	Bengali=শব্দ চালু;
+	}
+
+[Master Volume]
+	{
+	Bengali=মূল আওয়াজ;
+	}
+
+[Unit Sounds]
+	{
+	Bengali=ইউনিট শব্দ;
+	}
+
+[Anti-Aliasing]
+	{
+	Bengali=মসৃণ ধার;
+	}
+
+[Hardware Cursor]
+	{
+	Bengali=হার্ডওয়্যার পয়েন্টার;
+	}
+
+[Health Bars]
+	{
+	Bengali=স্বাস্থ্যের দাগ;
+	}
+
+[Screen Size]
+	{
+	Bengali=পর্দার মাপ;
+	}
+
+[Shading]
+	{
+	Bengali=আলোছায়া;
+	}
+
+[Shadows]
+	{
+	Bengali=ছায়া;
+	}
+
+[Show Blood]
+	{
+	Bengali=রক্ত দেখাও;
+	}
+
+[No]
+	{
+	Bengali=না;
+	}
+
+[Yes]
+	{
+	Bengali=হ্যাঁ;
+	}
+
+[Campaign]
+	{
+	Bengali=অভিযান;
+	}
+
+[List of campaign names]
+	{
+	Bengali=অভিযানের নামের তালিকা;
+	}
+
+[List of campaigns]
+	{
+	Bengali=অভিযানের তালিকা;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Bengali=খেলোয়াড়ের নাম বা অভিযান বদলাও;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Bengali=লৌহ মহামারি CD-ROM ঢুকিয়ে আবার চেষ্টা করো।;
+	}
+
+[book of darien.tdf]
+	{
+	Bengali=দারিয়েনের গ্রন্থ;
+	}
+
+[the iron plague.tdf]
+	{
+	Bengali=লৌহ মহামারি;
+	}
+
+[Creon:]
+	{
+	Bengali=ক্রিয়ন:;
+	}
+
+[Allow Creon]
+	{
+	Bengali=ক্রিয়ন চলবে;
+	}
+
+[Allowed]
+	{
+	Bengali=অনুমতি;
+	}
+
+[Not Allowed]
+	{
+	Bengali=নিষেধ;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Bengali=ক্রিয়ন চলে এমন লড়াইয়ে যোগ দিতে লৌহ মহামারি এক্সপানশন ইনস্টল থাকতে হবে।;
+	}
+
+[Crusades Balance]
+	{
+	Bengali=ক্রুসেডের ভারসাম্য;
+	}
+
+[Use Crusades Units]
+	{
+	Bengali=ক্রুসেডের ইউনিট ব্যবহার করো;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Bengali=নাম;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Bengali=স্কোর;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Bengali=নিহত;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Bengali=ক্ষয়;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Bengali=ইউনিট;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Bengali=এগিয়ে গেছে;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Bengali=ইউনিটের তালিকা আনা হচ্ছে;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Bengali=ম্যাপ নামছে;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Bengali=টেক্সচার;
+	}
+
+[LOAD_POCKY]
+	{
+	Bengali=গেমের তথ্য;
+	}
+
+[LOAD_MAP]
+	{
+	Bengali=ম্যাপ;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Bengali=ভূমি;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Bengali=ম্যাপের তথ্য;
+	}
+
+[LOAD_UNITS]
+	{
+	Bengali=ইউনিট;
+	}
+
+[LOAD_FEATURES]
+	{
+	Bengali=মানচিত্রের বস্তু;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Bengali=চলাচলের তথ্য;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Bengali=যার অপেক্ষা:;
+	}
+
+[SLOWING DOWN]
+	{
+	Bengali=লড়াই ধীর হয়েছে, যার অপেক্ষা:;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Bengali=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Bengali=অজানা হোস্ট;
+	}
+
+[MESG_BOX_YES]
+	{
+	Bengali=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Bengali=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Bengali=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Bengali=Kingdoms খেলার মতো DirectX ভার্সন তোমার নেই।  DX 6.1 ইনস্টল করো;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Bengali=ইনস্টলের ত্রুটি;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Bengali=TA: Kingdoms-এর গেম CD মেলেনি।  CD-ROM ড্রাইভে সেটা ঢোকাও।;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Bengali=গেমের তথ্য নেই;
+	}
+
+[Slow Game]
+	{
+	Bengali=গেম ধীর করে;
+	}
+
+[Degrade Performance]
+	{
+	Bengali=গেম ধীর হয়ে যায়;
+	}
+
+[Map Description]
+	{
+	Bengali=ম্যাপের বর্ণনা;
+	}
+
+[Unit LOS reveals map]
+	{
+	Bengali=ইউনিটের দৃষ্টিতে ম্যাপ খোলে;
+	}
+
+[Select Map to Play]
+	{
+	Bengali=খেলার ম্যাপ বাছো;
+	}
+
+[Game]
+	{
+	Bengali=গেম;
+	}
+
+[Searching for games...]
+	{
+	Bengali=লড়াই খোঁজা হচ্ছে...;
+	}
+
+[Host Name]
+	{
+	Bengali=হোস্টের নাম;
+	}
+
+[Max Velocity]
+	{
+	Bengali=সর্বোচ্চ বেগ;
+	}
+
+[Acceleration]
+	{
+	Bengali=ত্বরণ;
+	}
+
+[Turn Rate]
+	{
+	Bengali=ঘোরার হার;
+	}
+
+[Unit Info]
+	{
+	Bengali=ইউনিটের তথ্য;
+	}
+
+[Bilinear Filter]
+	{
+	Bengali=মসৃণ টেক্সচার;
+	}
+
+[Bilinear Filtering]
+	{
+	Bengali=টেক্সচার মসৃণ করা;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Bengali=%s বাদ পড়বে %d সেকেন্ডে;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Bengali=সব খেলোয়াড়ের কাছে এই ম্যাপের একই ভার্সন নেই;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Bengali=হোস্ট তোমাকে লড়াই থেকে বের করে দিয়েছে।;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Bengali=এই ম্যাপে সবচেয়ে বেশি %d জন খেলতে পারে।;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Bengali=লড়াইয়ের ঘরে কোনো মানুষ খেলোয়াড় নেই।;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Bengali=লড়াইয়ের ঘরে কোনো প্রতিপক্ষ নেই।;
+	}
+
+[INSERT_CD]
+	{
+	Bengali=TA: Kingdoms CD-ROM ঢুকিয়ে আবার চেষ্টা করো।;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Bengali=না;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Bengali=তোমার লেখা ফাইলের নামটা চলে না।;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Bengali=হার্ডওয়্যার পয়েন্টার চালু হয়েছে।  পয়েন্টার দেখা না গেলে বা এলোমেলো নড়লে ESC চেপে এই বদল ফিরিয়ে নাও।  নইলে এগোতে ঠিক-এ ক্লিক করো।;
+	}
+
+[AI_NAME]
+	{
+	Bengali=AI %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Bengali=কনফিগারেশন ফাইলে অজানা ম্যাপ দেওয়া আছে।  ডিফল্ট ম্যাপ বাছা হয়েছে।;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Bengali=খেলোয়াড় “%s” মুছবে?;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Bengali=সব খেলোয়াড় একই দলে, লড়াই শুরু হবে না।;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Bengali=মাল্টিপ্লেয়ারের লড়াই বাছাই;
+	}
+
+[GAME_LAUNCH]
+	{
+	Bengali=গেম চালু করার ব্যবস্থা;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Bengali=লড়াইয়ের ঘর: একা;
+	}
+
+[REPLAY_MISSION]
+	{
+	Bengali=মিশন আবার খেলো;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Bengali=পরের মিশন খেলো;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Bengali=জয়ের চলচ্চিত্র দেখো;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Bengali=খেলোয়াড়ের সংখ্যা বদলেছে বলে নিয়ন্ত্রণ মেনু আবার আগের মতো করা হয়েছে।;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Bengali=খেলোয়াড়ের সংখ্যা বদলেছে বলে কূটনীতি মেনু আবার আগের মতো করা হয়েছে।;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Bengali=বাছার মতো উপযুক্ত ম্যাপ নেই।;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Bengali=লড়াই খোঁজা হচ্ছে...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Bengali=TCP/IP ঠিকানা %s, সেখানে লড়াই খোঁজা হচ্ছে...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Bengali=তুমি হেরে গেছ!  লড়াইটা দেখতে চাও?;
+	}
+
+[WATCH_MODE]
+	{
+	Bengali=তুমি দর্শক মোডে, কারণ তোমার হোস্ট করা AI খেলোয়াড় এখনো বেঁচে আছে।  বেরোলে তাদের বন্ধ করা হবে।;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Bengali=এই যুদ্ধে আত্মসমর্পণ করে মূল মেনুতে ফিরবে?;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Bengali=যুদ্ধ থেকে বেরোবে?;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Bengali=এই যুদ্ধে আত্মসমর্পণ করে সিস্টেমে বেরোবে?;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Bengali=পুরনো TED ফরম্যাট আর চলে না!;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Bengali=কোনো সেভ করা গেম নেই।;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Bengali=সেভ করা গেমের ফাইলটা নষ্ট।;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Bengali=খেলার আগে একটা নতুন গ্রন্থ খুলতে হবে।;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Bengali=বাছার মতো কোনো ম্যাপ নেই।;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Bengali=বাছার মতো কোনো অভিযান নেই।;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Bengali=মিশন %s নেই।;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Bengali=Quickstart.tdf ফাইল খোলা যায়নি।  দুঃখিত!;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Bengali=এই খেলোয়াড়কে সত্যিই বের করবে?;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Bengali=লড়াইয়ের একটা নাম লিখতে হবে।;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Bengali=একটা নাম লিখতে হবে।;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Bengali=তোমার নাম লিখতে হবে।;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Bengali=লড়াইয়ে যোগ দিতে ত্রুটি হয়েছে।;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Bengali=এই লড়াইয়ের মানানসই ভার্সন তোমার নেই।\nতোমার ভার্সন = %s (%i)।\nহোস্টের ভার্সন = %s (%i)।;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Bengali=ম্যাপ %s নেই।;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Bengali=তোমার কাছে এই ম্যাপটা নেই: %s।;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Bengali=খেলোয়াড় %d-এর কাছে ম্যাপটা নেই।;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Bengali=চাওয়া অভিযানের ফাইল, %s, নেই।;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Bengali=চাওয়া মিশন ফাইল, %s, নেই।;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Bengali=মিশনের কোনো বিবরণ নেই: %s।;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Bengali=মিশন ফাইল %s নষ্ট (শিরোনাম মেলেনি)।;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Bengali=এটা ইনগ্রিডের কাল্পনিক লেখা, লম্বা লম্বা বিদেশি বার্তা পরখ করার জন্য।;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Bengali=হোস্ট লড়াই ছেড়ে গেছে।  বাছাইয়ের পর্দায় ফেরা হচ্ছে।;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Bengali=হোস্টের অপেক্ষায় সময় শেষ।  বাছাইয়ের পর্দায় ফেরা হচ্ছে।;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Bengali=লড়াইয়ের হোস্টের সাড়ার অপেক্ষা।;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Bengali=TCP/IP ঠিকানাটা ঠিকভাবে লেখা হয়নি।;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Bengali=TCP/IP ঠিকানাটা সংরক্ষিত ঠিকানা বলে মনে হচ্ছে।;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Bengali=TCP/IP ঠিকানাটা ঠিক আছে।;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Bengali=লড়াইটা তালাবন্ধ বা চলছে।;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Bengali=তোমার লেখা পাসওয়ার্ড ভুল।;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Bengali=দাম;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Bengali=বহন করছে;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Bengali=মানা;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Bengali=শব্দ সিস্টেম চালু হয়নি, তাই বন্ধ থাকবে। অন্য সব অ্যাপ বন্ধ করে গেম আবার চালাও। ত্রুটির কোড:;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Bengali=TA: Kingdoms-এর ত্রুটি;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Bengali=খরচ %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Bengali=দক্ষতা %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Bengali=%s-কে সত্যিই বের করবে?  এটা আর ফেরানো যাবে না।;
+	}
+
+[ZON]
+	{
+	Bengali=ঝোন;
+	}
+
+[Zon]
+	{
+	Bengali=ঝোন;
+	}
+
+[No Narration]
+	{
+	Bengali=বর্ণনা নেই;
+	}
+
+[Narration]
+	{
+	Bengali=বর্ণনা;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Bengali=%d সেকেন্ডে বের করা হবে;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Bengali=তোমার এই গেমের মানানসই ভার্সন নেই।;
+	}
+
+[is not responding]
+	{
+	Bengali=সাড়া দিচ্ছে না;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Bengali=DirectPlay অপেক্ষাকক্ষে যোগ দিতে সময় শেষ!;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Bengali=বোতামের কাজ করতে গিয়ে ত্রুটি।;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Bengali=“%s” সার্ভিস হয়নি বা %sসময় বেশি নিয়েছে। আরও জানতে%sreadme ফাইল দেখো।;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Bengali=DirectPlay অপেক্ষাকক্ষে যোগ হয়নি।;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Bengali=URL খোলা যায়নি: %s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Bengali=DLL ডাকা যায়নি: %s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Bengali=কমান্ড চালানো যায়নি: %s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Bengali=অস্ত্রের ধরন “%s” সিঙ্কে মেলেনি!;
+	}
+
+[Updating...]
+	{
+	Bengali=আপডেট হচ্ছে...;
+	}
+
+[You must enter a game name]
+	{
+	Bengali=গেমের নাম লেখো;
+	}
+
+[You must enter your name]
+	{
+	Bengali=তোমার নাম লেখো;
+	}
+
+[You were rejected from the game]
+	{
+	Bengali=তোমাকে লড়াই থেকে বের করা হয়েছে;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Bengali=%s সার্ভিস হয়নি বা%sসময় বেশি নিয়েছে। আরও জানতে%sreadme ফাইল দেখো।;
+	}
+
+[Direct Connections]
+	{
+	Bengali=সরাসরি সংযোগ;
+	}
+
+[Internet Access]
+	{
+	Bengali=ইন্টারনেট;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Bengali=বাছার মতো মাল্টিপ্লেয়ারের লড়াই নেই;
+	}
+
+[Player has left the game]
+	{
+	Bengali=খেলোয়াড় লড়াই ছেড়েছে;
+	}
+
+[Player is joining the game]
+	{
+	Bengali=খেলোয়াড় লড়াইয়ে যোগ দিচ্ছে;
+	}
+
+[Player has disconnected]
+	{
+	Bengali=খেলোয়াড়ের সংযোগ গেছে;
+	}
+
+[Player %s has disconnected]
+	{
+	Bengali=খেলোয়াড় %s সংযোগ হারিয়েছে;
+	}
+
+[You did not have the correct password]
+	{
+	Bengali=পাসওয়ার্ড মেলেনি;
+	}
+
+[Waiting for other players]
+	{
+	Bengali=অন্য খেলোয়াড়ের অপেক্ষা;
+	}
+
+[10 seconds]
+	{
+	Bengali=10 সেকেন্ড;
+	}
+
+[Please Select Provider]
+	{
+	Bengali=সংযোগ বাছো;
+	}
+
+[Select Provider]
+	{
+	Bengali=সংযোগ বাছো;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Bengali=সতর্কতা!\n\nDirectPlay-এ %1 রেজিস্টার করা যায়নি।;
+	}
+
+[Unidentified object]
+	{
+	Bengali=অচেনা বস্তু;
+	}
+
+[Error]
+	{
+	Bengali=ত্রুটি;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Bengali=এই ম্যাপে চালু খেলোয়াড় অনেক বেশি;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Bengali=অন্তত একজন মানুষ খেলোয়াড় আর একজন AI প্রতিপক্ষ লাগবে;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Bengali=অন্তত একজন খেলোয়াড় আর একজন কম্পিউটার প্রতিপক্ষ লাগবে;
+	}
+
+[You have lost connection with the game]
+	{
+	Bengali=গেমের সঙ্গে সংযোগ হারিয়েছ;
+	}
+
+[Lost connection with game]
+	{
+	Bengali=গেমের সঙ্গে সংযোগ হারানো;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Bengali=এই গেমের জন্য এমন ইউনিট লাগবে যা তোমার নেই;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Bengali=যোগ দিতে গেমের আরও নতুন ভার্সন লাগবে;
+	}
+
+[No watching is allowed for this game]
+	{
+	Bengali=এই লড়াই দেখা যায় না;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Bengali=মেমরি ফুরিয়েছে! তোমার হার্ড ডিস্ক ভরা থাকতে পারে।;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Bengali=চাওয়া অভিযানের ফাইল, %s, নেই।;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Bengali=ত্রুটি -- নামহীন মিশন;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Bengali=চাওয়া মিশন ফাইল, %s, নেই।;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Bengali=মিশন ফাইলে GlobalHeader ব্লক নেই!;
+	}
+
+[No description available]
+	{
+	Bengali=কোনো বর্ণনা নেই;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Bengali=মিশন ফাইলে উপযুক্ত স্কিমা ধরন নেই!;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Bengali=খুব খারাপ খবর!  MSG নেই!;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Bengali=এই, বোকা!  ডিফল্ট উল্কাবৃষ্টির তথ্য ভুয়া ছিল!;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Bengali=চলচ্চিত্রের ফাইল খোলা যায়নি, INI-এর ফাইলের নাম দেখো।;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Bengali=চলচ্চিত্র চালাতে Direct Draw সেট হয়নি।;
+	}
+
+[Unsupported pixel format.]
+	{
+	Bengali=অসমর্থিত পিক্সেল ফরম্যাট।;
+	}
+
+[Smacker Error]
+	{
+	Bengali=Smacker ত্রুটি;
+	}
+
+[Summary]
+	{
+	Bengali=সারাংশ;
+	}
+
+[getbuilt]
+	{
+	Bengali=তৈরি হচ্ছে;
+	}
+
+[TransportDrop]
+	{
+	Bengali=পরিবহন থেকে নামা;
+	}
+
+[QueryTransport]
+	{
+	Bengali=পরিবহন খোঁজ;
+	}
+
+[EndTransport]
+	{
+	Bengali=পরিবহন শেষ;
+	}
+
+[QueryLandingPad]
+	{
+	Bengali=অবতরণ প্যাড খোঁজ;
+	}
+
+[Landing aborted]
+	{
+	Bengali=অবতরণ বাতিল;
+	}
+
+[Invalid logo setting]
+	{
+	Bengali=লোগো সেটিংস ভুল;
+	}
+
+[Unable to start the thread!]
+	{
+	Bengali=থ্রেড চালু হয়নি!;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Bengali=মানচিত্রের বস্তুর ফাইলে “%s” রেকর্ড নেই;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Bengali=এই সেবা ব্যবহার করতে ত্রুটি হয়েছে;
+	}
+
+[expecting int]
+	{
+	Bengali=পূর্ণসংখ্যা চাই;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Bengali=AI প্রোফাইল %s পড়ার বিশ্লেষণ ত্রুটি\n%s\nশেষ লেখা =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Bengali=অসামঞ্জস্য ইউনিট পাওয়া গেছে।  সেগুলো বাদ যাবে।  গেমের সর্বশেষ ভার্সন নামাও।;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Bengali=MOVEINFO.TDF লোড হয়নি;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Bengali=GAMEDATA.TDF লোড হয়নি;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Bengali=যোগ হচ্ছে  (বাতিল করতে ESC);
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Bengali=খেলতে যথেষ্ট গেম CD নেই;
+	}
+
+[You must select a map before starting]
+	{
+	Bengali=শুরুর আগে একটা ম্যাপ বাছো;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Bengali=\nশুরুর আগে একটা ম্যাপ বাছো\n\n;
+	}
+
+[n/a]
+	{
+	Bengali=নেই;
+	}
+
+[N/A]
+	{
+	Bengali=নেই;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Bengali=মাল্টিপ্লেয়ারের ম্যাপ মেলেনি!!;
+	}
+
+[does not have this map]
+	{
+	Bengali=এই ম্যাপ নেই;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Bengali=বাছার মতো সেভ করা তালিকা নেই;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Bengali=TIMEOUT_SECS কারণে এক খেলোয়াড় বাদ হচ্ছে;
+	}
+
+[%s is joining the game...]
+	{
+	Bengali=%s লড়াইয়ে যোগ দিচ্ছে...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Bengali=DPSYS_ এক খেলোয়াড়কে বাদ দিয়েছে;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Bengali=খেলোয়াড় '%s' শুরুর জায়গা %d\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Bengali=তুমি বাদ!  দেখা চালিয়ে যাবে?;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Bengali=বাছার মতো লড়াইয়ের ম্যাপ নেই;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Bengali=বাছার মতো মাল্টিপ্লেয়ারের ম্যাপ নেই;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Bengali=বাছাই করা ম্যাপের ভূমি নেই।;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Bengali=সব খেলোয়াড় একই জোটে থাকতে পারে না।;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Bengali=ত্রুটি:  শব্দ সিস্টেম চালু হয়নি।;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Bengali=%s %d জনকে মেরে এগিয়ে গেছে;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Bengali=%d জনকে মেরে এগিয়ে গেছে;
+	}
+
+[has taken the lead with]
+	{
+	Bengali=এগিয়ে গেছে, নিহত:;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Bengali=খেলোয়াড় নম্বর %d ভুল, ইউনিট %s;
+	}
+
+[deg/s]
+	{
+	Bengali=ডিগ্রি/সে;
+	}
+
+[Invalid savegame file]
+	{
+	Bengali=সেভ ফাইল ভুল;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Bengali=লোডের থ্রেড চালু হয়নি!;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Bengali=DirectPlay নিবন্ধন হয়নি।;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Bengali=সতর্কতা!  তোমার Revision.GPF ফাইলের ভার্সন এই গেমের সঙ্গে মেলে না।  খেলা চালিয়ে গেলে সমস্যা হতে পারে।  www.cavedog.com থেকে TA প্যাচের সর্বশেষ ভার্সন নামিয়ে প্যাচটা আবার ইনস্টল করো।;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Bengali=লড়াই বন্ধ থাকলে আর খেলোয়াড় যোগ হয় না।;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Bengali=Direct Play নতুন খেলোয়াড় যোগ করতে পারেনি।\n\nআগের পর্দায় গিয়ে লড়াইয়ের সেশন আবার বানাও।\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Bengali=Direct Play নতুন খেলোয়াড় যোগ করতে পারেনি।\n\nআগের পর্দায় গিয়ে লড়াইয়ের সেশনে আবার যোগ দাও।\n;
+	}
+
+[has joined the]
+	{
+	Bengali=যোগ দিয়েছে:;
+	}
+
+[has left the]
+	{
+	Bengali=ছেড়েছে:;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Bengali=তুমি দর্শক মোডে, কারণ তোমার হোস্ট করা AI খেলোয়াড় এখনো বেঁচে আছে।  বেরোলে তাদের বন্ধ করা হবে।;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Bengali=স্কোর জানানো চালু হয়নি।;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Bengali=কোনো শব্দ ড্রাইভার নেই।\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Bengali=ডিবাগ:  চলচ্চিত্র চালাতে পুরো পর্দা চাই।;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Bengali=পুরনো TED ফরম্যাট আর চলে না!;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Bengali=সব খেলোয়াড় একই দলে থাকলে লড়াই শুরু হয় না।;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Bengali=মেরামত বাতিল;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Bengali=মেরামত হয়নি;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Bengali=মেরামত মিশন হয়নি;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Bengali=সৃষ্টি থেমেছে;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Bengali=সৃষ্টি বন্ধ হয়েছে;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Bengali=ইউনিট সীমা ছুঁয়েছে, আর ইউনিট সৃষ্টি করা যাবে না;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Bengali=সৃষ্টির জায়গায় পৌঁছাতে পারছি না;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Bengali=নিশানার এলাকা ফাঁকা হওয়ার অপেক্ষা;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Bengali=জায়গা আটকে ছিল;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Bengali=ওখানে যেতে পারছি না;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Bengali=সাফ করা যায়নি;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Bengali=মৃতকে জাগানো যায়নি;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Bengali=পরিবহন মিশন হয়নি;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Bengali=ইউনিট একে বইতে পারে না;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Bengali=প্রস্তুত;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Bengali=ঘুরে বেড়াচ্ছে;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Bengali=সারি বেঁধে চলছে;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Bengali=চলছে;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Bengali=পরিবহন খুঁজছে;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Bengali=পাহারা দিচ্ছে;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Bengali=চেপে ধরে আক্রমণ;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Bengali=আক্রমণ করছে;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Bengali=থামার জায়গায় যাচ্ছে;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Bengali=টহল দিচ্ছে;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Bengali=তুলছে;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Bengali=নামানো হচ্ছে;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Bengali=সৃষ্টি করছে;
+	}
+
+[Being Conjured]
+	{
+	Bengali=সৃষ্টি হচ্ছে;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Bengali=মেরামত চলছে;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Bengali=মৃতকে জাগাচ্ছে;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Bengali=সাফ করছে;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Bengali=এলাকা সাফ করছে;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Bengali=মুখ ঘোরাচ্ছে;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Bengali=থামছে;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Bengali=সক্রিয়;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Bengali=নিষ্ক্রিয়;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Bengali=আড়াল করছে;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Bengali=আড়াল ছাড়ছে;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Bengali=বুঝেছি;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Bengali=তোমার দল ছেড়ে যাচ্ছে;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Bengali=তোমার দল ছেড়ে যাচ্ছে;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Bengali=অচল;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Bengali=নিরাকার পিণ্ড;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Bengali=পরিবহন হচ্ছে;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Bengali=ইউনিট পাওয়া যাচ্ছে;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Bengali=অপেক্ষা…;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Bengali=আক্রমণের অপেক্ষা;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Bengali=তৈরি;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Bengali=আদেশ নিয়ে তৈরি;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Bengali=আকাশ থেকে হামলা;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Bengali=নিশানায় আক্রমণ;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Bengali=এড়াচ্ছে;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Bengali=আক্রমণে যাচ্ছে;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Bengali=পাহারায় যাচ্ছে;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Bengali=অবতরণের জায়গা খুঁজছে;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Bengali=আকাশে ভিড় এড়াচ্ছে;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Bengali=অধ্যায়;
+	}
+
+[takx01_dh]
+	{
+	Bengali=রক্ত আর সোনা;
+	}
+
+[takx02_ph]
+	{
+	Bengali=কালো জাহাজের সারি;
+	}
+
+[takx03_ph]
+	{
+	Bengali=আমাদের দলে এসো;
+	}
+
+[takx04_ph]
+	{
+	Bengali=রাষ্ট্রের পাপ;
+	}
+
+[takx05_ph]
+	{
+	Bengali=টিনের দেবতা;
+	}
+
+[takx06_dh]
+	{
+	Bengali=শত্রুর হাতে;
+	}
+
+[takx07_ph]
+	{
+	Bengali=সারি ঘন করো;
+	}
+
+[takx08_ph]
+	{
+	Bengali=কালো ঝড়;
+	}
+
+[takx09_mt]
+	{
+	Bengali=পরীক্ষা;
+	}
+
+[takx10_mt]
+	{
+	Bengali=যুদ্ধের খেলনা;
+	}
+
+[takx11_mt]
+	{
+	Bengali=রাজসমাধির পাহাড়;
+	}
+
+[takx12_mt]
+	{
+	Bengali=ফাঁস হওয়া রহস্য;
+	}
+
+[takx13_mt]
+	{
+	Bengali=দুঃসাহসী এক ছক;
+	}
+
+[takx14_mt]
+	{
+	Bengali=হলুদ কোর্তা;
+	}
+
+[takx15_dh]
+	{
+	Bengali=জোট;
+	}
+
+[takx16_mt]
+	{
+	Bengali=রাতের বিভীষিকা;
+	}
+
+[takx17_ph]
+	{
+	Bengali=জাদুর উপরে বিজ্ঞান;
+	}
+
+[takx18_ph]
+	{
+	Bengali=উজ্জ্বল আশা;
+	}
+
+[takx19_dh]
+	{
+	Bengali=বিশ্বাসঘাতক হাওয়া;
+	}
+
+[takx20_dh]
+	{
+	Bengali=পৈশাচিক অনাচার;
+	}
+
+[takx21_dh]
+	{
+	Bengali=মৃতজাদুকরের প্রত্যাবর্তন;
+	}
+
+[takx22_mt]
+	{
+	Bengali=গারাকায়াসের পুত্র;
+	}
+
+[takx23_ph]
+	{
+	Bengali=ভোরের যাত্রা;
+	}
+
+[takx24_mt]
+	{
+	Bengali=দৃঢ়প্রতিজ্ঞ ঋষি;
+	}
+
+[takx25_dh]
+	{
+	Bengali=বিপজ্জনক ভারসাম্য;
+	}
+
+[takx26_dh]
+	{
+	Bengali=বাবা দিবস;
+	}
+
+[takmission01_mt]
+	{
+	Bengali=মহাপ্রলয় শুরু;
+	}
+
+[takmission02_mt]
+	{
+	Bengali=বিজয়ী নয়, বলি;
+	}
+
+[takmission03_mt]
+	{
+	Bengali=উলটে যাওয়া শৃঙ্খলা;
+	}
+
+[takmission04_ph]
+	{
+	Bengali=ফাটলের গোঁজ;
+	}
+
+[takmission05_dh]
+	{
+	Bengali=কালো শান্তি;
+	}
+
+[takmission06_ph]
+	{
+	Bengali=জঙ্গলের আর্তনাদ;
+	}
+
+[takmission07_ph]
+	{
+	Bengali=শুদ্ধি;
+	}
+
+[takmission08_dh]
+	{
+	Bengali=দয়ামায়াহীন;
+	}
+
+[takmission09_dh]
+	{
+	Bengali=অদৃশ্য হাত;
+	}
+
+[takmission10_dh]
+	{
+	Bengali=দুঃস্বপ্নের বাহিনী;
+	}
+
+[takmission11_dh]
+	{
+	Bengali=অপবিত্র সন্ধান;
+	}
+
+[takmission12_mt]
+	{
+	Bengali=আকাশের রোষ;
+	}
+
+[takmission13_ph]
+	{
+	Bengali=উন্মাদনা আর রোগ;
+	}
+
+[takmission14_ph]
+	{
+	Bengali=অনাহূত অতিথি;
+	}
+
+[takmission15_ph]
+	{
+	Bengali=উত্তাল সাগর;
+	}
+
+[takmission16_mt]
+	{
+	Bengali=নতুন নৌবহর;
+	}
+
+[takmission17_mt]
+	{
+	Bengali=চলন্ত মিনার;
+	}
+
+[takmission18_ph]
+	{
+	Bengali=যুদ্ধ;
+	}
+
+[takmission19_ph]
+	{
+	Bengali=এক তলোয়ার;
+	}
+
+[takmission20_ph]
+	{
+	Bengali=তীরে অবতরণ;
+	}
+
+[takmission21_ph]
+	{
+	Bengali=সর্বনাশের জাহাজ;
+	}
+
+[takmission22_ph]
+	{
+	Bengali=নিশানার মহড়া;
+	}
+
+[takmission23_ph]
+	{
+	Bengali=জাকুমের কসাই;
+	}
+
+[takmission24_mt]
+	{
+	Bengali=ভয়ংকর আবিষ্কার;
+	}
+
+[takmission25_dh]
+	{
+	Bengali=বিশ্বাসঘাতকতা;
+	}
+
+[takmission26_dh]
+	{
+	Bengali=আমরাই ভবিষ্যৎ;
+	}
+
+[takmission27_mt]
+	{
+	Bengali=মানুষের অযোগ্য দেশ;
+	}
+
+[takmission28_dh]
+	{
+	Bengali=মৃতদের কবর দাও;
+	}
+
+[takmission29_dh]
+	{
+	Bengali=ফাঁকা রাস্তা;
+	}
+
+[takmission30_dh]
+	{
+	Bengali=ঘাতক দল;
+	}
+
+[takmission31_dh]
+	{
+	Bengali=শেকেলেশের হত্যাযজ্ঞ;
+	}
+
+[takmission32_mt]
+	{
+	Bengali=টোপ;
+	}
+
+[takmission33_mt]
+	{
+	Bengali=এক শান্ত মানুষ;
+	}
+
+[takmission34_mt]
+	{
+	Bengali=প্রতিশোধ;
+	}
+
+[takmission35_mt]
+	{
+	Bengali=এমেনের বার্তা;
+	}
+
+[takmission36_mt]
+	{
+	Bengali=সাধারণ মানুষ;
+	}
+
+[takmission37_mt]
+	{
+	Bengali=থেশের হৃদয়;
+	}
+
+[takmission38_mt]
+	{
+	Bengali=শক্তির বুনন;
+	}
+
+[takmission39a_mt]
+	{
+	Bengali=ইতিহাসে আগুনের দাগ;
+	}
+
+[takmission39_mt]
+	{
+	Bengali=জমকালো ডানা;
+	}
+
+[takmission40_dh]
+	{
+	Bengali=পতন;
+	}
+
+[takmission41_dh]
+	{
+	Bengali=পলায়ন;
+	}
+
+[takmission42_dh]
+	{
+	Bengali=মূল্যবান মাল;
+	}
+
+[takmission43_ph]
+	{
+	Bengali=ফাঁস আঁটছে;
+	}
+
+[takmission44_dh]
+	{
+	Bengali=চারদিকে বিপদ;
+	}
+
+[takmission45_ph]
+	{
+	Bengali=এলামের হৃদয়;
+	}
+
+[takmission46_dh]
+	{
+	Bengali=সাগরছায়া;
+	}
+
+[takmission47_ph]
+	{
+	Bengali=আকাশ কেঁপে উঠবে;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Bengali=উড়ো কারিগর;
+	}
+
+[Builder Corpse]
+	{
+	Bengali=কারিগরের লাশ;
+	}
+
+[Stone Builder]
+	{
+	Bengali=পাথর হওয়া কারিগর;
+	}
+
+[Grenadier]
+	{
+	Bengali=বোমারু;
+	}
+
+[Grenadier Corpse]
+	{
+	Bengali=বোমারুর লাশ;
+	}
+
+[Stone Grenadier]
+	{
+	Bengali=পাথর হওয়া বোমারু;
+	}
+
+[Explosive]
+	{
+	Bengali=বিস্ফোরক;
+	}
+
+[Incendiary]
+	{
+	Bengali=অগ্নিবোমা;
+	}
+
+[Stun]
+	{
+	Bengali=অবশ করা;
+	}
+
+[Rolling Tower]
+	{
+	Bengali=চাকার মিনার;
+	}
+
+[Ark]
+	{
+	Bengali=মহাতরী;
+	}
+
+[Alchemist]
+	{
+	Bengali=আলকেমিস্ট;
+	}
+
+[Alchemist Corpse]
+	{
+	Bengali=আলকেমিস্টের লাশ;
+	}
+
+[Stone Alchemist]
+	{
+	Bengali=পাথর হওয়া আলকেমিস্ট;
+	}
+
+[Ayla]
+	{
+	Bengali=আয়লা;
+	}
+
+[Ayla Corpse]
+	{
+	Bengali=আয়লার লাশ;
+	}
+
+[Stone Ayla]
+	{
+	Bengali=পাথর হওয়া আয়লা;
+	}
+
+[Basic Demon]
+	{
+	Bengali=সাধারণ দানব;
+	}
+
+[Demon Carcass]
+	{
+	Bengali=দানবের লাশ;
+	}
+
+[Stone Demon]
+	{
+	Bengali=পাথর হওয়া দানব;
+	}
+
+[Beggar]
+	{
+	Bengali=ভিখারি;
+	}
+
+[Beggar Corpse]
+	{
+	Bengali=ভিখারির লাশ;
+	}
+
+[Stone Beggar]
+	{
+	Bengali=পাথর হওয়া ভিখারি;
+	}
+
+[Bird]
+	{
+	Bengali=পাখি;
+	}
+
+[Bird Carcass]
+	{
+	Bengali=মরা পাখি;
+	}
+
+[Stone Bird]
+	{
+	Bengali=পাথর হওয়া পাখি;
+	}
+
+[Bottle Wagon]
+	{
+	Bengali=বোতলগাড়ি;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Bengali=পাথর হওয়া বোতলগাড়ি;
+	}
+
+[Buck]
+	{
+	Bengali=পুরুষ হরিণ;
+	}
+
+[Buck Carcass]
+	{
+	Bengali=মরা পুরুষ হরিণ;
+	}
+
+[Stone Buck]
+	{
+	Bengali=পাথর হওয়া পুরুষ হরিণ;
+	}
+
+[Cow]
+	{
+	Bengali=গরু;
+	}
+
+[Cow Carcass]
+	{
+	Bengali=মরা গরু;
+	}
+
+[Stone Cow]
+	{
+	Bengali=পাথর হওয়া গরু;
+	}
+
+[Crow]
+	{
+	Bengali=কাক;
+	}
+
+[Crow Carcass]
+	{
+	Bengali=মরা কাক;
+	}
+
+[Stone Crow]
+	{
+	Bengali=পাথর হওয়া কাক;
+	}
+
+[Deer]
+	{
+	Bengali=হরিণ;
+	}
+
+[Deer Carcass]
+	{
+	Bengali=মরা হরিণ;
+	}
+
+[Stone Deer]
+	{
+	Bengali=পাথর হওয়া হরিণ;
+	}
+
+[Devourer]
+	{
+	Bengali=সর্বগ্রাসী;
+	}
+
+[Devourer Carcass]
+	{
+	Bengali=মরা সর্বগ্রাসী;
+	}
+
+[Stone Devourer]
+	{
+	Bengali=পাথর হওয়া সর্বগ্রাসী;
+	}
+
+[Duma Goh]
+	{
+	Bengali=ডুমা গো;
+	}
+
+[Duma Goh Corpse]
+	{
+	Bengali=ডুমা গোর লাশ;
+	}
+
+[Stone Duma Goh]
+	{
+	Bengali=পাথর হওয়া ডুমা গো;
+	}
+
+[Emen the Messenger]
+	{
+	Bengali=দূত এমেন;
+	}
+
+[Emen Corpse]
+	{
+	Bengali=এমেনের লাশ;
+	}
+
+[Stone Emen]
+	{
+	Bengali=পাথর হওয়া এমেন;
+	}
+
+[Farmer]
+	{
+	Bengali=কৃষক;
+	}
+
+[Farmer Corpse]
+	{
+	Bengali=কৃষকের লাশ;
+	}
+
+[Stone Farmer]
+	{
+	Bengali=পাথর হওয়া কৃষক;
+	}
+
+[Feral Kandran]
+	{
+	Bengali=বুনো কান্দ্রান;
+	}
+
+[Kandran Carcass]
+	{
+	Bengali=কান্দ্রানের লাশ;
+	}
+
+[Stone Kandran]
+	{
+	Bengali=পাথর হওয়া কান্দ্রান;
+	}
+
+[Field Hand]
+	{
+	Bengali=খেতমজুর;
+	}
+
+[Field Hand Corpse]
+	{
+	Bengali=খেতমজুরের লাশ;
+	}
+
+[Stone Field Hand]
+	{
+	Bengali=পাথর হওয়া খেতমজুর;
+	}
+
+[Flag]
+	{
+	Bengali=পতাকা;
+	}
+
+[Flag Corpse]
+	{
+	Bengali=পড়ে যাওয়া পতাকা;
+	}
+
+[Ghoul]
+	{
+	Bengali=পিশাচ;
+	}
+
+[Ghoul Carcass]
+	{
+	Bengali=পিশাচের লাশ;
+	}
+
+[Stone Ghoul]
+	{
+	Bengali=পাথর হওয়া পিশাচ;
+	}
+
+[Giant Boar]
+	{
+	Bengali=বুনো শুয়োর;
+	}
+
+[Boar Carcass]
+	{
+	Bengali=মরা শুয়োর;
+	}
+
+[Stone Boar]
+	{
+	Bengali=পাথর হওয়া শুয়োর;
+	}
+
+[Gryphon]
+	{
+	Bengali=গ্রিফিন;
+	}
+
+[Gryphon Carcass]
+	{
+	Bengali=মরা গ্রিফিন;
+	}
+
+[Stone Gryphon]
+	{
+	Bengali=পাথর হওয়া গ্রিফিন;
+	}
+
+[Heart of Thesh]
+	{
+	Bengali=থেশের হৃদয়;
+	}
+
+[Joreth of Heldain]
+	{
+	Bengali=জোরেথ;
+	}
+
+[Joreth]
+	{
+	Bengali=জোরেথ;
+	}
+
+[Joreth Corpse]
+	{
+	Bengali=জোরেথের লাশ;
+	}
+
+[Stone Joreth]
+	{
+	Bengali=পাথর হওয়া জোরেথ;
+	}
+
+[Baron Leimar]
+	{
+	Bengali=লাইমার;
+	}
+
+[Leim Corpse]
+	{
+	Bengali=লাইমারের লাশ;
+	}
+
+[Stone Leim]
+	{
+	Bengali=পাথর হওয়া লাইমার;
+	}
+
+[Lord Buriash]
+	{
+	Bengali=বুরিয়াশ;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Bengali=লর্ড বুরিয়াশের লাশ;
+	}
+
+[Stone Buriash]
+	{
+	Bengali=পাথর হওয়া বুরিয়াশ;
+	}
+
+[Lordling Dernhest]
+	{
+	Bengali=ডার্নহেস্ট;
+	}
+
+[Dernhest Corpse]
+	{
+	Bengali=ডার্নহেস্টের লাশ;
+	}
+
+[Stone Dernhest]
+	{
+	Bengali=পাথর হওয়া ডার্নহেস্ট;
+	}
+
+[Merchant]
+	{
+	Bengali=সওদাগর;
+	}
+
+[Merchant Corpse]
+	{
+	Bengali=সওদাগরের লাশ;
+	}
+
+[Stone Merchant]
+	{
+	Bengali=পাথর হওয়া সওদাগর;
+	}
+
+[Mirazi Heket]
+	{
+	Bengali=মিরাজি হেকট;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Bengali=মিরাজি হেকটের লাশ;
+	}
+
+[Stone Heket]
+	{
+	Bengali=পাথর হওয়া হেকট;
+	}
+
+[Non-human Farmer]
+	{
+	Bengali=অমানব কৃষক;
+	}
+
+[Non-human Corpse]
+	{
+	Bengali=অমানবের লাশ;
+	}
+
+[Nyrian Hunter]
+	{
+	Bengali=নিরি শিকারি;
+	}
+
+[Nyrian Corpse]
+	{
+	Bengali=নিরি শিকারির লাশ;
+	}
+
+[Stone Hunter]
+	{
+	Bengali=পাথর হওয়া শিকারি;
+	}
+
+[Peasant]
+	{
+	Bengali=চাষি;
+	}
+
+[Peasant Corpse]
+	{
+	Bengali=চাষির লাশ;
+	}
+
+[Stone Peasant]
+	{
+	Bengali=পাথর হওয়া চাষি;
+	}
+
+[Piranha]
+	{
+	Bengali=পিরানহা;
+	}
+
+[Piranha Carcass]
+	{
+	Bengali=মরা পিরানহা;
+	}
+
+[Stone Piranha]
+	{
+	Bengali=পাথর হওয়া পিরানহা;
+	}
+
+[Prisoner I]
+	{
+	Bengali=বন্দি I;
+	}
+
+[Prisoner Corpse]
+	{
+	Bengali=বন্দির লাশ;
+	}
+
+[Stone Prisoner]
+	{
+	Bengali=পাথর হওয়া বন্দি;
+	}
+
+[Prisoner]
+	{
+	Bengali=বন্দি;
+	}
+
+[Refugee]
+	{
+	Bengali=শরণার্থী;
+	}
+
+[Refugee Corpse]
+	{
+	Bengali=শরণার্থীর লাশ;
+	}
+
+[Stone Refugee]
+	{
+	Bengali=পাথর হওয়া শরণার্থী;
+	}
+
+[Restless Spirit]
+	{
+	Bengali=অশান্ত আত্মা;
+	}
+
+[Dead Spirit]
+	{
+	Bengali=মৃত আত্মা;
+	}
+
+[Stone Spirit]
+	{
+	Bengali=পাথর হওয়া আত্মা;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Bengali=দাঁতাল বাঘ;
+	}
+
+[Tiger Carcass]
+	{
+	Bengali=মরা দাঁতাল বাঘ;
+	}
+
+[Stone Tiger]
+	{
+	Bengali=পাথর হওয়া দাঁতাল বাঘ;
+	}
+
+[Sailor]
+	{
+	Bengali=নাবিক;
+	}
+
+[Sailor Corpse]
+	{
+	Bengali=নাবিকের লাশ;
+	}
+
+[Stone Sailor]
+	{
+	Bengali=পাথর হওয়া নাবিক;
+	}
+
+[Satyr]
+	{
+	Bengali=স্যাটার;
+	}
+
+[Satyr Carcass]
+	{
+	Bengali=স্যাটারের লাশ;
+	}
+
+[Stone Satyr]
+	{
+	Bengali=পাথর হওয়া স্যাটার;
+	}
+
+[Seagull]
+	{
+	Bengali=গাঙচিল;
+	}
+
+[Seagull Carcass]
+	{
+	Bengali=মরা গাঙচিল;
+	}
+
+[Stone Seagull]
+	{
+	Bengali=পাথর হওয়া গাঙচিল;
+	}
+
+[Sea Shadow]
+	{
+	Bengali=সাগরছায়া;
+	}
+
+[Serf]
+	{
+	Bengali=ভূমিদাস;
+	}
+
+[Serf Corpse]
+	{
+	Bengali=ভূমিদাসের লাশ;
+	}
+
+[Stone Serf]
+	{
+	Bengali=পাথর হওয়া ভূমিদাস;
+	}
+
+[Ship Eater]
+	{
+	Bengali=জাহাজখেকো;
+	}
+
+[Ship Eater Carcass]
+	{
+	Bengali=মরা জাহাজখেকো;
+	}
+
+[Stone Ship Eater]
+	{
+	Bengali=পাথর হওয়া জাহাজখেকো;
+	}
+
+[Shopkeeper]
+	{
+	Bengali=দোকানদার;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Bengali=দোকানদারের লাশ;
+	}
+
+[Stone Shopkeeper]
+	{
+	Bengali=পাথর হওয়া দোকানদার;
+	}
+
+[Small Livestock]
+	{
+	Bengali=ছোট গবাদি পশু;
+	}
+
+[Dead Livestock]
+	{
+	Bengali=মরা গবাদি পশু;
+	}
+
+[Stone Livestock]
+	{
+	Bengali=পাথর হওয়া গবাদি পশু;
+	}
+
+[Smuggler Ship]
+	{
+	Bengali=চোরাকারবারির তরী;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Bengali=সোলান রিক্স;
+	}
+
+[Stone Solan Rixx]
+	{
+	Bengali=পাথর হওয়া সোলান রিক্স;
+	}
+
+[Temple]
+	{
+	Bengali=মন্দির;
+	}
+
+[Vagrant]
+	{
+	Bengali=ভবঘুরে;
+	}
+
+[Vagrant Corpse]
+	{
+	Bengali=ভবঘুরের লাশ;
+	}
+
+[Stone Vagrant]
+	{
+	Bengali=পাথর হওয়া ভবঘুরে;
+	}
+
+[Wolf]
+	{
+	Bengali=নেকড়ে;
+	}
+
+[Wolf Carcass]
+	{
+	Bengali=মরা নেকড়ে;
+	}
+
+[Stone Wolf]
+	{
+	Bengali=পাথর হওয়া নেকড়ে;
+	}
+
+[Wreckage]
+	{
+	Bengali=ধ্বংসাবশেষ;
+	}
+
+[Zhonian Tribesman]
+	{
+	Bengali=ঝোন উপজাতি;
+	}
+
+[Zhonian Corpse]
+	{
+	Bengali=ঝোনীয়ের লাশ;
+	}
+
+[Stone Tribesman]
+	{
+	Bengali=পাথর হওয়া উপজাতি যোদ্ধা;
+	}
+
+[Rictus]
+	{
+	Bengali=রিক্টাস;
+	}
+
+[Stone Rictus]
+	{
+	Bengali=পাথর হওয়া রিক্টাস;
+	}
+
+[Dark Hand]
+	{
+	Bengali=কালো হাত;
+	}
+
+[Dark Hand Corpse]
+	{
+	Bengali=কালো হাতের লাশ;
+	}
+
+[Archer]
+	{
+	Bengali=তিরন্দাজ;
+	}
+
+[Archer Corpse]
+	{
+	Bengali=তিরন্দাজের লাশ;
+	}
+
+[Stone Archer]
+	{
+	Bengali=পাথর হওয়া তিরন্দাজ;
+	}
+
+[Watch Tower]
+	{
+	Bengali=নজরমিনার;
+	}
+
+[Mage Archer]
+	{
+	Bengali=জাদু তিরবাজ;
+	}
+
+[Mage Archer Corpse]
+	{
+	Bengali=জাদু তিরবাজের লাশ;
+	}
+
+[Stone Mage Archer]
+	{
+	Bengali=পাথর হওয়া জাদু তিরবাজ;
+	}
+
+[Barbarian]
+	{
+	Bengali=বর্বর;
+	}
+
+[Barbarian Corpse]
+	{
+	Bengali=বর্বরের লাশ;
+	}
+
+[Stone Barbarian]
+	{
+	Bengali=পাথর হওয়া বর্বর;
+	}
+
+[Mage Builder]
+	{
+	Bengali=জাদু কারিগর;
+	}
+
+[Mage Builder Corpse]
+	{
+	Bengali=জাদু কারিগরের লাশ;
+	}
+
+[Cannoneer]
+	{
+	Bengali=গোলন্দাজ;
+	}
+
+[Stone Cannoneer]
+	{
+	Bengali=পাথর হওয়া গোলন্দাজ;
+	}
+
+[Keep]
+	{
+	Bengali=দুর্গ;
+	}
+
+[Gold Dragon]
+	{
+	Bengali=সোনা ড্রাগন;
+	}
+
+[Dragon Carcass]
+	{
+	Bengali=মরা ড্রাগন;
+	}
+
+[Stone Gold Dragon]
+	{
+	Bengali=পাথর হওয়া সোনা ড্রাগন;
+	}
+
+[Spyhawk]
+	{
+	Bengali=চর বাজপাখি;
+	}
+
+[Spyhawk Carcass]
+	{
+	Bengali=মরা চর বাজপাখি;
+	}
+
+[Stone Spyhawk]
+	{
+	Bengali=পাথর হওয়া চর বাজপাখি;
+	}
+
+[Avatar of Anu]
+	{
+	Bengali=আনুর অবতার;
+	}
+
+[Avatar Corpse]
+	{
+	Bengali=আনুর অবতারের লাশ;
+	}
+
+[Barracks]
+	{
+	Bengali=ব্যারাক;
+	}
+
+[Elsin]
+	{
+	Bengali=এলসিন;
+	}
+
+[Elsin Corpse]
+	{
+	Bengali=এলসিনের লাশ;
+	}
+
+[Horseman]
+	{
+	Bengali=ঘোড়সওয়ার;
+	}
+
+[Horseman Corpse]
+	{
+	Bengali=ঘোড়সওয়ারের লাশ;
+	}
+
+[Stone Horseman]
+	{
+	Bengali=পাথর হওয়া ঘোড়সওয়ার;
+	}
+
+[Lodestone]
+	{
+	Bengali=মানাপাথর;
+	}
+
+[Divine Lodestone]
+	{
+	Bengali=দিব্য পাথর;
+	}
+
+[Gate]
+	{
+	Bengali=ফটক;
+	}
+
+[Knight]
+	{
+	Bengali=নাইট;
+	}
+
+[Knight Corpse]
+	{
+	Bengali=নাইটের লাশ;
+	}
+
+[Stone Knight]
+	{
+	Bengali=পাথর হওয়া নাইট;
+	}
+
+[Acolyte]
+	{
+	Bengali=শিষ্য;
+	}
+
+[Acolyte Corpse]
+	{
+	Bengali=শিষ্যের লাশ;
+	}
+
+[Stone Acolyte]
+	{
+	Bengali=পাথর হওয়া শিষ্য;
+	}
+
+[Acolyte of Anu]
+	{
+	Bengali=আনুর শিষ্য;
+	}
+
+[Catapult]
+	{
+	Bengali=ক্যাটাপল্ট;
+	}
+
+[Stone Catapult]
+	{
+	Bengali=পাথর হওয়া ক্যাটাপল্ট;
+	}
+
+[Titan]
+	{
+	Bengali=টাইটান;
+	}
+
+[Titan Corpse]
+	{
+	Bengali=টাইটানের লাশ;
+	}
+
+[Stone Titan]
+	{
+	Bengali=পাথর হওয়া টাইটান;
+	}
+
+[Assassin]
+	{
+	Bengali=গুপ্তঘাতক;
+	}
+
+[Assassin Corpse]
+	{
+	Bengali=গুপ্তঘাতকের লাশ;
+	}
+
+[Stone Assassin]
+	{
+	Bengali=পাথর হওয়া গুপ্তঘাতক;
+	}
+
+[Stronghold]
+	{
+	Bengali=গড়;
+	}
+
+[Swordsman]
+	{
+	Bengali=তলোয়ারবাজ;
+	}
+
+[Swordsman Corpse]
+	{
+	Bengali=তলোয়ারবাজের লাশ;
+	}
+
+[Stone Swordsman]
+	{
+	Bengali=পাথর হওয়া তলোয়ারবাজ;
+	}
+
+[Trebuchet]
+	{
+	Bengali=ট্রেবুশেট;
+	}
+
+[Stone Trebuchet]
+	{
+	Bengali=পাথর হওয়া ট্রেবুশেট;
+	}
+
+[Stone Wall]
+	{
+	Bengali=পাথরের প্রাচীর;
+	}
+
+[War Galley]
+	{
+	Bengali=রণতরী;
+	}
+
+[Skeleton Archer]
+	{
+	Bengali=কঙ্কালসেনা;
+	}
+
+[Bones]
+	{
+	Bengali=হাড়গোড়;
+	}
+
+[Stone Skeleton]
+	{
+	Bengali=পাথর হওয়া কঙ্কাল;
+	}
+
+[Iron Beak]
+	{
+	Bengali=লৌহচঞ্চু;
+	}
+
+[Iron Beak Carcass]
+	{
+	Bengali=মরা লৌহচঞ্চু;
+	}
+
+[Stone Iron Beak]
+	{
+	Bengali=পাথর হওয়া লৌহচঞ্চু;
+	}
+
+[Black Knight]
+	{
+	Bengali=কালো নাইট;
+	}
+
+[Black Knight Corpse]
+	{
+	Bengali=কালো নাইটের লাশ;
+	}
+
+[Stone Black Knight]
+	{
+	Bengali=পাথর হওয়া কালো নাইট;
+	}
+
+[Caged Demon]
+	{
+	Bengali=বন্দি দানব;
+	}
+
+[Cabal]
+	{
+	Bengali=গুপ্তসভা;
+	}
+
+[Blade Demon]
+	{
+	Bengali=অসি দানব;
+	}
+
+[Stone Blade Demon]
+	{
+	Bengali=পাথর হওয়া অসি দানব;
+	}
+
+[Black Dragon]
+	{
+	Bengali=কালো ড্রাগন;
+	}
+
+[Stone Black Dragon]
+	{
+	Bengali=পাথর হওয়া কালো ড্রাগন;
+	}
+
+[Abyss]
+	{
+	Bengali=অতল গহ্বর;
+	}
+
+[Fire Demon]
+	{
+	Bengali=আগুন দানব;
+	}
+
+[Fire Demon Carcass]
+	{
+	Bengali=আগুন দানবের লাশ;
+	}
+
+[Stone Fire Demon]
+	{
+	Bengali=পাথর হওয়া আগুন দানব;
+	}
+
+[Gargoyle]
+	{
+	Bengali=গারগয়েল;
+	}
+
+[Gargoyle Carcass]
+	{
+	Bengali=গারগয়েলের লাশ;
+	}
+
+[Stone Gargoyle]
+	{
+	Bengali=পাথর হওয়া গারগয়েল;
+	}
+
+[Spawn of Belial]
+	{
+	Bengali=নরকজাত;
+	}
+
+[Spawn Corpse]
+	{
+	Bengali=নরকজাতের লাশ;
+	}
+
+[Sky Knight]
+	{
+	Bengali=আকাশ নাইট;
+	}
+
+[Sky Knight Corpse]
+	{
+	Bengali=আকাশ নাইটের লাশ;
+	}
+
+[Stone Sky Knight]
+	{
+	Bengali=পাথর হওয়া আকাশ নাইট;
+	}
+
+[Lich]
+	{
+	Bengali=লিচ;
+	}
+
+[Lich Carcass]
+	{
+	Bengali=লিচের লাশ;
+	}
+
+[Stone Lich]
+	{
+	Bengali=পাথর হওয়া লিচ;
+	}
+
+[Fire Mage]
+	{
+	Bengali=আগুন জাদুকর;
+	}
+
+[Mage Carcass]
+	{
+	Bengali=জাদুকরের লাশ;
+	}
+
+[Stone Fire Mage]
+	{
+	Bengali=পাথর হওয়া আগুন জাদুকর;
+	}
+
+[Mind Mage]
+	{
+	Bengali=মনের জাদুকর;
+	}
+
+[Mind Mage Carcass]
+	{
+	Bengali=মনের জাদুকরের লাশ;
+	}
+
+[Stone Mind Mage]
+	{
+	Bengali=পাথর হওয়া মনের জাদুকর;
+	}
+
+[Lokken]
+	{
+	Bengali=লকেন;
+	}
+
+[Lokken Corpse]
+	{
+	Bengali=লকেনের লাশ;
+	}
+
+[Dark Priest]
+	{
+	Bengali=কালো যাজক;
+	}
+
+[Dark Priest Carcass]
+	{
+	Bengali=কালো যাজকের লাশ;
+	}
+
+[Stone Dark Priest]
+	{
+	Bengali=পাথর হওয়া কালো যাজক;
+	}
+
+[Darkest Priest]
+	{
+	Bengali=আঁধার যাজক;
+	}
+
+[Mage Tower]
+	{
+	Bengali=জাদুমিনার;
+	}
+
+[Ghost Ship]
+	{
+	Bengali=ভূতুড়ে তরী;
+	}
+
+[Fire Spout]
+	{
+	Bengali=অগ্নিমুখ;
+	}
+
+[Fire Spout Carcass]
+	{
+	Bengali=অগ্নিমুখের লাশ;
+	}
+
+[Stone Fire Spout]
+	{
+	Bengali=পাথর হওয়া অগ্নিমুখ;
+	}
+
+[Dark Mason]
+	{
+	Bengali=কালো কারিগর;
+	}
+
+[Dark Mason Corpse]
+	{
+	Bengali=কালো কারিগরের লাশ;
+	}
+
+[Stone Dark Mason]
+	{
+	Bengali=পাথর হওয়া কালো কারিগর;
+	}
+
+[Executioner]
+	{
+	Bengali=জল্লাদ;
+	}
+
+[Executioner Corpse]
+	{
+	Bengali=জল্লাদের লাশ;
+	}
+
+[Stone Executioner]
+	{
+	Bengali=পাথর হওয়া জল্লাদ;
+	}
+
+[Weather Witch]
+	{
+	Bengali=ঝড়ের ডাইনি;
+	}
+
+[Witch Corpse]
+	{
+	Bengali=ডাইনির লাশ;
+	}
+
+[Stone Witch]
+	{
+	Bengali=পাথর হওয়া ডাইনি;
+	}
+
+[Zombie]
+	{
+	Bengali=জম্বি;
+	}
+
+[Zombie Carcass]
+	{
+	Bengali=জম্বির লাশ;
+	}
+
+[Stone Zombie]
+	{
+	Bengali=পাথর হওয়া জম্বি;
+	}
+
+[Crossbowman]
+	{
+	Bengali=ক্রসবোধারী;
+	}
+
+[Crossbowman Corpse]
+	{
+	Bengali=ক্রসবোধারীর লাশ;
+	}
+
+[Stone Crossbowman]
+	{
+	Bengali=পাথর হওয়া ক্রসবোধারী;
+	}
+
+[Sea Fort]
+	{
+	Bengali=সাগর দুর্গ;
+	}
+
+[Guard Tower]
+	{
+	Bengali=রক্ষীমিনার;
+	}
+
+[Dirigible]
+	{
+	Bengali=জেপেলিন;
+	}
+
+[Stone Dirigible]
+	{
+	Bengali=পাথর হওয়া জেপেলিন;
+	}
+
+[Berserker]
+	{
+	Bengali=রণোন্মাদ;
+	}
+
+[Berserker Corpse]
+	{
+	Bengali=রণোন্মাদের লাশ;
+	}
+
+[Stone Berserker]
+	{
+	Bengali=পাথর হওয়া রণোন্মাদ;
+	}
+
+[Citadel]
+	{
+	Bengali=কেল্লা;
+	}
+
+[Crusader]
+	{
+	Bengali=ক্রুসেডার;
+	}
+
+[Crusader Corpse]
+	{
+	Bengali=ক্রুসেডারের লাশ;
+	}
+
+[Stone Crusader]
+	{
+	Bengali=পাথর হওয়া ক্রুসেডার;
+	}
+
+[Sea Dragon]
+	{
+	Bengali=সাগর ড্রাগন;
+	}
+
+[Stone Dragon]
+	{
+	Bengali=পাথর হওয়া ড্রাগন;
+	}
+
+[Flagship]
+	{
+	Bengali=পতাকাতরী;
+	}
+
+[Floating Tower]
+	{
+	Bengali=ভাসা মিনার;
+	}
+
+[Angel of Lihr]
+	{
+	Bengali=লিরের দূত;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Bengali=লিরের দূতের লাশ;
+	}
+
+[Harpoon Ship]
+	{
+	Bengali=হারপুন তরী;
+	}
+
+[Enclave]
+	{
+	Bengali=মঠ;
+	}
+
+[Amazon Knight]
+	{
+	Bengali=আমাজন নাইট;
+	}
+
+[Amazon Corpse]
+	{
+	Bengali=আমাজনের লাশ;
+	}
+
+[Stone Amazon]
+	{
+	Bengali=পাথর হওয়া আমাজন;
+	}
+
+[Priestess]
+	{
+	Bengali=যাজিকা;
+	}
+
+[Priestess Corpse]
+	{
+	Bengali=যাজিকার লাশ;
+	}
+
+[Stone Priestess]
+	{
+	Bengali=পাথর হওয়া যাজিকা;
+	}
+
+[Priest of Lihr]
+	{
+	Bengali=লিরের যাজক;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Bengali=লিরের যাজকের লাশ;
+	}
+
+[Stone Priest]
+	{
+	Bengali=পাথর হওয়া যাজক;
+	}
+
+[Kirenna]
+	{
+	Bengali=কিরেন্না;
+	}
+
+[Kirenna Corpse]
+	{
+	Bengali=কিরেন্নার লাশ;
+	}
+
+[Man of War]
+	{
+	Bengali=মহারণতরী;
+	}
+
+[Mortar]
+	{
+	Bengali=মর্টার;
+	}
+
+[Stone Mortar]
+	{
+	Bengali=পাথর হওয়া মর্টার;
+	}
+
+[Musketeer]
+	{
+	Bengali=বন্দুকধারী;
+	}
+
+[Musketeer Corpse]
+	{
+	Bengali=বন্দুকধারীর লাশ;
+	}
+
+[Stone Musketeer]
+	{
+	Bengali=পাথর হওয়া বন্দুকধারী;
+	}
+
+[Parrot]
+	{
+	Bengali=টিয়া;
+	}
+
+[Parrot Carcass]
+	{
+	Bengali=মরা টিয়া;
+	}
+
+[Stone Parrot]
+	{
+	Bengali=পাথর হওয়া টিয়া;
+	}
+
+[Pillar of Light]
+	{
+	Bengali=আলোর স্তম্ভ;
+	}
+
+[Skiff]
+	{
+	Bengali=ডিঙি;
+	}
+
+[Warrior]
+	{
+	Bengali=যোদ্ধা;
+	}
+
+[Warrior Corpse]
+	{
+	Bengali=যোদ্ধার লাশ;
+	}
+
+[Stone Warrior]
+	{
+	Bengali=পাথর হওয়া যোদ্ধা;
+	}
+
+[Bastion]
+	{
+	Bengali=বুরুজ;
+	}
+
+[Transport Ship]
+	{
+	Bengali=পরিবহন তরী;
+	}
+
+[Trebuchet Ship]
+	{
+	Bengali=গোলাতরী;
+	}
+
+[Basilisk]
+	{
+	Bengali=বাসিলিস্ক;
+	}
+
+[Basilisk Carcass]
+	{
+	Bengali=মরা বাসিলিস্ক;
+	}
+
+[Bat]
+	{
+	Bengali=বাদুড়;
+	}
+
+[Bat Carcass]
+	{
+	Bengali=মরা বাদুড়;
+	}
+
+[Stone Bat]
+	{
+	Bengali=পাথর হওয়া বাদুড়;
+	}
+
+[Ancient Dragon]
+	{
+	Bengali=আদি ড্রাগন;
+	}
+
+[Drake]
+	{
+	Bengali=ড্রেক;
+	}
+
+[Drake Carcass]
+	{
+	Bengali=মরা ড্রেক;
+	}
+
+[Stone Drake]
+	{
+	Bengali=পাথর হওয়া ড্রেক;
+	}
+
+[Sacred Fire]
+	{
+	Bengali=পবিত্র আগুন;
+	}
+
+[Wisp]
+	{
+	Bengali=আলেয়া;
+	}
+
+[Wisp Carcass]
+	{
+	Bengali=আলেয়ার লাশ;
+	}
+
+[Stone Wisp]
+	{
+	Bengali=পাথর হওয়া আলেয়া;
+	}
+
+[Stone Giant]
+	{
+	Bengali=পাথর দৈত্য;
+	}
+
+[Stone Giant Carcass]
+	{
+	Bengali=পাথর দৈত্যের লাশ;
+	}
+
+[Death Totem]
+	{
+	Bengali=মরণ টোটেম;
+	}
+
+[Goblin]
+	{
+	Bengali=গবলিন;
+	}
+
+[Goblin Carcass]
+	{
+	Bengali=গবলিনের লাশ;
+	}
+
+[Stone Goblin]
+	{
+	Bengali=পাথর হওয়া গবলিন;
+	}
+
+[Wrath of Tammuz]
+	{
+	Bengali=তামুজের রোষ;
+	}
+
+[Wrath Corpse]
+	{
+	Bengali=তামুজের রোষের লাশ;
+	}
+
+[Beast Handler]
+	{
+	Bengali=পশুপালক;
+	}
+
+[Handler Corpse]
+	{
+	Bengali=পশুপালকের লাশ;
+	}
+
+[Stone Handler]
+	{
+	Bengali=পাথর হওয়া পশুপালক;
+	}
+
+[Harpy]
+	{
+	Bengali=হার্পি;
+	}
+
+[Harpy Carcass]
+	{
+	Bengali=হার্পির লাশ;
+	}
+
+[Stone Harpy]
+	{
+	Bengali=পাথর হওয়া হার্পি;
+	}
+
+[Thirsha]
+	{
+	Bengali=থিরশা;
+	}
+
+[Thirsha Corpse]
+	{
+	Bengali=থিরশার লাশ;
+	}
+
+[Injured Thirsha]
+	{
+	Bengali=আহত থিরশা;
+	}
+
+[Kraken]
+	{
+	Bengali=ক্রাকেন;
+	}
+
+[Kraken Carcass]
+	{
+	Bengali=মরা ক্রাকেন;
+	}
+
+[Stone Kraken]
+	{
+	Bengali=পাথর হওয়া ক্রাকেন;
+	}
+
+[Beast Lord]
+	{
+	Bengali=পশুর প্রভু;
+	}
+
+[Beast Lord Corpse]
+	{
+	Bengali=পশুর প্রভুর লাশ;
+	}
+
+[Stone Beast Lord]
+	{
+	Bengali=পাথর হওয়া পশুর প্রভু;
+	}
+
+[Jungle Orc]
+	{
+	Bengali=জংলি অর্ক;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Bengali=জংলি অর্কের লাশ;
+	}
+
+[Stone Orc]
+	{
+	Bengali=পাথর হওয়া অর্ক;
+	}
+
+[Roc]
+	{
+	Bengali=রক পাখি;
+	}
+
+[Roc Carcass]
+	{
+	Bengali=মরা রক পাখি;
+	}
+
+[Stone Roc]
+	{
+	Bengali=পাথর হওয়া রক পাখি;
+	}
+
+[Shaman]
+	{
+	Bengali=ওঝা;
+	}
+
+[Shaman Corpse]
+	{
+	Bengali=ওঝার লাশ;
+	}
+
+[Stone Shaman]
+	{
+	Bengali=পাথর হওয়া ওঝা;
+	}
+
+[Hunter]
+	{
+	Bengali=শিকারি;
+	}
+
+[Hunter Corpse]
+	{
+	Bengali=শিকারির লাশ;
+	}
+
+[Beast Tamer]
+	{
+	Bengali=পশু বশকারী;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Bengali=পশু বশকারীর লাশ;
+	}
+
+[Stone Beast Tamer]
+	{
+	Bengali=পাথর হওয়া পশু বশকারী;
+	}
+
+[Troll]
+	{
+	Bengali=ট্রল;
+	}
+
+[Troll Carcass]
+	{
+	Bengali=ট্রলের লাশ;
+	}
+
+[Stone Troll]
+	{
+	Bengali=পাথর হওয়া ট্রল;
+	}
+
+[Standard Arrow]
+	{
+	Bengali=সাধারণ তির;
+	}
+
+[Tracking Arrow]
+	{
+	Bengali=সন্ধানী তির;
+	}
+
+[Paralyze Arrow]
+	{
+	Bengali=অচল করা তির;
+	}
+
+[Fire Breath]
+	{
+	Bengali=আগুনে নিঃশ্বাস;
+	}
+
+[Fire Ball]
+	{
+	Bengali=আগুনের গোলা;
+	}
+
+[Earthquake]
+	{
+	Bengali=ভূমিকম্প;
+	}
+
+[Lightning]
+	{
+	Bengali=বিদ্যুৎ;
+	}
+
+[Meteor]
+	{
+	Bengali=উল্কা;
+	}
+
+[Earthen Wave]
+	{
+	Bengali=মাটির ঢেউ;
+	}
+
+[Hail Shower]
+	{
+	Bengali=শিলাবৃষ্টি;
+	}
+
+[Turn To Stone]
+	{
+	Bengali=পাথর করে দেওয়া;
+	}
+
+[Ring of Fire]
+	{
+	Bengali=আগুনের বলয়;
+	}
+
+[Death Breath]
+	{
+	Bengali=মরণ নিঃশ্বাস;
+	}
+
+[Fire Swirl]
+	{
+	Bengali=আগুনের পাক;
+	}
+
+[Fire Storm]
+	{
+	Bengali=আগুনের ঝড়;
+	}
+
+[Area Mind Control]
+	{
+	Bengali=এলাকার মন দখল;
+	}
+
+[Individual Mind Control]
+	{
+	Bengali=একজনের মন দখল;
+	}
+
+[Guided Fire Ball]
+	{
+	Bengali=সন্ধানী আগুনের গোলা;
+	}
+
+[Fire Wave]
+	{
+	Bengali=আগুনের ঢেউ;
+	}
+
+[Ball Lightning]
+	{
+	Bengali=বজ্রগোলক;
+	}
+
+[Fire Bomb]
+	{
+	Bengali=আগুনে বোমা;
+	}
+
+[Tornado]
+	{
+	Bengali=টর্নেডো;
+	}
+
+[Thunderbolt]
+	{
+	Bengali=বজ্র;
+	}
+
+[Ice Storm]
+	{
+	Bengali=তুষারঝড়;
+	}
+
+[Water Ball]
+	{
+	Bengali=পানির গোলা;
+	}
+
+[Tsunami]
+	{
+	Bengali=সুনামি;
+	}
+
+[Water Burst]
+	{
+	Bengali=পানির বিস্ফোরণ;
+	}
+
+[Water Blast]
+	{
+	Bengali=পানির ঝাপটা;
+	}
+
+[Lightning Ball]
+	{
+	Bengali=বিদ্যুতের গোলা;
+	}
+
+[Shockring]
+	{
+	Bengali=আঘাতের বলয়;
+	}
+
+[Wind Wave]
+	{
+	Bengali=বাতাসের ঢেউ;
+	}
+
+[Ballista]
+	{
+	Bengali=ব্যালিস্টা;
+	}
+
+[Stone Ballista]
+	{
+	Bengali=পাথর হওয়া ব্যালিস্টা;
+	}
+
+[Centaur]
+	{
+	Bengali=সেন্টর;
+	}
+
+[Centaur Carcass]
+	{
+	Bengali=সেন্টরের লাশ;
+	}
+
+[Stone Centaur]
+	{
+	Bengali=পাথর হওয়া সেন্টর;
+	}
+
+[Lighthouse]
+	{
+	Bengali=বাতিঘর;
+	}
+
+[Flame Beam]
+	{
+	Bengali=আগুনের রশ্মি;
+	}
+
+[Paralyze Beam]
+	{
+	Bengali=অচল করা রশ্মি;
+	}
+
+[Mer Warrior]
+	{
+	Bengali=মীন যোদ্ধা;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Bengali=মীন যোদ্ধার লাশ;
+	}
+
+[Stone Mer Warrior]
+	{
+	Bengali=পাথর হওয়া মীন যোদ্ধা;
+	}
+
+[Giant Orm]
+	{
+	Bengali=বিশাল অর্ম;
+	}
+
+[Orm Carcass]
+	{
+	Bengali=মরা অর্ম;
+	}
+
+[Stone Orm]
+	{
+	Bengali=পাথর হওয়া অর্ম;
+	}
+
+[Giant Barracuda]
+	{
+	Bengali=ব্যারাকুডা;
+	}
+
+[Barracuda Carcass]
+	{
+	Bengali=মরা ব্যারাকুডা;
+	}
+
+[Stone Barracuda]
+	{
+	Bengali=পাথর হওয়া ব্যারাকুডা;
+	}
+
+[Trapdoor Spider]
+	{
+	Bengali=ফাঁদ মাকড়;
+	}
+
+[Spider Carcass]
+	{
+	Bengali=মরা মাকড়;
+	}
+
+[Swamp Beast]
+	{
+	Bengali=জলার জন্তু;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Bengali=মরা জলার জন্তু;
+	}
+
+[Stone Swamp Beast]
+	{
+	Bengali=পাথর হওয়া জলার জন্তু;
+	}
+
+[Spirit Wolf]
+	{
+	Bengali=ভূত নেকড়ে;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Bengali=পাথর হওয়া ভূত নেকড়ে;
+	}
+
+[Risen Wolf]
+	{
+	Bengali=জাগা নেকড়ে;
+	}
+
+[Bow and Arrows]
+	{
+	Bengali=তির-ধনুক;
+	}
+
+[Arrow]
+	{
+	Bengali=তির;
+	}
+
+[Sword]
+	{
+	Bengali=তলোয়ার;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Bengali=কারিগরদের মন্দিরের হাতুড়ি;
+	}
+
+[Cannon]
+	{
+	Bengali=কামান;
+	}
+
+[Magical Sword]
+	{
+	Bengali=জাদুর তলোয়ার;
+	}
+
+[Flail]
+	{
+	Bengali=শিকলমুগুর;
+	}
+
+[Cannonball]
+	{
+	Bengali=কামানের গোলা;
+	}
+
+[Mounted Ballista]
+	{
+	Bengali=বসানো ব্যালিস্টা;
+	}
+
+[Anti-Air Arrows]
+	{
+	Bengali=আকাশমুখী তির;
+	}
+
+[Hammer]
+	{
+	Bengali=হাতুড়ি;
+	}
+
+[Deadly Dagger]
+	{
+	Bengali=মরণছোরা;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Bengali=ARASSH কামানের গোলা;
+	}
+
+[cannon]
+	{
+	Bengali=কামান;
+	}
+
+[Academy]
+	{
+	Bengali=একাডেমি;
+	}
+
+[Aerial Juggernaut]
+	{
+	Bengali=আকাশ দৈত্য;
+	}
+
+[anti-air arrows]
+	{
+	Bengali=আকাশমুখী তির;
+	}
+
+[Automaton]
+	{
+	Bengali=যন্ত্রমানব;
+	}
+
+[Barnstormer]
+	{
+	Bengali=উড়োযান;
+	}
+
+[Beast Rider]
+	{
+	Bengali=পশুর সওয়ার;
+	}
+
+[Beast Claws]
+	{
+	Bengali=পশুর নখর;
+	}
+
+[Bomb Sprinkler]
+	{
+	Bengali=বোমাবর্ষক;
+	}
+
+[Chief Engineer]
+	{
+	Bengali=প্রকৌশলী;
+	}
+
+[Taser]
+	{
+	Bengali=বিদ্যুতের খোঁচা;
+	}
+
+[Freeze Blast]
+	{
+	Bengali=হিমের ঝাপটা;
+	}
+
+[Long Term Stun]
+	{
+	Bengali=লম্বা সময় অবশ করা;
+	}
+
+[Neo Dragon]
+	{
+	Bengali=নব ড্রাগন;
+	}
+
+[Blue Flame]
+	{
+	Bengali=নীল শিখা;
+	}
+
+[Freezing Breath]
+	{
+	Bengali=হিম নিঃশ্বাস;
+	}
+
+[Freezing Storm]
+	{
+	Bengali=হিম ঝড়;
+	}
+
+[Fire Wagon]
+	{
+	Bengali=আগুনগাড়ি;
+	}
+
+[Real fire]
+	{
+	Bengali=আসল আগুন;
+	}
+
+[Gatling Crossbow]
+	{
+	Bengali=চক্র ক্রসবো;
+	}
+
+[Ghost of Garacaius]
+	{
+	Bengali=গারাকায়াস;
+	}
+
+[Supernatural Staff]
+	{
+	Bengali=অলৌকিক লাঠি;
+	}
+
+[Earthquakes]
+	{
+	Bengali=ভূমিকম্প;
+	}
+
+[Ice Storms]
+	{
+	Bengali=তুষারঝড়;
+	}
+
+[Iron Clad]
+	{
+	Bengali=লৌহতরী;
+	}
+
+[Mana Refinery]
+	{
+	Bengali=মানাশোধক;
+	}
+
+[Mana Amplifier]
+	{
+	Bengali=মানাবর্ধক;
+	}
+
+[Mechanic]
+	{
+	Bengali=মেকানিক;
+	}
+
+[Freeze Beam]
+	{
+	Bengali=হিম রশ্মি;
+	}
+
+[Navy Yard]
+	{
+	Bengali=জাহাজঘাট;
+	}
+
+[Prismatic Mirror]
+	{
+	Bengali=প্রিজম আরশি;
+	}
+
+[Lightbeam]
+	{
+	Bengali=আলোর রশ্মি;
+	}
+
+[Sage]
+	{
+	Bengali=ঋষি;
+	}
+
+[Energy Blast]
+	{
+	Bengali=শক্তির ঝাপটা;
+	}
+
+[Shock Trooper]
+	{
+	Bengali=ঝটিকা সেনা;
+	}
+
+[Smithy]
+	{
+	Bengali=কামারশালা;
+	}
+
+[Stern Wheeler]
+	{
+	Bengali=চাকার তরী;
+	}
+
+[Submersible]
+	{
+	Bengali=ডুবোজাহাজ;
+	}
+
+[Marine Mortar]
+	{
+	Bengali=জাহাজি মর্টার;
+	}
+
+[Tortoise]
+	{
+	Bengali=কচ্ছপ;
+	}
+
+[Claws]
+	{
+	Bengali=নখর;
+	}
+
+[Tusks]
+	{
+	Bengali=লম্বা দাঁত;
+	}
+
+[Arms]
+	{
+	Bengali=বাহু;
+	}
+
+[Sea Serpent]
+	{
+	Bengali=সাগর সাপ;
+	}
+
+[Mummy]
+	{
+	Bengali=মমি;
+	}
+
+[Fist]
+	{
+	Bengali=ঘুষি;
+	}
+
+[Teeth]
+	{
+	Bengali=দাঁত;
+	}
+
+[Staff]
+	{
+	Bengali=লাঠি;
+	}
+
+[Dagger]
+	{
+	Bengali=ছোরা;
+	}
+
+[Hoe]
+	{
+	Bengali=কোদাল;
+	}
+
+[Chains]
+	{
+	Bengali=শিকল;
+	}
+
+[Gibberish]
+	{
+	Bengali=হাবিজাবি;
+	}
+
+[Axe]
+	{
+	Bengali=কুড়াল;
+	}
+
+[Fallen Angel]
+	{
+	Bengali=পতিত দেবদূত;
+	}
+
+[Death Sword]
+	{
+	Bengali=মরণ তলোয়ার;
+	}
+
+[Wrath]
+	{
+	Bengali=রোষ;
+	}
+
+[Flame Arrow]
+	{
+	Bengali=জ্বলন্ত তির;
+	}
+
+[Egg Bomb]
+	{
+	Bengali=ডিমবোমা;
+	}
+
+[fireball]
+	{
+	Bengali=আগুনের গোলা;
+	}
+
+[Fireball]
+	{
+	Bengali=আগুনের গোলা;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Bengali=লকেনের তরী;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Bengali=বিষাদের আগুনের গোলা;
+	}
+
+[Claws of Belial]
+	{
+	Bengali=বেলিয়ালের নখর;
+	}
+
+[Fire Vortex]
+	{
+	Bengali=আগুনের ঘূর্ণি;
+	}
+
+[Swinging Melee]
+	{
+	Bengali=ঘুরিয়ে মারা;
+	}
+
+[Heligrin]
+	{
+	Bengali=হেলিগ্রিন;
+	}
+
+[Kamikaze Rat]
+	{
+	Bengali=বোমা ইঁদুর;
+	}
+
+[Bite]
+	{
+	Bengali=কামড়;
+	}
+
+[fire_breath]
+	{
+	Bengali=আগুনে নিঃশ্বাস;
+	}
+
+[Death Aura]
+	{
+	Bengali=মৃত্যুর আভা;
+	}
+
+[lightning]
+	{
+	Bengali=বিদ্যুৎ;
+	}
+
+[Ghost Cannon]
+	{
+	Bengali=ভূতুড়ে কামান;
+	}
+
+[Mean Swordy]
+	{
+	Bengali=বদমেজাজি তলোয়ার;
+	}
+
+[Knuckle Samwich]
+	{
+	Bengali=ঘুষির স্যান্ডউইচ;
+	}
+
+[Bolt]
+	{
+	Bengali=ক্রসবোর তির;
+	}
+
+[dropped cannonball of love]
+	{
+	Bengali=আকাশ থেকে ফেলা ভালোবাসার গোলা;
+	}
+
+[Axe/Sword]
+	{
+	Bengali=কুড়াল/তলোয়ার;
+	}
+
+[harpoon]
+	{
+	Bengali=হারপুন;
+	}
+
+[Trident of the Angel]
+	{
+	Bengali=দেবদূতের ত্রিশূল;
+	}
+
+[Water Vortex]
+	{
+	Bengali=পানির ঘূর্ণি;
+	}
+
+[Spear]
+	{
+	Bengali=বর্শা;
+	}
+
+[Trident]
+	{
+	Bengali=ত্রিশূল;
+	}
+
+[Musket]
+	{
+	Bengali=গাদাবন্দুক;
+	}
+
+[Rocky in the Sky]
+	{
+	Bengali=আকাশের পাথর;
+	}
+
+[arrow]
+	{
+	Bengali=তির;
+	}
+
+[trebuchet]
+	{
+	Bengali=ট্রেবুশেট;
+	}
+
+[Individual Turn To Stone]
+	{
+	Bengali=একজনকে পাথর করে দেওয়া;
+	}
+
+[Flying Stones]
+	{
+	Bengali=উড়ন্ত পাথর;
+	}
+
+[Dead Guy Bone]
+	{
+	Bengali=মরা লোকের হাড়;
+	}
+
+[Hurricane]
+	{
+	Bengali=ঘূর্ণিঝড়;
+	}
+
+[Throwing spear]
+	{
+	Bengali=ছুড়ে মারা বর্শা;
+	}
+
+[Whip]
+	{
+	Bengali=চাবুক;
+	}
+
+[bolo]
+	{
+	Bengali=বোলা;
+	}
+
+[South Paw Sally]
+	{
+	Bengali=বাঁহাতি স্যালি;
+	}
+
+[spear]
+	{
+	Bengali=বর্শা;
+	}
+
+[Axe Thingy]
+	{
+	Bengali=কুড়ালের মতো একটা কিছু;
+	}
+
+[Blade]
+	{
+	Bengali=ফলা;
+	}
+
+[Aramon]
+	{
+	Bengali=আরামন;
+	}
+
+[Taros]
+	{
+	Bengali=টারোস;
+	}
+
+[Veruna]
+	{
+	Bengali=ভেরুনা;
+	}
+
+[Zhon]
+	{
+	Bengali=ঝোন;
+	}
+
+[Creon]
+	{
+	Bengali=ক্রিয়ন;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Bengali=ফেলে যাওয়া গাড়ি;
+	}
+
+[Ancient Temple]
+	{
+	Bengali=প্রাচীন মন্দির;
+	}
+
+[Bonfire]
+	{
+	Bengali=অগ্নিকুণ্ড;
+	}
+
+[Building]
+	{
+	Bengali=ভবন;
+	}
+
+[Cart]
+	{
+	Bengali=গাড়ি;
+	}
+
+[Cheese Factory]
+	{
+	Bengali=পনির কারখানা;
+	}
+
+[Corn Stalks]
+	{
+	Bengali=ভুট্টা গাছ;
+	}
+
+[Damaged Building]
+	{
+	Bengali=ক্ষতিগ্রস্ত ভবন;
+	}
+
+[Damaged Factory]
+	{
+	Bengali=ক্ষতিগ্রস্ত কারখানা;
+	}
+
+[Damaged Impaler]
+	{
+	Bengali=ক্ষতিগ্রস্ত শূল;
+	}
+
+[Damaged Prison]
+	{
+	Bengali=ক্ষতিগ্রস্ত কারাগার;
+	}
+
+[Damaged Temple]
+	{
+	Bengali=ক্ষতিগ্রস্ত মন্দির;
+	}
+
+[Damaged Tent]
+	{
+	Bengali=ক্ষতিগ্রস্ত তাঁবু;
+	}
+
+[Damaged Tower]
+	{
+	Bengali=ক্ষতিগ্রস্ত মিনার;
+	}
+
+[Damaged Wall]
+	{
+	Bengali=ক্ষতিগ্রস্ত প্রাচীর;
+	}
+
+[Dead Fern]
+	{
+	Bengali=মরা ফার্ন;
+	}
+
+[Dead Groundcover]
+	{
+	Bengali=মরা লতাপাতা;
+	}
+
+[Dead Ivy]
+	{
+	Bengali=মরা আইভি;
+	}
+
+[Dead Lettuce]
+	{
+	Bengali=মরা লেটুস;
+	}
+
+[Dead Plant]
+	{
+	Bengali=মরা উদ্ভিদ;
+	}
+
+[Dead Tree]
+	{
+	Bengali=মরা গাছ;
+	}
+
+[Debris]
+	{
+	Bengali=জঞ্জাল;
+	}
+
+[Desert Fern]
+	{
+	Bengali=মরুর ফার্ন;
+	}
+
+[Destroyed Building]
+	{
+	Bengali=ধ্বংস হওয়া ভবন;
+	}
+
+[Destroyed Cart]
+	{
+	Bengali=ভাঙা গাড়ি;
+	}
+
+[Destroyed Crops]
+	{
+	Bengali=নষ্ট ফসল;
+	}
+
+[Destroyed Gibbet]
+	{
+	Bengali=ভাঙা ফাঁসিকাঠ;
+	}
+
+[Destroyed Hovel]
+	{
+	Bengali=ভাঙা ঝুপড়ি;
+	}
+
+[Destroyed Hut]
+	{
+	Bengali=ভাঙা কুঁড়েঘর;
+	}
+
+[Destroyed Impaler]
+	{
+	Bengali=ভাঙা শূল;
+	}
+
+[Destroyed Lamp]
+	{
+	Bengali=ভাঙা বাতি;
+	}
+
+[Destroyed Plant]
+	{
+	Bengali=নষ্ট উদ্ভিদ;
+	}
+
+[Destroyed Shed]
+	{
+	Bengali=ভাঙা চালাঘর;
+	}
+
+[Destroyed Stocks]
+	{
+	Bengali=ভাঙা হাড়িকাঠ;
+	}
+
+[Destroyed Tent]
+	{
+	Bengali=ছেঁড়া তাঁবু;
+	}
+
+[Destroyed Tomb]
+	{
+	Bengali=ভাঙা সমাধি;
+	}
+
+[Dock]
+	{
+	Bengali=ঘাট;
+	}
+
+[Fence]
+	{
+	Bengali=বেড়া;
+	}
+
+[Fir Tree]
+	{
+	Bengali=ফার গাছ;
+	}
+
+[Fire Ring]
+	{
+	Bengali=আগুনের চক্র;
+	}
+
+[Fountain]
+	{
+	Bengali=ফোয়ারা;
+	}
+
+[Gibbet]
+	{
+	Bengali=ফাঁসিকাঠ;
+	}
+
+[Granary]
+	{
+	Bengali=গোলাঘর;
+	}
+
+[Grass]
+	{
+	Bengali=ঘাস;
+	}
+
+[Groundcover]
+	{
+	Bengali=লতাপাতা;
+	}
+
+[Guillotine]
+	{
+	Bengali=গিলোটিন;
+	}
+
+[Haystack]
+	{
+	Bengali=খড়ের গাদা;
+	}
+
+[House]
+	{
+	Bengali=বাড়ি;
+	}
+
+[Hovel]
+	{
+	Bengali=ঝুপড়ি;
+	}
+
+[Hut]
+	{
+	Bengali=কুঁড়েঘর;
+	}
+
+[Impaler]
+	{
+	Bengali=শূল;
+	}
+
+[Ivy]
+	{
+	Bengali=আইভি;
+	}
+
+[Kandran Ruins]
+	{
+	Bengali=কান্দ্রান ধ্বংসাবশেষ;
+	}
+
+[Kandran Tomb]
+	{
+	Bengali=কান্দ্রান সমাধি;
+	}
+
+[Lamp]
+	{
+	Bengali=বাতি;
+	}
+
+[Lettuce]
+	{
+	Bengali=লেটুস;
+	}
+
+[Pillaged House]
+	{
+	Bengali=লুট হওয়া বাড়ি;
+	}
+
+[Plant]
+	{
+	Bengali=উদ্ভিদ;
+	}
+
+[Plundered Building]
+	{
+	Bengali=লুট হওয়া ভবন;
+	}
+
+[Plundered Factory]
+	{
+	Bengali=লুট হওয়া কারখানা;
+	}
+
+[Prison]
+	{
+	Bengali=কারাগার;
+	}
+
+[Pumpkin Patch]
+	{
+	Bengali=কুমড়ার খেত;
+	}
+
+[Pumpkins]
+	{
+	Bengali=কুমড়া;
+	}
+
+[Ransacked Building]
+	{
+	Bengali=তছনছ হওয়া ভবন;
+	}
+
+[Rock]
+	{
+	Bengali=পাথর;
+	}
+
+[Rubble]
+	{
+	Bengali=ভাঙা পাথর;
+	}
+
+[Ruined Building]
+	{
+	Bengali=বিধ্বস্ত ভবন;
+	}
+
+[Ruined Fence]
+	{
+	Bengali=বিধ্বস্ত বেড়া;
+	}
+
+[Ruined Fountain]
+	{
+	Bengali=বিধ্বস্ত ফোয়ারা;
+	}
+
+[Ruined Granary]
+	{
+	Bengali=বিধ্বস্ত গোলাঘর;
+	}
+
+[Ruined Guillotine]
+	{
+	Bengali=বিধ্বস্ত গিলোটিন;
+	}
+
+[Ruined Haystack]
+	{
+	Bengali=ছড়ানো খড়ের গাদা;
+	}
+
+[Ruined House]
+	{
+	Bengali=বিধ্বস্ত বাড়ি;
+	}
+
+[Ruined Hovel]
+	{
+	Bengali=বিধ্বস্ত ঝুপড়ি;
+	}
+
+[Ruined Temple]
+	{
+	Bengali=বিধ্বস্ত মন্দির;
+	}
+
+[Ruined Well]
+	{
+	Bengali=বিধ্বস্ত কুয়ো;
+	}
+
+[Sacked Dock]
+	{
+	Bengali=লুট হওয়া ঘাট;
+	}
+
+[Sacked Granary]
+	{
+	Bengali=লুট হওয়া গোলাঘর;
+	}
+
+[Sacked House]
+	{
+	Bengali=তছনছ হওয়া বাড়ি;
+	}
+
+[Sacred Stone]
+	{
+	Bengali=পবিত্র পাথর;
+	}
+
+[Sand]
+	{
+	Bengali=বালি;
+	}
+
+[Shed]
+	{
+	Bengali=চালাঘর;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Bengali=থেঁতলানো কুমড়া;
+	}
+
+[Spire]
+	{
+	Bengali=পাথরের চূড়া;
+	}
+
+[Standing Stones]
+	{
+	Bengali=খাড়া পাথর;
+	}
+
+[Stocks]
+	{
+	Bengali=হাড়িকাঠ;
+	}
+
+[Temple of Anu]
+	{
+	Bengali=আনুর মন্দির;
+	}
+
+[Temple of Belial]
+	{
+	Bengali=কালো মন্দির;
+	}
+
+[Tent]
+	{
+	Bengali=তাঁবু;
+	}
+
+[Termite Mound]
+	{
+	Bengali=উইঢিবি;
+	}
+
+[Tower]
+	{
+	Bengali=মিনার;
+	}
+
+[Tree]
+	{
+	Bengali=গাছ;
+	}
+
+[Wall]
+	{
+	Bengali=প্রাচীর;
+	}
+
+[Waves]
+	{
+	Bengali=ঢেউ;
+	}
+
+[Well]
+	{
+	Bengali=কুয়ো;
+	}
+
+[Wretched Hovel]
+	{
+	Bengali=জীর্ণ ঝুপড়ি;
+	}
+
+[Frozen Archer]
+	{
+	Bengali=জমে যাওয়া তিরন্দাজ;
+	}
+
+[Frozen Mage Archer]
+	{
+	Bengali=জমে যাওয়া জাদু তিরবাজ;
+	}
+
+[Frozen Barbarian]
+	{
+	Bengali=জমে যাওয়া বর্বর;
+	}
+
+[Frozen Builder]
+	{
+	Bengali=জমে যাওয়া কারিগর;
+	}
+
+[Frozen Grenadier]
+	{
+	Bengali=জমে যাওয়া বোমারু;
+	}
+
+[Frozen Acolyte]
+	{
+	Bengali=জমে যাওয়া শিষ্য;
+	}
+
+[Frozen Catapult]
+	{
+	Bengali=জমে যাওয়া ক্যাটাপল্ট;
+	}
+
+[Frozen Titan]
+	{
+	Bengali=জমে যাওয়া টাইটান;
+	}
+
+[Frozen Assassin]
+	{
+	Bengali=জমে যাওয়া গুপ্তঘাতক;
+	}
+
+[Frozen Beast Rider]
+	{
+	Bengali=জমে যাওয়া পশুর সওয়ার;
+	}
+
+[Stone Beast Rider]
+	{
+	Bengali=পাথর হওয়া পশুর সওয়ার;
+	}
+
+[Frozen Engineer]
+	{
+	Bengali=জমে যাওয়া প্রকৌশলী;
+	}
+
+[Stone Chief Engineer]
+	{
+	Bengali=পাথর হওয়া প্রকৌশলী;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Bengali=জমে যাওয়া আগুনগাড়ি;
+	}
+
+[Stone Fire Wagon]
+	{
+	Bengali=পাথর হওয়া আগুনগাড়ি;
+	}
+
+[Frozen Mechanic]
+	{
+	Bengali=জমে যাওয়া মেকানিক;
+	}
+
+[Stone Mechanic]
+	{
+	Bengali=পাথর হওয়া মেকানিক;
+	}
+
+[Frozen Trooper]
+	{
+	Bengali=জমে যাওয়া ঝটিকা সেনা;
+	}
+
+[Stone Shock Trooper]
+	{
+	Bengali=পাথর হওয়া ঝটিকা সেনা;
+	}
+
+[Frozen Cow]
+	{
+	Bengali=জমে যাওয়া গরু;
+	}
+
+[Frozen Deer]
+	{
+	Bengali=জমে যাওয়া হরিণ;
+	}
+
+[Frozen Tiger]
+	{
+	Bengali=জমে যাওয়া দাঁতাল বাঘ;
+	}
+
+[Frozen Wolf]
+	{
+	Bengali=জমে যাওয়া নেকড়ে;
+	}
+
+[Frozen Boar]
+	{
+	Bengali=জমে যাওয়া শুয়োর;
+	}
+
+[Frozen Devourer]
+	{
+	Bengali=জমে যাওয়া সর্বগ্রাসী;
+	}
+
+[Frozen Ghoul]
+	{
+	Bengali=জমে যাওয়া পিশাচ;
+	}
+
+[Frozen Mummy]
+	{
+	Bengali=জমে যাওয়া মমি;
+	}
+
+[Stone Mummy]
+	{
+	Bengali=পাথর হওয়া মমি;
+	}
+
+[Frozen Alchemist]
+	{
+	Bengali=জমে যাওয়া আলকেমিস্ট;
+	}
+
+[Frozen Ayla]
+	{
+	Bengali=জমে যাওয়া আয়লা;
+	}
+
+[Frozen Beggar]
+	{
+	Bengali=জমে যাওয়া ভিখারি;
+	}
+
+[Frozen Farmer]
+	{
+	Bengali=জমে যাওয়া কৃষক;
+	}
+
+[Frozen Heket]
+	{
+	Bengali=জমে যাওয়া হেকট;
+	}
+
+[Frozen Hunter]
+	{
+	Bengali=জমে যাওয়া শিকারি;
+	}
+
+[Frozen Leim]
+	{
+	Bengali=জমে যাওয়া লাইমার;
+	}
+
+[Frozen Peasant]
+	{
+	Bengali=জমে যাওয়া চাষি;
+	}
+
+[Frozen Prisoner]
+	{
+	Bengali=জমে যাওয়া বন্দি;
+	}
+
+[Frozen Refugee]
+	{
+	Bengali=জমে যাওয়া শরণার্থী;
+	}
+
+[Frozen Sailor]
+	{
+	Bengali=জমে যাওয়া নাবিক;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Bengali=জমে যাওয়া দোকানদার;
+	}
+
+[Frozen Tribesman]
+	{
+	Bengali=জমে যাওয়া উপজাতি যোদ্ধা;
+	}
+
+[Frozen Skeleton]
+	{
+	Bengali=জমে যাওয়া কঙ্কাল;
+	}
+
+[Frozen Rictus]
+	{
+	Bengali=জমে যাওয়া রিক্টাস;
+	}
+
+[Frozen Blade Demon]
+	{
+	Bengali=জমে যাওয়া অসি দানব;
+	}
+
+[Frozen Fire Demon]
+	{
+	Bengali=জমে যাওয়া আগুন দানব;
+	}
+
+[Stone Dark Hand]
+	{
+	Bengali=পাথর হওয়া কালো হাত;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Bengali=জমে যাওয়া বোমা ইঁদুর;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Bengali=পাথর হওয়া বোমা ইঁদুর;
+	}
+
+[Frozen Lich]
+	{
+	Bengali=জমে যাওয়া লিচ;
+	}
+
+[Frozen Fire Mage]
+	{
+	Bengali=জমে যাওয়া আগুন জাদুকর;
+	}
+
+[Frozen Mind Mage]
+	{
+	Bengali=জমে যাওয়া মনের জাদুকর;
+	}
+
+[Frozen Fire Spout]
+	{
+	Bengali=জমে যাওয়া অগ্নিমুখ;
+	}
+
+[Frozen Dark Mason]
+	{
+	Bengali=জমে যাওয়া কালো কারিগর;
+	}
+
+[Frozen Witch]
+	{
+	Bengali=জমে যাওয়া ডাইনি;
+	}
+
+[Frozen Zombie]
+	{
+	Bengali=জমে যাওয়া জম্বি;
+	}
+
+[Frozen Crossbowman]
+	{
+	Bengali=জমে যাওয়া ক্রসবোধারী;
+	}
+
+[Frozen Ballista]
+	{
+	Bengali=জমে যাওয়া ব্যালিস্টা;
+	}
+
+[Frozen Berserker]
+	{
+	Bengali=জমে যাওয়া রণোন্মাদ;
+	}
+
+[Frozen Centaur]
+	{
+	Bengali=জমে যাওয়া সেন্টর;
+	}
+
+[Frozen Priestess]
+	{
+	Bengali=জমে যাওয়া যাজিকা;
+	}
+
+[Frozen Priest]
+	{
+	Bengali=জমে যাওয়া যাজক;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Bengali=জমে যাওয়া মীন যোদ্ধা;
+	}
+
+[Frozen Musketeer]
+	{
+	Bengali=জমে যাওয়া বন্দুকধারী;
+	}
+
+[Frozen Orm]
+	{
+	Bengali=জমে যাওয়া অর্ম;
+	}
+
+[Frozen Basilisk]
+	{
+	Bengali=জমে যাওয়া বাসিলিস্ক;
+	}
+
+[Frozen Goblin]
+	{
+	Bengali=জমে যাওয়া গবলিন;
+	}
+
+[Frozen Handler]
+	{
+	Bengali=জমে যাওয়া পশুপালক;
+	}
+
+[Frozen Beast Lord]
+	{
+	Bengali=জমে যাওয়া পশুর প্রভু;
+	}
+
+[Frozen Orc]
+	{
+	Bengali=জমে যাওয়া অর্ক;
+	}
+
+[Frozen Shaman]
+	{
+	Bengali=জমে যাওয়া ওঝা;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Bengali=জমে যাওয়া জলার জন্তু;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Bengali=জমে যাওয়া পশু বশকারী;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Bengali=জমে যাওয়া ভূত নেকড়ে;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Bengali=পাথর হওয়া উপজাতির নেকড়ে;
+	}
+
+[Jungle Sound]
+	{
+	Bengali=জঙ্গলের শব্দ;
+	}
+
+[Seatown Sound]
+	{
+	Bengali=বন্দর-শহরের শব্দ;
+	}
+
+[Spooky Sound]
+	{
+	Bengali=ভূতুড়ে শব্দ;
+	}
+
+[Town Sound]
+	{
+	Bengali=শহরের শব্দ;
+	}
+
+[Waves Sound]
+	{
+	Bengali=ঢেউয়ের শব্দ;
+	}
+
+[Wind Sound]
+	{
+	Bengali=বাতাসের শব্দ;
+	}
+
+[Woodland Sound]
+	{
+	Bengali=বনের শব্দ;
+	}
+
+[Stalagmite]
+	{
+	Bengali=গুহার পাথুরে থাম;
+	}
+
+[Chest of Gold]
+	{
+	Bengali=সোনার সিন্দুক;
+	}
+
+[Automaton Corpse]
+	{
+	Bengali=যন্ত্রমানবের লাশ;
+	}
+
+[Beast Rider Corpse]
+	{
+	Bengali=পশুর সওয়ারের লাশ;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Bengali=প্রকৌশলীর লাশ;
+	}
+
+[Mechanic Corpse]
+	{
+	Bengali=মেকানিকের লাশ;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Bengali=মরা সাগর সাপ;
+	}
+
+[Mummy Corpse]
+	{
+	Bengali=মমির লাশ;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Bengali=সাগরছায়ার ধ্বংসাবশেষ;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Bengali=থেশের মৃত হৃদয়;
+	}
+
+[Helagrin Corpse]
+	{
+	Bengali=হেলিগ্রিনের লাশ;
+	}
+
+[Centaur Corpse]
+	{
+	Bengali=সেন্টরের লাশ;
+	}
+
+[Palace]
+	{
+	Bengali=প্রাসাদ;
+	}
+
+[Damaged Palace]
+	{
+	Bengali=ক্ষতিগ্রস্ত প্রাসাদ;
+	}
+
+[Destroyed Palace]
+	{
+	Bengali=ধ্বংস হওয়া প্রাসাদ;
+	}
+
+[Great Hall]
+	{
+	Bengali=মহাকক্ষ;
+	}
+
+[Damaged Great Hall]
+	{
+	Bengali=ক্ষতিগ্রস্ত মহাকক্ষ;
+	}
+
+[Destroyed Great Hall]
+	{
+	Bengali=ধ্বংস হওয়া মহাকক্ষ;
+	}
+
+[Senate]
+	{
+	Bengali=সিনেট;
+	}
+
+[Damaged Senate]
+	{
+	Bengali=ক্ষতিগ্রস্ত সিনেট;
+	}
+
+[Destroyed Senate]
+	{
+	Bengali=ধ্বংস হওয়া সিনেট;
+	}
+
+[Institute]
+	{
+	Bengali=ইনস্টিটিউট;
+	}
+
+[Damaged Institute]
+	{
+	Bengali=ক্ষতিগ্রস্ত ইনস্টিটিউট;
+	}
+
+[Destroyed Institute]
+	{
+	Bengali=ধ্বংস হওয়া ইনস্টিটিউট;
+	}
+
+[Coliseum]
+	{
+	Bengali=কলোসিয়াম;
+	}
+
+[Damaged Coliseum]
+	{
+	Bengali=ক্ষতিগ্রস্ত কলোসিয়াম;
+	}
+
+[Destroyed Coliseum]
+	{
+	Bengali=ধ্বংস হওয়া কলোসিয়াম;
+	}
+
+[Observatory]
+	{
+	Bengali=মানমন্দির;
+	}
+
+[Hurt Observatory]
+	{
+	Bengali=ক্ষতিগ্রস্ত মানমন্দির;
+	}
+
+[Ruined Observatory]
+	{
+	Bengali=বিধ্বস্ত মানমন্দির;
+	}
+
+[Embassy]
+	{
+	Bengali=দূতাবাস;
+	}
+
+[Damaged Embassy]
+	{
+	Bengali=ক্ষতিগ্রস্ত দূতাবাস;
+	}
+
+[Destroyed Embassy]
+	{
+	Bengali=ধ্বংস হওয়া দূতাবাস;
+	}
+
+[Stable]
+	{
+	Bengali=আস্তাবল;
+	}
+
+[Ruined Stable]
+	{
+	Bengali=বিধ্বস্ত আস্তাবল;
+	}
+
+[Manor]
+	{
+	Bengali=জমিদারবাড়ি;
+	}
+
+[Ruined Manor]
+	{
+	Bengali=বিধ্বস্ত জমিদারবাড়ি;
+	}
+
+[Villa]
+	{
+	Bengali=বাগানবাড়ি;
+	}
+
+[Destroyed Villa]
+	{
+	Bengali=ধ্বংস হওয়া বাগানবাড়ি;
+	}
+
+[Destroyed House]
+	{
+	Bengali=ধ্বংস হওয়া বাড়ি;
+	}
+
+[Distillery]
+	{
+	Bengali=ভাটিখানা;
+	}
+
+[Ruined Distillery]
+	{
+	Bengali=বিধ্বস্ত ভাটিখানা;
+	}
+
+[Extractor]
+	{
+	Bengali=নিষ্কাশক;
+	}
+
+[Destroyed Extractor]
+	{
+	Bengali=ধ্বংস হওয়া নিষ্কাশক;
+	}
+
+[Refinery]
+	{
+	Bengali=শোধনাগার;
+	}
+
+[Destroyed Refinery]
+	{
+	Bengali=ধ্বংস হওয়া শোধনাগার;
+	}
+
+[Argus Generator]
+	{
+	Bengali=আর্গাস জেনারেটর;
+	}
+
+[Destroyed Generator]
+	{
+	Bengali=ধ্বংস হওয়া জেনারেটর;
+	}
+
+[Ruined Cart]
+	{
+	Bengali=বিধ্বস্ত গাড়ি;
+	}
+
+[Destroyed Fence]
+	{
+	Bengali=ভাঙা বেড়া;
+	}
+
+[Ruined Shed]
+	{
+	Bengali=বিধ্বস্ত চালাঘর;
+	}
+
+[Tomb of Garacaius]
+	{
+	Bengali=গারাকায়াসের সমাধি;
+	}
+
+[waves]
+	{
+	Bengali=ঢেউ;
+	}
+
+[Kandran Altar]
+	{
+	Bengali=কান্দ্রান বেদি;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Bengali=লড়াইয়ের নাম;
+	}
+
+[BYName]
+	{
+	Bengali=নাম;
+	}
+
+[BYGame Continues]
+	{
+	Bengali=লড়াই চলবে;
+	}
+
+[BYGame Ends]
+	{
+	Bengali=লড়াই শেষ;
+	}
+
+[BYPassword]
+	{
+	Bengali=পাসওয়ার্ড;
+	}
+
+[BYKills]
+	{
+	Bengali=নিহত;
+	}
+
+[BYLosses]
+	{
+	Bengali=ক্ষয়;
+	}
+
+[BYPlayer]
+	{
+	Bengali=খেলোয়াড়;
+	}
+
+[BYGame]
+	{
+	Bengali=গেম;
+	}
+
+[BYStatus]
+	{
+	Bengali=অবস্থা;
+	}
+
+[BYHouse]
+	{
+	Bengali=বংশ;
+	}
+
+[BYPlayer Name]
+	{
+	Bengali=খেলোয়াড়ের নাম;
+	}
+
+[BYHost a Game]
+	{
+	Bengali=লড়াই হোস্ট করো;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Bengali=Mplayer.com-এ বিনামূল্যে ইন্টারনেটে খেলো;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Bengali=আপডেট পরীক্ষা হয়নি।  ত্রুটি: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Bengali=যাচাই শুরু করা যায়নি।;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Bengali=%3.1f MB জায়গা লাগবে, ড্রাইভ %c:;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Bengali=একটা আপডেট আছে (%3.1f MB);
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Bengali=আপডেট শুরু হয়নি।  ত্রুটি: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Bengali=পুরো আপডেট শুরু করা যায়নি;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Bengali=ResetLocalVerifies হয়নি।  ত্রুটি: %d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Bengali=ভেতরের ত্রুটি।;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Bengali=পুরো আপডেট লাগবে;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Bengali=নিজে থেকে আবার চালু হওয়া এখনো চলছে।;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Bengali=আপডেটে গুরুতর সমস্যা।  গেম আবার ইনস্টল করতে হতে পারে।  www.cavedog.com/boneyards/support দেখো।;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Bengali=“DLL লোড হয়নি”;
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Bengali=ভার্সন %d ইন্টারফেস এর চেয়ে নতুন: %s (ভার্সন %d);
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Bengali=আপডেটার আপডেট করা যায়নি (ভার্সন)।;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Bengali=আপডেটার আপডেট করা যায়নি (প্যাকেজের নাম)।;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Bengali=আপডেটার আপডেট করা যায়নি (প্যাকেজের ভার্সন)।;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Bengali=DLL নেই: %s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Bengali=DLL লোড হয়নি: %s (ত্রুটির কোড = %xh);
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Bengali=প্যাকেজের ত্রুটি %ld: %s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Bengali=সরানোর ত্রুটি %d: %s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Bengali=পাঠানোর ত্রুটি %d: %s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Bengali=খোলার ত্রুটি %d: %s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Bengali=যাচাইয়ের ত্রুটি %d: %s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Bengali=উৎস খোলা যায়নি: %s;
+	}
+
+[READING_METAMAP...]
+	{
+	Bengali=ক্রুসেডের ম্যাপ পড়া হচ্ছে...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Bengali=পাঠানো চলছে (মাপ অজানা);
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Bengali=পাঠানো হচ্ছে (%ld বাইট);
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Bengali=%s (%ld বাইট);
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Bengali=%ld বাইটের কাজ চলছে (%s);
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Bengali=%ld%% শেষ (%s);
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Bengali=ড্রাইভ %c-তে যথেষ্ট জায়গা নেই।;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Bengali=ডিস্কে যথেষ্ট জায়গা নেই;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Bengali=কাজের ত্রুটি %d: %s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Bengali=সতর্কতা (কোড %d): %s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Bengali=সংযোগ হচ্ছে: %s:%ld;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Bengali=সংযোগ হচ্ছে: %s;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Bengali=মনে হচ্ছে তুমি ইন্টারনেটে নেই।  সংযোগ আছে বলে জানলে এগোতে “হ্যাঁ” চাপো।;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Bengali=হোস্টের তৈরি হওয়ার অপেক্ষায় সময় শেষ।;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Bengali=খেলোয়াড়ের নাম চলে না (বেশি লম্বা): %s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Bengali=ডাক পাঠানো হয়েছে। খেলোয়াড়: %s।;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Bengali=ডাক পাঠানো হয়েছে (ছেঁটে)। খেলোয়াড়: %s।;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Bengali=কাউকে ডাকতে হলে Boneyards থেকে গেম চালাতে হবে।;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Bengali=ডাকার নিয়ম: +page <খেলোয়াড়> <লেখা>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Bengali=DirectPlay অপেক্ষাকক্ষে যোগ দিতে সময় শেষ!;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Bengali=বাইরে স্কোর জানানো চালু হয়নি।  ত্রুটি %d।;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Bengali=নামানো হয়নি বলে বেরোনো হচ্ছে;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Bengali=Direct Play নতুন খেলোয়াড় যোগ করতে পারেনি।  আগের পর্দায় গিয়ে লড়াইয়ের সেশনে আবার যোগ দাও।;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Bengali=Direct Play নতুন খেলোয়াড় যোগ করতে পারেনি।  আগের পর্দায় গিয়ে লড়াইয়ের সেশন আবার বানাও।;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Bengali=হোস্টের অপেক্ষা।\n\nঅপেক্ষা ছাড়তে “ঠিক” চাপো।;
+	}
+
+[Accept All]
+	{
+	Bengali=সব নাও;
+	}
+
+[Reject All]
+	{
+	Bengali=সব বাদ;
+	}
+
+[Game Type]
+	{
+	Bengali=লড়াইয়ের ধরন;
+	}
+
+[Players Connected]
+	{
+	Bengali=যুক্ত খেলোয়াড়;
+	}
+
+[Number of Players]
+	{
+	Bengali=খেলোয়াড়ের সংখ্যা;
+	}
+
+[On Monarch Death]
+	{
+	Bengali=অধিপতি মারা গেলে;
+	}
+
+[Novice]
+	{
+	Bengali=নবিস;
+	}
+
+[Seasoned]
+	{
+	Bengali=অভিজ্ঞ;
+	}
+
+[Expert]
+	{
+	Bengali=ওস্তাদ;
+	}
+
+[Password (optional)]
+	{
+	Bengali=পাসওয়ার্ড (ঐচ্ছিক);
+	}
+
+[Player Skill]
+	{
+	Bengali=খেলোয়াড়ের দক্ষতা;
+	}
+
+[On Monarch Death:]
+	{
+	Bengali=অধিপতি মারা গেলে:;
+	}
+
+[Public Chat]
+	{
+	Bengali=সবার চ্যাট;
+	}
+
+[In Gathering]
+	{
+	Bengali=যে আসরে আছে;
+	}
+
+[Order of Honor]
+	{
+	Bengali=সম্মান সংঘ;
+	}
+
+[Council of Terror]
+	{
+	Bengali=ত্রাস পরিষদ;
+	}
+
+[Login Password]
+	{
+	Bengali=লগইনের পাসওয়ার্ড;
+	}
+
+[Email Address]
+	{
+	Bengali=ইমেইল ঠিকানা;
+	}
+
+[Unfiltered]
+	{
+	Bengali=ফিল্টার নেই;
+	}
+
+[Houses of]
+	{
+	Bengali=বংশ:;
+	}
+
+[Less than]
+	{
+	Bengali=এর কম;
+	}
+
+[Greater than]
+	{
+	Bengali=এর বেশি;
+	}
+
+[Members]
+	{
+	Bengali=সদস্য;
+	}
+
+[Win %]
+	{
+	Bengali=জয় %;
+	}
+
+[Stability]
+	{
+	Bengali=স্থিতি;
+	}
+
+[Wins]
+	{
+	Bengali=জয়;
+	}
+
+[Terror]
+	{
+	Bengali=ত্রাস;
+	}
+
+[Honor]
+	{
+	Bengali=সম্মান;
+	}
+
+[Gathering Name]
+	{
+	Bengali=আসরের নাম;
+	}
+
+[Description of Gathering]
+	{
+	Bengali=আসরের বর্ণনা;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Bengali=নিজের গড়া আসরে অন্তত একজন খেলোয়াড় চাই। আসর ফাঁকা হলে আবার গড়তে হবে।;
+	}
+
+[House Creed]
+	{
+	Bengali=বংশের আদর্শ;
+	}
+
+[Orders of the Day]
+	{
+	Bengali=আজকের আদেশ;
+	}
+
+[Creed]
+	{
+	Bengali=আদর্শ;
+	}
+
+[Optional]
+	{
+	Bengali=ঐচ্ছিক;
+	}
+
+[House Description]
+	{
+	Bengali=বংশের বর্ণনা;
+	}
+
+[Contact Information]
+	{
+	Bengali=যোগাযোগের তথ্য;
+	}
+
+[Find Closest Match]
+	{
+	Bengali=সবচেয়ে কাছেরটা খোঁজো;
+	}
+
+[Previous]
+	{
+	Bengali=আগের;
+	}
+
+[Next]
+	{
+	Bengali=পরের;
+	}
+
+[Icon]
+	{
+	Bengali=প্রতীক;
+	}
+
+[Icon Color]
+	{
+	Bengali=প্রতীকের রং;
+	}
+
+[Secondary Color]
+	{
+	Bengali=দ্বিতীয় রং;
+	}
+
+[Primary Color]
+	{
+	Bengali=প্রধান রং;
+	}
+
+[Shield]
+	{
+	Bengali=ঢাল;
+	}
+
+[House Name]
+	{
+	Bengali=বংশের নাম;
+	}
+
+[Exit Boneyards]
+	{
+	Bengali=Boneyards থেকে বেরোও;
+	}
+
+[Darien Crusades]
+	{
+	Bengali=দারিয়েনের ক্রুসেড;
+	}
+
+[War Room]
+	{
+	Bengali=যুদ্ধকক্ষ;
+	}
+
+[News and Information]
+	{
+	Bengali=খবর আর তথ্য;
+	}
+
+[Quickplay]
+	{
+	Bengali=ঝটপট খেলা;
+	}
+
+[Boneyards Help]
+	{
+	Bengali=Boneyards-এর সাহায্য;
+	}
+
+[Search]
+	{
+	Bengali=খোঁজো;
+	}
+
+[Help]
+	{
+	Bengali=সাহায্য;
+	}
+
+[Crusades War Room]
+	{
+	Bengali=ক্রুসেডের যুদ্ধকক্ষ;
+	}
+
+[Member List]
+	{
+	Bengali=সদস্যদের তালিকা;
+	}
+
+[House Overview]
+	{
+	Bengali=বংশের পরিচয়;
+	}
+
+[Members Online]
+	{
+	Bengali=অনলাইনে থাকা সদস্য;
+	}
+
+[Members Pending]
+	{
+	Bengali=অপেক্ষায় থাকা সদস্য;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Bengali=তুমি কোনো বংশের সদস্য নও। বংশের পাতায় যেতে হলে কোনো বংশে যোগ দাও বা নিজের বংশ গড়ো।;
+	}
+
+[Take me to:]
+	{
+	Bengali=আমাকে নিয়ে চলো:;
+	}
+
+[Recruitment]
+	{
+	Bengali=সদস্য নেওয়া;
+	}
+
+[Lists of Houses]
+	{
+	Bengali=বংশের তালিকা;
+	}
+
+[Help on Houses]
+	{
+	Bengali=বংশের সাহায্য;
+	}
+
+[Create a House]
+	{
+	Bengali=বংশ গড়ো;
+	}
+
+[Search String]
+	{
+	Bengali=যা খুঁজছ;
+	}
+
+[Server]
+	{
+	Bengali=সার্ভার;
+	}
+
+[Register]
+	{
+	Bengali=নিবন্ধন করো;
+	}
+
+[Guest Login]
+	{
+	Bengali=অতিথি লগইন;
+	}
+
+[Allow Persistant Units]
+	{
+	Bengali=স্থায়ী ইউনিট চলবে;
+	}
+
+[Public War Room]
+	{
+	Bengali=সবার যুদ্ধকক্ষ;
+	}
+
+[House Information]
+	{
+	Bengali=বংশের তথ্য;
+	}
+
+[Territory Details]
+	{
+	Bengali=এলাকার বিবরণ;
+	}
+
+[Crusades Room]
+	{
+	Bengali=ক্রুসেডের ঘর;
+	}
+
+[Crusades Overview]
+	{
+	Bengali=ক্রুসেডের পরিচয়;
+	}
+
+[Checking Crusade Status...]
+	{
+	Bengali=ক্রুসেডের অবস্থা দেখা হচ্ছে...;
+	}
+
+[Territory Name]
+	{
+	Bengali=এলাকার নাম;
+	}
+
+[Players in Chat:]
+	{
+	Bengali=চ্যাটে আছে:;
+	}
+
+[Games Forming:]
+	{
+	Bengali=গড়া হচ্ছে:;
+	}
+
+[Games in Progress:]
+	{
+	Bengali=চলছে:;
+	}
+
+[Map Type:]
+	{
+	Bengali=ম্যাপ:;
+	}
+
+[Darien History]
+	{
+	Bengali=দারিয়েনের ইতিহাস;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Bengali=তুমি দারিয়েনের ক্রুসেড থেকে বেরোতে চলেছ।  সত্যিই বেরোবে?;
+	}
+
+[Don't show me this again.]
+	{
+	Bengali=এটা আর দেখিয়ো না।;
+	}
+
+[Done]
+	{
+	Bengali=হয়ে গেছে;
+	}
+
+[People]
+	{
+	Bengali=লোকজন;
+	}
+
+[Gatherings]
+	{
+	Bengali=আসর;
+	}
+
+[Battles]
+	{
+	Bengali=যুদ্ধ;
+	}
+
+[Locator]
+	{
+	Bengali=খোঁজ;
+	}
+
+[Find Player/Game]
+	{
+	Bengali=খেলোয়াড়/লড়াই খোঁজো;
+	}
+
+[Create a Gathering]
+	{
+	Bengali=আসর গড়ো;
+	}
+
+[Page a Player]
+	{
+	Bengali=খেলোয়াড়কে ডাকো;
+	}
+
+[Play]
+	{
+	Bengali=খেলো;
+	}
+
+[Pause]
+	{
+	Bengali=বিরতি;
+	}
+
+[News Article]
+	{
+	Bengali=খবর;
+	}
+
+[Ladders]
+	{
+	Bengali=মর্যাদাক্রম;
+	}
+
+[News]
+	{
+	Bengali=খবর;
+	}
+
+[Profile]
+	{
+	Bengali=প্রোফাইল;
+	}
+
+[Reply to Page]
+	{
+	Bengali=ডাকের জবাব দাও;
+	}
+
+[Contact Info]
+	{
+	Bengali=যোগাযোগ;
+	}
+
+[Biography]
+	{
+	Bengali=পরিচয়;
+	}
+
+[Edit Registration]
+	{
+	Bengali=নিবন্ধন বদলাও;
+	}
+
+[In Game Pages Ok]
+	{
+	Bengali=খেলার মধ্যে ডাক চলবে;
+	}
+
+[Obscenity Filter On]
+	{
+	Bengali=গালাগালির ফিল্টার চালু;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Bengali=এই সাইটে নেওয়া তথ্য শুধু ভেতরের কাজের জন্য। তোমার দেওয়া তথ্য Cavedog বেচবে না, বিলোবেও না।;
+	}
+
+[CD Key]
+	{
+	Bengali=CD কী;
+	}
+
+[Boneyardian Update]
+	{
+	Bengali=Boneyards আপডেট;
+	}
+
+[Cancel Update]
+	{
+	Bengali=আপডেট বাতিল;
+	}
+
+[Quick Play]
+	{
+	Bengali=ঝটপট খেলা;
+	}
+
+[Recipient]
+	{
+	Bengali=প্রাপক;
+	}
+
+[Message]
+	{
+	Bengali=বার্তা;
+	}
+
+[Recipient of Message]
+	{
+	Bengali=বার্তার প্রাপক;
+	}
+
+[Message to Send]
+	{
+	Bengali=যে বার্তা যাবে;
+	}
+
+[Page all House Members]
+	{
+	Bengali=বংশের সবাইকে ডাকো;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Bengali=অ্যাবনারের সোপান;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Bengali=9 x 7, 4 খেলোয়াড়, 32 MB;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Bengali=9 x 7, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[adamantine gate]
+	{
+	Bengali=বজ্রকঠিন ফটক;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Bengali=6 x 6, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[aibel's seaport]
+	{
+	Bengali=আইবেলের বন্দর;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Bengali=9 x 9, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[alchemist glen]
+	{
+	Bengali=আলকেমিস্টের উপত্যকা;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Bengali=5 x 5, 2 খেলোয়াড়, 32 MB;
+	}
+
+[arches of zhon]
+	{
+	Bengali=ঝোনের খিলান;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Bengali=12 x 10, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[barb coast]
+	{
+	Bengali=কাঁটা উপকূল;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Bengali=8 x 8, 2 খেলোয়াড়, 32 MB;
+	}
+
+[bay of mist]
+	{
+	Bengali=কুয়াশার উপসাগর;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Bengali=14 x 14, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[bell toll]
+	{
+	Bengali=ঘণ্টা চৌকি;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Bengali=10 x 8, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[black forest]
+	{
+	Bengali=কালো বন;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Bengali=8 x 8, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[blood feud]
+	{
+	Bengali=রক্তের শত্রুতা;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Bengali=12 x 12, 2-5 খেলোয়াড়, 32 MB;
+	}
+
+[brandon's woods]
+	{
+	Bengali=ব্র্যান্ডনের বন;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Bengali=7 x 7, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[burial mound]
+	{
+	Bengali=সমাধির ঢিবি;
+	}
+
+[caer conlin]
+	{
+	Bengali=কেয়ার কনলিন;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Bengali=11 x 11, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[canal crossing]
+	{
+	Bengali=খাল পারাপার;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Bengali=10 x 10, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[canal walls]
+	{
+	Bengali=খালের প্রাচীর;
+	}
+
+[cauldron waters]
+	{
+	Bengali=কড়াই হ্রদ;
+	}
+
+[clan village]
+	{
+	Bengali=গোত্রের গ্রাম;
+	}
+
+[crab cove]
+	{
+	Bengali=কাঁকড়া খাঁড়ি;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Bengali=11 x 7, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[crash barrens]
+	{
+	Bengali=ভাঙা জাহাজের চর;
+	}
+
+[crossings]
+	{
+	Bengali=পারাপার;
+	}
+
+[cursed temple]
+	{
+	Bengali=অভিশপ্ত মন্দির;
+	}
+
+[dancing river]
+	{
+	Bengali=নৃত্যরত নদী;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Bengali=9 x 7, 2 খেলোয়াড়, 32 MB;
+	}
+
+[dan'gel ravine]
+	{
+	Bengali=ড্যানজেল গিরিখাত;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Bengali=6 x 8, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[drake point]
+	{
+	Bengali=ড্রেক অন্তরীপ;
+	}
+
+[dreadrock canal]
+	{
+	Bengali=ড্রেডরক খাল;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Bengali=6 x 4, 2 খেলোয়াড়, 32 MB;
+	}
+
+[drialia's cliffs]
+	{
+	Bengali=ড্রিয়ালিয়ার খাদ;
+	}
+
+[dry ring]
+	{
+	Bengali=শুকনো বলয়;
+	}
+
+[east kaluen]
+	{
+	Bengali=পূর্ব কালুয়েন;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Bengali=12 x 12, 2-4 খেলোয়াড়, 64 MB;
+	}
+
+[edmont's field]
+	{
+	Bengali=এডমন্টের মাঠ;
+	}
+
+[endocott isle]
+	{
+	Bengali=এন্ডোকট দ্বীপ;
+	}
+
+[ensign's lament]
+	{
+	Bengali=নাবিকের বিলাপ;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Bengali=12 x 10, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[evergreen ridge]
+	{
+	Bengali=চিরসবুজ শৈলশিরা;
+	}
+
+[extinct volcano]
+	{
+	Bengali=মৃত আগ্নেয়গিরি;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Bengali=9 x 8, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[fallow fields]
+	{
+	Bengali=পতিত জমি;
+	}
+
+[fel doom]
+	{
+	Bengali=ফেলের সর্বনাশ;
+	}
+
+[fey citadel]
+	{
+	Bengali=পরির কেল্লা;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Bengali=16 x 8, 2 খেলোয়াড় বা 2 দল, 64 MB;
+	}
+
+[field of dasanko]
+	{
+	Bengali=ডাসাঙ্কোর মাঠ;
+	}
+
+[fire ant field]
+	{
+	Bengali=আগুনে পিঁপড়ার মাঠ;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Bengali=9 x 9, 2-8 খেলোয়াড়, 32 MB;
+	}
+
+[fossil cleft]
+	{
+	Bengali=জীবাশ্মের ফাটল;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Bengali=11 x 11, 2-8 খেলোয়াড়, 32 MB;
+	}
+
+[fountainhead]
+	{
+	Bengali=উৎসমুখ;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Bengali=14 x 14, 2-4 খেলোয়াড়, 64 MB;
+	}
+
+[four barracks]
+	{
+	Bengali=চার ব্যারাক;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Bengali=15 x 16, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[gaerion wood]
+	{
+	Bengali=গেরিয়ন বন;
+	}
+
+[ghost shipping]
+	{
+	Bengali=ভূতুড়ে জাহাজপথ;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Bengali=6 x 20, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[green island]
+	{
+	Bengali=সবুজ দ্বীপ;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Bengali=6 x 6, 2 খেলোয়াড়, 32 MB;
+	}
+
+[greenstone point]
+	{
+	Bengali=সবুজপাথর অন্তরীপ;
+	}
+
+[greenwater]
+	{
+	Bengali=সবুজপানি;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Bengali=5 x 4, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[grimm farms]
+	{
+	Bengali=গ্রিমের খামার;
+	}
+
+[hall of heroes]
+	{
+	Bengali=বীরদের মহাকক্ষ;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Bengali=10 x 11, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[hallowed river]
+	{
+	Bengali=পুণ্য নদী;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Bengali=6 x 16, 2 খেলোয়াড়, 32 MB;
+	}
+
+[hanging gardens]
+	{
+	Bengali=ঝুলন্ত বাগান;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Bengali=8 x 12, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[harsh dunes]
+	{
+	Bengali=রুক্ষ বালিয়াড়ি;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Bengali=8 x 10, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[highland village]
+	{
+	Bengali=পাহাড়ি গ্রাম;
+	}
+
+[hedgemaze]
+	{
+	Bengali=বেড়ার গোলকধাঁধা;
+	}
+
+[hillspire vista]
+	{
+	Bengali=টিলার চূড়ার দৃশ্য;
+	}
+
+[human menagerie]
+	{
+	Bengali=মানুষের চিড়িয়াখানা;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Bengali=7 x 9, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[Icy Peaks]
+	{
+	Bengali=বরফের চূড়া;
+	}
+
+[ihom coast]
+	{
+	Bengali=ইহোম উপকূল;
+	}
+
+[ill fens]
+	{
+	Bengali=রুগ্ণ জলা;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Bengali=12 x 10, 2 খেলোয়াড়, 32 MB;
+	}
+
+[inclined forest]
+	{
+	Bengali=ঢালু বন;
+	}
+
+[into the woods]
+	{
+	Bengali=বনের ভেতরে;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Bengali=10 x 10, 2-8 খেলোয়াড়, 32 MB;
+	}
+
+[invasion bluffs]
+	{
+	Bengali=হানাদারের খাড়াই;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Bengali=9 x 12, 2 খেলোয়াড়, 32 MB;
+	}
+
+[inwaari temple]
+	{
+	Bengali=ইনওয়ারি মন্দির;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Bengali=14 x 14, 2-7 খেলোয়াড়, 64 MB;
+	}
+
+[inzacata]
+	{
+	Bengali=ইনজাকাটা;
+	}
+
+[iobar's theatre]
+	{
+	Bengali=আইওবারের নাট্যশালা;
+	}
+
+[irontaste lake]
+	{
+	Bengali=লোহাস্বাদ হ্রদ;
+	}
+
+[isle of sand]
+	{
+	Bengali=বালির দ্বীপ;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Bengali=9 x 6, 2-3 খেলোয়াড়, 32 MB;
+	}
+
+[ivy mountains]
+	{
+	Bengali=আইভি পাহাড়;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Bengali=13 x 13, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[jungle adventure]
+	{
+	Bengali=জঙ্গলের রোমাঞ্চ;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Bengali=15 x 15, 2-4 খেলোয়াড়, 64 MB;
+	}
+
+[jungle hunt]
+	{
+	Bengali=জঙ্গলের শিকার;
+	}
+
+[jungle island]
+	{
+	Bengali=জঙ্গলের দ্বীপ;
+	}
+
+[kandran moat]
+	{
+	Bengali=কান্দ্রান পরিখা;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Bengali=12 x 12, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[kraken temple]
+	{
+	Bengali=ক্রাকেনের মন্দির;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Bengali=7 x 6, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[lantern district]
+	{
+	Bengali=বাতির পাড়া;
+	}
+
+[lieber's project]
+	{
+	Bengali=লিবারের প্রকল্প;
+	}
+
+[living wastes]
+	{
+	Bengali=জীবন্ত পতিতভূমি;
+	}
+
+[lobster manor]
+	{
+	Bengali=গলদা জমিদারবাড়ি;
+	}
+
+[loch brynn]
+	{
+	Bengali=ব্রিন হ্রদ;
+	}
+
+[long canal]
+	{
+	Bengali=লম্বা খাল;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Bengali=7 x 18, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[lost river valley]
+	{
+	Bengali=হারানো নদীর উপত্যকা;
+	}
+
+[mana quarry]
+	{
+	Bengali=মানার খনি;
+	}
+
+[manorhome]
+	{
+	Bengali=জমিদারের ভিটা;
+	}
+
+[marina largo]
+	{
+	Bengali=মারিনা লার্গো;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Bengali=16 x 9, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[marlok bay]
+	{
+	Bengali=মারলক উপসাগর;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Bengali=15 x 15, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[mateo grasslands]
+	{
+	Bengali=মাতেও তৃণভূমি;
+	}
+
+[m'hari outskirts]
+	{
+	Bengali=মহারির উপকণ্ঠ;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Bengali=10 x 12, 2-4 খেলোয়াড়, 64 MB;
+	}
+
+[mithril run]
+	{
+	Bengali=মিথ্রিলের ধারা;
+	}
+
+[mogrium mound]
+	{
+	Bengali=মোগ্রিয়াম ঢিবি;
+	}
+
+[mountain madness]
+	{
+	Bengali=পাহাড়ি পাগলামি;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Bengali=14 x 14, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[mountain temple]
+	{
+	Bengali=পাহাড়ি মন্দির;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Bengali=8 x 8, 2-8 খেলোয়াড়, 32 MB;
+	}
+
+[mud fern lakes]
+	{
+	Bengali=কাদা-ফার্ন হ্রদ;
+	}
+
+[mukiltrom valley]
+	{
+	Bengali=মুকিলট্রম উপত্যকা;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Bengali=6 x 10, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[narmer harbor]
+	{
+	Bengali=নার্মার বন্দর;
+	}
+
+[navigator island]
+	{
+	Bengali=নাবিকের দ্বীপ;
+	}
+
+[neegam's pass]
+	{
+	Bengali=নিগামের গিরিপথ;
+	}
+
+[new hindigal]
+	{
+	Bengali=নতুন হিন্ডিগাল;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Bengali=12 x 13, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[oggin landing]
+	{
+	Bengali=ওগিন ঘাট;
+	}
+
+[oldhenge]
+	{
+	Bengali=ওল্ডহেঞ্জ;
+	}
+
+[oracle at pentus]
+	{
+	Bengali=পেন্টাসের দৈবজ্ঞ;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Bengali=11 x 11, 2-5 খেলোয়াড়, 32 MB;
+	}
+
+[orc rocks]
+	{
+	Bengali=অর্ক শিলা;
+	}
+
+[overseer island]
+	{
+	Bengali=সর্দারের দ্বীপ;
+	}
+
+[overseer plateau]
+	{
+	Bengali=সর্দারের মালভূমি;
+	}
+
+[parched sea]
+	{
+	Bengali=দগ্ধ সাগর;
+	}
+
+[path of pardu]
+	{
+	Bengali=পার্দুর পথ;
+	}
+
+[peasant grove]
+	{
+	Bengali=চাষির কুঞ্জ;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Bengali=10 x 10, 2-4 খেলোয়াড়, 64 MB;
+	}
+
+[peninsular vina]
+	{
+	Bengali=ভিনা উপদ্বীপ;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Bengali=10 x 14, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[peream land]
+	{
+	Bengali=পেরিয়াম দেশ;
+	}
+
+[phantom crest]
+	{
+	Bengali=ছায়ামূর্তির চূড়া;
+	}
+
+[plateau aerinarr]
+	{
+	Bengali=এরিনার মালভূমি;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Bengali=10 x 8, 2-3 খেলোয়াড়, 32 MB;
+	}
+
+[precipices]
+	{
+	Bengali=খাড়া খাদ;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Bengali=8 x 6, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[qinzi plazas]
+	{
+	Bengali=কিনজি চত্বর;
+	}
+
+[quartz springs]
+	{
+	Bengali=স্ফটিক ঝরনা;
+	}
+
+[red rivers]
+	{
+	Bengali=লাল নদী;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Bengali=12 x 12, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[riverfork wood]
+	{
+	Bengali=নদীর মোহনার বন;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Bengali=7 x 7, 2 খেলোয়াড়, 32 MB;
+	}
+
+[riverlook]
+	{
+	Bengali=নদীর দৃশ্য;
+	}
+
+[robber road]
+	{
+	Bengali=ডাকাতের পথ;
+	}
+
+[rump's roost]
+	{
+	Bengali=রাম্পের আস্তানা;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Bengali=11 x 8, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[rynn's valley]
+	{
+	Bengali=রিনের উপত্যকা;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Bengali=15 x 6, 2 খেলোয়াড়, 32 MB;
+	}
+
+[salt pillars]
+	{
+	Bengali=নুনের স্তম্ভ;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Bengali=10 x 6, 2 খেলোয়াড়, 32 MB;
+	}
+
+[sandy shore]
+	{
+	Bengali=বালুকাময় তীর;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Bengali=8 x 5, 2 খেলোয়াড়, 32 MB;
+	}
+
+[sardonic isles]
+	{
+	Bengali=বিদ্রূপের দ্বীপ;
+	}
+
+[savage isle]
+	{
+	Bengali=বুনো দ্বীপ;
+	}
+
+[scribe's slough]
+	{
+	Bengali=লিপিকারের জলা;
+	}
+
+[sea castle]
+	{
+	Bengali=সাগরের রাজদুর্গ;
+	}
+
+[sea snake]
+	{
+	Bengali=সমুদ্রের সাপ;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Bengali=15 x 15, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[seas of flame]
+	{
+	Bengali=আগুনের সাগর;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Bengali=9 x 10, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[seygon canal]
+	{
+	Bengali=সেইগন খাল;
+	}
+
+[shiaugh lakes]
+	{
+	Bengali=শিয়াও হ্রদ;
+	}
+
+[shifting sands]
+	{
+	Bengali=চলন্ত বালি;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Bengali=5 x 7, 2 খেলোয়াড়, 32 MB;
+	}
+
+[sinibad's cove]
+	{
+	Bengali=সিনিবাদের খাঁড়ি;
+	}
+
+[siren rocks]
+	{
+	Bengali=সাইরেন শিলা;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Bengali=14 x 12, 2-5 খেলোয়াড়, 32 MB;
+	}
+
+[slaver den]
+	{
+	Bengali=দাসব্যবসায়ীর ডেরা;
+	}
+
+[soulspit]
+	{
+	Bengali=আত্মার থুতু;
+	}
+
+[sparkly bay]
+	{
+	Bengali=ঝিকিমিকি উপসাগর;
+	}
+
+[spectre keep]
+	{
+	Bengali=প্রেতের দুর্গ;
+	}
+
+[still lake]
+	{
+	Bengali=নিথর হ্রদ;
+	}
+
+[stone baths]
+	{
+	Bengali=পাথরের স্নানঘর;
+	}
+
+[streets of pain]
+	{
+	Bengali=যন্ত্রণার রাস্তা;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Bengali=4 x 7, 2 খেলোয়াড়, 32 MB;
+	}
+
+[syphon channels]
+	{
+	Bengali=সাইফন খাল;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Bengali=16 x 16, 2-6 খেলোয়াড়, 64 MB;
+	}
+
+[talgath's toll]
+	{
+	Bengali=তালগাথের মাশুল;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Bengali=9 x 8, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[tartaglia narrows]
+	{
+	Bengali=টারটাগ্লিয়া প্রণালি;
+	}
+
+[tarza's river]
+	{
+	Bengali=তারজার নদী;
+	}
+
+[temple of blood]
+	{
+	Bengali=রক্তের মন্দির;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Bengali=শুধু কাহিনিসহ মাল্টিপ্লেয়ার;
+	}
+
+[tenfinger road]
+	{
+	Bengali=দশ আঙুলের পথ;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Bengali=12 x 9, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[terror hamlet]
+	{
+	Bengali=ত্রাসের গ্রাম;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Bengali=7 x 7, 2-4 খেলোয়াড়, 64 MB;
+	}
+
+[terror town]
+	{
+	Bengali=ত্রাসের শহর;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Bengali=9 x 9, 2-4 খেলোয়াড়, 96 MB;
+	}
+
+[the glavnos]
+	{
+	Bengali=গ্লাভনোস;
+	}
+
+[the lochs]
+	{
+	Bengali=হ্রদমালা;
+	}
+
+[the magic knot]
+	{
+	Bengali=জাদুর গিঁট;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Bengali=5 x 5, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[the muldoons]
+	{
+	Bengali=মালডুন দ্বীপ;
+	}
+
+[the quandary]
+	{
+	Bengali=দোটানা;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Bengali=14 x 10, 2-3 খেলোয়াড়, 32 MB;
+	}
+
+[the sea wood]
+	{
+	Bengali=সাগরবন;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Bengali=10 x 8, 2-5 খেলোয়াড়, 32 MB;
+	}
+
+[the vault]
+	{
+	Bengali=গোপন ভাণ্ডার;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Bengali=7 x 10, 2 খেলোয়াড়, 32 MB;
+	}
+
+[theatre of cruelty]
+	{
+	Bengali=নিষ্ঠুরতার নাট্যশালা;
+	}
+
+[thorn boscage]
+	{
+	Bengali=কাঁটাঝোপ;
+	}
+
+[three jewels]
+	{
+	Bengali=তিন রত্ন;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Bengali=20 x 20, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[toad river]
+	{
+	Bengali=ব্যাঙ নদী;
+	}
+
+[treehenge]
+	{
+	Bengali=গাছের চক্র;
+	}
+
+[tribal shores]
+	{
+	Bengali=উপজাতির তীর;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Bengali=10 x 12, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[tribelands]
+	{
+	Bengali=উপজাতির দেশ;
+	}
+
+[troubled waters]
+	{
+	Bengali=অশান্ত পানি;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Bengali=5 x 4, 2 খেলোয়াড়, 32 MB;
+	}
+
+[twisted grove]
+	{
+	Bengali=মোচড়ানো কুঞ্জ;
+	}
+
+[twitching rock]
+	{
+	Bengali=কাঁপা পাথর;
+	}
+
+[two sins]
+	{
+	Bengali=দুই পাপ;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Bengali=9 x 13, 2 খেলোয়াড়, 32 MB;
+	}
+
+[ulasem]
+	{
+	Bengali=উলাসেম;
+	}
+
+[unholy purpose]
+	{
+	Bengali=অপবিত্র উদ্দেশ্য;
+	}
+
+[urban riverside]
+	{
+	Bengali=শহুরে নদীতীর;
+	}
+
+[valysia city]
+	{
+	Bengali=ভ্যালিসিয়া নগর;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Bengali=15 x 15, 2-8 খেলোয়াড়, 96 MB;
+	}
+
+[verdun cliffs]
+	{
+	Bengali=ভার্দুন খাদ;
+	}
+
+[volcanic isles]
+	{
+	Bengali=আগ্নেয় দ্বীপ;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Bengali=16 x 16, 2 খেলোয়াড়, 32 MB;
+	}
+
+[volcanic stone]
+	{
+	Bengali=আগ্নেয় শিলা;
+	}
+
+[voyager isles]
+	{
+	Bengali=অভিযাত্রীর দ্বীপ;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Bengali=15 x 15, 2 খেলোয়াড়, 32 MB;
+	}
+
+[walls of carin vel]
+	{
+	Bengali=কারিন ভেলের প্রাচীর;
+	}
+
+[walls of elam]
+	{
+	Bengali=এলামের প্রাচীর;
+	}
+
+[waterworks]
+	{
+	Bengali=পানিঘর;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Bengali=18 x 4, 2 খেলোয়াড়, 32 MB;
+	}
+
+[whispering wood]
+	{
+	Bengali=ফিসফিসে বন;
+	}
+
+[windswept isle]
+	{
+	Bengali=ঝোড়ো দ্বীপ;
+	}
+
+[worm wood]
+	{
+	Bengali=কৃমির বন;
+	}
+
+[yew wood]
+	{
+	Bengali=ইউ বন;
+	}
+
+[zhon highlands]
+	{
+	Bengali=ঝোনের উচ্চভূমি;
+	}
+
+[zhorl valley]
+	{
+	Bengali=ঝোর্ল উপত্যকা;
+	}
+
+[zirra channel]
+	{
+	Bengali=জিরা প্রণালি;
+	}
+
+[living dead]
+	{
+	Bengali=জীবন্ত মৃত;
+	}
+
+[trick or treat]
+	{
+	Bengali=মিষ্টি নাকি ভয়;
+	}
+
+[home cookin']
+	{
+	Bengali=ঘরের রান্না;
+	}
+
+[pilgrims' passage]
+	{
+	Bengali=তীর্থযাত্রীর গিরিপথ;
+	}
+
+[black heart jungle]
+	{
+	Bengali=কালো হৃদয়ের জঙ্গল;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Bengali=10 x 10, 8 খেলোয়াড়, 32 MB;
+	}
+
+[blood and roses]
+	{
+	Bengali=রক্ত আর গোলাপ;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Bengali=16 x 17, 4 খেলোয়াড়, 32 MB;
+	}
+
+[crusader's keep]
+	{
+	Bengali=ক্রুসেডারের দুর্গ;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Bengali=15 x 13, 6 খেলোয়াড়, 32 MB;
+	}
+
+[eye of belial]
+	{
+	Bengali=বেলিয়ালের চোখ;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Bengali=11 x 11, 4 খেলোয়াড়, 32 MB;
+	}
+
+[gemini run]
+	{
+	Bengali=যমজের ধারা;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Bengali=10 x 10, 4 খেলোয়াড়, 32 MB;
+	}
+
+[haunted waterworks]
+	{
+	Bengali=ভূতুড়ে পানিঘর;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Bengali=12 x 12, 6 খেলোয়াড়, 32 MB;
+	}
+
+[islands of the mer warrior]
+	{
+	Bengali=মীন যোদ্ধাদের দ্বীপ;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Bengali=13 x 13, 5 খেলোয়াড়, 64 MB;
+	}
+
+[isle of palms]
+	{
+	Bengali=তালের দ্বীপ;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Bengali=10 x 10, 2 খেলোয়াড়, 32 MB;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Bengali=চুমোনিওয়ানাকিলিয়া হ্রদ;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Bengali=15 x 15, 5 খেলোয়াড়, 64 MB;
+	}
+
+[lost lake]
+	{
+	Bengali=হারানো হ্রদ;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Bengali=10 x 10, 3 খেলোয়াড়, 32 MB;
+	}
+
+[no zhonian is an island]
+	{
+	Bengali=কোনো ঝোনীয় দ্বীপ নয়;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Bengali=12 x 12, 4 খেলোয়াড়, 64 MB;
+	}
+
+[nobia's temple]
+	{
+	Bengali=নোবিয়ার মন্দির;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Bengali=12 x 12, 4 খেলোয়াড়, 32 MB;
+	}
+
+[rival hill]
+	{
+	Bengali=প্রতিদ্বন্দ্বীর পাহাড়;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Bengali=8 x 8, 2 খেলোয়াড়, 32 MB;
+	}
+
+[sand river plain]
+	{
+	Bengali=বালিনদীর সমভূমি;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Bengali=14 x 14, 8 খেলোয়াড়, 16 MB;
+	}
+
+[the gardens of atys]
+	{
+	Bengali=আটিসের বাগান;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Bengali=11 x 11, 6 খেলোয়াড়, 16 MB;
+	}
+
+[ulasem arena]
+	{
+	Bengali=উলাসেমের রণাঙ্গন;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Bengali=20 x 20, 8 খেলোয়াড়, 32 MB;
+	}
+
+[whisper hills pass]
+	{
+	Bengali=ফিসফিস পাহাড়ের গিরিপথ;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Bengali=10 x 7, 4 খেলোয়াড়, 16 MB;
+	}
+
+[theion's island]
+	{
+	Bengali=থিয়নের দ্বীপ;
+	}
+
+[yaviza]
+	{
+	Bengali=ইয়াভিজা;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Bengali=11 x 11, 3 খেলোয়াড়, 32 MB;
+	}
+
+[moka's fingers]
+	{
+	Bengali=মোকার আঙুল;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Bengali=14 x 14, 5 খেলোয়াড়, 32 MB;
+	}
+
+[alkhest quadrille]
+	{
+	Bengali=আলখেস্ট চতুষ্টয়;
+	}
+
+[dinfrost pass]
+	{
+	Bengali=ডিনফ্রস্ট গিরিপথ;
+	}
+
+[the drafis bridge]
+	{
+	Bengali=ড্রাফিস সেতু;
+	}
+
+[kaf's pit]
+	{
+	Bengali=কাফের গহ্বর;
+	}
+
+[rift of grief]
+	{
+	Bengali=শোকের ফাটল;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Bengali=15 x 15, 4 খেলোয়াড়, 32 MB;
+	}
+
+[angvir's maze]
+	{
+	Bengali=আংভিরের গোলকধাঁধা;
+	}
+
+[athri cay]
+	{
+	Bengali=আথ্রি চর;
+	}
+
+[cairbray coast landing]
+	{
+	Bengali=কেয়ারব্রে উপকূলে অবতরণ;
+	}
+
+[castle]
+	{
+	Bengali=রাজদুর্গ;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Bengali=17 x 17, 8 খেলোয়াড়, 128 MB;
+	}
+
+[fortresses of laingen]
+	{
+	Bengali=লাইনজেনের দুর্গমালা;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Bengali=12 x 12, 3 খেলোয়াড়, 64 MB;
+	}
+
+[frey river plain]
+	{
+	Bengali=ফ্রে নদীর সমভূমি;
+	}
+
+[ground war]
+	{
+	Bengali=স্থলযুদ্ধ;
+	}
+
+[iapur narrows]
+	{
+	Bengali=ইয়াপুর প্রণালি;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Bengali=16 x 4, 3 খেলোয়াড়, 32 MB;
+	}
+
+[increasing strength]
+	{
+	Bengali=বাড়ন্ত শক্তি;
+	}
+
+[inner circle]
+	{
+	Bengali=ভেতরের বৃত্ত;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Bengali=6 x 6, 4 খেলোয়াড়, 32 MB;
+	}
+
+[king of the hill]
+	{
+	Bengali=পাহাড়ের রাজা;
+	}
+
+[Multiplayer scripted map]
+	{
+	Bengali=শুধু কাহিনিসহ মাল্টিপ্লেয়ার;
+	}
+
+[lake ferrix_jm]
+	{
+	Bengali=ফেরিক্স হ্রদ;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Bengali=15 x 12, 8 খেলোয়াড়, 64 MB;
+	}
+
+[lake lokken]
+	{
+	Bengali=লকেন হ্রদ;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Bengali=15 x 15, 4 খেলোয়াড়, 64 MB;
+	}
+
+[ladron's tarn]
+	{
+	Bengali=লাদ্রনের পাহাড়ি হ্রদ;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Bengali=14 x 10, 8 খেলোয়াড়, 64 MB;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Bengali=লার্ন বনের হ্রদ;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Bengali=12 x 8, 6 খেলোয়াড়, 32 MB;
+	}
+
+[meredoc keys_jm]
+	{
+	Bengali=মেরেডক চর;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Bengali=6 x 13, 5 খেলোয়াড়, 32 MB;
+	}
+
+[muntil's ford guard]
+	{
+	Bengali=মান্টিলের ঘাটের পাহারা;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Bengali=11 x 7, 6 খেলোয়াড়, 32 MB;
+	}
+
+[per mare per terras]
+	{
+	Bengali=জলে-স্থলে;
+	}
+
+[riparian conflict]
+	{
+	Bengali=নদীতীরের সংঘাত;
+	}
+
+[savannah hunt]
+	{
+	Bengali=সাভানার শিকার;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Bengali=শুধু কাহিনিসহ মাল্টিপ্লেয়ার;
+	}
+
+[sea dragon spine]
+	{
+	Bengali=সাগর ড্রাগনের মেরুদণ্ড;
+	}
+
+[sewers of elam]
+	{
+	Bengali=এলামের নর্দমা;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Bengali=8 x 8, 8 খেলোয়াড়, 32 MB;
+	}
+
+[tarosian plain]
+	{
+	Bengali=টারোসের সমভূমি;
+	}
+
+[the old riverbed]
+	{
+	Bengali=পুরনো নদীখাত;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Bengali=6 x 6, 3 খেলোয়াড়, 32 MB;
+	}
+
+[threesacharm]
+	{
+	Bengali=তিনে বাজিমাত;
+	}
+
+[two castles]
+	{
+	Bengali=দুই রাজদুর্গ;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Bengali=12 x 12, 2 খেলোয়াড়, 32 MB;
+	}
+
+[ulin's folly]
+	{
+	Bengali=উলিনের বোকামি;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Bengali=12 x 10, 3 খেলোয়াড়, 64 MB;
+	}
+
+[varro passage]
+	{
+	Bengali=ভারো গিরিপথ;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Bengali=শুধু কাহিনিসহ মাল্টিপ্লেয়ার;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Bengali=10 x 10, 4 খেলোয়াড়, 32 MB;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Bengali=10 x 10, 4 খেলোয়াড়, 32 MB;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Bengali=10 x 10, 8 খেলোয়াড়, 32 MB;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Bengali=16 x 17, 4 খেলোয়াড়, 32 MB;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Bengali=15 x 13, 6 খেলোয়াড়, 32 MB;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Bengali=11 x 11, 4 খেলোয়াড়, 32 MB;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Bengali=10 x 10, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Bengali=12 x 12, 2-6 খেলোয়াড়, 32 MB;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Bengali=13 x 13, 4 খেলোয়াড়, 64 MB;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Bengali=10 x 10, 2 খেলোয়াড়, 32 MB;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Bengali=15 x 15, 4 খেলোয়াড়, 32 MB;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Bengali=10 x 10, 3 খেলোয়াড়, 32 MB;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Bengali=12 x 12, 2-4 খেলোয়াড়, 64 MB;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Bengali=12 x 12, 4 খেলোয়াড়, 32 MB;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Bengali=15 x 15, 4 খেলোয়াড়, 32 MB;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Bengali=8 x 8, 2 খেলোয়াড়, 32 MB;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Bengali=14 x 14, 2-8 খেলোয়াড়, 16 MB;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Bengali=11 x 11, 6 খেলোয়াড়, 16 MB;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Bengali=20 x 20, 8 খেলোয়াড়, 128 MB;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Bengali=10 x 7, 2-4 খেলোয়াড়, 16 MB;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Bengali=8 x 9, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Bengali=14 x 14, 2-8 খেলোয়াড়, 64 MB;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Bengali=12 x 16, 2-7 খেলোয়াড়, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Bengali=14 x 14, 2-8 খেলোয়াড়, 32 MB;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Bengali=12 x 14, 2-4 খেলোয়াড়, 32 MB;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Bengali=14 x 12, 2-5 খেলোয়াড়, 32 MB;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Bengali=6 x 10, 2 খেলোয়াড়, 32 MB;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Bengali=18 x 4, 2 খেলোয়াড়, 32 MB;
+	}

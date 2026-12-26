@@ -666,3 +666,61 @@ words, used as written here. সেভ, লোড as a verb of a saved game, and
   দৃশ্য, ব্রেইন ল্যাবে পুরো ম্যাপ, ব্রেইন ল্যাবের আঁকা, ব্রেইন ল্যাবের
   এডিটর. Their descriptions are plain present, as the pack's (দেখায় বা
   লুকায়).
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+Bengali words. The voice is fantasy war in the pack's own চলিত form: তুমি and
+the familiar imperative in the briefings (`ধ্বংস করো`, `রক্ষা করো`, `বাঁচিয়ে
+রাখো`), plain sentences in the maps' stories. Water is পানি, as in the rest
+of the pack.
+
+- **Sides:** আরামন, টারোস, ভেরুনা, ঝোন (never জন, which is a person), ক্রিয়ন;
+  দারিয়েন. A side beside a noun takes the genitive (`ভেরুনার বন্দর`). Its
+  people are আরামনীয়, টারোসীয়, ভেরুনীয়, ঝোনীয়, ক্রিয়নীয়.
+- **People:** এলসিন, কিরেন্না, থিরশা, লকেন; ঋষি (the Sage), হেলিগ্রিন, এমেন,
+  জোরেথ, আয়লা, বুরিয়াশ, ডার্নহেস্ট, লাইমার, ডুমা গো, মিরাজি হেকট, সোলান
+  রিক্স. A unit's name leaves the title out, for the 31 bytes; a briefing
+  keeps it (লর্ড, তরুণ লর্ড, ব্যারন).
+- **Gods:** আনু, বেলিয়াল, লির, তামুজ, গারাকায়াস.
+- **Places** are written by their sound: আবিয়াদ, লোথল, শেকেলেশ, জাকুম, এলাম,
+  নার্মার, মহারি, কাওরা, কুভেরা, কালুয়েন, পেরিয়াম, লেন্ড্রা, উলাসেম. An
+  ordinary word beside one is translated (নার্মার বন্দর, উলিনের আঙুল, থেশের
+  হৃদয়). The Kandrans are কান্দ্রান.
+- **Mana:** মানা. Lodestone মানাপাথর, Divine Lodestone দিব্য পাথর, Sacred
+  Stone পবিত্র পাথর, sacred site পবিত্র স্থান.
+- **Making:** সৃষ্টি করা for units and buildings by magic (সৃষ্টি হচ্ছে), ডাকা
+  for soldiers, গড়া for a base or an army. Intangible Mass নিরাকার পিণ্ড.
+- **Monarch** অধিপতি. **Crusades** ক্রুসেড, Darien Crusades দারিয়েনের
+  ক্রুসেড. The Iron Plague লৌহ মহামারি.
+- **The Boneyards** stays; House বংশ, House Creed বংশের আদর্শ, War Room
+  যুদ্ধকক্ষ (the battle room is লড়াইয়ের ঘর), Gathering আসর, Order of Honor
+  সম্মান সংঘ, Council of Terror ত্রাস পরিষদ, Territory এলাকা, page ডাক. Novice,
+  Seasoned, Expert: নবিস, অভিজ্ঞ, ওস্তাদ.
+- **Buildings:** Keep দুর্গ, Stronghold গড়, Citadel কেল্লা, Bastion বুরুজ,
+  Castle রাজদুর্গ, Sea Fort সাগর দুর্গ, Barracks ব্যারাক, Cabal গুপ্তসভা, Abyss
+  অতল গহ্বর, Enclave মঠ, Watch Tower নজরমিনার, Guard Tower রক্ষীমিনার,
+  Floating Tower ভাসা মিনার, Navy Yard and shipyard জাহাজঘাট. Temple is
+  মন্দির; Belial's is কালো মন্দির. A garrison is সেনাছাউনি, an outpost চৌকি,
+  a camp শিবির, a base ঘাঁটি.
+- **Mages and priests:** জাদুকর (আগুন জাদুকর, মনের জাদুকর), জাদু before
+  another trade (জাদু তিরবাজ, জাদু কারিগর), witch ডাইনি; শিষ্য, যাজক, যাজিকা,
+  কালো যাজক, আঁধার যাজক. A builder is কারিগর.
+- **Beasts and their masters:** পশুপালক (Handler), পশু বশকারী (Tamer), পশুর
+  প্রভু (Lord), পশুর সওয়ার (Rider). Roc রক পাখি, Dragon ড্রাগন, Drake ড্রেক,
+  Wisp আলেয়া, Trapdoor Spider ফাঁদ মাকড়, Spirit Wolf ভূত নেকড়ে. A demon is
+  দানব, a giant দৈত্য, a ghoul পিশাচ.
+- **Soldiers and ships:** Archer তিরন্দাজ, Swordsman তলোয়ারবাজ, Musketeer
+  বন্দুকধারী, Grenadier বোমারু, Shock Trooper ঝটিকা সেনা, scout সন্ধানী. A
+  warship is `…তরী`: War Galley রণতরী, Man of War মহারণতরী, Flagship
+  পতাকাতরী, Iron Clad লৌহতরী, Ark মহাতরী; Skiff ডিঙি, Submersible ডুবোজাহাজ.
+- **What a unit leaves:** the genitive and লাশ of a person, a demon or an
+  undead (`তিরন্দাজের লাশ`), মরা before a beast (`মরা নেকড়ে`). Petrified is
+  `পাথর হওয়া`, frozen `জমে যাওয়া`, before the name.
+- **Bytes:** য়, ড় and ঢ় are two code points here, six bytes each, so a unit's
+  name with one of them has room for nine letters and signs, not ten.
+- **A map's size** is `6 x 6, 2-4 খেলোয়াড়, 32 MB`, in the Crusades followed
+  by `, দারিয়েনের ক্রুসেডের ম্যাপ।` and the story.
+- **Results:** Kills নিহত (Total Annihilation's is ধ্বংস: its units are
+  machines), Losses ক্ষয়. The ready mark is তৈরি.
+- **Chapter** অধ্যায়: the large letter is অ and the rest ধ্যায়.
