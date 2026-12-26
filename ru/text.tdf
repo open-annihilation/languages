@@ -193,12 +193,12 @@
 
 [Go]
 	{
-	Russian=Гот.;
+	Russian=OK;
 	}
 
 [_MPGo_]
 	{
-	Russian=Гот.;
+	Russian=OK;
 	}
 
 [LOCALLY_HOSTED_AI]
@@ -333,7 +333,7 @@
 
 [Team]
 	{
-	Russian=Команда;
+	Russian=Ком.;
 	}
 
 [Team 1]
@@ -358,7 +358,7 @@
 
 [_MPTeam_]
 	{
-	Russian=Команда;
+	Russian=Ком.;
 	}
 
 [Terrain is visible at start of game]
@@ -7195,7 +7195,7 @@
 
 [Optional]
 	{
-	Russian=Необязательно;
+	Russian=По желанию;
 	}
 
 [House Description]
@@ -7250,7 +7250,7 @@
 
 [House Name]
 	{
-	Russian=Название дома;
+	Russian=Имя дома;
 	}
 
 [Exit Boneyards]
@@ -7260,7 +7260,7 @@
 
 [Darien Crusades]
 	{
-	Russian=Крестовые походы Дариена;
+	Russian=Походы Дариена;
 	}
 
 [War Room]
@@ -7340,7 +7340,7 @@
 
 [Help on Houses]
 	{
-	Russian=Справка о домах;
+	Russian=Справка: дома;
 	}
 
 [Create a House]
@@ -7425,7 +7425,7 @@
 
 [Map Type:]
 	{
-	Russian=Карта:;
+	Russian=Тип:;
 	}
 
 [Darien History]
@@ -7530,7 +7530,7 @@
 
 [Edit Registration]
 	{
-	Russian=Изменить регистрацию;
+	Russian=Изменить данные;
 	}
 
 [In Game Pages Ok]
@@ -9400,6 +9400,11 @@
 	Russian=10 x 10, игроков: 4, 32 МБ;
 	}
 
+[berms of glyn]
+	{
+	Russian=валы Глина;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Russian=10 x 10, игроков: 4, 32 МБ;
@@ -9500,9 +9505,19 @@
 	Russian=8 x 9, игроков: 2-4, 32 МБ;
 	}
 
+[icy peaks]
+	{
+	Russian=ледяные пики;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Russian=14 x 14, игроков: 2-8, 64 МБ;
+	}
+
+[kingmaker isle]
+	{
+	Russian=остров Вершителя королей;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Russian=12 x 14, игроков: 2-4, 32 МБ;
 	}
 
+[signal pointe]
+	{
+	Russian=Сигнальный мыс;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Russian=14 x 12, игроков: 2-5, 32 МБ;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Russian=18 x 4, игроков: 2, 32 МБ;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Russian=Два игрока;
+	}
+
+[Three Player]
+	{
+	Russian=Три игрока;
+	}
+
+[Clash of Nations]
+	{
+	Russian=Битва народов;
+	}
+
+[Duel]
+	{
+	Russian=Дуэль;
+	}
+
+[Winner Takes All]
+	{
+	Russian=Победитель получает всё;
+	}
+
+[About You ...]
+	{
+	Russian=О вас...;
+	}
+
+[Ladder Standings]
+	{
+	Russian=Места в рейтингах;
+	}
+
+[Your Profile]
+	{
+	Russian=Ваш профиль;
+	}
+
+[Winner Take All]
+	{
+	Russian=Победитель получает всё;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Russian=Нажмите 's' на карте Дариена — не пожалеете!;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Russian=Клавиша '~' на карте Дариена по очереди меняет показанные сведения;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Russian=Надоел звук бегущей строки? Его включает и выключает "+marqueesound";
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Russian=Кто здесь главный? Введите "+sortpeoplebyrank" в окне чата;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Russian=Совет: заглушить игрока можно в меню правой кнопки;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Russian=Совет: быстро шепнуть игроку — "+w <игрок>";
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Russian=Мышь слишком медленная? Для быстрых действий есть CTRL-Enter;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Russian=Совет: чтобы связь была лучше, входите на ближайший сервер;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Russian=Не можете кого-то найти? Воспользуйтесь поиском или вызовом;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Russian=Не усложняйте себе жизнь: есть меню правой кнопки;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Russian=Оттачивайте мастерство в Kingdoms — играйте с завязанными глазами;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Russian=Совет: щёлкните по мне, и будет ещё;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Russian=Не усложняйте себе жизнь: CTRL 1-4 переключают панели;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Russian=Ищите игроков и входите в их игры. Мы вас ждём;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Russian=Как получить новый ранг? Загляните в справку;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Russian=Посмотрите свой профиль. Измените свой профиль. Всё это и многое другое — в новостях и сведениях;
+	}
+
+[Disco is down, but not out]
+	{
+	Russian=Диско повержено, но не сдалось;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Russian=Совет: сначала прыгайте, потом смотрите;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Russian=Не поверите, но собрание можно сменить;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Russian=Все последние вести — в новостях и сведениях;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Russian=Слышали историю про Каменного великана и Золотого дракона? Загляните в справку;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Russian=Поиск обновлений...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Russian=boneyards.hpi: начата проверка (размер файла: 460225);
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Russian=boneyards2.hpi: начата проверка (размер файла: 48535);
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Russian=Jersey.hpi: начата проверка (размер файла: 67469);
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Russian=V2Rocket.hpi: начата проверка (размер файла: 486289);
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Russian=V3Rocket.hpi: начата проверка (размер файла: 2735599);
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Russian=meta.hpi: начата проверка (размер файла: 2105720);
+	}
+
+[Update sequence complete]
+	{
+	Russian=Обновление завершено;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Russian=Добро пожаловать в Boneyards.;
+	}
+
+[Enter your username and]
+	{
+	Russian=Введите имя игрока и пароль;
+	}
+
+[password, or press the]
+	{
+	Russian=или нажмите кнопку;
+	}
+
+[Register button at the]
+	{
+	Russian=«Регистрация» в правом;
+	}
+
+[upper right corner to]
+	{
+	Russian=верхнем углу, чтобы;
+	}
+
+[register.]
+	{
+	Russian=зарегистрироваться.;
+	}
+
+[If this is your first time]
+	{
+	Russian=Если вы здесь впервые,;
+	}
+
+[here, press the Register]
+	{
+	Russian=нажмите «Регистрация»;
+	}
+
+[button at the upper right]
+	{
+	Russian=в правом верхнем углу,;
+	}
+
+[corner to register.]
+	{
+	Russian=чтобы зарегистрироваться.;
+	}
+
+[Searching for a Server]
+	{
+	Russian=Поиск сервера;
+	}
+
+[Server System Found...]
+	{
+	Russian=Серверы найдены...;
+	}
+
+[Requesting Permission]
+	{
+	Russian=Запрос доступа;
+	}
+
+[Permission Granted]
+	{
+	Russian=Доступ разрешён;
+	}
+
+[PERMISSION DENIED]
+	{
+	Russian=В ДОСТУПЕ ОТКАЗАНО;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Russian=Если вы уже зарегистрированы, проверьте имя игрока и пароль.;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Russian=Если нет, нажмите кнопку регистрации.;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Russian=Гостей здесь нет. Учётную запись создаёт «Регистрация».;
+	}
+
+[Type your username and password]
+	{
+	Russian=Введите имя игрока и пароль;
+	}
+
+[Signing in...]
+	{
+	Russian=Вход...;
+	}
+
+[Contacting Central Command]
+	{
+	Russian=Связь с командованием;
+	}
+
+[Contact Established]
+	{
+	Russian=Связь установлена;
+	}
+
+[Verifying Clearance]
+	{
+	Russian=Проверка допуска;
+	}
+
+[Transimision aborted by request.]
+	{
+	Russian=Передача прервана по запросу.;
+	}
+
+[Server Not responding]
+	{
+	Russian=Сервер не отвечает;
+	}
+
+[Try a different server or come back later]
+	{
+	Russian=Попробуйте другой сервер или зайдите позже;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Russian=Личное дело недоступно, вход прерван;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Russian=Не удалось войти в Boneyards, попробуйте позже.;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Russian=Недопустимое имя игрока (подходят латинские буквы, цифры и знак подчёркивания).;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Russian=Это гостевое имя уже занято другим игроком, выберите другое.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Russian=Неверный пароль для этого имени игрока.  Проверьте данные и попробуйте ещё раз.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Russian=Неверный пароль для этого имени игрока.  Проверьте данные и попробуйте ещё раз. Забыли пароль? Сбросьте его на coreprime.net/forgot;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Russian=Кто-то уже вошёл под этим зарегистрированным именем.;
+	}
+
+[The registered username provided was not found.]
+	{
+	Russian=Зарегистрированный игрок с таким именем не найден.;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Russian=Вход для гостей сейчас закрыт.;
+	}
+
+[Please choose another username and try again.]
+	{
+	Russian=Выберите другое имя игрока и попробуйте ещё раз.;
+	}
+
+[Open this page in your browser]
+	{
+	Russian=Откройте эту страницу в браузере;
+	}
+
+[Register here for the]
+	{
+	Russian=Зарегистрируйтесь здесь для;
+	}
+
+[Boneyards. If you've already]
+	{
+	Russian=Boneyards. Если вы уже;
+	}
+
+[registered for TA97 you]
+	{
+	Russian=регистрировались для TA97,;
+	}
+
+[may register with the same]
+	{
+	Russian=подойдут те же имя игрока;
+	}
+
+[username and password.]
+	{
+	Russian=и пароль.;
+	}
+
+[Submitting Registration Request]
+	{
+	Russian=Отправка заявки на регистрацию;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Russian=РЕГИСТРАЦИЯ НА САЙТЕ;
+	}
+
+[Scan the code, or open]
+	{
+	Russian=Отсканируйте код или откройте;
+	}
+
+[the address in a browser]
+	{
+	Russian=этот адрес в браузере;
+	}
+
+[Then log in here]
+	{
+	Russian=Затем войдите здесь;
+	}
+
+[with your new name]
+	{
+	Russian=под своим новым именем;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Russian=КЛЮЧ ДИСКА НЕ НУЖЕН;
+	}
+
+[No proof of ownership is asked]
+	{
+	Russian=Подтверждать покупку игры не требуется;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Russian=КОД ДЛЯ РЕГИСТРАЦИИ;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Russian=Один адрес для всех серверов Core Prime.;
+	}
+
+[IN-GAME FORM]
+	{
+	Russian=ФОРМА В ИГРЕ;
+	}
+
+[Back to login]
+	{
+	Russian=Назад ко входу;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Russian=Пароль передаётся в виде хеша и никогда — открытым текстом.;
+	}
+
+[Ready to enlist.]
+	{
+	Russian=Всё готово к регистрации.;
+	}
+
+[Enter a name.]
+	{
+	Russian=Введите имя.;
+	}
+
+[The passwords do not match.]
+	{
+	Russian=Пароли не совпадают.;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Russian=В пароле не может быть апострофа.;
+	}
+
+[Enter a password.]
+	{
+	Russian=Введите пароль.;
+	}
+
+[Enter an e-mail address.]
+	{
+	Russian=Введите адрес эл. почты.;
+	}
+
+[This server does not take]
+	{
+	Russian=Этот сервер пока не принимает;
+	}
+
+[registrations from the game yet.]
+	{
+	Russian=регистрацию из игры.;
+	}
+
+[Please use the web page.]
+	{
+	Russian=Откройте веб-страницу.;
+	}
+
+[That name is taken.]
+	{
+	Russian=Это имя уже занято.;
+	}
+
+[Please choose another.]
+	{
+	Russian=Выберите другое.;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Russian=Не удалось загрузить Военный зал.;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Russian=Не удалось подключить Военный зал. Закройте другие программы и попробуйте ещё раз.;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Russian=Не удалось запустить Военный зал. Закройте другие программы и попробуйте ещё раз.;
+	}
+
+[An unexpected network]
+	{
+	Russian=Связь с сетью;
+	}
+
+[disconnect has occurred.]
+	{
+	Russian=неожиданно прервалась.;
+	}
+
+[Unable to connect to]
+	{
+	Russian=Не удалось подключиться;
+	}
+
+[login server.]
+	{
+	Russian=к серверу входа.;
+	}
+
+[Boneyards server.]
+	{
+	Russian=к серверу Boneyards.;
+	}
+
+[Please try again later.]
+	{
+	Russian=Попробуйте ещё раз позже.;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Russian=<Добро пожаловать на ОТКРЫТОЕ БЕТА-ТЕСТИРОВАНИЕ Boneyards для TA Kingdoms. Если возникнут трудности, справка — в правом нижнем углу экрана.>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Russian=<Добро пожаловать в Крестовые походы Дариена.>;
+	}
+
+[War Room: {gathering}]
+	{
+	Russian=Военный зал: {gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Russian=<Вы вошли в собрание: {gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Russian=<Не удалось вернуться в собрание. Чат временно отключён>;
+	}
+
+[<Game: {text}>]
+	{
+	Russian=<Игра: {text}>;
+	}
+
+[<Whispered>]
+	{
+	Russian=<Шёпот>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Russian=<Вы шепнули игроку {player}> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Russian=<Вы вызвали игрока {player}> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Russian=<Ответить на вызов>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Russian=<Список игроков упорядочен по имени>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Russian=<Список игроков упорядочен по рангу>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Russian=<Список игроков упорядочен по времени в сети>;
+	}
+
+[No Battles]
+	{
+	Russian=Боёв нет;
+	}
+
+[{count} Battle]
+	{
+	Russian={count} бой;
+	}
+
+[{count} Battles]
+	{
+	Russian=Боёв: {count};
+	}
+
+[View Profile]
+	{
+	Russian=Открыть профиль;
+	}
+
+[Whisper Lock]
+	{
+	Russian=Шептать только ему;
+	}
+
+[Whisper UnLock]
+	{
+	Russian=Шептать не только ему;
+	}
+
+[Mute User]
+	{
+	Russian=Заглушить;
+	}
+
+[Un-Mute User]
+	{
+	Russian=Не глушить;
+	}
+
+[Invite into House]
+	{
+	Russian=Пригласить в дом;
+	}
+
+[View Gathering]
+	{
+	Russian=Показать собрание;
+	}
+
+[Enter Gathering]
+	{
+	Russian=Войти в собрание;
+	}
+
+[Hide Gathering]
+	{
+	Russian=Скрыть собрание;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Russian=Не удалось войти в собрание.;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Russian=Возвращение в прежнее собрание.;
+	}
+
+[Returning to default gathering.]
+	{
+	Russian=Возвращение в основное собрание.;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Russian=В Boneyards сейчас слишком людно.;
+	}
+
+[Please try again, later.]
+	{
+	Russian=Попробуйте ещё раз позже.;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Russian=Перейти на другой сервер в этой сборке нельзя.;
+	}
+
+[The gathering could not be created.]
+	{
+	Russian=Не удалось созвать собрание.;
+	}
+
+[Persistent]
+	{
+	Russian=Постоянное;
+	}
+
+[Debriefing]
+	{
+	Russian=Разбор боя;
+	}
+
+[User Created]
+	{
+	Russian=Созвано игроком;
+	}
+
+[Invalid]
+	{
+	Russian=Недопустимое;
+	}
+
+[Required]
+	{
+	Russian=Нужен;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Russian=Великая битва чести и ужаса — Крестовые походы Дариена — ждёт бойцов. Вперёд!;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Russian=Дома (скоро);
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Russian=Быстрая игра (скоро);
+	}
+
+[Map of Darien]
+	{
+	Russian=Карта Дариена;
+	}
+
+[Entered '{gathering}']
+	{
+	Russian=Вы вошли в собрание «{gathering}»;
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Russian=Не удалось войти в собрание «{gathering}»;
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Russian=Не удалось войти в собрание «{gathering}» — попытка войти в основное;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Russian=Не удалось войти в собрание «{gathering}» — его больше нет;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Russian=Не удалось войти в чат этой области. Попробуйте другую.;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Russian=Не удалось созвать новое собрание;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Russian=Шёпот одному игроку отключён;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Russian=Шёпот только игроку {player} включён;
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Russian=Не удалось шепнуть — сообщение не отправлено;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Russian=<<<< Список команд >>>>>;
+	}
+
+[Show this list:]
+	{
+	Russian=Показать этот список:;
+	}
+
+[Whisper msg to user:]
+	{
+	Russian=Шепнуть игроку:;
+	}
+
+[Lock whisper on user:]
+	{
+	Russian=Шептать только игроку:;
+	}
+
+[Clear whisper lock:]
+	{
+	Russian=Отменить шёпот одному:;
+	}
+
+[Page msg to user:]
+	{
+	Russian=Вызвать игрока:;
+	}
+
+[Muzzle user:]
+	{
+	Russian=Заглушить игрока:;
+	}
+
+[Stop muzzling user:]
+	{
+	Russian=Не глушить игрока:;
+	}
+
+[Locate user:]
+	{
+	Russian=Найти игрока:;
+	}
+
+[Create frequency:]
+	{
+	Russian=Созвать собрание:;
+	}
+
+[Create private frequency:]
+	{
+	Russian=Созвать закрытое собрание:;
+	}
+
+[Go to frequency:]
+	{
+	Russian=Перейти в собрание:;
+	}
+
+[Usage:]
+	{
+	Russian=Как вводить:;
+	}
+
+[User name too long]
+	{
+	Russian=Имя игрока слишком длинное;
+	}
+
+[Room name too long]
+	{
+	Russian=Название собрания слишком длинное;
+	}
+
+[Room password too long]
+	{
+	Russian=Пароль собрания слишком длинный;
+	}
+
+[Room description too long]
+	{
+	Russian=Описание собрания слишком длинное;
+	}
+
+[Room creation failed]
+	{
+	Russian=Не удалось созвать собрание;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Russian=В этом собрании нет игрока {player}.;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Russian=В этой области нет собрания «{gathering}».;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Russian=Для входа в собрание «{gathering}» нужен пароль.;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Russian=Вы уже в собрании «{gathering}»;
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Russian=Вы уже входите в собрание «{gathering}»;
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Russian=Это доступно только зарегистрированным игрокам.;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Russian=Зарегистрироваться можно в окне регистрации.;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Russian=Игрок {player} сейчас не в сети.;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Russian=Игрок {player} сейчас в чате: область {area}, собрание {gathering}.;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Russian=Игрок {player} сейчас просматривает бои: область {area}.;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Russian=Игрок {player} сейчас в бою {game}: область {area}.;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Russian=Игрок {player} сейчас на сервере {server}.;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Russian=Игрока {player} не существует.  Проверьте имя и попробуйте ещё раз.;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Russian=Игрок {player} сейчас просматривает карту, новости, справку, рейтинги или разведданные.;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Russian=Сбой системы поиска.  Попробуйте ещё раз позже.;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Russian=Чтобы искать игроков и игры, нажмите кнопку поиска прямо под этой строкой.;
+	}
+
+[Right click for quick access.]
+	{
+	Russian=Быстрый доступ — правой кнопкой.;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Russian=Не удалось найти игрока: {player}.;
+	}
+
+[Unable to find game: {game}.]
+	{
+	Russian=Не удалось найти игру: {game}.;
+	}
+
+[This person is chatting.]
+	{
+	Russian=Этот игрок в чате.;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Russian=Этот игрок в Крестовых походах Дариена.;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Russian=Этот игрок в Крестовых походах Дариена и ведёт бой.;
+	}
+
+[This person is engaged in battle.]
+	{
+	Russian=Этот игрок ведёт бой.;
+	}
+
+[This person is logged in on another server:]
+	{
+	Russian=Этот игрок вошёл на другой сервер:;
+	}
+
+[This person is reading news or help.]
+	{
+	Russian=Этот игрок читает новости или справку.;
+	}
+
+[This person does not exist.]
+	{
+	Russian=Такого игрока не существует.;
+	}
+
+[This person could not be found.]
+	{
+	Russian=Этого игрока найти не удалось.;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Russian=Это бой Крестовых походов Дариена.;
+	}
+
+[Area: {area}]
+	{
+	Russian=Область: {area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Russian=Собрание: {gathering};
+	}
+
+[Go to]
+	{
+	Russian=Перейти;
+	}
+
+[Go to Server]
+	{
+	Russian=Перейти на сервер;
+	}
+
+[Page]
+	{
+	Russian=Вызвать;
+	}
+
+[Page Person]
+	{
+	Russian=Вызвать игрока;
+	}
+
+[Find Battle]
+	{
+	Russian=Найти бой;
+	}
+
+[View Battle]
+	{
+	Russian=Показать бой;
+	}
+
+[Join Battle]
+	{
+	Russian=Войти в бой;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Russian=Для забавы;
+	}
+
+[Crusades Units Testing]
+	{
+	Russian=Проба юнитов Крестовых походов;
+	}
+
+[Revised Balance]
+	{
+	Russian=Новый баланс;
+	}
+
+[Creon Game]
+	{
+	Russian=Игра с Креоном;
+	}
+
+[Unknown]
+	{
+	Russian=Неизвестно;
+	}
+
+[DeathMatch]
+	{
+	Russian=Дезматч;
+	}
+
+[Game Time: Not Available]
+	{
+	Russian=Время игры: нет данных;
+	}
+
+[{count} Minutes]
+	{
+	Russian={count} мин;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Russian=Игра, прежде известная как «{game}», исчезла;
+	}
+
+[User already in game]
+	{
+	Russian=Игрок уже в игре;
+	}
+
+[Wrong password for game]
+	{
+	Russian=Неверный пароль игры;
+	}
+
+[Game is full]
+	{
+	Russian=Игра заполнена;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Russian=Вы не можете войти в этот бой. Бои Ужаса с Ужасом и Чести с Честью запрещены.;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Russian=Вы не можете войти в эту игру. В ней уже слишком много крестоносцев вашего лагеря.;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Russian=ВНУТРЕННЯЯ ОШИБКА:  игрок этого вида не может начать такую игру или войти в неё в этой области боёв;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Russian=ВНУТРЕННЯЯ ОШИБКА:  неверный номер области, или игрок не в той области;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Russian=ВНУТРЕННЯЯ ОШИБКА:  не удалось создать сведения об игре или добавить их в список игр;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Russian=ВНУТРЕННЯЯ ОШИБКА:  некоторые параметры игрока не подходят к выбранному виду игры;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Russian=ВНУТРЕННЯЯ ОШИБКА:  неизвестный сбой;
+	}
+
+[Favourite map]
+	{
+	Russian=Любимая карта;
+	}
+
+[Any side]
+	{
+	Russian=Любая сторона;
+	}
+
+[Any map]
+	{
+	Russian=Любая карта;
+	}
+
+[Stop searching]
+	{
+	Russian=Прекратить поиск;
+	}
+
+[Searching for a battle...]
+	{
+	Russian=Поиск боя...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Russian=Быстрая игра недоступна для этой учётной записи.;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Russian=Такой бой в этой области не разрешён.;
+	}
+
+[You are already in a battle.]
+	{
+	Russian=Вы уже в бою.;
+	}
+
+[That battle has filled.]
+	{
+	Russian=В этом бою больше нет мест.;
+	}
+
+[That battle was abandoned.]
+	{
+	Russian=Этот бой отменён.;
+	}
+
+[The queue dropped this search.]
+	{
+	Russian=Поиск выпал из очереди.;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Russian=С такими настройками встать в очередь нельзя.;
+	}
+
+[The search could not be started.]
+	{
+	Russian=Не удалось начать поиск.;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Russian=Обзор;
+	}
+
+[Achievements]
+	{
+	Russian=Достижения;
+	}
+
+[Page Member]
+	{
+	Russian=Вызвать члена дома;
+	}
+
+[Set Champion]
+	{
+	Russian=Назначить защитником;
+	}
+
+[Boot Member]
+	{
+	Russian=Изгнать;
+	}
+
+[Pledge Fealty]
+	{
+	Russian=Принести присягу;
+	}
+
+[Set Leader]
+	{
+	Russian=Назначить главой;
+	}
+
+[Reject User]
+	{
+	Russian=Отклонить;
+	}
+
+[Leave House]
+	{
+	Russian=Покинуть дом;
+	}
+
+[Boot User: {player}?]
+	{
+	Russian=Изгнать игрока {player}?;
+	}
+
+[Make {player} the house champion?]
+	{
+	Russian=Сделать игрока {player} защитником дома?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Russian=Сделать игрока {player} главой вашего дома? Вы останетесь его членом.;
+	}
+
+[Reject {player} from your house?]
+	{
+	Russian=Не принимать игрока {player} в ваш дом?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Russian=Отказать всем, кто ждёт приёма в ваш дом?;
+	}
+
+[Invite {player} into your House?]
+	{
+	Russian=Пригласить игрока {player} в ваш дом?;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Russian=Вы получите известие, когда игрок {player} примет или отклонит приглашение.;
+	}
+
+[Leave the house {house}?]
+	{
+	Russian=Покинуть дом {house}?;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Russian=Его главой станет защитник дома.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Russian=Его главой станет тот, кто вступил первым.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Russian=Кроме вас, в доме никого нет, поэтому он будет распущен.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Russian=Вас приглашают вступить в дом {house}.;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Russian=Если вы создадите свой дом, приглашение потеряет силу.;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Russian=Игрок {player} удостоен чести быть защитником дома.;
+	}
+
+[Your answer:]
+	{
+	Russian=Ваш ответ:;
+	}
+
+[Join the House]
+	{
+	Russian=Вступить в дом;
+	}
+
+[Decline]
+	{
+	Russian=Отказаться;
+	}
+
+[Answer Later]
+	{
+	Russian=Ответить позже;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Russian=Вы ждёте приёма в дом. Вы можете создать свой дом, но тогда заявка на приём будет отменена.;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Russian=Вы ждёте приёма в дом. Чтобы создать свой дом, нужен ранг не ниже 4.;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Russian=Вступить в дом можно по приглашению его члена. Вы можете создать свой дом.;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Russian=Вступить в дом можно по приглашению его члена. Чтобы создать дом, нужен ранг не ниже 4.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Russian=Сейчас вступить в этот дом нельзя. Возможно, приглашение уже недействительно.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Russian=Сейчас отклонить это приглашение нельзя. Возможно, оно уже недействительно.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Russian=Сейчас покинуть дом нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Russian=Сейчас назначить главу дома нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Russian=Сейчас назначить защитника дома нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Russian=Сейчас отклонить этого игрока нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Russian=Сейчас принести присягу нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Russian=Сейчас изгнать игрока нельзя. Не беда — это можно сделать и позже.;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Russian=Сейчас предложить этого игрока нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Russian=Не удалось записать данные члена дома. Попробуйте ещё раз позже.;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Russian=Выбранный герб уже занят. Выберите другой.;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Russian=Это название дома уже занято, выберите другое.;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Russian=Название дома и герб уже заняты. Выберите другие.;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Russian=Не удалось создать дом. Попробуйте ещё раз позже.;
+	}
+
+[Could not find a valid default house]
+	{
+	Russian=Не удалось найти подходящий дом по умолчанию;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Russian=Внимание: не удалось записать сведения о доме. Попробуйте ещё раз позже.;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Russian=Вызвать весь дом в этой сборке нельзя.;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Russian=Вызвать члена дома в этой сборке нельзя.;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Russian=Игрока «{player}» нет в этом рейтинге.;
+	}
+
+[{player}'s Profile]
+	{
+	Russian=Профиль игрока {player};
+	}
+
+[Edit Profile]
+	{
+	Russian=Изменить профиль;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Russian=Лагерь изменён.;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Russian=Не удалось сменить лагерь.;
+	}
+
+[Profile updated successfully.]
+	{
+	Russian=Профиль обновлён.;
+	}
+
+[Profile could not be updated.]
+	{
+	Russian=Не удалось обновить профиль.;
+	}
+
+[Registration updated successfully.]
+	{
+	Russian=Регистрация обновлена.;
+	}
+
+[Registration could not be updated.]
+	{
+	Russian=Не удалось обновить регистрацию.;
+	}
+
+[Try again later.]
+	{
+	Russian=Попробуйте ещё раз позже.;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Russian=Смена лагеря будет стоить вам ранга. Чтобы продолжить, нажмите «OK».;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Russian=Вы состоите в доме. Пока вы его член, сменить лагерь нельзя. Чтобы покинуть дом, нажмите «OK».;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Russian=Вы собираетесь покинуть свой дом. Чтобы подтвердить, нажмите «OK».;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Russian=Поздравляем, вы добрались сюда. Но эта часть, увы, ещё не готова. Не расстраивайтесь, поговорите с Джеффом — он угостит вас кофе;
+	}
+
+[Search News]
+	{
+	Russian=Искать в новостях;
+	}
+
+[Search Ladders]
+	{
+	Russian=Искать в рейтингах;
+	}
+
+[Help Keyword]
+	{
+	Russian=Слово в справке;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Russian=Загрузка оглавления.;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Russian=Загрузка оглавления из Интернета.;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Russian=Не удалось загрузить оглавление.;
+	}
+
+[The page could not be loaded.]
+	{
+	Russian=Не удалось загрузить страницу.;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Russian=Чтобы узнать о доме больше, выберите его в списке.;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Russian=Сузить поиск поможет кнопка фильтра.;
+	}
+
+[You must enter a ladder name]
+	{
+	Russian=Нужно ввести название рейтинга;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Russian=Не удалось найти слово: {word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Russian=Со времени вашего визита;
+	}
+
+[begun anew since your last]
+	{
+	Russian=Крестовые походы Дариена;
+	}
+
+[visit. Click this button to]
+	{
+	Russian=начались заново. Щёлкните;
+	}
+
+[see what you missed.]
+	{
+	Russian=здесь, чтобы узнать больше.;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Russian=Это спорная территория. Только здесь и;
+	}
+
+[only place where battles may be fought.]
+	{
+	Russian=можно вести бои. Ваши победы и поражения;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Russian=решают, кому достанется эта земля.;
+	}
+
+[control of this land. Right click on the]
+	{
+	Russian=Чтобы сразиться за неё, щёлкните по ней;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Russian=правой кнопкой. Клавиша ~ по очереди;
+	}
+
+[cycle through additional information]
+	{
+	Russian=показывает дополнительные сведения;
+	}
+
+[about the territories.]
+	{
+	Russian=о территориях.;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Russian=Эту территорию сейчас не оспаривают,;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Russian=сегодня сражаться здесь нельзя. Зелёные;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Russian=и синие земли держит Орден Чести,;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Russian=коричневые и бежевые —;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Russian=Совет Ужаса.;
+	}
+
+[This gives additional information about the contested]
+	{
+	Russian=Это дополнительные сведения о выбранной спорной;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Russian=территории. Шкала внизу показывает, насколько она;
+	}
+
+[measures how close the territory is from being]
+	{
+	Russian=близка к захвату: её займёт Честь (зелёный цвет);
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Russian=или Ужас (коричневый цвет).;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Russian=Крестовые походы в этой сборке недоступны.;
+	}
+
+[Land]
+	{
+	Russian=Суша;
+	}
+
+[Coastal]
+	{
+	Russian=Побережье;
+	}
+
+[Enter Territory]
+	{
+	Russian=На территорию;
+	}
+
+[Details]
+	{
+	Russian=Подробнее;
+	}
+
+[Go to Battles]
+	{
+	Russian=К боям;
+	}
+
+[Contested]
+	{
+	Russian=Спорная;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Russian=Перевес: {side} ( {lead} / {all} );
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Russian=Идёт спор: {days} д {hours} ч {minutes} мин;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Russian={days} д {hours} ч {minutes} мин;
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Russian=Теперь здесь правит {side}: {territory}. Высшие почести в этом краю — у игрока {holder}.;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Russian=Война окончена — Честь победила.;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Russian=Война окончена — Ужас победил.;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Russian=Не удалось войти в Крестовые походы Дариена. Зайдите позже;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Russian=Не удалось выйти из Крестовых походов. Попробуйте ещё раз позже;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Russian=Внимание: при входе в Крестовые походы оказалось, что вы уже вошли;
+	}
+
+[Peace]
+	{
+	Russian=Мир;
+	}
+
+[Not Today]
+	{
+	Russian=Не сегодня;
+	}
+
+[Not in Darien]
+	{
+	Russian=Не в Дариене;
+	}
+
+[Darien]
+	{
+	Russian=Дариен;
+	}
+
+[Darien is at War]
+	{
+	Russian=Дариен охвачен войной;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Russian=Рубежи проведены;
+	}
+
+[Sir, News from the East...]
+	{
+	Russian=Сир, вести с востока...;
+	}
+
+[The Dead Walk]
+	{
+	Russian=Мертвецы идут;
+	}
+
+[My Lord, they are Coming]
+	{
+	Russian=Милорд, они приближаются;
+	}
+
+[They are Here]
+	{
+	Russian=Они здесь;
+	}
+
+[The end will come...]
+	{
+	Russian=Конец настанет...;
+	}
+
+[Choose your side wisely]
+	{
+	Russian=Выбирайте сторону с умом;
+	}
+
+[Welcome to the]
+	{
+	Russian=Вас ждут;
+	}
+
+[Silence]
+	{
+	Russian=Тишина;
+	}
+
+[The War is Over]
+	{
+	Russian=Война окончена;
+	}
+
+[The Order of Honor]
+	{
+	Russian=Орден Чести;
+	}
+
+[Lies in Ruins!]
+	{
+	Russian=Повержен в прах!;
+	}
+
+[The Council of Terror]
+	{
+	Russian=Совет Ужаса;
+	}
+
+[Reigns Supreme]
+	{
+	Russian=Правит безраздельно;
+	}
+
+[Has been Crushed!]
+	{
+	Russian=Сокрушён!;
+	}
+
+[Downloading {file}...]
+	{
+	Russian=Скачивание: {file}...;
+	}
+
+[No replay is available for this war.]
+	{
+	Russian=Для этой войны нет повтора.;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Russian=Ошибка HTTP: попробуйте ещё раз позже;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Russian=Рабочий стол;
+	}
+
+[Custom]
+	{
+	Russian=Свой;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Russian=Бесплатная игра в Boneyards через Интернет. Думаете, вы сильны? Докажите.;
+	}
+
+[A game is already open.]
+	{
+	Russian=Игра уже открыта.;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Russian=Не удалось объявить об игре Kingdoms.;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Russian=Не удалось запросить карту у хоста.;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Russian=Не удалось закрыть игру Kingdoms для новых игроков.;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Russian=Не удалось подтвердить настройки гостя.;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Russian=Не удалось присоединиться к игре Kingdoms.;
+	}
+
+[Could not open the network connection.]
+	{
+	Russian=Не удалось открыть сетевое подключение.;
+	}
+
+[Could not register the local player.]
+	{
+	Russian=Не удалось зарегистрировать игрока на этом компьютере.;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Russian=Не удалось определить адрес этого компьютера или хоста.;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Russian=Не удалось выполнить поиск игр Kingdoms.;
+	}
+
+[Could not send the changed setting.]
+	{
+	Russian=Не удалось отправить изменённую настройку.;
+	}
+
+[Could not send the chat line.]
+	{
+	Russian=Не удалось отправить строку чата.;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Russian=Не удалось отправить проверку файлов игры гостя.;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Russian=Не удалось отправить настройки гостя.;
+	}
+
+[Could not send the mission settings.]
+	{
+	Russian=Не удалось отправить настройки миссии.;
+	}
+
+[Could not send the player's settings.]
+	{
+	Russian=Не удалось отправить настройки игрока.;
+	}
+
+[Could not send the selected colour.]
+	{
+	Russian=Не удалось отправить выбранный цвет.;
+	}
+
+[Could not send the selected map.]
+	{
+	Russian=Не удалось отправить выбранную карту.;
+	}
+
+[Could not send the selected side.]
+	{
+	Russian=Не удалось отправить выбранную сторону.;
+	}
+
+[Could not send the selected team.]
+	{
+	Russian=Не удалось отправить выбранную команду.;
+	}
+
+[Could not send the unit limit.]
+	{
+	Russian=Не удалось отправить лимит юнитов.;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Russian=Не удалось отправить данные юнитов этого компьютера.;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Russian=Не удалось сообщить игрокам, кто исключён из лобби.;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Russian=Не удалось обменяться названиями выбранных юнитов.;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Russian=Не удалось обменяться данными юнитов.;
+	}
+
+[Invalid network unit name.]
+	{
+	Russian=Недопустимое название юнита в сети.;
+	}
+
+[Invalid team selection.]
+	{
+	Russian=Недопустимый выбор команды.;
+	}
+
+[Missing starting commander.]
+	{
+	Russian=Нет начального монарха.;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Russian=Для этой миссии нет каталога юнитов.;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Russian=Менять настройки до начала игры может только хост.;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Russian=Выбирать карту до начала игры может только хост.;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Russian=Задавать лимит юнитов до начала игры может только хост.;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Russian=Менять готовность может только гость, занявший место.;
+	}
+
+[The battle room was not kept.]
+	{
+	Russian=Лобби не сохранилось.;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Russian=Пароль игры длиннее 15 символов.;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Russian=Хосту не удалось начать запущенный бой.;
+	}
+
+[The host did not send the map.]
+	{
+	Russian=Хост не отправил карту.;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Russian=У хоста оригинальная игра, она не поддерживает профили модов.;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Russian=Хост исключил этого игрока из лобби.;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Russian=Хост начал игру раньше, чем пришли его мод, профиль и мутаторы.;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Russian=Список мутаторов хоста пришёл не полностью.;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Russian=Не удалось отправить последние данные загрузки.;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Russian=Название карты в параметрах запуска слишком длинное для лобби.;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Russian=Имена в параметрах запуска слишком длинные для лобби.;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Russian=Пароль в параметрах запуска слишком длинный для лобби.;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Russian=Правила из параметров запуска пришли, когда лобби уже было открыто.;
+	}
+
+[The network match did not finish loading.]
+	{
+	Russian=Сетевой бой не загрузился до конца.;
+	}
+
+[The network mission is not selected.]
+	{
+	Russian=Сетевая миссия не выбрана.;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Russian=Другой игрок Kingdoms не начал загрузку.;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Russian=У другого игрока оригинальная игра, она не поддерживает профили модов.;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Russian=У другого игрока оригинальная игра, она не поддерживает мутаторы.;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Russian=Не удалось разместить монарха другого игрока.;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Russian=Имя игрока длиннее 12 символов.;
+	}
+
+[The players selected different unit files.]
+	{
+	Russian=Игроки выбрали разные файлы юнитов.;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Russian=Запись будет названа по дате, времени и карте.;
+	}
+
+[The recording will be named {name}.]
+	{
+	Russian=Название записи: {name}.;
+	}
+
+[The room has no such setting.]
+	{
+	Russian=В лобби нет такой настройки.;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Russian=Выбранная карта недоступна в этом лобби.;
+	}
+
+[There is no chat line to send.]
+	{
+	Russian=Нет строки чата для отправки.;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Russian=В лобби нет другого игрока.;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Russian=Эта игра записывается, название: {name}.;
+	}
+
+[This game is not being recorded.]
+	{
+	Russian=Эта игра не записывается.;
+	}
+
+[This installation has no online battle room.]
+	{
+	Russian=В этой установке нет сетевого лобби.;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Russian=Не удалось отправить мод, профиль или мутаторы этого компьютера.;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Russian=Истекло время ожидания карты хоста.;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Russian=Истекло время ожидания другого игрока Kingdoms.;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Russian=Истекло время ожидания данных юнитов другого игрока.;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Russian=Истекло время ожидания каталога юнитов другого игрока.;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Russian=N;
 	}

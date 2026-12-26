@@ -668,9 +668,10 @@ stories, ё always written.
 - **Beasts and their masters:** Зверовод (Handler), Укротитель (Tamer),
   Владыка зверей (Lord), Наездник (Rider); Рух, Дрейк, Огонёк (Wisp),
   Паук-засадник, Волк-призрак.
-- **Unit names** have the first letter alone in capitals and at most 31 bytes:
-  fifteen letters and a space. Воз с бутылью is short for that reason, and
-  the briefings call it воз too.
+- **Unit names** have the first letter alone in capitals and are drawn whole.
+  Engines before the commit 0e305f28ee keep 31 bytes, fifteen letters and a
+  space: Воз с бутылью is short for that reason, and the briefings call it
+  воз too.
 - **What a unit leaves:** труп of a person or a demon, туша of a beast, each
   with the genitive; Окаменевший and Замёрзший agree with the unit's gender
   (Окаменевшая гарпия).
@@ -678,3 +679,44 @@ stories, ё always written.
   `, карта Крестовых походов Дариена.` and the story.
 - **Results:** Kills Убито (Total Annihilation's is Уничтожено: its units are
   machines), Losses Потери. A seat's Empty is Пусто, Blocked Закрыто.
+- **Short captions**, where the box is narrow: `OK` for Go, Ком. for Team in
+  the battle room (as Ком. 1), Походы Дариена for Darien Crusades standing
+  alone, Имя дома, По желанию (Optional), Справка: дома, Изменить данные (Edit
+  Registration). In a sentence the words stay Крестовые походы Дариена,
+  название дома, регистрация. "Map:" is Карта:, "Map Type:" is Тип: (Суша,
+  Побережье).
+
+### The War Room and network games
+
+- A player's name follows игрок: Игрок {player} сейчас в чате. A count takes
+  the colon: Боёв: {count}.
+- **Whisper** шёпот, шепнуть; whisper lock (whispers go to one player alone)
+  шептать только ему. **Mute, muzzle** заглушить. **Page** вызвать. Locator
+  поиск.
+- **Frequency** and **room**, which the English kept from Total Annihilation's
+  chat, are both собрание; **planet** is область. A gathering is созвано, not
+  создано.
+- **Affiliation, allegiance** (Honor or Terror) лагерь. Сторона is Арамон and
+  the others. Crusader крестоносец.
+- **House:** leader глава, champion защитник, pledge fealty принести присягу,
+  boot изгнать, reject отклонить, crest герб. Rank ранг.
+- **Types of battle:** For Fun Для забавы, Duel Дуэль, Winner Takes All
+  Победитель получает всё, Clash of Nations Битва народов, Deathmatch Дезматч.
+- **Territory:** contested спорная, momentum перевес. One battle is бой; the
+  Battles panel stays Битвы.
+- The commander of a network message is монарх.
+
+## Two games
+
+- Both games in one window: Перейти в {game} (switch to), Сменить игру (switch
+  games). Kingdoms alone is feminine, as Total Annihilation is: установленная
+  Kingdoms. The Iron Plague as a part of the installation is Железная чума,
+  as a product beside Kingdoms The Iron Plague.
+- **Graphics pack** графический набор, after набор карт. **Shader** шейдер.
+- «Старый 3D» is gone: «Полный 3D» draws what it drew.
+- **Hardware cursor** аппаратный указатель; Kingdoms' own caption is Аппарат.
+  курсор. **Left-click orders** Приказы левой кнопкой, after Kingdoms' Приказы
+  правой кнопкой.
+- **Restore defaults** По умолчанию, as RESTORE DEFAULTS is ПО УМОЛЧАНИЮ; the
+  key editor's Restore Defaults is Сбросить.
+- The check that a person is there: Проверка, что вы не робот.

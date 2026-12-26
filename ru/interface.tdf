@@ -18928,7 +18928,7 @@
 
 [Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
 	{
-	ru=Играет в улучшенном режиме, ревизия {revision}, в схватках, кампаниях и лобби, которые ты ведёшь. Со следующей игры.;
+	ru=Играет в улучшенном режиме, ревизия {revision}, в схватках, кампаниях и лобби, которые вы ведёте. Со следующей игры.;
 	}
 
 // Graphics.
@@ -19046,7 +19046,7 @@
 
 [Confirm your email address first: check your inbox for the Core Prime email.]
 	{
-	ru=Сначала подтверди адрес электронной почты: проверь входящие, там письмо от Core Prime.;
+	ru=Сначала подтвердите адрес электронной почты: проверьте входящие, там письмо от Core Prime.;
 	}
 
 // User Interface's Show Play Any Game.
@@ -20347,4 +20347,2403 @@
 [will be rejected in %d seconds]
 	{
 	ru=будет исключён через %d с;
+	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	ru=По умолчанию;
+	}
+
+[More maps…]
+	{
+	ru=Ещё карты…;
+	}
+
+[Sound]
+	{
+	ru=Звук;
+	}
+
+[Left-click orders]
+	{
+	ru=Приказы левой кнопкой;
+	}
+
+[Open Annihilation settings]
+	{
+	ru=Настройки Open Annihilation;
+	}
+
+// The settings and the Library's games in Kingdoms.
+
+[Atlas of Darien]
+	{
+	ru=Атлас Дариена;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	ru=Обе игры, а также моды, карты и другие дополнения, которые вы к ним добавляете.;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	ru=Чтобы играть в обе игры, выберите папку, где находится Total Annihilation.;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	ru=Доступны Креон, кампания «Железная чума» и её карты.;
+	}
+
+[Iron Plague]
+	{
+	ru=Железная чума;
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	ru=Kingdoms закроется. Total Annihilation откроется в главном меню. У каждой игры остаются свои настройки, сохранённые игры и записи.;
+	}
+
+[Kingdoms folder]
+	{
+	ru=Папка Kingdoms;
+	}
+
+[Kingdoms key bindings]
+	{
+	ru=Клавиши Kingdoms;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	ru=Собственная таблица клавиш Kingdoms, которая назначает клавиши приказам и меню.;
+	}
+
+[Locate…]
+	{
+	ru=Указать…;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	ru=Заблокировано во время игры. Сменить игру можно в главном меню.;
+	}
+
+[Mods folder]
+	{
+	ru=Папка модов;
+	}
+
+[Not installed]
+	{
+	ru=Не установлено;
+	}
+
+[Not set up]
+	{
+	ru=Не настроено;
+	}
+
+[Play Total Annihilation]
+	{
+	ru=Играть в Total Annihilation;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	ru=Играть с другой копией Total Annihilation.;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	ru=Играть с другой копией игры. Kingdoms запустится заново из выбранной папки.;
+	}
+
+[Recordings]
+	{
+	ru=Записи;
+	}
+
+[Set up…]
+	{
+	ru=Настроить…;
+	}
+
+[Speech]
+	{
+	ru=Речь;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	ru=В этой папке TA: Kingdoms нет дополнения «Железная чума». Креон, кампания «Железная чума» и её карты недоступны, и нельзя присоединиться к играм, где разрешён Креон.;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	ru=Моды Kingdoms из этой папки — варианты в пункте «Правила».;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	ru=Собственные страницы игры о Дариене, его королевствах и краях.;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	ru=Собственные правила игры, как в версии 4.0BB.;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	ru=Язык, на котором говорит ваша копия игры.;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	ru=Язык, на котором говорит ваша копия игры. Чего в ней нет, то на английском.;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	ru=Для этого запуска папка игры задана заранее. Чтобы выбрать другую, запустите Open Annihilation с её собственного значка.;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	ru=Чтобы настроить её, выйдите в главное меню и выберите папку игры в настройках.;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	ru=Чтобы настроить её, запустите Open Annihilation с её собственного значка и выберите папку игры здесь.;
+	}
+
+[Total Annihilation folder]
+	{
+	ru=Папка Total Annihilation;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	ru=Total Annihilation: Kingdoms;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	ru=Ваши сетевые игры, записанные для повторного просмотра.;
+	}
+
+// The first start: choosing, copying and checking the games.
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	ru=Случайное число, которое создаётся, когда вы впервые что-то скачиваете. У каждого сайта, с которого вы скачиваете, оно своё и отправляется только при скачивании с него. Отключите его в настройках, и OA его забудет, а скачивание с этого сайта прекратится.;
+	}
+
+[Add another…]
+	{
+	ru=Добавить ещё…;
+	}
+
+[Application]
+	{
+	ru=Приложение;
+	}
+
+[Choose Your Games]
+	{
+	ru=Выберите игры;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	ru=Выберите диск, установщик или папку, откуда копировать.;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	ru=Выберите папку, в которую установлена игра.;
+	}
+
+[Choose where to copy from…]
+	{
+	ru=Выбрать, откуда копировать…;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	ru=Копии сохраняются в папке Документы › Open Annihilation · всего {size};
+	}
+
+[Copy from a disc or installer]
+	{
+	ru=Скопировать с диска или из установщика;
+	}
+
+[Copy the games]
+	{
+	ru=Скопировать игры;
+	}
+
+[Copying {name}]
+	{
+	ru=Копирование: {name};
+	}
+
+[Demo installer]
+	{
+	ru=Установщик демоверсии;
+	}
+
+[Disk image]
+	{
+	ru=Образ диска;
+	}
+
+[Downloads and updates]
+	{
+	ru=Загрузки и обновления;
+	}
+
+[Every file was checked.]
+	{
+	ru=Проверены все файлы.;
+	}
+
+[Folder]
+	{
+	ru=Папка;
+	}
+
+[GOG installer]
+	{
+	ru=Установщик GOG;
+	}
+
+[Game {n} of {count}]
+	{
+	ru=Игра {n} из {count};
+	}
+
+[Installer]
+	{
+	ru=Установщик;
+	}
+
+[Library › Games can set it up later.]
+	{
+	ru=Это можно настроить позже: Библиотека › Игры.;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	ru=OA сама проверяет обновления, и вы можете скачивать с Core Prime.;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	ru=OA проверяет обновления при запуске и при открытии Библиотеки.;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	ru=OA не проверяет обновления, а скачивание с Core Prime отключено. Их можно включить в настройках.;
+	}
+
+[Opening {place}…]
+	{
+	ru=Открытие: {place}…;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	ru=Другие языки скачиваются с Core Prime.;
+	}
+
+[Play the demo]
+	{
+	ru=Играть в демоверсию;
+	}
+
+[Plays from {folder}]
+	{
+	ru=Игра запускается из {folder};
+	}
+
+[Press Locate… to find {game}.]
+	{
+	ru=Нажмите «Указать…», чтобы найти {game}.;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	ru=Нажмите «Играть в демоверсию», чтобы получить демоверсию {game}.;
+	}
+
+[Press {button} to find {game}.]
+	{
+	ru=Нажмите «{button}», чтобы найти {game}.;
+	}
+
+[Reading the list of languages…]
+	{
+	ru=Чтение списка языков…;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	ru=Здесь можно сменить игру, а также получать, обновлять и переключать моды, наборы карт и языки. Число показывает, сколько пакетов вы добавили, не считая дополнений, скопированных вместе с игрой.;
+	}
+
+[THE GAMES]
+	{
+	ru=ИГРЫ;
+	}
+
+[The copy is starting.]
+	{
+	ru=Копирование начинается.;
+	}
+
+[The demo is ready to play.]
+	{
+	ru=Демоверсия готова к игре.;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	ru=Первое скачивание создаёт случайный ID установки — о нём рассказывается на одном из следующих шагов.;
+	}
+
+[Tick a game to go on.]
+	{
+	ru=Чтобы продолжить, отметьте игру.;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	ru=Отметьте игры, которые нужно настроить. Остальные можно добавить позже.;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	ru=В папку Games and Expansions в папке Документы › Open Annihilation;
+	}
+
+[Total Annihilation is ready]
+	{
+	ru=Total Annihilation готова;
+	}
+
+[Wait for the check of the copy.]
+	{
+	ru=Дождитесь проверки копии.;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	ru=Дождитесь, пока скачается демоверсия {game}.;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	ru=Дождитесь, пока скачается язык, или отмените скачивание.;
+	}
+
+[{game} is next.]
+	{
+	ru=Следующая игра: {game}.;
+	}
+
+// The page that finds and copies a game's files, and the demo.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	ru=Полная копия занимает около 1 ГБ. Видеоролики по желанию.;
+	}
+
+[Add your TA: Kingdoms files]
+	{
+	ru=Добавьте файлы TA: Kingdoms;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	ru=Выберите образ диска или приложение GOG для Mac либо установщик демоверсии.;
+	}
+
+[Choose a game folder]
+	{
+	ru=Выберите папку игры;
+	}
+
+[Choose an installer]
+	{
+	ru=Выберите установщик;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	ru=Выберите папку Kingdoms, в которой есть data.hpi, {places}.;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	ru=Выберите папку Kingdoms, в которой есть data.hpi.;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	ru=Скопируйте папку игры в папку Open Annihilation и назовите её Kingdoms. Дождитесь окончания копирования.;
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	ru=Копируется {size}. Не закрывайте Open Annihilation до конца копирования.;
+	}
+
+[Download demo]
+	{
+	ru=Скачать демоверсию;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	ru=Скачать с Core Prime: {demo} ({size}).;
+	}
+
+[Downloading the demo]
+	{
+	ru=Скачивание демоверсии;
+	}
+
+[Extra maps]
+	{
+	ru=Дополнительные карты;
+	}
+
+[Game folder found]
+	{
+	ru=Папка игры найдена;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	ru=Open Annihilation запускает игру из папки, в которую она установлена, и не копирует её.;
+	}
+
+[TA: Kingdoms]
+	{
+	ru=TA: Kingdoms;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	ru=Boneyards и Крестовые походы Дариена;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	ru=Папка, в которой есть data.hpi: {places}.;
+	}
+
+[The game files are checked at every start.]
+	{
+	ru=Файлы игры проверяются при каждом запуске.;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	ru=Total Annihilation и TA: Kingdoms;
+	}
+
+[extra maps]
+	{
+	ru=дополнительные карты;
+	}
+
+[the Atlas of Darien]
+	{
+	ru=Атлас Дариена;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	ru=Boneyards и Крестовые походы Дариена;
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	ru={steps}, с именем Kingdoms.;
+	}
+
+// Choosing between the two games.
+
+[Choose a game]
+	{
+	ru=Выберите игру;
+	}
+
+[Demo only]
+	{
+	ru=Только демоверсия;
+	}
+
+[Found]
+	{
+	ru=Найдено;
+	}
+
+[Found at {folder}]
+	{
+	ru=Найдено в {folder};
+	}
+
+[Play the Demo]
+	{
+	ru=Играть в демоверсию;
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	ru=Укажите папку установленной игры или играйте в демоверсию.;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	ru=Сменить игру можно в любое время: Библиотека › Игры.;
+	}
+
+// Open Annihilation's settings.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	ru=Закрепляемая клавиша работает как переключатель: нажатие включает, ещё одно выключает. Подпись в бою показывает, что включено.;
+	}
+
+[A zoomed-out view looks smooth.]
+	{
+	ru=Отдалённое изображение выглядит сглаженным.;
+	}
+
+[Add mirror]
+	{
+	ru=Добавить зеркало;
+	}
+
+[Add registry]
+	{
+	ru=Добавить реестр;
+	}
+
+[Address]
+	{
+	ru=Адрес;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	ru=Авиация отбрасывает более мягкие тени, которые никогда не ложатся на юниты и деревья. Нужен «Полный 3D».;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	ru=Прежде чем разрешить новые скачивания, {registry} проверит, что вы не робот. Откройте на другом устройстве {address} и введите:;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	ru=Прежде чем разрешить новые скачивания, {registry} проверит, что вы не робот. Откройте проверку на этом компьютере или зайдите на {address} с любого устройства и введите:;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	ru=Дальше значения «Порог масштаба» юниты показаны точками цвета своего игрока.;
+	}
+
+[Check]
+	{
+	ru=Проверить;
+	}
+
+[Check that you're a person]
+	{
+	ru=Проверка, что вы не робот;
+	}
+
+[Check the files]
+	{
+	ru=Проверить файлы;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	ru=Более чёткие буквы для текста игры. Подходят для всех языков.;
+	}
+
+[Copy the files]
+	{
+	ru=Скопировать файлы;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	ru=Точки при масштабе мельче обычного размера. Ближе юниты рисуются моделями.;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	ru=Точки при масштабе мельче двойного обычного размера. Ближе юниты рисуются моделями.;
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	ru=Юникод в сетевом чате;
+	}
+
+[Enable developer mode]
+	{
+	ru=Включить режим разработчика;
+	}
+
+[Every player in a game has the same.]
+	{
+	ru=У всех игроков партии одно и то же.;
+	}
+
+[F]
+	{
+	ru=F;
+	}
+
+[File type registration]
+	{
+	ru=Регистрация типов файлов;
+	}
+
+[Fog of war]
+	{
+	ru=Туман войны;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	ru=Используется «Полный 3D»: модели размещает процессор.;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	ru=Используется «Полный 3D»: повернуть вид здесь нельзя.;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	ru=«Полный 3D»: поле боя рисует видеокарта.;
+	}
+
+[GRAPHICS PACKS]
+	{
+	ru=ГРАФИЧЕСКИЕ НАБОРЫ;
+	}
+
+[Game folder]
+	{
+	ru=Папка игры;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	ru=Используется «Аппаратный 2D». При отдалении изображение грубее.;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	ru=«Аппаратный 2D» выглядит ровнее в большом окне.;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	ru=«Аппаратный 2D»: изображение масштабирует видеокарта.;
+	}
+
+[Hardware cursor]
+	{
+	ru=Аппаратный указатель;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	ru=Как ярко светятся свежие обломки. 100% — обычная яркость, 200% — наибольшая.;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	ru=Как ярко светится струя наносборщика во время строительства. 100% — обычная яркость, 200% — наибольшая.;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	ru=Как чётко корабли отражаются в воде. 100% — обычная чёткость, 200% — наибольшая.;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	ru=Как сильно горячий воздух искажает изображение. 100% — обычная сила, 200% — наибольшая.;
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	ru=Как быстро повторяется удерживаемая клавиша камеры, скорости или страницы.;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	ru=Сколько удерживать клавишу камеры, скорости или страницы, чтобы она начала повторяться.;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	ru=Насколько густа пена, бегущая к берегу. 100% — обычная, 200% — самая густая.;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	ru=Как сильно выстрелы освещают землю своим цветом. 100% — обычная сила, 200% — наибольшая.;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	ru=Как сильно волны и рябь колышут воду. 100% — обычная сила, 200% — наибольшая.;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	ru=Как сильно вода окрашивает и освещает то, что под ней. 100% — обычная сила, 200% — наибольшая.;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	ru=Выбирать значки пока нельзя.;
+	}
+
+[KB]
+	{
+	ru=КБ;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	ru=«Старый 3D» теперь называется «Полный 3D» и рисует всё, что рисовал «Старый 3D». Другой рендерер можно выбрать в настройках OA, в разделе «Графика».;
+	}
+
+[Made at your first download.]
+	{
+	ru=Создаётся при первом скачивании.;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	ru=Меню и панели выглядят ровно при любом размере окна.;
+	}
+
+[More languages]
+	{
+	ru=Другие языки;
+	}
+
+[Needs Full 3D]
+	{
+	ru=Нужен «Полный 3D»;
+	}
+
+[Needs Move overlays]
+	{
+	ru=Нужно включить «Перемещать оверлеи»;
+	}
+
+[Needs update checks]
+	{
+	ru=Нужна проверка обновлений;
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	ru=Не проверено командой OA. Добавляйте только те реестры, которым доверяете. OA проверяет каждый скачанный пакет.;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	ru=OA не ищет новую версию Open Annihilation.;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	ru=OA ищет новую версию Open Annihilation, только когда вы нажимаете «Проверить сейчас».;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	ru=OA использует файлы там, где они лежат, и не меняет их.;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	ru=Экраны OA чётким современным шрифтом.;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	ru=Экраны OA собственными растровыми шрифтами игры. Букв этого языка в них нет, поэтому они остаются в современных шрифтах.;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	ru=На этом компьютере выглядит так же, как «Программный».;
+	}
+
+[Open the Library…]
+	{
+	ru=Открыть Библиотеку…;
+	}
+
+[Open the check]
+	{
+	ru=Открыть проверку;
+	}
+
+[Packages]
+	{
+	ru=Пакеты;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	ru=Панели и приближенное изображение выглядят ровно.;
+	}
+
+[Play music]
+	{
+	ru=Включить музыку;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	ru=Озвучивает бегущую строку новостей. Она снова и снова повторяет одно и то же.;
+	}
+
+[SET BY THE GAME]
+	{
+	ru=ЗАДАНО ИГРОЙ;
+	}
+
+[SET BY THE MOD]
+	{
+	ru=ЗАДАНО МОДОМ;
+	}
+
+[SOUND]
+	{
+	ru=ЗВУК;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	ru=Только активные ({active}/{total});
+	}
+
+[Show the files]
+	{
+	ru=Показать файлы;
+	}
+
+[Sides at most]
+	{
+	ru=Сторон не более;
+	}
+
+[Sound effects]
+	{
+	ru=Звуковые эффекты;
+	}
+
+[Takes effect when you press OK.]
+	{
+	ru=Вступит в силу, когда вы нажмёте OK.;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	ru=Собственные тексты игры и названия юнитов, если в её данных они есть на этом языке. Большинство слов на картинках остаётся на английском.;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	ru=Список клавиш, строка чата и подписи закреплённых клавиш стоят там, куда вы их ставите.;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	ru=Изображение ровное, а при отдалении сглаженное.;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	ru=Система рисует указатель игры как собственный, в исходном размере. «Выкл.»: его рисует игра.;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	ru=Это собственная копия OA. Установленная игра не используется и не меняется.;
+	}
+
+[This lasts until you close the game.]
+	{
+	ru=Действует, пока вы не закроете игру.;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	ru=Поворачивать и наклонять вид за пределы углов, для которых нарисованы изображения игры.;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	ru=Выключите, чтобы отдавать приказы правой кнопкой.;
+	}
+
+[Unit speech]
+	{
+	ru=Голоса юнитов;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	ru=Дальние юниты рисуются полностью. Если включить, они рисуются проще, и большие бои в улучшенном режиме идут быстрее.;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	ru=Дальние юниты рисуются проще, поэтому большие бои в улучшенном режиме идут быстрее. Выглядят они немного иначе.;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	ru=Без подписи · принимается только в режиме разработчика;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	ru=До 10,000 юнитов у игрока и бои крупнее, чем в оригинале, — в играх, которые вы начинаете или ведёте. Со следующей игры.;
+	}
+
+[Version {version}]
+	{
+	ru=Версия {version};
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	ru=Ожидание проверки. Здесь всё обновится само.;
+	}
+
+[Weapon types at most]
+	{
+	ru=Типов оружия не более;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	ru=Работает в 3D: видеокарта рисует изображение детальнее, для более гладких краёв.;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	ru=Пока включено, действуют ваши собственные изменения мода.;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	ru=Отдаляет до 1/6 обычного размера с 3D-рендерером или до 1/2 без него.;
+	}
+
+// The Library.
+
+[Core Prime is unavailable.]
+	{
+	ru=Core Prime недоступен.;
+	}
+
+[Could not read the side definitions.]
+	{
+	ru=Не удалось прочитать описания сторон.;
+	}
+
+[Could not save the demo.]
+	{
+	ru=Не удалось сохранить демоверсию.;
+	}
+
+[Couldn't reach]
+	{
+	ru=Недоступен;
+	}
+
+[Demo download failed. Try again.]
+	{
+	ru=Не удалось скачать демоверсию. Попробуйте ещё раз.;
+	}
+
+[Demo downloads are off.]
+	{
+	ru=Скачивание демоверсий отключено.;
+	}
+
+[Demo file failed verification.]
+	{
+	ru=Файл демоверсии не прошёл проверку.;
+	}
+
+[Download cancelled.]
+	{
+	ru=Скачивание отменено.;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	ru=То, чем вы поделились, сможет посмотреть и скачать каждый. Чат, даже только для союзников, остаётся в записи. Названы все, кто был в лобби, включая зрителей и тех, кто вышел до начала боя. Core Prime удаляет личные сообщения о подключении, сетевые адреса, пароль лобби и нажатые вами клавиши.;
+	}
+
+[Everything is up to date.]
+	{
+	ru=Всё актуально.;
+	}
+
+[Files not found]
+	{
+	ru=Файлы не найдены;
+	}
+
+[Installed with the game, and always on.]
+	{
+	ru=Установлено вместе с игрой и всегда включено.;
+	}
+
+[Menus and game text.]
+	{
+	ru=Меню и текст игры.;
+	}
+
+[Needs {names} · not installed]
+	{
+	ru=Требуются: {names} · не установлены;
+	}
+
+[Never refreshed]
+	{
+	ru=Ещё не обновлялся;
+	}
+
+[No expansion is installed.]
+	{
+	ru=Дополнения не установлены.;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	ru=Для этой игры нет ни установленных, ни предлагаемых графических наборов.;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	ru=Для этой игры нет ни установленных, ни предлагаемых мутаторов.;
+	}
+
+[Not enough space for the demo.]
+	{
+	ru=Недостаточно места для демоверсии.;
+	}
+
+[Not installed · version {version}]
+	{
+	ru=Не установлено · версия {version};
+	}
+
+[OA couldn't reach the registries.]
+	{
+	ru=OA не удалось связаться с реестрами.;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	ru=OA не удалось связаться с {names}.;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	ru=Собственный компьютерный игрок Open Annihilation. Играет так же, как компьютер в оригинальной игре.;
+	}
+
+[Refreshed {age}]
+	{
+	ru=Обновлено {age};
+	}
+
+[Rolling back]
+	{
+	ru=Откат;
+	}
+
+[Search]
+	{
+	ru=Поиск;
+	}
+
+[Search graphics packs]
+	{
+	ru=Поиск графических наборов;
+	}
+
+[Sharing cancelled.]
+	{
+	ru=Отправка отменена.;
+	}
+
+[Sign-in cancelled.]
+	{
+	ru=Вход отменён.;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	ru=Вы вошли в Core Prime как {handle}.;
+	}
+
+[Signed out of Core Prime.]
+	{
+	ru=Вы вышли из Core Prime.;
+	}
+
+[Switch games from the main menu.]
+	{
+	ru=Сменить игру можно в главном меню.;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	ru=Перейти в Total Annihilation: Kingdoms?;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	ru=Перейти в Total Annihilation?;
+	}
+
+[The command line chose this run's game.]
+	{
+	ru=Игра этого запуска задана в командной строке.;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	ru=Текущая игра закроется, и запустится {demo}.;
+	}
+
+[The demo is unavailable.]
+	{
+	ru=Демоверсия недоступна.;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	ru=Не удалось прочитать мутатор или то, что ему нужно.;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	ru=Это сохранение для {saved}, а сейчас запущена {now}, поэтому загрузить его нельзя.;
+	}
+
+[Total Annihilation Demo]
+	{
+	ru=Демоверсия Total Annihilation;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	ru=Total Annihilation закроется. Total Annihilation: Kingdoms откроется в главном меню. У каждой игры остаются свои настройки, сохранённые игры и записи.;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	ru=Демоверсия Total Annihilation: Kingdoms;
+	}
+
+[Uninstalling]
+	{
+	ru=Удаление;
+	}
+
+[Unpacking the demo…]
+	{
+	ru=Распаковка демоверсии…;
+	}
+
+[Verification expired. Try again.]
+	{
+	ru=Срок проверки истёк. Попробуйте ещё раз.;
+	}
+
+[by the developer]
+	{
+	ru=от разработчика;
+	}
+
+[the developer]
+	{
+	ru=разработчик;
+	}
+
+[{count} graphics pack]
+	{
+	ru={count} графический набор;
+	}
+
+[{count} graphics packs]
+	{
+	ru=Графических наборов: {count};
+	}
+
+// The key editor.
+
+[Double-click: {role}]
+	{
+	ru=Двойной щелчок: {role};
+	}
+
+[Hold: {role}]
+	{
+	ru=Удержание: {role};
+	}
+
+[Megamap and whiteboard]
+	{
+	ru=Мегакарта и маркерная доска;
+	}
+
+[On the megamap]
+	{
+	ru=На мегакарте;
+	}
+
+[Select attackers]
+	{
+	ru=Выделить атакующих;
+	}
+
+[Select ballistic units]
+	{
+	ru=Выделить стреляющие юниты;
+	}
+
+[Select boats]
+	{
+	ru=Выделить лодки;
+	}
+
+[Select builder units]
+	{
+	ru=Выделить строителей;
+	}
+
+[Select factory units]
+	{
+	ru=Выделить производящие юниты;
+	}
+
+[Select flying units]
+	{
+	ru=Выделить летающие юниты;
+	}
+
+[Select magic units]
+	{
+	ru=Выделить магические юниты;
+	}
+
+[Select melee units]
+	{
+	ru=Выделить юниты ближнего боя;
+	}
+
+[Select monarch]
+	{
+	ru=Выделить монарха;
+	}
+
+[Select naval units]
+	{
+	ru=Выделить морские юниты;
+	}
+
+[Select troops]
+	{
+	ru=Выделить войска;
+	}
+
+[Special weapon]
+	{
+	ru=Особое оружие;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	ru=Выделенные юниты берутся за особое оружие;
+	}
+
+[select all of that type]
+	{
+	ru=выделить все юниты этого типа;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	ru={name} — без {chord} в собственной таблице клавиш игры.;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	ru={name}: подходит только кнопка мыши.;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	ru={name}: подходит только поворот колеса.;
+	}
+
+// The touch controls.
+
+[HEAL]
+	{
+	ru=ЛЕЧЕНИЕ;
+	}
+
+[SPECIAL]
+	{
+	ru=ОСОБОЕ;
+	}
+
+// Kingdoms: its touch controls, the War Room and leaving a battle.
+
+[Answer Later]
+	{
+	ru=Ответить позже;
+	}
+
+[Cannot use this folder]
+	{
+	ru=Нельзя выбрать эту папку;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	ru=Проверка файлов Kingdoms…;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	ru=Проверка, есть ли новая версия Open Annihilation…;
+	}
+
+[Could not save {name}]
+	{
+	ru=Не удалось сохранить {name};
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	ru=Если вы создадите свой дом, приглашение потеряет силу.;
+	}
+
+[Decline]
+	{
+	ru=Отказаться;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	ru=Режим разработчика меняет правила этого боя. Отключите режим разработчика в разделе Настройки › Разработчик.;
+	}
+
+[Downloading {file}...]
+	{
+	ru=Скачивание: {file}...;
+	}
+
+[Exit to the system]
+	{
+	ru=Выход в систему;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	ru=Получение файлов Boneyards… {percent}%;
+	}
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	ru=Группа: нажмите, чтобы выделить её, удерживайте, чтобы запомнить в ней выделение.;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	ru=Ошибка HTTP: попробуйте ещё раз позже;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	ru=Чтобы играть на карте {map}, установите набор карт {pack}.;
+	}
+
+[Its champion becomes its leader.]
+	{
+	ru=Его главой станет защитник дома.;
+	}
+
+[Join the House]
+	{
+	ru=Вступить в дом;
+	}
+
+[Leave the house {house}?]
+	{
+	ru=Покинуть дом {house}?;
+	}
+
+[MONARCH]
+	{
+	ru=МОНАРХ;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	ru=МОНАРХ: выделяет вашего монарха.;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	ru=ЕЩЁ: открывает круг приказов.;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	ru=Сделать игрока {player} главой вашего дома? Вы останетесь его членом.;
+	}
+
+[No replay is available for this war.]
+	{
+	ru=Для этой войны нет повтора.;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	ru=Приказ: нажмите, чтобы выбрать, затем нажмите на цель.;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	ru=Воспроизведение остановится. Запись сохранится.;
+	}
+
+[Quit Open Annihilation?]
+	{
+	ru=Выйти из Open Annihilation?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	ru=Отказать всем, кто ждёт приёма в ваш дом?;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	ru=Отключите мод. Военный зал запускает и учитывает бои только в Kingdoms и The Iron Plague.;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	ru=В Boneyards играют в Kingdoms без модов. Отключить {mod} и войти в Boneyards?;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	ru=Военный зал не смог проверить файлы и правила игры.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	ru=Его главой станет тот, кто вступил первым.;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	ru=У другого игрока оригинальная игра, она не поддерживает наборы карт. Выберите другую карту.;
+	}
+
+[The package could not be installed.]
+	{
+	ru=Не удалось установить пакет.;
+	}
+
+[The recording is incomplete.]
+	{
+	ru=Запись неполная.;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	ru=В этой папке нет установленной Kingdoms.;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	ru=Чтобы играть в Военном зале, отключите улучшенный режим.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	ru=Сейчас отклонить это приглашение нельзя. Возможно, оно уже недействительно.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	ru=Сейчас вступить в этот дом нельзя. Возможно, приглашение уже недействительно.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	ru=Сейчас покинуть дом нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	ru=Сейчас назначить главу дома нельзя. Попробуйте ещё раз позже.;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	ru=Чтобы скопировать дополнительные карты, откройте Настройки > Контент игры > Скопировать снова из...;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	ru=Кроме вас, в доме никого нет, поэтому он будет распущен.;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	ru=Сейчас вы играете с модом {name}. Сначала отключите его кнопкой ОТКЛЮЧИТЬ, а затем обновляйте.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	ru=Вас приглашают вступить в дом {house}.;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	ru=Вы покинете сетевой бой и потеряете управление своей армией.;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	ru=Вы потеряете несохранённые достижения этой миссии.;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	ru=Вы потеряете несохранённые достижения этой схватки.;
+	}
+
+[Your answer:]
+	{
+	ru=Ваш ответ:;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	ru=Ваши файлы игры отличаются от файлов Kingdoms, поэтому этот бой не может начаться. Выйдите из него и восстановите файлы в настройках.;
+	}
+
+[the file could not be read]
+	{
+	ru=не удалось прочитать файл;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	ru=Файл {file} в папке {folder} не входит в состав Kingdoms. Выйдите из Военного зала и восстановите файлы в разделе Настройки › Контент игры.;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	ru=У игрока {player} файлы игры отличаются от файлов Kingdoms. Пока их не восстановят, этот бой не начнётся.;
+	}
+
+// Installing graphics packs and shaders.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	ru=Другая копия Open Annihilation изменяет вашу папку Graphics. Попробуйте ещё раз, когда она закончит.;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	ru=Другая копия Open Annihilation изменяет вашу папку Shaders.;
+	}
+
+[Check oashader.yaml.]
+	{
+	ru=Проверьте oashader.yaml.;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	ru=ГРАФИЧЕСКИЙ НАБОР УСТАНОВЛЕН;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	ru=ГРАФИЧЕСКИЙ НАБОР НЕ УСТАНОВЛЕН;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	ru=ГРАФИЧЕСКИЙ НАБОР ОБНОВЛЁН;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	ru=УСТАНОВИТЬ ГРАФИЧЕСКИЙ НАБОР;
+	}
+
+[INSTALL SHADER]
+	{
+	ru=УСТАНОВИТЬ ШЕЙДЕР;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	ru=УСТАНОВКА ГРАФИЧЕСКОГО НАБОРА;
+	}
+
+[INSTALLING SHADER]
+	{
+	ru=УСТАНОВКА ШЕЙДЕРА;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	ru=Установить графический набор {name} {version}?;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	ru=Установить шейдер {name} {version}?;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	ru=Папок в нём больше, чем допустимо для графического набора ({limit}).;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	ru=В корне нет oagfx.yaml и нет единственной папки с ним в корне.;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	ru=Нужно свободно: {size}, а на диске с папкой Graphics свободно: {free}.;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	ru=После распаковки из {packed} он занимает {size} — намного больше, чем нужно файлам графического набора.;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	ru=После распаковки он занимает {size}, а графический набор может занимать не более {limit}.;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	ru=Его oagfx.yaml содержит ошибки:;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	ru=Его oagfx.yaml больше 8 МиБ.;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	ru=В пакете должны быть только oashader.yaml и его исходный файл. Удалите {file}.;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	ru=ПЕРЕУСТАНОВИТЬ ГРАФИЧЕСКИЙ НАБОР;
+	}
+
+[REINSTALL SHADER]
+	{
+	ru=ПЕРЕУСТАНОВИТЬ ШЕЙДЕР;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	ru=ЗАМЕНИТЬ ГРАФИЧЕСКИЙ НАБОР;
+	}
+
+[REPLACE SHADER]
+	{
+	ru=ЗАМЕНИТЬ ШЕЙДЕР;
+	}
+
+[SHADER INSTALLED]
+	{
+	ru=ШЕЙДЕР УСТАНОВЛЕН;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	ru=ШЕЙДЕР НЕ УСТАНОВЛЕН;
+	}
+
+[SHADER UPDATED]
+	{
+	ru=ШЕЙДЕР ОБНОВЛЁН;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	ru=Папка {name} не содержит этот графический набор. Она оставлена как есть.;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	ru=Папка {name} не содержит этот шейдер. Она оставлена как есть.;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	ru=В наборе указан файл {name}, но в нём его нет.;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	ru=Пакет содержит файл {name}, который не может входить в графический набор.;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	ru=В пакете должен быть oashader.yaml — в корне или в единственной папке в корне.;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	ru=Во время установки шейдер изменился. Откройте файл ещё раз.;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	ru=Манифест шейдера больше 64 КиБ.;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	ru=Пакет шейдера слишком велик для распаковки.;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	ru=На диске с вашей папкой Shaders слишком мало места.;
+	}
+
+[This pack has problems:]
+	{
+	ru=У этого набора есть проблемы:;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	ru=Этому шейдеру нужно дополнение {name}.;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	ru=ОБНОВИТЬ ГРАФИЧЕСКИЙ НАБОР;
+	}
+
+[UPDATE SHADER]
+	{
+	ru=ОБНОВИТЬ ШЕЙДЕР;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	ru=Ваша папка Graphics изменилась во время установки этого графического набора. Ничего не изменено. Откройте файл ещё раз.;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	ru=В вашей папке Graphics нет свободного имени папки для него.;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	ru=В вашей папке Shaders нет свободного имени папки для него.;
+	}
+
+[{name} is installed.]
+	{
+	ru=Установлено: {name}.;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	ru=Установлено: {name}. Меняется вид юнитов, но не сама игра.;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	ru={title} {version}: уже установлено. Установить файлы заново из {file}?;
+	}
+
+// Other messages: copying the game, saved games, brains and mutators.
+
+[Atlas]
+	{
+	ru=Атлас;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	ru=Проверено. Все файлы, скопированные OA, в порядке.;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	ru=Проверено. Некоторые файлы отличаются, скопируйте их снова.;
+	}
+
+[Checking the files… {percent}%]
+	{
+	ru=Проверка файлов… {percent}%;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	ru=Выберите установленную Kingdoms, в которой можно прочитать data.hpi.;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	ru=Выберите установленную Total Annihilation, в которую можно играть.;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	ru=Выберите приложение или образ диска Kingdoms от GOG.;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	ru=Выберите папку Kingdoms;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	ru=Выберите папку Total Annihilation;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	ru=Выберите папку или установщик Kingdoms;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	ru=Выберите папку или установщик Total Annihilation;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	ru=Выберите папку, где находится Kingdoms или её установщик;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	ru=Выберите папку, где находится Total Annihilation или её установщик;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	ru=Копирование Total Annihilation: Kingdoms;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	ru=Не удалось связаться с Core Prime. Выберите папку или установщик либо попробуйте позже.;
+	}
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	ru=На Core Prime пока нет повторов Kingdoms.;
+	}
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	ru=Не удалось запустить {name} {version} на месте {n}.;
+	}
+
+[Enter this code on the verification page.]
+	{
+	ru=Введите этот код на странице проверки.;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	ru=«Полный 3D» не смог разместить модели с помощью этой видеокарты, поэтому при повороте вида их размещает процессор. Можно попробовать снова в настройках OA, в разделе «Графика».;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	ru=«Полный 3D» не смог использовать эту видеокарту для повёрнутого вида, поэтому поворачивать вид нельзя. Можно попробовать снова в настройках OA, в разделе «Графика».;
+	}
+
+[Installed · not checked]
+	{
+	ru=Установлено · не проверено;
+	}
+
+[Keep both]
+	{
+	ru=Оставить оба;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	ru=Открывать установщики Kingdoms пока нельзя. Выберите папку установленной игры.;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	ru=Для Kingdoms нужен data.hpi, доступный для чтения.;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	ru=Поиск файлов игры Total Annihilation: Kingdoms;
+	}
+
+[MODS]
+	{
+	ru=МОДЫ;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	ru=У OA нет собственной копии для проверки. Игра работает из своей папки.;
+	}
+
+[Off or Basic]
+	{
+	ru=«Выкл.» или «Базовый»;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	ru=Чтобы подготовить свою копию, Open Annihilation нужна свежеустановленная Kingdoms без модов. Ничего не скопировано. Выберите другое место для копирования.;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	ru=Играть в Total Annihilation: Kingdoms;
+	}
+
+[Play this game]
+	{
+	ru=Играть в эту игру;
+	}
+
+[Record network games]
+	{
+	ru=Записывать сетевые игры;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	ru=Чтобы завершить восстановление, перезапустите игру.;
+	}
+
+[Select Commander at Start]
+	{
+	ru=Выделять Командира в начале;
+	}
+
+[Self-Destruct Countdown]
+	{
+	ru=Отсчёт самоуничтожения;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	ru=Размер некоторых её файлов отличается от размера в Kingdoms 4.0 и The Iron Plague. Их мог изменить мод или другая программа.;
+	}
+
+[Starting {game}…]
+	{
+	ru=Запуск {game}…;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	ru=В папке Kingdoms уже есть игра.;
+	}
+
+[The copy could not be read]
+	{
+	ru=Не удалось прочитать копию;
+	}
+
+[The copy could not be stored]
+	{
+	ru=Не удалось сохранить копию;
+	}
+
+[The copy could not be written]
+	{
+	ru=Не удалось записать копию;
+	}
+
+[The demo download could not start.]
+	{
+	ru=Не удалось начать скачивание демоверсии.;
+	}
+
+[The disk filled while the game was copied]
+	{
+	ru=Во время копирования игры диск заполнился;
+	}
+
+[The disk image could not be read]
+	{
+	ru=Не удалось прочитать образ диска;
+	}
+
+[The file could not be found]
+	{
+	ru=Не удалось найти файл;
+	}
+
+[The file could not be read]
+	{
+	ru=Не удалось прочитать файл;
+	}
+
+[The file could not be read.]
+	{
+	ru=Не удалось прочитать файл.;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	ru=Игру нельзя скопировать отсюда:;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	ru=Не удалось скопировать игру в Open Annihilation.;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	ru=Не удалось скопировать игру в Open Annihilation: {problem}.;
+	}
+
+[The game module could not be read.]
+	{
+	ru=Не удалось прочитать модуль игры.;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	ru=Папка или диск игры либо приложение, образ диска или установщик Kingdoms от GOG.;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	ru=Папка или диск игры либо установщик Commander Pack.;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	ru=Не удалось очистить папку для новой копии игры.;
+	}
+
+[The incoming game folder is a link.]
+	{
+	ru=Папка для новой копии игры — это ссылка.;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	ru=Недостаточно свободного места, чтобы скопировать игру в Open Annihilation. Освободите место и запустите игру снова.;
+	}
+
+[This disk image does not contain the game files]
+	{
+	ru=В этом образе диска нет файлов игры;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	ru=Этот файл — не образ диска для старых Mac;
+	}
+
+[This installer could not be read.]
+	{
+	ru=Не удалось прочитать этот установщик.;
+	}
+
+[This installer is not recognised.]
+	{
+	ru=Этот установщик не распознан.;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	ru=Это не тот выпуск Kingdoms от GOG, который распознаёт OA.;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	ru=Поделиться этой записью пока нельзя. Её версия неизвестна Core Prime.;
+	}
+
+[Tilesets from the developer]
+	{
+	ru=Наборы тайлов от разработчика;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	ru=В папку Документы › Open Annihilation › Kingdoms;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	ru=Реестры и зеркала добавляются в Библиотеке Total Annihilation. У обеих игр они общие.;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	ru=Демоверсия Total Annihilation: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	ru=Total Annihilation: Kingdoms готова;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	ru=Чтобы поворачивать вид, нужна графика, которой на этом компьютере нет.;
+	}
+
+[Unavailable]
+	{
+	ru=Недоступно;
+	}
+
+[Unit Set]
+	{
+	ru=Набор юнитов;
+	}
+
+[Units already in the game]
+	{
+	ru=Юниты, которые уже есть в игре;
+	}
+
+[Units from the developer]
+	{
+	ru=Юниты от разработчика;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	ru=Пока выберите папку установленной Kingdoms.;
+	}
+
+[You already have this version or a later one.]
+	{
+	ru=У вас уже есть эта версия или более новая.;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	ru=У вас копия из другого источника. Удалите её и попробуйте ещё раз.;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	ru=Ваша копия Kingdoms изменена;
+	}
+
+[a bundle could not be found]
+	{
+	ru=не удалось найти набор файлов;
+	}
+
+[a copied file could not be stored]
+	{
+	ru=не удалось сохранить скопированный файл;
+	}
+
+[a file could not be copied]
+	{
+	ru=не удалось скопировать файл;
+	}
+
+[a file name cannot be stored]
+	{
+	ru=имя файла нельзя сохранить;
+	}
+
+[the copied file could not be read]
+	{
+	ru=не удалось прочитать скопированный файл;
+	}
+
+[the copied file's time could not be set]
+	{
+	ru=не удалось задать время скопированного файла;
+	}
+
+[the copy could not be read]
+	{
+	ru=не удалось прочитать копию;
+	}
+
+[the copy could not be stored]
+	{
+	ru=не удалось сохранить копию;
+	}
+
+[the copy could not be written]
+	{
+	ru=не удалось записать копию;
+	}
+
+[the disk filled while the game was copied]
+	{
+	ru=во время копирования игры диск заполнился;
+	}
+
+[the file could not be found]
+	{
+	ru=не удалось найти файл;
+	}
+
+[the file is not a known installer]
+	{
+	ru=файл не похож ни на один известный установщик;
+	}
+
+[the folder could not be created]
+	{
+	ru=не удалось создать папку;
+	}
+
+[the folder could not be read]
+	{
+	ru=не удалось прочитать папку;
+	}
+
+[the folder holds a link]
+	{
+	ru=в папке есть ссылка;
+	}
+
+[the folder holds more files than an installation]
+	{
+	ru=в папке больше файлов, чем в установленной игре;
+	}
+
+[the folder is far larger than an installation]
+	{
+	ru=папка намного больше, чем установленная игра;
+	}
+
+[the installer could not be read]
+	{
+	ru=не удалось прочитать установщик;
+	}
+
+[the record could not be read]
+	{
+	ru=не удалось прочитать данные о копии;
+	}
+
+[the record could not be updated]
+	{
+	ru=не удалось обновить данные о копии;
+	}
+
+[the record could not be written]
+	{
+	ru=не удалось записать данные о копии;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	ru=этот файл — не тот установщик для macOS, который распознаёт OA;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	ru=v4.0BB · GOG 30BB, эталонная сборка;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	ru=Файл {file} в папке {folder} не совпадает с файлом Kingdoms, поэтому войти в Boneyards нельзя. Чтобы войти, снова скопируйте игру со своей установки или с CD.;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	ru=Файл {file} в папке {folder} не совпадает с файлом Kingdoms. В Boneyards играют только в собственной копии игры Open Annihilation. Чтобы войти, скопируйте игру со своей установки или с CD.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	ru=Файл {file} в папке {folder} не входит в состав Kingdoms, поэтому войти в Boneyards нельзя. Чтобы войти, удалите его.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	ru=Файл {file} в папке {folder} не входит в состав Kingdoms. В Boneyards играют только в собственной копии игры Open Annihilation. Чтобы войти, скопируйте игру со своей установки или с CD.;
+	}
+
+[{size} copied]
+	{
+	ru=Скопировано: {size};
 	}
