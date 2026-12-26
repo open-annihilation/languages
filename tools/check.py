@@ -3,10 +3,10 @@
 # SPDX-License-Identifier: GPL-3.0-only
 """Check a language pack and report its coverage.
 
-    check.py PACK [--game-dir DIR --oa-tool EXE]
+    check.py PACK [--game-dir DIR --oa-tool EXE] [--kingdoms FILE]
                   [--catalogue FILE ...] [--strict] [--source]
                   [--fonts DIR] [--deps DIR] [--engine-fonts DIR]
-    check.py --all [--game-dir DIR --oa-tool EXE]
+    check.py --all [--game-dir DIR --oa-tool EXE] [--kingdoms FILE]
                     [--catalogue FILE ...] [--strict] [--source]
                     [--fonts DIR] [--deps DIR] [--engine-fonts DIR]
 
@@ -50,6 +50,14 @@ must set unicode: true, as the game reads its UTF-8 so only then.
 In interface.tdf, each translation must keep the places of its English
 ({name}, %s and the like) and each of its numbers.
 
+text.tdf and speech.tdf hold the texts of Total Annihilation: Kingdoms. Each
+section of theirs must give the manifest's word or tag a value and nothing
+else, and a translation of an id that is itself the English keeps its places.
+With --kingdoms, a listing of tools/kingdoms.py, each translation is held
+against its English (places, numbers and line marks), and the texts, the
+briefings and the map descriptions the pack misses are told, which --strict
+makes a failure.
+
 With --game-dir and --oa-tool, the player's game data is read through the
 tool's archive listing: the pack's translate.tdf is compared with the game
 data's gamedata/translate.tdf (the English keys it covers and misses), and
@@ -79,6 +87,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fonts as font_cut  # noqa: E402
+import kingdoms  # noqa: E402
 import oamod_yaml  # noqa: E402
 
 SKIPPED = 77
@@ -90,7 +99,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SKIPPED_DIRS = {".git", "tests", "local", "dist", "__pycache__"}
 """Folders that are not language packs."""
 
-TABLES = ("translate.tdf", "units.tdf", "missions.tdf", "interface.tdf", "pictures.tdf")
+KINGDOMS_TABLES = ("text.tdf", "speech.tdf")
+"""The tables of Total Annihilation: Kingdoms, which other games do not read."""
+
+TABLES = ("translate.tdf", "units.tdf", "missions.tdf", "interface.tdf", "pictures.tdf",
+          *KINGDOMS_TABLES)
 """The tables a pack may hold."""
 
 LICENCE = "SPDX-License-Identifier: GPL-3.0-only"
@@ -397,6 +410,67 @@ def pattern_problems(english: str, text: str) -> list[str]:
     return problems
 
 
+def escapes(text: str) -> list[str]:
+    """The marks a text writes with a backslash, such as the \\n of a line break."""
+    return sorted(re.findall(r"\\.", text))
+
+
+def kingdoms_values(tables: dict, values: dict, report: Report) -> dict[str, dict[str, str]]:
+    """The pack's Kingdoms texts by table and id, each under the manifest's word or tag."""
+    keys = [str(values.get(key, "")).lower() for key in ("word", "tag")]
+    found: dict[str, dict[str, str]] = {}
+    for name in KINGDOMS_TABLES:
+        texts = found.setdefault(name, {})
+        for section, fields, _children in tables.get(name, []):
+            for key in fields:
+                if key not in keys:
+                    report.fail(f"{name} [{section}] gives {key}, not the pack's word")
+            texts[section] = next((fields[key] for key in keys if fields.get(key)), "")
+            if not any(key in fields for key in keys):
+                report.fail(f"{name} [{section}] gives the pack's word no value")
+        if name == "speech.tdf" and set(texts) - {"line"}:
+            report.fail("speech.tdf holds a section that is not [line]")
+    for name, text in found["text.tdf"].items():
+        # An id of capitals only names a text whose English is not here.
+        if text and re.search(r"[a-z]{2}", PLACE.sub("", name)):
+            if PLACE.findall(name) != PLACE.findall(text) or escapes(name) != escapes(text):
+                report.fail(f"text.tdf [{name}] does not keep its places")
+    return found
+
+
+def check_kingdoms(pack: Path, texts: dict[str, str], listing: dict, report: Report) -> None:
+    """Compare text.tdf and the files of Kingdoms with a listing of the game's own."""
+    known = {item["id"]: item for item in listing["texts"]}
+    missing = [name for name in known if not texts.get(name)]
+    report.note(f"text.tdf covers {len(known) - len(missing)} of Kingdoms' {len(known)} texts")
+    for name in missing:
+        report.stale.append(f"missing Kingdoms text: {name}")
+        report.note(f"  missing text: {name}")
+    for name, text in texts.items():
+        item = known.get(name)
+        if item is None:
+            report.note(f"  not in the game data: {name}")
+            continue
+        if not text:
+            continue
+        for problem in pattern_problems(item["en"], text):
+            report.fail(f"text.tdf [{name}] {problem}")
+        if PLACE.findall(item["en"]) != PLACE.findall(text):
+            report.fail(f"text.tdf [{name}] does not keep the order of its places")
+        if escapes(item["en"]) != escapes(text):
+            report.fail(f"text.tdf [{name}] does not keep the English's line marks")
+        size = len(text.encode("utf-8"))
+        if size > item.get("bytes", size):
+            report.note(f"  longer than the {item['bytes']} bytes kept of a unit's name: {text}")
+    files = [item["path"] for item in listing["files"]]
+    absent = [path for path in files if not (pack / "files" / path).is_file()]
+    report.note(f"files/ covers {len(files) - len(absent)} of Kingdoms' {len(files)} "
+                "briefings and map descriptions")
+    for path in absent:
+        report.stale.append(f"missing Kingdoms file: {path}")
+        report.note(f"  missing file: {path}")
+
+
 def check_patterns(tables: dict, report: Report) -> None:
     """Each interface.tdf translation keeps its English's places and numbers."""
     for section in tables.get("interface.tdf", []):
@@ -698,9 +772,10 @@ def check_tables(pack: Path, report: Report) -> dict:
             report.fail(f"{name} does not parse: {error}")
             continue
         seen = set()
-        # The game looks translate.tdf's and interface.tdf's sections up by
-        # their exact text, and the other tables' by name in any case.
-        exact = name in ("translate.tdf", "interface.tdf")
+        # The game looks translate.tdf's, interface.tdf's and text.tdf's
+        # sections up by their exact text, and the other tables' by name in
+        # any case.
+        exact = name in ("translate.tdf", "interface.tdf", "text.tdf")
         for section in sections:
             folded = section[0] if exact else section[0].lower()
             if folded in seen:
@@ -828,6 +903,8 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--game-dir", type=Path)
     parser.add_argument("--oa-tool", type=Path)
     parser.add_argument("--catalogue", type=Path, action="append", default=[])
+    parser.add_argument("--kingdoms", type=Path,
+                        help="a listing of tools/kingdoms.py to compare Kingdoms' texts with")
     parser.add_argument("--strict", action="store_true")
     parser.add_argument("--fonts", type=Path, default=ROOT / "local" / "fonts",
                         help="the built faces (default: local/fonts)")
@@ -851,6 +928,13 @@ def main(argv: list[str]) -> int:
             print(f"SKIP no pack at {options.pack}")
             return SKIPPED
         packs = [options.pack]
+    listing = None
+    if options.kingdoms is not None:
+        try:
+            listing = kingdoms.load(options.kingdoms)
+        except kingdoms.KingdomsError as error:
+            print(f"FAIL {error}")
+            return 1
     built = built_font_names()
     engine = EngineFaces(options.engine_fonts)
     failed = False
@@ -862,6 +946,9 @@ def main(argv: list[str]) -> int:
         check_text_files(pack, report)
         check_characters(pack, values, found, options.deps, report, engine)
         check_patterns(tables, report)
+        texts = kingdoms_values(tables, values, report)
+        if listing is not None:
+            check_kingdoms(pack, texts["text.tdf"], listing, report)
         if options.game_dir is not None and options.oa_tool is not None:
             if options.game_dir.is_dir() and os.access(options.oa_tool, os.X_OK):
                 check_game_data(tables, options.game_dir, options.oa_tool, report)
@@ -870,7 +957,7 @@ def main(argv: list[str]) -> int:
         if options.catalogue:
             check_catalogues(tables, options.catalogue, report)
         if options.strict and report.stale:
-            report.fail(f"{len(report.stale)} stale fields")
+            report.fail(f"{len(report.stale)} stale fields or missing texts")
         if report.failures:
             failed = True
     print("check: " + ("failed" if failed else "clean"))

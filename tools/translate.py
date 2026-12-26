@@ -6,6 +6,8 @@
 
     python3 tools/translate.py prepare TAG --work DIR --game-dir DIR [--oa-tool PATH]
                                          [--template uk] [--references zh-Hans,uk,ko]
+    python3 tools/translate.py prepare TAG --work DIR --kingdoms FILE [--missing]
+                                         [--references ru]
     python3 tools/translate.py validate --work DIR CHUNK
     python3 tools/translate.py status --work DIR
     python3 tools/translate.py merge --work DIR [--allow-missing]
@@ -19,6 +21,14 @@ and each briefing to DIR/out/briefs/<name>. `validate` checks one chunk,
 `status` lists every chunk's state, and `merge` writes the pack's tables and
 briefings into TAG/, laid out as the template's. `warmup` writes the pack's
 warmup.txt from the characters its text uses most.
+
+With --kingdoms, a listing of tools/kingdoms.py, the chunks hold Total
+Annihilation: Kingdoms' texts instead: each with its string id, its English,
+the game's own four translations, the reference packs', what the pack already
+says for the same English elsewhere (OURS), and the room it has where that is
+known. The other commands work on them as they are, and `merge`
+writes text.tdf, speech.tdf and the briefings and map descriptions under
+files/. --missing leaves out what the pack translates already.
 
 The new pack's language.yaml must exist before `prepare`: its tag, word and
 text needs decide the briefings' folder, the tables' keys and the
@@ -39,6 +49,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check  # noqa: E402
+import kingdoms  # noqa: E402
 import oamod_yaml  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -48,6 +59,8 @@ PREFIX = {"interface.tdf": "I", "translate.tdf": "T", "units.tdf": "U", "mission
 CHUNK = {"interface.tdf": "interface", "translate.tdf": "translate", "units.tdf": "units",
          "missions.tdf": "missions"}
 BRIEF_PARTS = 5
+KINGDOMS_PARTS = 8
+KINGDOMS_FILES = {"missions": 3, "maps": 4}
 PRINTF = re.compile(r"%(?:\d+\$)?[-+#0]*\d*(?:\.\d+)?(?:hh|h|ll|l|z)?[diuxXfFeEgGcsp%]")
 
 # The characters every pack may write besides its own script's: Latin with
@@ -190,6 +203,16 @@ def balanced(items: list, parts: int, weight) -> list[list]:
     return [c for c in chunks if c]
 
 
+def room(item: dict) -> list[str]:
+    """The lines of a chunk that say how much room a text has."""
+    lines = []
+    if item.get("box"):
+        lines.append(f"BOX: {item['box'][0]}x{item['box'][1]} pixels")
+    if item.get("bytes"):
+        lines.append(f"BYTES: {item['bytes']}")
+    return lines
+
+
 def write_chunk(work: Path, name: str, items: list[dict]) -> None:
     lines = []
     last = None
@@ -200,9 +223,12 @@ def write_chunk(work: Path, name: str, items: list[dict]) -> None:
         lines.append(f"@{item['id']}")
         if item.get("label"):
             lines.append(f"UNIT: {item['label']}")
+        if item.get("name", item["en"]) != item["en"]:
+            lines.append(f"ID: {item['name']}")
         lines.append(f"EN: {item['en']}")
         for tag, value in item["refs"].items():
             lines.append(f"{tag.upper()}: {value}")
+        lines.extend(room(item))
         lines.append("")
     (work / "in" / f"{name}.txt").write_text("\n".join(lines), encoding="utf-8")
     print(f"{name}: {len(items)} items")
@@ -246,7 +272,88 @@ def read_entry(tool: Path, source: tuple[Path | None, str]) -> str:
     return data.decode("cp1252").replace("\r\n", "\n")
 
 
+def pack_file(pack: Pack, path: str) -> Path:
+    return pack.folder / "files" / path
+
+
+def kingdoms_values(pack: Pack) -> dict[str, str]:
+    """A pack's Kingdoms texts by string id, and its Speech row by the id ""."""
+    values = {}
+    for table in ("text.tdf", "speech.tdf"):
+        path = pack.folder / table
+        if not path.is_file():
+            continue
+        for name, fields, _children in check.parse_tdf(path.read_text(encoding="utf-8")):
+            value = fields.get(pack.word.lower()) or fields.get(pack.tag.lower())
+            if value:
+                values["" if table == "speech.tdf" else name] = value
+    return values
+
+
+def prepare_kingdoms(args) -> int:
+    """Write the chunks of Kingdoms' texts and the lists of its files."""
+    pack = Pack(args.tag)
+    listing = kingdoms.load(Path(args.kingdoms))
+    references = [(tag.upper(), kingdoms_values(Pack(tag)))
+                  for tag in (args.references or "").split(",") if tag and tag != pack.tag]
+    work = Path(args.work).resolve()
+    for sub in ("in", "out", "out/briefs", "en-briefs"):
+        (work / sub).mkdir(parents=True, exist_ok=True)
+    own = kingdoms_values(pack)
+    shared = {}
+    for table in ("interface.tdf", "translate.tdf"):
+        shared.update(reference_values(table, pack))
+    texts = [*listing["texts"], {"id": "", "en": "English", "group": "speech", "refs": {}}]
+    items = []
+    for number, text in enumerate(texts):
+        refs = dict(text["refs"])
+        refs.update({tag: values[text["id"]] for tag, values in references if text["id"] in values})
+        if shared.get(text["en"]):
+            refs["OURS"] = shared[text["en"]]
+        items.append({
+            "id": f"K{number:04d}", "name": text["id"], "en": text["en"], "refs": refs,
+            "heading": kingdoms.HEADINGS[text["group"]], "box": text.get("box"),
+            "bytes": text.get("bytes"),
+        })
+    asked = [i for i in items if not (args.missing and i["name"] in own)]
+    if asked:
+        for number, chunk in enumerate(
+                balanced(asked, KINGDOMS_PARTS, lambda i: len(i["en"]) + 25), 1):
+            write_chunk(work, f"text-{number}", chunk)
+    for kind, parts in KINGDOMS_FILES.items():
+        sizes = []
+        for item in listing["files"]:
+            if item["path"].startswith("missions/") != (kind == "missions"):
+                continue
+            if args.missing and pack_file(pack, item["path"]).is_file():
+                continue
+            text = kingdoms.file_text(item["en"])
+            path = work / "en-briefs" / item["path"]
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text + "\n", encoding="utf-8")
+            (work / "out" / "briefs" / item["path"]).parent.mkdir(parents=True, exist_ok=True)
+            sizes.append((item["path"], len(text) + 40))
+        for number, batch in enumerate(balanced(sizes, parts, lambda s: s[1]), 1):
+            name = f"briefs-{kind}-{number}"
+            (work / "in" / f"{name}.list").write_text(
+                "\n".join(path for path, _size in batch) + "\n", encoding="utf-8")
+            print(f"{name}: {len(batch)} files")
+    (work / "in" / "manifest.json").write_text(
+        json.dumps({"kingdoms": items, "files": [f["path"] for f in listing["files"]]},
+                   ensure_ascii=False, indent=0), encoding="utf-8")
+    (work / "work.json").write_text(
+        json.dumps({"tag": pack.tag, "game": "kingdoms"}, indent=1) + "\n", encoding="utf-8")
+    print(f"prepared {work} for {pack.tag}: Kingdoms")
+    return 0
+
+
 def prepare(args) -> int:
+    if args.kingdoms:
+        return prepare_kingdoms(args)
+    if not args.game_dir:
+        raise SystemExit("prepare needs --game-dir, or --kingdoms for Kingdoms' texts")
+    if args.references is None:
+        args.references = "zh-Hans,uk,ko"
     pack = Pack(args.tag)
     template = Pack(args.template)
     references = [Pack(t) for t in args.references.split(",") if t]
@@ -342,6 +449,8 @@ def read_chunk(path: Path) -> collections.OrderedDict:
             items[current] = {}
         elif current and line.startswith("EN: "):
             items[current]["EN"] = line[4:]
+        elif current and line.startswith("BYTES: "):
+            items[current]["BYTES"] = int(line[7:])
     return items
 
 
@@ -377,6 +486,9 @@ def check_value(key: str, english: str, value: str, pack: Pack) -> list[str]:
     if PRINTF.findall(english) != PRINTF.findall(value):
         problems.append(f"{key}: printf conversions not in the English order: "
                         f"{PRINTF.findall(english)} vs {PRINTF.findall(value)}")
+    if check.escapes(english) != check.escapes(value):
+        problems.append(f"{key}: line marks not as in the English: "
+                        f"{check.escapes(english)} vs {check.escapes(value)}")
     if english.count("|") != value.count("|"):
         problems.append(f"{key}: {english.count('|')} '|' in the English, {value.count('|')} here")
     bad = foreign(value, pack)
@@ -397,6 +509,9 @@ def validate_tsv(work: Path, name: str, pack: Pack) -> tuple[list[str], int]:
             problems.append(f"{key}: missing ({item.get('EN', '')[:50]!r})")
             continue
         problems.extend(check_value(key, item.get("EN", ""), got[key], pack))
+        size = len(got[key].encode("utf-8"))
+        if size > item.get("BYTES", size):
+            print(f"NOTE {key}: {size} bytes, of which the game keeps {item['BYTES']}: {got[key]}")
     for key in got:
         if key not in items:
             problems.append(f"{key}: not an id of this chunk")
@@ -470,11 +585,8 @@ def status(args) -> int:
     return 0 if clean else 1
 
 
-def merge(args) -> int:
-    work = Path(args.work).resolve()
-    info, pack = work_pack(work)
-    template = Pack(info["template"])
-    manifest = json.loads((work / "in" / "manifest.json").read_text(encoding="utf-8"))
+def chunk_values(work: Path) -> dict[str, str]:
+    """Every translation written so far, by its id; fixes.tsv has the last word."""
     values: dict[str, str] = {}
     for path in sorted((work / "out").glob("*.tsv")):
         if ".part" not in path.name:
@@ -482,6 +594,58 @@ def merge(args) -> int:
     fixes = work / "fixes.tsv"
     if fixes.is_file():
         values.update(read_tsv(fixes))
+    return values
+
+
+def merge_kingdoms(args, work: Path, pack: Pack, values: dict[str, str]) -> int:
+    """Write text.tdf, speech.tdf and the files of Kingdoms, keeping what was not in a chunk."""
+    manifest = json.loads((work / "in" / "manifest.json").read_text(encoding="utf-8"))
+    own = kingdoms_values(pack)
+    missing = []
+    head = ("// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT\n"
+            "// SPDX-License-Identifier: GPL-3.0-only\n//\n")
+    tables = {
+        "text.tdf": [head + f"// Total Annihilation: Kingdoms' texts in {pack.english_name}, "
+                     "keyed by the game's\n// string ids.\n"],
+        "speech.tdf": [head + "// The language Kingdoms' speech is heard in, "
+                       f"named in {pack.english_name}.\n"],
+    }
+    heading = None
+    for item in manifest["kingdoms"]:
+        value = values.get(item["id"]) or own.get(item["name"])
+        if not value:
+            missing.append(item["name"] or "the Speech row")
+            continue
+        table = "text.tdf" if item["name"] else "speech.tdf"
+        if table == "text.tdf" and item["heading"] != heading:
+            heading = item["heading"]
+            tables[table].append(f"// {heading}.\n")
+        tables[table].append(f"[{item['name'] or 'line'}]\n\t{{\n\t{pack.word}={value};\n\t}}\n")
+    for table, sections in tables.items():
+        if len(sections) > 1:
+            (pack.folder / table).write_text("\n".join(sections), encoding="utf-8")
+    for name in manifest["files"]:
+        source = work / "out" / "briefs" / name
+        target = pack_file(pack, name)
+        if source.is_file():
+            text = source.read_text(encoding="utf-8").replace("\r\n", "\n").rstrip("\n")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes((text.replace("\n", "\r\n") + "\r\n").encode("utf-8"))
+        elif not target.is_file():
+            missing.append(name)
+    print(f"merged into {pack.folder}; {len(missing)} missing"
+          + (f": {missing[:10]}" if missing else ""))
+    return 0 if not missing or args.allow_missing else 1
+
+
+def merge(args) -> int:
+    work = Path(args.work).resolve()
+    info, pack = work_pack(work)
+    if info.get("game") == "kingdoms":
+        return merge_kingdoms(args, work, pack, chunk_values(work))
+    template = Pack(info["template"])
+    manifest = json.loads((work / "in" / "manifest.json").read_text(encoding="utf-8"))
+    values = chunk_values(work)
     missing = []
     pack.folder.mkdir(exist_ok=True)
     for table, items in manifest.items():
@@ -526,9 +690,9 @@ def merge(args) -> int:
 def warmup(args) -> int:
     pack = Pack(args.tag)
     counts: collections.Counter[str] = collections.Counter()
-    paths = [pack.folder / t for t in TABLES if (pack.folder / t).is_file()]
-    if pack.briefs.is_dir():
-        paths.extend(sorted(pack.briefs.iterdir()))
+    paths = [pack.folder / t for t in (*TABLES, "text.tdf") if (pack.folder / t).is_file()]
+    if (pack.folder / "files").is_dir():
+        paths.extend(sorted(p for p in (pack.folder / "files").rglob("*.txt")))
     for path in paths:
         for line in path.read_text(encoding="utf-8").split("\n"):
             if line.startswith("//") or line.startswith("["):
@@ -555,10 +719,13 @@ def main(argv: list[str]) -> int:
     p = commands.add_parser("prepare", help="write the translators' chunks")
     p.add_argument("tag")
     p.add_argument("--work", required=True)
-    p.add_argument("--game-dir", required=True)
+    p.add_argument("--game-dir")
     p.add_argument("--oa-tool")
     p.add_argument("--template", default="uk")
-    p.add_argument("--references", default="zh-Hans,uk,ko")
+    p.add_argument("--references")
+    p.add_argument("--kingdoms", help="a listing of tools/kingdoms.py: prepare Kingdoms' texts")
+    p.add_argument("--missing", action="store_true",
+                   help="with --kingdoms, leave out what the pack translates already")
     p.set_defaults(run=prepare)
     p = commands.add_parser("validate", help="check one chunk's translation")
     p.add_argument("--work", required=True)

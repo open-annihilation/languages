@@ -6,6 +6,7 @@
 
     coverage.py PACK --oa-tool EXE
     coverage.py PACK --words FILE
+    coverage.py PACK --kingdoms FILE
 
 The engine's own words are the English texts its interface looks up in the
 interface catalogue (oa/data/languages/interface_text.hpp): the settings
@@ -27,6 +28,10 @@ printed as "cannot be a section: WORD", since no pack can translate it. A
 line break or tab in a word is printed as \\n or \\t. The last line counts
 them all.
 
+--kingdoms measures Total Annihilation: Kingdoms' texts the same way, from a
+listing of tools/kingdoms.py: the string ids text.tdf translates, and the
+briefings and map descriptions under files/.
+
 The status is 0 when every word is translated and no section is left over,
 1 when something is missing, left over or cannot be a section, 2 when the
 listing cannot be had or read, and 77 when there is no pack.
@@ -43,6 +48,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check  # noqa: E402
+import kingdoms  # noqa: E402
 import oamod_yaml  # noqa: E402
 
 SKIPPED = 77
@@ -97,20 +103,22 @@ def folded_tag(tag: str) -> str:
     return tag.lower().replace("_", "-")
 
 
-def pack_translations(pack: Path) -> tuple[str, dict[str, str]]:
-    """The pack's tag and its interface.tdf's translations into it, by English text."""
+def pack_translations(pack: Path, table: str = "interface.tdf") -> tuple[str, dict[str, str]]:
+    """The pack's tag and a table's translations into it, by English text or string id."""
     values = oamod_yaml.loads((pack / "language.yaml").read_bytes())
     tag = values.get("tag") if isinstance(values, dict) else None
     if not isinstance(tag, str) or not tag:
         raise ListingError(f"{pack / 'language.yaml'} names no tag")
-    path = pack / "interface.tdf"
+    path = pack / table
     if not path.is_file():
         return tag, {}
     sections = check.parse_tdf(path.read_bytes().decode("utf-8"))
-    key = folded_tag(tag)
+    keys = {folded_tag(tag)}
+    if table in check.KINGDOMS_TABLES:
+        keys.add(folded_tag(str(values.get("word", tag))))
     translations: dict[str, str] = {}
     for name, fields, _children in sections:
-        text = next((value for field, value in fields.items() if folded_tag(field) == key), "")
+        text = next((value for field, value in fields.items() if folded_tag(field) in keys), "")
         translations[name] = text
     return tag, translations
 
@@ -155,6 +163,28 @@ def report(words: list[str], tag: str, translations: dict[str, str]) -> int:
     return 1 if missing or left_over or unwritable else 0
 
 
+def report_kingdoms(pack: Path, listing: dict) -> int:
+    """Print what of Kingdoms' texts and files the pack misses or has left over."""
+    tag, translations = pack_translations(pack, "text.tdf")
+    known = [item["id"] for item in listing["texts"]]
+    files = [item["path"] for item in listing["files"]]
+    missing = [name for name in known if not translations.get(name)]
+    left_over = [name for name in translations if name not in set(known)]
+    absent = [path for path in files if not (pack / "files" / path).is_file()]
+    for name in missing:
+        print(f"missing: {shown(name)}")
+    for path in absent:
+        print(f"missing file: {path}")
+    for name in left_over:
+        print(f"not in the game: {shown(name)}")
+    print(
+        f"coverage: {tag} translates {len(known) - len(missing)} of Kingdoms' {len(known)} texts "
+        f"and {len(files) - len(absent)} of its {len(files)} briefings and map descriptions; "
+        f"{len(missing) + len(absent)} missing, {len(left_over)} not in the game"
+    )
+    return 1 if missing or absent or left_over else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         description=__doc__.split("\n\n", 1)[0], formatter_class=argparse.RawDescriptionHelpFormatter
@@ -163,11 +193,14 @@ def main(argv: list[str] | None = None) -> int:
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--oa-tool", type=Path, help="an oa-tool built from the engine")
     source.add_argument("--words", type=Path, help="a listing saved from oa-tool interface-words --json")
+    source.add_argument("--kingdoms", type=Path, help="a listing of tools/kingdoms.py")
     options = parser.parse_args(argv)
     if not (options.pack / "language.yaml").is_file():
         print(f"SKIP no pack at {options.pack}")
         return SKIPPED
     try:
+        if options.kingdoms is not None:
+            return report_kingdoms(options.pack, kingdoms.load(options.kingdoms))
         if options.words is not None:
             try:
                 words = parse_listing(options.words.read_text(encoding="utf-8"))
@@ -176,7 +209,7 @@ def main(argv: list[str] | None = None) -> int:
         else:
             words = engine_words(options.oa_tool)
         tag, translations = pack_translations(options.pack)
-    except (ListingError, check.TdfError, oamod_yaml.OamodYamlError, ValueError) as error:
+    except (ListingError, kingdoms.KingdomsError, check.TdfError, oamod_yaml.OamodYamlError, ValueError) as error:
         print(f"coverage: {error}", file=sys.stderr)
         return UNREADABLE
     return report(words, tag, translations)
