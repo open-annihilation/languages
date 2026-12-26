@@ -146,7 +146,8 @@ tables (护卫, 巡逻, 视野, 遭遇战, 战斗房间).
   野兽骑手; Roc 巨鹏, Drake 飞龙, Dragon 龙, Wisp 鬼火, Basilisk 蛇怪, Kraken
   海怪, Orm 蠕虫, Trapdoor Spider 伏地蜘蛛, Spirit Wolf 幽灵狼.
 - **Crusader**, the unit, is 圣战士; 远征 is the Crusades alone.
-- **Unit names** are at most ten characters (31 bytes).
+- **Unit names** are drawn whole however long they are; ten characters are
+  enough all the same.
 - **What a unit leaves:** Corpse 尸体, Carcass 尸骸, a thing's or a wisp's
   残骸; Stone 石化, Frozen 冰冻, straight before the name (石化弓箭手). The
   Stone Giant is 石巨人 and the Stone Wall 石墙: they are made of stone.
@@ -157,3 +158,23 @@ tables (护卫, 巡逻, 视野, 遭遇战, 战斗房间).
 - **Chapter** is 章节, divided 章 and 节 for the large first letter. "Book
   of", over the player's name, is 书主: Chinese puts the name first, so "之书"
   cannot stand before it. The column of the ready players is 备.
+
+## Kingdoms' War Room, network messages and the two games
+
+- **Whisper** 密语, Whisper Lock 锁定密语. A frequency is a gathering, 集会; the
+  planet of the War Room's messages is its area, 区域. Mute and Muzzle 屏蔽,
+  Un-Mute 取消屏蔽.
+- **Rank** 军阶. **Affiliation**, Honor or Terror, is 归属; 阵营 is the side.
+  A player of the Crusades is a 远征者, not a 圣战士.
+- **House:** leader 族长, champion 勇士, crest 纹章, pledge fealty 宣誓效忠,
+  boot 踢出, decline 谢绝.
+- **Contested** 争夺中. The Atlas of Darien 达里恩图志. Battle kinds: Duel
+  决斗, Winner Takes All 赢家通吃, Clash of Nations 列国争锋, For Fun 休闲.
+- **A joining player** in a network message is 加入者, the host 主持者. A launch
+  from the Boneyards is 此启动.
+- **The games:** 横扫千军 for Total Annihilation in a sentence and on a button;
+  Total Annihilation: Kingdoms, TA: Kingdoms and Kingdoms stay as written. The
+  Iron Plague is 《铁疫》 in a sentence, 铁疫 alone on its row. "The
+  developer" of units and tilesets is 开发商; 开发者 is Developer Mode.
+- **Graphics pack** 图形包, shader 着色器, renderer 渲染器. "The demo" 试玩版.
+- `MESG_BOX_NO` is the N key, not a word.

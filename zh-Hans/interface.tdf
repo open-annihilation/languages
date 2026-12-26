@@ -16069,7 +16069,7 @@
 
 [Chat lines and whispers, pages only, or neither.]
 	{
-	zh-Hans=朗读聊天消息和低语、仅朗读传呼，或都不朗读。;
+	zh-Hans=朗读聊天消息和密语、仅朗读传呼，或都不朗读。;
 	}
 
 [Speak lobby changes]
@@ -16312,7 +16312,7 @@
 
 [Whisper from {name}: {text}]
 	{
-	zh-Hans=来自{name}的低语：{text};
+	zh-Hans=来自{name}的密语：{text};
 	}
 
 [{count} new lines in {room}]
@@ -20384,4 +20384,2393 @@
 [will be rejected in %d seconds]
 	{
 	zh-Hans=将在 %d 秒后被拒绝;
+	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	zh-Hans=恢复默认设置;
+	}
+
+[More maps…]
+	{
+	zh-Hans=更多地图……;
+	}
+
+[Sound]
+	{
+	zh-Hans=声音;
+	}
+
+[Left-click orders]
+	{
+	zh-Hans=左键下达命令;
+	}
+
+[Open Annihilation settings]
+	{
+	zh-Hans=Open Annihilation设置;
+	}
+
+// Choosing the games, their files and folders, and copying them.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	zh-Hans=完整复制约需1 GB。影片可以不复制。;
+	}
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	zh-Hans=一个随机数，在你首次下载内容时生成。每个下载来源各有一个，且只在你从该处下载时才会得到。在设置中关闭后，OA会忘记它，来自该处的下载也会停止。;
+	}
+
+[Add another…]
+	{
+	zh-Hans=再添加一个……;
+	}
+
+[Add your TA: Kingdoms files]
+	{
+	zh-Hans=添加你的TA: Kingdoms文件;
+	}
+
+[Answer Later]
+	{
+	zh-Hans=稍后答复;
+	}
+
+[Application]
+	{
+	zh-Hans=应用程序;
+	}
+
+[Atlas of Darien]
+	{
+	zh-Hans=达里恩图志;
+	}
+
+[Cannot use this folder]
+	{
+	zh-Hans=无法使用此文件夹;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	zh-Hans=检查完毕。OA复制的每个文件都正确。;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	zh-Hans=检查完毕。有些文件不一致；请重新复制它们。;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	zh-Hans=正在检查Kingdoms的文件……;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	zh-Hans=正在检查是否有较新的Open Annihilation……;
+	}
+
+[Checking the files… {percent}%]
+	{
+	zh-Hans=正在检查文件……{percent}%;
+	}
+
+[Choose Your Games]
+	{
+	zh-Hans=选择你的游戏;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	zh-Hans=请选择GOG的Mac磁盘映像或应用程序，或试玩版的安装程序。;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	zh-Hans=请选择data.hpi可以读取的Kingdoms安装。;
+	}
+
+[Choose a game]
+	{
+	zh-Hans=选择一款游戏;
+	}
+
+[Choose a game folder]
+	{
+	zh-Hans=选择游戏文件夹;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	zh-Hans=请选择可以运行的横扫千军安装。;
+	}
+
+[Choose an installer]
+	{
+	zh-Hans=选择安装程序;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	zh-Hans=请选择GOG的Kingdoms应用程序或磁盘映像。;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	zh-Hans=选择Kingdoms文件夹;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	zh-Hans=请选择含有data.hpi的Kingdoms文件夹：{places}。;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	zh-Hans=请选择含有data.hpi的Kingdoms文件夹。;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	zh-Hans=选择横扫千军文件夹;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	zh-Hans=选择从哪张光盘、哪个安装程序或文件夹复制。;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	zh-Hans=选择Kingdoms的文件夹或安装程序;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	zh-Hans=选择横扫千军的文件夹或安装程序;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	zh-Hans=选择含有Kingdoms或其安装程序的文件夹;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	zh-Hans=选择含有横扫千军或其安装程序的文件夹;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	zh-Hans=请选择游戏所安装的文件夹。;
+	}
+
+[Choose where to copy from…]
+	{
+	zh-Hans=选择复制来源……;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	zh-Hans=副本放在Documents › Open Annihilation · 共{size};
+	}
+
+[Copy from a disc or installer]
+	{
+	zh-Hans=从光盘或安装程序复制;
+	}
+
+[Copy the games]
+	{
+	zh-Hans=复制游戏;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	zh-Hans=将你的游戏文件夹复制到Open Annihilation的文件夹中，并命名为Kingdoms。请等待复制完成。;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	zh-Hans=正在复制Total Annihilation: Kingdoms;
+	}
+
+[Copying {name}]
+	{
+	zh-Hans=正在复制{name};
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	zh-Hans=正在复制{size}。复制结束前请不要关闭Open Annihilation。;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	zh-Hans=无法连接Core Prime。请选择文件夹或安装程序，或稍后再试。;
+	}
+
+[Could not save {name}]
+	{
+	zh-Hans=无法保存{name};
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	zh-Hans=创建自己的家族后，此邀请即告失效。;
+	}
+
+[Decline]
+	{
+	zh-Hans=谢绝;
+	}
+
+[Demo downloads are off.]
+	{
+	zh-Hans=试玩版下载已关闭。;
+	}
+
+[Demo installer]
+	{
+	zh-Hans=试玩版安装程序;
+	}
+
+[Demo only]
+	{
+	zh-Hans=仅试玩版;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	zh-Hans=开发者模式会改变本场战斗的规则。请在设置 › 开发者中关闭开发者模式。;
+	}
+
+[Disk image]
+	{
+	zh-Hans=磁盘映像;
+	}
+
+[Download demo]
+	{
+	zh-Hans=下载试玩版;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	zh-Hans=从Core Prime下载{demo}（{size}）。;
+	}
+
+[Downloading the demo]
+	{
+	zh-Hans=正在下载试玩版;
+	}
+
+[Downloading {file}...]
+	{
+	zh-Hans=正在下载{file}……;
+	}
+
+[Downloads and updates]
+	{
+	zh-Hans=下载与更新;
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	zh-Hans=启用Unicode多人聊天;
+	}
+
+[Enable developer mode]
+	{
+	zh-Hans=启用开发者模式;
+	}
+
+[Enter this code on the verification page.]
+	{
+	zh-Hans=在验证页面上输入此代码。;
+	}
+
+[Every file was checked.]
+	{
+	zh-Hans=每个文件都已检查。;
+	}
+
+[Extra maps]
+	{
+	zh-Hans=额外地图;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	zh-Hans=正在获取Boneyards……{percent}%;
+	}
+
+[File type registration]
+	{
+	zh-Hans=文件类型关联;
+	}
+
+[Folder]
+	{
+	zh-Hans=文件夹;
+	}
+
+[Found]
+	{
+	zh-Hans=已找到;
+	}
+
+[Found at {folder}]
+	{
+	zh-Hans=已在{folder}找到;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hans=完整3D无法在此显卡上放置模型，因此转动视角时改由处理器放置它们。你可以在OA设置的“图形”中再次尝试。;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	zh-Hans=完整3D无法用此显卡绘制转动后的视角，因此视角不能转动。你可以在OA设置的“图形”中再次尝试。;
+	}
+
+[GOG installer]
+	{
+	zh-Hans=GOG安装程序;
+	}
+
+[Game folder found]
+	{
+	zh-Hans=已找到游戏文件夹;
+	}
+
+[Game {n} of {count}]
+	{
+	zh-Hans=第{n}款游戏，共{count}款;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	zh-Hans=HTTP错误：请稍后再试;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	zh-Hans=安装地图包{pack}即可游玩{map}。;
+	}
+
+[Installed · not checked]
+	{
+	zh-Hans=已安装 · 未检查;
+	}
+
+[Installer]
+	{
+	zh-Hans=安装程序;
+	}
+
+[Iron Plague]
+	{
+	zh-Hans=铁疫;
+	}
+
+[Its champion becomes its leader.]
+	{
+	zh-Hans=家族的勇士将成为族长。;
+	}
+
+[Join the House]
+	{
+	zh-Hans=加入家族;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	zh-Hans=尚不能打开Kingdoms的安装程序。请改为选择已安装的游戏文件夹。;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	zh-Hans=Kingdoms需要可以读取的data.hpi。;
+	}
+
+[Leave the house {house}?]
+	{
+	zh-Hans=退出家族{house}？;
+	}
+
+[Library › Games can set it up later.]
+	{
+	zh-Hans=以后可在资源库 › 游戏中设置。;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	zh-Hans=查找Total Annihilation: Kingdoms游戏文件;
+	}
+
+[Locate…]
+	{
+	zh-Hans=查找……;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	zh-Hans=让{player}成为你家族的族长？你仍会作为成员留在家族中。;
+	}
+
+[No replay is available for this war.]
+	{
+	zh-Hans=这场战争没有回放。;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	zh-Hans=OA会自动检查更新，你也可以从Core Prime下载。;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	zh-Hans=OA会在启动时和打开资源库时检查更新。;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	zh-Hans=OA不会检查更新，来自Core Prime的下载也已关闭。你可以在设置中开启它们。;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	zh-Hans=OA没有自己的副本可供检查。游戏从原有文件夹运行。;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	zh-Hans=Open Annihilation需要一份全新安装、未装模组的Kingdoms来建立自己的副本。尚未复制任何内容。请选择其他位置进行复制。;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	zh-Hans=Open Annihilation直接使用你已安装的文件夹，不进行复制。;
+	}
+
+[Opening {place}…]
+	{
+	zh-Hans=正在打开{place}……;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	zh-Hans=其他语言从Core Prime下载。;
+	}
+
+[Play the Demo]
+	{
+	zh-Hans=游玩试玩版;
+	}
+
+[Play the demo]
+	{
+	zh-Hans=游玩试玩版;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	zh-Hans=回放将会停止。录像会保留。;
+	}
+
+[Plays from {folder}]
+	{
+	zh-Hans=从{folder}运行;
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	zh-Hans=指定已安装的游戏文件夹，或游玩试玩版。;
+	}
+
+[Press Locate… to find {game}.]
+	{
+	zh-Hans=按“查找……”来找到{game}。;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	zh-Hans=按“游玩试玩版”获取{game}的试玩版。;
+	}
+
+[Press {button} to find {game}.]
+	{
+	zh-Hans=按“{button}”来找到{game}。;
+	}
+
+[Quit Open Annihilation?]
+	{
+	zh-Hans=退出Open Annihilation？;
+	}
+
+[Reading the list of languages…]
+	{
+	zh-Hans=正在读取语言列表……;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	zh-Hans=拒绝所有等待加入你家族的人？;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	zh-Hans=请重新启动游戏以完成修复。;
+	}
+
+[Set up…]
+	{
+	zh-Hans=设置……;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	zh-Hans=其中部分文件的大小与Kingdoms 4.0和《铁疫》中的不同。可能是模组或其他程序改动了它们。;
+	}
+
+[Starting {game}…]
+	{
+	zh-Hans=正在启动{game}……;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	zh-Hans=可随时在资源库的“游戏”下切换游戏。;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	zh-Hans=在此切换游戏。获取、更新并切换模组、地图包和语言。数字表示你添加了多少个内容包，不含随游戏复制的资料片。;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	zh-Hans=请停用你的模组。作战室只在Kingdoms和《铁疫》上启动并上报战斗。;
+	}
+
+[TA: Kingdoms]
+	{
+	zh-Hans=TA: Kingdoms;
+	}
+
+[THE GAMES]
+	{
+	zh-Hans=游戏;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	zh-Hans=Boneyards与达里恩远征;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	zh-Hans=Boneyards运行的是不带模组的Kingdoms。要停用{mod}并进入Boneyards吗？;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	zh-Hans=Kingdoms文件夹中已有一份游戏。;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	zh-Hans=作战室无法检查游戏文件和规则。;
+	}
+
+[The copy could not be read]
+	{
+	zh-Hans=无法读取副本;
+	}
+
+[The copy could not be stored]
+	{
+	zh-Hans=无法存放副本;
+	}
+
+[The copy could not be written]
+	{
+	zh-Hans=无法写入副本;
+	}
+
+[The copy is starting.]
+	{
+	zh-Hans=正在开始复制。;
+	}
+
+[The demo download could not start.]
+	{
+	zh-Hans=无法开始下载试玩版。;
+	}
+
+[The demo is ready to play.]
+	{
+	zh-Hans=试玩版可以开始玩了。;
+	}
+
+[The disk filled while the game was copied]
+	{
+	zh-Hans=复制游戏时磁盘已满;
+	}
+
+[The disk image could not be read]
+	{
+	zh-Hans=无法读取磁盘映像;
+	}
+
+[The file could not be found]
+	{
+	zh-Hans=找不到文件;
+	}
+
+[The file could not be read]
+	{
+	zh-Hans=无法读取文件;
+	}
+
+[The file could not be read.]
+	{
+	zh-Hans=无法读取文件。;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	zh-Hans=首次下载会生成一个随机安装ID，后面的步骤会说明。;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	zh-Hans=含有data.hpi的文件夹：{places}。;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	zh-Hans=无法从此位置复制游戏：;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	zh-Hans=无法将游戏复制到Open Annihilation中。;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	zh-Hans=无法将游戏复制到Open Annihilation中：{problem}。;
+	}
+
+[The game files are checked at every start.]
+	{
+	zh-Hans=每次启动时都会检查游戏文件。;
+	}
+
+[The game module could not be read.]
+	{
+	zh-Hans=无法读取游戏模块。;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	zh-Hans=游戏的文件夹或光盘，或GOG的Kingdoms应用程序、磁盘映像或安装程序。;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	zh-Hans=游戏的文件夹或光盘，或Commander Pack的安装程序。;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	zh-Hans=无法清空接收中的游戏文件夹。;
+	}
+
+[The incoming game folder is a link.]
+	{
+	zh-Hans=接收中的游戏文件夹是一个链接。;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	zh-Hans=最早加入的成员将成为族长。;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	zh-Hans=另一名玩家使用的是原版游戏，无法使用地图包。请选择其他地图。;
+	}
+
+[The package could not be installed.]
+	{
+	zh-Hans=无法安装软件包。;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	zh-Hans=可用空间不足，无法将游戏复制到Open Annihilation中。请释放一些空间，然后重新启动游戏。;
+	}
+
+[This disk image does not contain the game files]
+	{
+	zh-Hans=此磁盘映像中没有游戏文件;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	zh-Hans=此文件不是适用于较旧Mac的磁盘映像;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	zh-Hans=此文件夹中没有已安装的Kingdoms。;
+	}
+
+[This installer could not be read.]
+	{
+	zh-Hans=无法读取此安装程序。;
+	}
+
+[This installer is not recognised.]
+	{
+	zh-Hans=无法识别此安装程序。;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	zh-Hans=这不是可识别的GOG版Kingdoms。;
+	}
+
+[Tick a game to go on.]
+	{
+	zh-Hans=请勾选一款游戏以继续。;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	zh-Hans=勾选要设置的游戏。未勾选的以后仍可添加。;
+	}
+
+[Tilesets from the developer]
+	{
+	zh-Hans=开发商制作的地形;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	zh-Hans=到Documents › Open Annihilation › Kingdoms;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	zh-Hans=到Documents › Open Annihilation中的Games and Expansions;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	zh-Hans=横扫千军与TA: Kingdoms;
+	}
+
+[Total Annihilation is ready]
+	{
+	zh-Hans=横扫千军已准备就绪;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	zh-Hans=Total Annihilation: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	zh-Hans=Total Annihilation: Kingdoms已准备就绪;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	zh-Hans=请关闭增强模式，再在作战室中游玩。;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	zh-Hans=转动视角需要这台电脑所没有的图形支持。;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	zh-Hans=目前无法谢绝此邀请。它可能已失效。;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	zh-Hans=目前无法加入此家族。邀请可能已失效。;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	zh-Hans=目前无法退出家族。请稍后再试。;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	zh-Hans=目前无法指定族长。请稍后再试。;
+	}
+
+[Unavailable]
+	{
+	zh-Hans=不可用;
+	}
+
+[Units from the developer]
+	{
+	zh-Hans=开发商制作的单位;
+	}
+
+[Unpacking the demo…]
+	{
+	zh-Hans=正在解压试玩版……;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	zh-Hans=使用设置 > 游戏内容 > 从……重新复制来复制额外地图。;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	zh-Hans=目前请使用已安装的Kingdoms文件夹。;
+	}
+
+[Wait for the check of the copy.]
+	{
+	zh-Hans=请等待副本检查完成。;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	zh-Hans=请等待{game}的试玩版下载完成。;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	zh-Hans=请等待语言下载完成，或取消下载。;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	zh-Hans=你是唯一的成员，因此家族将解散。;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	zh-Hans=你已受邀加入家族{house}。;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	zh-Hans=你将离开网络战斗，并失去对军队的控制。;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	zh-Hans=你将失去本次任务中未保存的进度。;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	zh-Hans=你将失去本场遭遇战中未保存的进度。;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	zh-Hans=你的Kingdoms已被改动;
+	}
+
+[Your answer:]
+	{
+	zh-Hans=你的答复：;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	zh-Hans=你的游戏文件与Kingdoms的不一致，因此无法开始本战斗。请离开战斗，并在设置中修复它们。;
+	}
+
+[a bundle could not be found]
+	{
+	zh-Hans=找不到某个内容包;
+	}
+
+[a copied file could not be stored]
+	{
+	zh-Hans=无法存放某个已复制的文件;
+	}
+
+[a file could not be copied]
+	{
+	zh-Hans=无法复制某个文件;
+	}
+
+[a file name cannot be stored]
+	{
+	zh-Hans=某个文件名无法存储;
+	}
+
+[extra maps]
+	{
+	zh-Hans=额外地图;
+	}
+
+[the Atlas of Darien]
+	{
+	zh-Hans=达里恩图志;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	zh-Hans=Boneyards与达里恩远征;
+	}
+
+[the copied file could not be read]
+	{
+	zh-Hans=无法读取已复制的文件;
+	}
+
+[the copied file's time could not be set]
+	{
+	zh-Hans=无法设置已复制文件的时间;
+	}
+
+[the copy could not be read]
+	{
+	zh-Hans=无法读取副本;
+	}
+
+[the copy could not be stored]
+	{
+	zh-Hans=无法存放副本;
+	}
+
+[the copy could not be written]
+	{
+	zh-Hans=无法写入副本;
+	}
+
+[the disk filled while the game was copied]
+	{
+	zh-Hans=复制游戏时磁盘已满;
+	}
+
+[the file could not be found]
+	{
+	zh-Hans=找不到文件;
+	}
+
+[the file could not be read]
+	{
+	zh-Hans=无法读取文件;
+	}
+
+[the file is not a known installer]
+	{
+	zh-Hans=此文件不是已知的安装程序;
+	}
+
+[the folder could not be created]
+	{
+	zh-Hans=无法创建文件夹;
+	}
+
+[the folder could not be read]
+	{
+	zh-Hans=无法读取文件夹;
+	}
+
+[the folder holds a link]
+	{
+	zh-Hans=文件夹中含有链接;
+	}
+
+[the folder holds more files than an installation]
+	{
+	zh-Hans=文件夹中的文件多于一份安装应有的数量;
+	}
+
+[the folder is far larger than an installation]
+	{
+	zh-Hans=文件夹远大于一份安装应有的大小;
+	}
+
+[the installer could not be read]
+	{
+	zh-Hans=无法读取安装程序;
+	}
+
+[the record could not be read]
+	{
+	zh-Hans=无法读取记录;
+	}
+
+[the record could not be updated]
+	{
+	zh-Hans=无法更新记录;
+	}
+
+[the record could not be written]
+	{
+	zh-Hans=无法写入记录;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	zh-Hans=此文件不是可识别的macOS安装程序;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	zh-Hans={folder}中的{file}与Kingdoms的不一致，因此无法进入Boneyards。请从你自己的安装版或光盘重新复制游戏，再进入。;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	zh-Hans={folder}中的{file}与Kingdoms的不一致。Boneyards只使用Open Annihilation自己的游戏副本：请从你自己的安装版或光盘复制，再进入。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	zh-Hans={folder}中的{file}不是Kingdoms的文件，因此无法进入Boneyards。请删除它再进入。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	zh-Hans={folder}中的{file}不是Kingdoms的文件。Boneyards只使用Open Annihilation自己的游戏副本：请从你自己的安装版或光盘复制，再进入。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	zh-Hans={folder}中的{file}不是Kingdoms自带的文件。请离开作战室，并在设置 › 游戏内容中修复。;
+	}
+
+[{game} is next.]
+	{
+	zh-Hans=接下来是{game}。;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	zh-Hans={player}的游戏文件与Kingdoms的不一致；必须先修复，本战斗才能开始。;
+	}
+
+[{size} copied]
+	{
+	zh-Hans=已复制{size};
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	zh-Hans={steps}，命名为Kingdoms。;
+	}
+
+// The settings of both games.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	zh-Hans=锁定键像开关一样工作：按一次开启，再按一次关闭。战斗中会有标签显示哪些已开启。;
+	}
+
+[A zoomed-out view looks smooth.]
+	{
+	zh-Hans=缩小后的视图看起来平滑。;
+	}
+
+[Add mirror]
+	{
+	zh-Hans=添加镜像;
+	}
+
+[Add registry]
+	{
+	zh-Hans=添加内容源;
+	}
+
+[Address]
+	{
+	zh-Hans=地址;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	zh-Hans=飞机投下更柔和的阴影，且不会遮住单位或树木。需要完整3D。;
+	}
+
+[Atlas]
+	{
+	zh-Hans=图志;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	zh-Hans=继续下载之前，{registry}需要确认这不是自动程序。请在另一台设备上打开{address}并输入：;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	zh-Hans=继续下载之前，{registry}需要确认这不是自动程序。请在这台电脑上打开验证页面，或在任意设备上打开{address}并输入：;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	zh-Hans=缩小超过设定值后，单位显示为所属玩家颜色的小点。;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	zh-Hans=两款游戏，以及你为它们添加的模组、地图和其他附加内容。;
+	}
+
+[Check]
+	{
+	zh-Hans=检查;
+	}
+
+[Check that you're a person]
+	{
+	zh-Hans=确认你是真人;
+	}
+
+[Check the files]
+	{
+	zh-Hans=检查文件;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	zh-Hans=选择横扫千军所在的文件夹，即可游玩两款游戏。;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	zh-Hans=让游戏文字更清晰，并能显示所有语言。;
+	}
+
+[Copy the files]
+	{
+	zh-Hans=复制文件;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	zh-Hans=克里昂、《铁疫》战役及其地图可用。;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	zh-Hans=缩小到正常大小以外时显示为小点。更近时单位以模型绘制。;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	zh-Hans=缩小到正常大小的2倍以外时显示为小点。更近时单位以模型绘制。;
+	}
+
+[Every player in a game has the same.]
+	{
+	zh-Hans=同一局中每位玩家都相同。;
+	}
+
+[Exit to the system]
+	{
+	zh-Hans=退出到系统;
+	}
+
+[Fog of war]
+	{
+	zh-Hans=战争迷雾;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	zh-Hans=正在使用完整3D：由处理器放置模型。;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	zh-Hans=正在使用完整3D：视角在此处不能转动。;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	zh-Hans=完整3D：由显卡绘制战场。;
+	}
+
+[GRAPHICS PACKS]
+	{
+	zh-Hans=图形包;
+	}
+
+[Game folder]
+	{
+	zh-Hans=游戏文件夹;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	zh-Hans=正在使用硬件2D。缩小后画面较粗糙。;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	zh-Hans=硬件2D在大窗口中看起来更均匀。;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	zh-Hans=硬件2D：由显卡缩放画面。;
+	}
+
+[Hardware cursor]
+	{
+	zh-Hans=硬件指针;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	zh-Hans=新残骸发光的亮度。100%为正常，200%为最强。;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	zh-Hans=纳米车床建造时喷雾发光的亮度。100%为正常，200%为最强。;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	zh-Hans=舰船在水中倒影的清晰程度。100%为正常，200%为最强。;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	zh-Hans=热空气使画面晃动的幅度。100%为正常，200%为最强。;
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	zh-Hans=按住视角键、速度键或翻页键时重复的快慢。;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	zh-Hans=按住视角键、速度键或翻页键多久后开始重复。;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	zh-Hans=涌向岸边的浪沫的强度。100%为正常，200%为最强。;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	zh-Hans=炮火以自身颜色照亮地面的强度。100%为正常，200%为最强。;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	zh-Hans=涌浪和波纹使水面起伏的强度。100%为正常，200%为最强。;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	zh-Hans=水对其下方物体的染色和照亮强度。100%为正常，200%为最强。;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	zh-Hans=尚不能选择图标。;
+	}
+
+[KB]
+	{
+	zh-Hans=KB;
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	zh-Hans=Kingdoms会关闭，横扫千军会从主菜单启动。两款游戏各自保留设置、存档和录像。;
+	}
+
+[Kingdoms folder]
+	{
+	zh-Hans=Kingdoms文件夹;
+	}
+
+[Kingdoms key bindings]
+	{
+	zh-Hans=Kingdoms按键绑定;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	zh-Hans=Kingdoms自带的按键表，决定其命令和菜单使用哪些按键。;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	zh-Hans=旧版3D现已并入完整3D，后者能绘制旧版3D所绘的一切。你可以在OA设置的“图形”中选择其他渲染器。;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	zh-Hans=游戏中锁定。请在主菜单中切换游戏。;
+	}
+
+[MODS]
+	{
+	zh-Hans=模组;
+	}
+
+[Made at your first download.]
+	{
+	zh-Hans=在你首次下载时生成。;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	zh-Hans=菜单和面板在任何窗口大小下都显得均匀。;
+	}
+
+[Mods folder]
+	{
+	zh-Hans=模组文件夹;
+	}
+
+[More languages]
+	{
+	zh-Hans=更多语言;
+	}
+
+[Needs Full 3D]
+	{
+	zh-Hans=需要完整3D;
+	}
+
+[Needs Move overlays]
+	{
+	zh-Hans=需要移动叠加层;
+	}
+
+[Needs update checks]
+	{
+	zh-Hans=需要开启更新检查;
+	}
+
+[Not installed]
+	{
+	zh-Hans=未安装;
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	zh-Hans=未经OA团队审核。请只添加你信任的内容源。OA会检查它下载的每个内容包。;
+	}
+
+[Not set up]
+	{
+	zh-Hans=尚未设置;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	zh-Hans=OA不会查找较新的Open Annihilation。;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	zh-Hans=只有按下“立即检查”时，OA才会查找较新的Open Annihilation。;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	zh-Hans=OA直接使用原处的文件，不会更改它们。;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	zh-Hans=OA的界面使用清晰的现代字体。;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	zh-Hans=OA的界面使用游戏自带的点阵字体。它们缺少此语言的文字，这些文字仍用现代字体。;
+	}
+
+[Off or Basic]
+	{
+	zh-Hans=关闭或基础;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	zh-Hans=在这台电脑上，它与“软件”看起来相同。;
+	}
+
+[Open the Library…]
+	{
+	zh-Hans=打开资源库……;
+	}
+
+[Open the check]
+	{
+	zh-Hans=打开验证页面;
+	}
+
+[Packages]
+	{
+	zh-Hans=内容包;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	zh-Hans=面板和放大后的视图显得均匀。;
+	}
+
+[Play Total Annihilation]
+	{
+	zh-Hans=游玩横扫千军;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	zh-Hans=游玩Total Annihilation: Kingdoms;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	zh-Hans=使用另一份横扫千军。;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	zh-Hans=使用另一份游戏。Kingdoms会从你选择的文件夹重新启动。;
+	}
+
+[Play music]
+	{
+	zh-Hans=播放音乐;
+	}
+
+[Play this game]
+	{
+	zh-Hans=玩这款游戏;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	zh-Hans=朗读屏幕上滚动而过的新闻行。它会反复播放相同的内容。;
+	}
+
+[Record network games]
+	{
+	zh-Hans=录制网络游戏;
+	}
+
+[Recordings]
+	{
+	zh-Hans=录像;
+	}
+
+[SET BY THE GAME]
+	{
+	zh-Hans=由游戏设定;
+	}
+
+[SET BY THE MOD]
+	{
+	zh-Hans=由模组设定;
+	}
+
+[SOUND]
+	{
+	zh-Hans=声音;
+	}
+
+[Select Commander at Start]
+	{
+	zh-Hans=开局时选中指挥官;
+	}
+
+[Self-Destruct Countdown]
+	{
+	zh-Hans=自毁倒计时;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	zh-Hans=仅显示已开启（{active}/{total}）;
+	}
+
+[Show the files]
+	{
+	zh-Hans=显示文件;
+	}
+
+[Sides at most]
+	{
+	zh-Hans=阵营上限;
+	}
+
+[Sound effects]
+	{
+	zh-Hans=音效;
+	}
+
+[Speech]
+	{
+	zh-Hans=语音;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	zh-Hans=切换到Total Annihilation: Kingdoms？;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	zh-Hans=切换到横扫千军？;
+	}
+
+[Takes effect when you press OK.]
+	{
+	zh-Hans=按“确定”后生效。;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	zh-Hans=此TA: Kingdoms文件夹中未安装《铁疫》。克里昂、《铁疫》战役及其地图不可用，也不能加入允许克里昂的游戏。;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	zh-Hans=此文件夹中的Kingdoms模组就是“规则”的选项。;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	zh-Hans=游戏自带的资料页，介绍达里恩及其王国和各地。;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	zh-Hans=游戏自身的规则，与4.0BB的玩法一致。;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	zh-Hans=游戏自身的文字和单位名称，在其数据含有该语言时显示。图片中的文字大多仍为英文。;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	zh-Hans=按键列表、聊天行和锁定键的标签显示在你放置的位置。;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	zh-Hans=你这份游戏的语音所用的语言。;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	zh-Hans=你这份游戏的语音所用的语言。缺少的部分为英语。;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	zh-Hans=画面均匀，缩小后也平滑。;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	zh-Hans=由系统把游戏的指针绘制成它自己的指针，保持原有大小。关闭后由游戏绘制。;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	zh-Hans=这是OA自己的副本。不会使用或更改原有安装。;
+	}
+
+[This lasts until you close the game.]
+	{
+	zh-Hans=此设置持续到你关闭游戏为止。;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	zh-Hans=本次启动时已指定从哪个文件夹运行。要选择其他文件夹，请从Open Annihilation自己的图标启动它。;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	zh-Hans=要设置它，请前往主菜单，在设置中选择该游戏的文件夹。;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	zh-Hans=要设置它，请从Open Annihilation自己的图标启动，然后在此选择该游戏的文件夹。;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	zh-Hans=横扫千军会关闭，Total Annihilation: Kingdoms会从主菜单启动。两款游戏各自保留设置、存档和录像。;
+	}
+
+[Total Annihilation folder]
+	{
+	zh-Hans=横扫千军文件夹;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	zh-Hans=内容源和镜像在横扫千军的资源库中添加。两款游戏共用它们。;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	zh-Hans=让视角的转动和倾斜超出游戏图像原本绘制的角度。;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	zh-Hans=关闭后用右键下达命令。;
+	}
+
+[Unit Set]
+	{
+	zh-Hans=单位集;
+	}
+
+[Unit speech]
+	{
+	zh-Hans=单位语音;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	zh-Hans=远处的单位完整绘制。开启后会绘制得更简单，使大型增强模式战斗运行更快。;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	zh-Hans=远处的单位绘制得更简单，使大型增强模式战斗运行更快。它们看起来会略有不同。;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	zh-Hans=未签名 · 仅在开发者模式中接受;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	zh-Hans=每位玩家最多10,000个单位，战斗规模也超出原版所允许的范围，适用于你开始或主持的游戏。从下一局游戏起生效。;
+	}
+
+[Version {version}]
+	{
+	zh-Hans=版本{version};
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	zh-Hans=正在等待验证。此处会自动更新。;
+	}
+
+[Weapon types at most]
+	{
+	zh-Hans=武器类型上限;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	zh-Hans=在3D下有效：显卡将画面绘制得更精细，使边缘更平滑。;
+	}
+
+[You already have this version or a later one.]
+	{
+	zh-Hans=你已有此版本或更新的版本。;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	zh-Hans=你正在使用{name}。请先点击“停用”关闭它，然后再更新。;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	zh-Hans=你已有一份来自别处的副本。请先卸载它，然后再试。;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	zh-Hans=你的网络游戏的录像，供你日后重温。;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	zh-Hans=开启时，你自己对模组的更改生效。;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	zh-Hans=使用3D渲染器时可缩小到正常大小的1/6，否则可缩小到1/2。;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	zh-Hans=v4.0BB · GOG 30BB，参考版本;
+	}
+
+// Installing graphics packs and shaders, and updates.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	zh-Hans=另一个Open Annihilation正在更改你的Graphics文件夹。请在其完成后再试。;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	zh-Hans=另一个Open Annihilation正在更改你的Shaders文件夹。;
+	}
+
+[Check oashader.yaml.]
+	{
+	zh-Hans=请检查oashader.yaml。;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	zh-Hans=图形包已安装;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	zh-Hans=图形包未安装;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	zh-Hans=图形包已更新;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	zh-Hans=安装图形包;
+	}
+
+[INSTALL SHADER]
+	{
+	zh-Hans=安装着色器;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	zh-Hans=正在安装图形包;
+	}
+
+[INSTALLING SHADER]
+	{
+	zh-Hans=正在安装着色器;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	zh-Hans=要安装图形包{name} {version}吗？;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	zh-Hans=要安装着色器{name} {version}吗？;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	zh-Hans=其中的文件夹超过{limit}个，超过了图形包允许的数量。;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	zh-Hans=其顶层或顶层唯一的文件夹中没有oagfx.yaml。;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	zh-Hans=需要{size}可用空间，而你的Graphics文件夹所在磁盘只有{free}。;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	zh-Hans=从{packed}解压后为{size}，远超图形包文件应有的大小。;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	zh-Hans=解压后为{size}，超过了图形包可占用的{limit}。;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	zh-Hans=其oagfx.yaml有错误：;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	zh-Hans=其oagfx.yaml大于8 MiB。;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	zh-Hans=软件包中只应有oashader.yaml及其源文件。请移除{file}。;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	zh-Hans=重新安装图形包;
+	}
+
+[REINSTALL SHADER]
+	{
+	zh-Hans=重新安装着色器;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	zh-Hans=替换图形包;
+	}
+
+[REPLACE SHADER]
+	{
+	zh-Hans=替换着色器;
+	}
+
+[SHADER INSTALLED]
+	{
+	zh-Hans=着色器已安装;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	zh-Hans=着色器未安装;
+	}
+
+[SHADER UPDATED]
+	{
+	zh-Hans=着色器已更新;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	zh-Hans=文件夹{name}中不是此图形包。该文件夹保持不变。;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	zh-Hans=文件夹{name}中不是此着色器。该文件夹保持不变。;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	zh-Hans=该包列出了{name}，但其中并没有此文件。;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	zh-Hans=此包含有{name}，它不在图形包允许的文件中。;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	zh-Hans=软件包的顶层或顶层唯一的文件夹中需要有oashader.yaml。;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	zh-Hans=安装期间着色器发生了变化。请重新打开该文件。;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	zh-Hans=着色器清单大于64 KiB。;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	zh-Hans=着色器软件包太大，无法解压。;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	zh-Hans=你的Shaders文件夹所在磁盘空间不足。;
+	}
+
+[This pack has problems:]
+	{
+	zh-Hans=此包有问题：;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	zh-Hans=此着色器需要资料片{name}。;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	zh-Hans=更新图形包;
+	}
+
+[UPDATE SHADER]
+	{
+	zh-Hans=更新着色器;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	zh-Hans=安装此图形包时你的Graphics文件夹发生了变化；未做任何更改。请重新打开该文件。;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	zh-Hans=你的Graphics文件夹中没有可供它使用的文件夹名。;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	zh-Hans=你的Shaders文件夹中没有可供它使用的文件夹名。;
+	}
+
+[{name} is installed.]
+	{
+	zh-Hans={name}已安装。;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	zh-Hans={name}已安装。它会改变单位的绘制方式，不会改变游戏本身。;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	zh-Hans={title} {version}已安装。要从{file}重新安装其文件吗？;
+	}
+
+// The key editor, with Kingdoms' keys.
+
+[Double-click: {role}]
+	{
+	zh-Hans=双击：{role};
+	}
+
+[Hold: {role}]
+	{
+	zh-Hans=按住：{role};
+	}
+
+[Megamap and whiteboard]
+	{
+	zh-Hans=全景地图与白板;
+	}
+
+[On the megamap]
+	{
+	zh-Hans=在全景地图上;
+	}
+
+[Select attackers]
+	{
+	zh-Hans=选择攻击单位;
+	}
+
+[Select ballistic units]
+	{
+	zh-Hans=选择投射单位;
+	}
+
+[Select boats]
+	{
+	zh-Hans=选择船只;
+	}
+
+[Select builder units]
+	{
+	zh-Hans=选择建造单位;
+	}
+
+[Select factory units]
+	{
+	zh-Hans=选择生产单位;
+	}
+
+[Select flying units]
+	{
+	zh-Hans=选择飞行单位;
+	}
+
+[Select magic units]
+	{
+	zh-Hans=选择魔法单位;
+	}
+
+[Select melee units]
+	{
+	zh-Hans=选择近战单位;
+	}
+
+[Select monarch]
+	{
+	zh-Hans=选择君主;
+	}
+
+[Select naval units]
+	{
+	zh-Hans=选择海军单位;
+	}
+
+[Select troops]
+	{
+	zh-Hans=选择部队;
+	}
+
+[Special weapon]
+	{
+	zh-Hans=特殊武器;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	zh-Hans=选中的单位改用其特殊武器;
+	}
+
+[select all of that type]
+	{
+	zh-Hans=选择同类型的所有单位;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	zh-Hans=游戏自带按键表中的{name}会失去{chord}。;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	zh-Hans={name}只能使用鼠标按键。;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	zh-Hans={name}只能使用滚轮转动。;
+	}
+
+// The touch controls.
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	zh-Hans=编队：点按选择，长按将当前选择存入。;
+	}
+
+[HEAL]
+	{
+	zh-Hans=治疗;
+	}
+
+[MONARCH]
+	{
+	zh-Hans=君主;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	zh-Hans=君主：选择你的君主。;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	zh-Hans=更多：打开命令环。;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	zh-Hans=命令：点按启用，然后点按目标位置。;
+	}
+
+[SPECIAL]
+	{
+	zh-Hans=特殊;
+	}
+
+// The Library, downloads, replays and saved games.
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	zh-Hans=Core Prime尚未提供Kingdoms的回放。;
+	}
+
+[Core Prime is unavailable.]
+	{
+	zh-Hans=Core Prime目前不可用。;
+	}
+
+[Could not read the side definitions.]
+	{
+	zh-Hans=无法读取阵营定义。;
+	}
+
+[Could not save the demo.]
+	{
+	zh-Hans=无法保存试玩版。;
+	}
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	zh-Hans=无法为席位{n}启动{name} {version}。;
+	}
+
+[Couldn't reach]
+	{
+	zh-Hans=无法连接;
+	}
+
+[Demo download failed. Try again.]
+	{
+	zh-Hans=试玩版下载失败。请重试。;
+	}
+
+[Demo file failed verification.]
+	{
+	zh-Hans=试玩版文件未通过校验。;
+	}
+
+[Download cancelled.]
+	{
+	zh-Hans=下载已取消。;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	zh-Hans=任何人都能观看和下载你分享的内容。聊天会保留在录像中，仅发给盟友的也不例外。房间里的每个人都会列出名字，包括观战者和战斗前离开的人。Core Prime会删除私人连接信息、网络地址、房间密码和你按过的键。;
+	}
+
+[Everything is up to date.]
+	{
+	zh-Hans=全部都是最新版本。;
+	}
+
+[F]
+	{
+	zh-Hans=F;
+	}
+
+[Files not found]
+	{
+	zh-Hans=未找到文件;
+	}
+
+[Installed with the game, and always on.]
+	{
+	zh-Hans=随游戏安装，始终开启。;
+	}
+
+[Keep both]
+	{
+	zh-Hans=两者都保留;
+	}
+
+[Menus and game text.]
+	{
+	zh-Hans=菜单和游戏文字。;
+	}
+
+[Needs {names} · not installed]
+	{
+	zh-Hans=需要{names} · 未安装;
+	}
+
+[Never refreshed]
+	{
+	zh-Hans=从未刷新;
+	}
+
+[No expansion is installed.]
+	{
+	zh-Hans=未安装任何资料片。;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	zh-Hans=此游戏没有已安装或可供下载的图形包。;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	zh-Hans=此游戏没有已安装或可供下载的变异器。;
+	}
+
+[Not enough space for the demo.]
+	{
+	zh-Hans=空间不足，无法存放试玩版。;
+	}
+
+[Not installed · version {version}]
+	{
+	zh-Hans=未安装 · 版本{version};
+	}
+
+[OA couldn't reach the registries.]
+	{
+	zh-Hans=OA无法连接内容源。;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	zh-Hans=OA无法连接{names}。;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	zh-Hans=Open Annihilation自带的电脑玩家。其打法与原版游戏相同。;
+	}
+
+[Refreshed {age}]
+	{
+	zh-Hans={age}刷新过;
+	}
+
+[Rolling back]
+	{
+	zh-Hans=正在回滚;
+	}
+
+[Search]
+	{
+	zh-Hans=搜索;
+	}
+
+[Search graphics packs]
+	{
+	zh-Hans=搜索图形包;
+	}
+
+[Sharing cancelled.]
+	{
+	zh-Hans=分享已取消。;
+	}
+
+[Sign-in cancelled.]
+	{
+	zh-Hans=登录已取消。;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	zh-Hans=已以{handle}登录Core Prime。;
+	}
+
+[Signed out of Core Prime.]
+	{
+	zh-Hans=已退出Core Prime。;
+	}
+
+[Switch games from the main menu.]
+	{
+	zh-Hans=请在主菜单中切换游戏。;
+	}
+
+[The command line chose this run's game.]
+	{
+	zh-Hans=本次运行的游戏由命令行指定。;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	zh-Hans=当前游戏将会关闭，并启动{demo}。;
+	}
+
+[The demo is unavailable.]
+	{
+	zh-Hans=试玩版目前不可用。;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	zh-Hans=无法读取变异器或其前置内容。;
+	}
+
+[The recording is incomplete.]
+	{
+	zh-Hans=录像不完整。;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	zh-Hans=此录像尚不能分享。Core Prime不认识它的版本。;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	zh-Hans=此存档用于{saved}，而当前游戏是{now}，因此无法读取。;
+	}
+
+[Total Annihilation Demo]
+	{
+	zh-Hans=Total Annihilation试玩版;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	zh-Hans=Total Annihilation: Kingdoms试玩版;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	zh-Hans=Total Annihilation: Kingdoms试玩版;
+	}
+
+[Uninstalling]
+	{
+	zh-Hans=正在卸载;
+	}
+
+[Units already in the game]
+	{
+	zh-Hans=游戏中已有的单位;
+	}
+
+[Verification expired. Try again.]
+	{
+	zh-Hans=验证已过期。请重试。;
+	}
+
+[by the developer]
+	{
+	zh-Hans=由开发商制作;
+	}
+
+[the developer]
+	{
+	zh-Hans=开发商;
+	}
+
+[{count} graphics pack]
+	{
+	zh-Hans={count}个图形包;
+	}
+
+[{count} graphics packs]
+	{
+	zh-Hans={count}个图形包;
 	}

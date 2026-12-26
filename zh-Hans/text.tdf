@@ -1585,7 +1585,7 @@
 
 [PASSWORD_DOES_NOT_MATCH]
 	{
-	Chinese=你输入的密码不正确。;
+	Chinese=密码不正确。;
 	}
 
 [UNIT_COST_HELPTEXT]
@@ -9400,6 +9400,11 @@
 	Chinese=10 x 10，4人，32MB;
 	}
 
+[berms of glyn]
+	{
+	Chinese=格林护堤;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Chinese=10 x 10，4人，32MB;
@@ -9500,9 +9505,19 @@
 	Chinese=8 x 9，2-4人，32MB;
 	}
 
+[icy peaks]
+	{
+	Chinese=冰封群峰;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Chinese=14 x 14，2-8人，64MB;
+	}
+
+[kingmaker isle]
+	{
+	Chinese=立王者之岛;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Chinese=12 x 14，2-4人，32MB;
 	}
 
+[signal pointe]
+	{
+	Chinese=信号岬;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Chinese=14 x 12，2-5人，32MB;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Chinese=18 x 4，2人，32MB;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Chinese=双人;
+	}
+
+[Three Player]
+	{
+	Chinese=三人;
+	}
+
+[Clash of Nations]
+	{
+	Chinese=列国争锋;
+	}
+
+[Duel]
+	{
+	Chinese=决斗;
+	}
+
+[Winner Takes All]
+	{
+	Chinese=赢家通吃;
+	}
+
+[About You ...]
+	{
+	Chinese=关于你……;
+	}
+
+[Ladder Standings]
+	{
+	Chinese=排行榜名次;
+	}
+
+[Your Profile]
+	{
+	Chinese=你的个人资料;
+	}
+
+[Winner Take All]
+	{
+	Chinese=赢家通吃;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Chinese=在达里恩地图上按“s”，包你不后悔！;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Chinese=在达里恩地图上按“~”，可切换地图信息的显示方式;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Chinese=嫌滚动字幕的声音吵？用“+marqueesound”即可开关;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Chinese=谁排在最前面？在聊天窗口中输入“+sortpeoplebyrank”;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Chinese=小提示：可在玩家列表的右键菜单中屏蔽用户;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Chinese=小提示：用“+w <用户>”可快速密语;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Chinese=嫌鼠标太慢？按Ctrl+Enter可快速操作;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Chinese=小提示：登录离你最近的服务器，连接问题最少;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Chinese=找不到人？可以搜索，也可以传呼对方;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Chinese=想省事，就用右键菜单;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Chinese=想提高Kingdoms水平？蒙上眼睛练吧;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Chinese=小提示：点我，还有更多提示;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Chinese=想省事，就用快捷键Ctrl+1到4切换面板;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Chinese=去找人，加入他们的游戏。大家都在等你;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Chinese=怎样提升军阶？看看帮助;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Chinese=查看资料，修改资料，还有更多内容，尽在新闻与信息;
+	}
+
+[Disco is down, but not out]
+	{
+	Chinese=迪斯科倒下了，但还没出局;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Chinese=小提示：一定要先跳再看;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Chinese=信不信由你，你也能换个集会;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Chinese=最新消息，尽在新闻与信息;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Chinese=听过石巨人和金龙的那个笑话吗？看看帮助;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Chinese=正在检查更新……;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Chinese=boneyards.hpi：开始校验（文件大小：460225）;
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Chinese=boneyards2.hpi：开始校验（文件大小：48535）;
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Chinese=Jersey.hpi：开始校验（文件大小：67469）;
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Chinese=V2Rocket.hpi：开始校验（文件大小：486289）;
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Chinese=V3Rocket.hpi：开始校验（文件大小：2735599）;
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Chinese=meta.hpi：开始校验（文件大小：2105720）;
+	}
+
+[Update sequence complete]
+	{
+	Chinese=更新完成;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Chinese=欢迎来到Boneyards。;
+	}
+
+[Enter your username and]
+	{
+	Chinese=请输入用户名;
+	}
+
+[password, or press the]
+	{
+	Chinese=和密码，;
+	}
+
+[Register button at the]
+	{
+	Chinese=或按屏幕右上角的;
+	}
+
+[upper right corner to]
+	{
+	Chinese=注册按钮;
+	}
+
+[register.]
+	{
+	Chinese=进行注册。;
+	}
+
+[If this is your first time]
+	{
+	Chinese=如果这是你;
+	}
+
+[here, press the Register]
+	{
+	Chinese=第一次来到这里，;
+	}
+
+[button at the upper right]
+	{
+	Chinese=请按右上角的注册按钮;
+	}
+
+[corner to register.]
+	{
+	Chinese=进行注册。;
+	}
+
+[Searching for a Server]
+	{
+	Chinese=正在寻找服务器;
+	}
+
+[Server System Found...]
+	{
+	Chinese=已找到服务器系统……;
+	}
+
+[Requesting Permission]
+	{
+	Chinese=正在请求许可;
+	}
+
+[Permission Granted]
+	{
+	Chinese=已获许可;
+	}
+
+[PERMISSION DENIED]
+	{
+	Chinese=许可被拒绝;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Chinese=如果你是已注册用户，请检查用户名和密码是否有误。;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Chinese=否则，请按注册按钮进行注册。;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Chinese=不接受访客。请按注册创建账号。;
+	}
+
+[Type your username and password]
+	{
+	Chinese=请输入用户名和密码;
+	}
+
+[Signing in...]
+	{
+	Chinese=正在登录……;
+	}
+
+[Contacting Central Command]
+	{
+	Chinese=正在联络中央指挥部;
+	}
+
+[Contact Established]
+	{
+	Chinese=已建立联络;
+	}
+
+[Verifying Clearance]
+	{
+	Chinese=正在核验权限;
+	}
+
+[Transimision aborted by request.]
+	{
+	Chinese=已按要求中止传输。;
+	}
+
+[Server Not responding]
+	{
+	Chinese=服务器没有响应;
+	}
+
+[Try a different server or come back later]
+	{
+	Chinese=请换个服务器，或稍后再来;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Chinese=无法读取档案，登录已中止;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Chinese=无法登录Boneyards，请稍后再试。;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Chinese=所填用户名无效（只能使用字母、数字和下划线）。;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Chinese=已有其他玩家在使用该（访客）用户名，请另选一个。;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Chinese=所填密码与该用户名不符。请检查后再试。;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Chinese=所填密码与该用户名不符。请检查后再试。忘记密码？可在coreprime.net/forgot重置;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Chinese=已有人用该（注册）用户名登录。;
+	}
+
+[The registered username provided was not found.]
+	{
+	Chinese=找不到所填的注册用户名。;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Chinese=访客登录目前已停用。;
+	}
+
+[Please choose another username and try again.]
+	{
+	Chinese=请另选一个用户名再试。;
+	}
+
+[Open this page in your browser]
+	{
+	Chinese=在浏览器中打开此页面;
+	}
+
+[Register here for the]
+	{
+	Chinese=请在此注册;
+	}
+
+[Boneyards. If you've already]
+	{
+	Chinese=Boneyards账号。;
+	}
+
+[registered for TA97 you]
+	{
+	Chinese=如果你曾注册过TA97，;
+	}
+
+[may register with the same]
+	{
+	Chinese=可以用同样的;
+	}
+
+[username and password.]
+	{
+	Chinese=用户名和密码注册。;
+	}
+
+[Submitting Registration Request]
+	{
+	Chinese=正在提交注册申请;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Chinese=在网页上注册;
+	}
+
+[Scan the code, or open]
+	{
+	Chinese=扫描二维码，;
+	}
+
+[the address in a browser]
+	{
+	Chinese=或用浏览器打开该网址;
+	}
+
+[Then log in here]
+	{
+	Chinese=然后用你的新名字;
+	}
+
+[with your new name]
+	{
+	Chinese=在此登录;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Chinese=无需CD密钥;
+	}
+
+[No proof of ownership is asked]
+	{
+	Chinese=不要求证明你拥有游戏;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Chinese=扫码注册;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Chinese=同一网址适用于所有Core Prime服务器。;
+	}
+
+[IN-GAME FORM]
+	{
+	Chinese=游戏内表单;
+	}
+
+[Back to login]
+	{
+	Chinese=返回登录;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Chinese=你的密码以摘要形式传送，绝不以明文传送。;
+	}
+
+[Ready to enlist.]
+	{
+	Chinese=可以注册了。;
+	}
+
+[Enter a name.]
+	{
+	Chinese=请输入名称。;
+	}
+
+[The passwords do not match.]
+	{
+	Chinese=两次输入的密码不一致。;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Chinese=密码不能含有撇号。;
+	}
+
+[Enter a password.]
+	{
+	Chinese=请输入密码。;
+	}
+
+[Enter an e-mail address.]
+	{
+	Chinese=请输入电子邮箱地址。;
+	}
+
+[This server does not take]
+	{
+	Chinese=此服务器暂时不接受;
+	}
+
+[registrations from the game yet.]
+	{
+	Chinese=从游戏中提交的注册。;
+	}
+
+[Please use the web page.]
+	{
+	Chinese=请使用网页注册。;
+	}
+
+[That name is taken.]
+	{
+	Chinese=该名称已被使用。;
+	}
+
+[Please choose another.]
+	{
+	Chinese=请另选一个。;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Chinese=无法加载作战室。;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Chinese=无法接入作战室。请关闭其他程序后再试。;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Chinese=无法启动作战室。请关闭其他程序后再试。;
+	}
+
+[An unexpected network]
+	{
+	Chinese=网络连接;
+	}
+
+[disconnect has occurred.]
+	{
+	Chinese=意外中断。;
+	}
+
+[Unable to connect to]
+	{
+	Chinese=无法连接到;
+	}
+
+[login server.]
+	{
+	Chinese=登录服务器。;
+	}
+
+[Boneyards server.]
+	{
+	Chinese=Boneyards服务器。;
+	}
+
+[Please try again later.]
+	{
+	Chinese=请稍后再试。;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Chinese=<欢迎来到TA Kingdoms Boneyards公开测试版。遇到困难时，请使用屏幕右下角的帮助。>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Chinese=<欢迎来到达里恩远征。>;
+	}
+
+[War Room: {gathering}]
+	{
+	Chinese=作战室：{gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Chinese=<已进入集会：{gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Chinese=<无法重新进入集会。聊天暂时停用>;
+	}
+
+[<Game: {text}>]
+	{
+	Chinese=<游戏：{text}>;
+	}
+
+[<Whispered>]
+	{
+	Chinese=<密语>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Chinese=<你对{player}密语> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Chinese=<你传呼了用户{player}> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Chinese=<回复传呼>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Chinese=<玩家列表按名称排序>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Chinese=<玩家列表按军阶排序>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Chinese=<玩家列表按在线时间排序>;
+	}
+
+[No Battles]
+	{
+	Chinese=没有战斗;
+	}
+
+[{count} Battle]
+	{
+	Chinese={count}场战斗;
+	}
+
+[{count} Battles]
+	{
+	Chinese={count}场战斗;
+	}
+
+[View Profile]
+	{
+	Chinese=查看资料;
+	}
+
+[Whisper Lock]
+	{
+	Chinese=锁定密语;
+	}
+
+[Whisper UnLock]
+	{
+	Chinese=解除密语锁定;
+	}
+
+[Mute User]
+	{
+	Chinese=屏蔽用户;
+	}
+
+[Un-Mute User]
+	{
+	Chinese=取消屏蔽用户;
+	}
+
+[Invite into House]
+	{
+	Chinese=邀请加入家族;
+	}
+
+[View Gathering]
+	{
+	Chinese=查看集会;
+	}
+
+[Enter Gathering]
+	{
+	Chinese=进入集会;
+	}
+
+[Hide Gathering]
+	{
+	Chinese=隐藏集会;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Chinese=未能进入集会。;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Chinese=正在返回上一个集会。;
+	}
+
+[Returning to default gathering.]
+	{
+	Chinese=正在返回默认集会。;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Chinese=Boneyards目前过于繁忙。;
+	}
+
+[Please try again, later.]
+	{
+	Chinese=请稍后再试。;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Chinese=此版本尚不能前往其他服务器。;
+	}
+
+[The gathering could not be created.]
+	{
+	Chinese=无法创建该集会。;
+	}
+
+[Persistent]
+	{
+	Chinese=常设;
+	}
+
+[Debriefing]
+	{
+	Chinese=战后总结;
+	}
+
+[User Created]
+	{
+	Chinese=用户创建;
+	}
+
+[Invalid]
+	{
+	Chinese=无效;
+	}
+
+[Required]
+	{
+	Chinese=需要;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Chinese=荣誉与恐怖的史诗之战——达里恩远征，现已开战。快来一决高下！;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Chinese=家族（即将推出）;
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Chinese=快速游戏（即将推出）;
+	}
+
+[Map of Darien]
+	{
+	Chinese=达里恩地图;
+	}
+
+[Entered '{gathering}']
+	{
+	Chinese=已进入“{gathering}”;
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Chinese=未能进入“{gathering}”;
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Chinese=未能进入“{gathering}”，正在尝试默认集会;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Chinese=未能进入“{gathering}”，该集会已不存在;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Chinese=无法进入此区域的聊天。请换一个。;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Chinese=无法创建新集会;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Chinese=密语锁定已解除;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Chinese=已将密语锁定到“{player}”;
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Chinese=密语失败，消息未发送;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Chinese=<<<< 命令一览 >>>>>;
+	}
+
+[Show this list:]
+	{
+	Chinese=显示此列表：;
+	}
+
+[Whisper msg to user:]
+	{
+	Chinese=对用户密语：;
+	}
+
+[Lock whisper on user:]
+	{
+	Chinese=锁定密语对象：;
+	}
+
+[Clear whisper lock:]
+	{
+	Chinese=解除密语锁定：;
+	}
+
+[Page msg to user:]
+	{
+	Chinese=传呼用户：;
+	}
+
+[Muzzle user:]
+	{
+	Chinese=屏蔽用户：;
+	}
+
+[Stop muzzling user:]
+	{
+	Chinese=取消屏蔽用户：;
+	}
+
+[Locate user:]
+	{
+	Chinese=定位用户：;
+	}
+
+[Create frequency:]
+	{
+	Chinese=创建集会：;
+	}
+
+[Create private frequency:]
+	{
+	Chinese=创建私人集会：;
+	}
+
+[Go to frequency:]
+	{
+	Chinese=前往集会：;
+	}
+
+[Usage:]
+	{
+	Chinese=用法：;
+	}
+
+[User name too long]
+	{
+	Chinese=用户名过长;
+	}
+
+[Room name too long]
+	{
+	Chinese=房间名过长;
+	}
+
+[Room password too long]
+	{
+	Chinese=房间密码过长;
+	}
+
+[Room description too long]
+	{
+	Chinese=房间说明过长;
+	}
+
+[Room creation failed]
+	{
+	Chinese=未能创建房间;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Chinese=此聊天室中没有用户“{player}”。;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Chinese=此聊天区中没有集会“{gathering}”。;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Chinese=进入集会“{gathering}”需要密码。;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Chinese=你已在集会“{gathering}”中;
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Chinese=正在前往集会“{gathering}”，请稍候;
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Chinese=只有注册用户才能使用此功能。;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Chinese=请前往注册控制台进行注册。;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Chinese={player}目前没有登录。;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Chinese={player}正在区域{area}的集会{gathering}中聊天。;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Chinese={player}正在查看区域{area}的战斗。;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Chinese={player}正在区域{area}进行战斗{game}。;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Chinese={player}目前在服务器{server}上。;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Chinese={player}不存在。请检查拼写后再试。;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Chinese={player}正在查看地图、新闻、帮助、排行榜或侦察。;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Chinese=定位系统发生错误。请稍后再试。;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Chinese=按正下方的定位按钮，可搜索用户或游戏。;
+	}
+
+[Right click for quick access.]
+	{
+	Chinese=右键点击可快速操作。;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Chinese=找不到用户：{player}。;
+	}
+
+[Unable to find game: {game}.]
+	{
+	Chinese=找不到游戏：{game}。;
+	}
+
+[This person is chatting.]
+	{
+	Chinese=此人正在聊天。;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Chinese=此人正在达里恩远征中。;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Chinese=此人正在达里恩远征中战斗。;
+	}
+
+[This person is engaged in battle.]
+	{
+	Chinese=此人正在战斗。;
+	}
+
+[This person is logged in on another server:]
+	{
+	Chinese=此人已登录另一服务器：;
+	}
+
+[This person is reading news or help.]
+	{
+	Chinese=此人正在阅读新闻或帮助。;
+	}
+
+[This person does not exist.]
+	{
+	Chinese=没有此人。;
+	}
+
+[This person could not be found.]
+	{
+	Chinese=找不到此人。;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Chinese=这是达里恩远征的战斗。;
+	}
+
+[Area: {area}]
+	{
+	Chinese=区域：{area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Chinese=集会：{gathering};
+	}
+
+[Go to]
+	{
+	Chinese=前往;
+	}
+
+[Go to Server]
+	{
+	Chinese=前往服务器;
+	}
+
+[Page]
+	{
+	Chinese=传呼;
+	}
+
+[Page Person]
+	{
+	Chinese=传呼此人;
+	}
+
+[Find Battle]
+	{
+	Chinese=查找战斗;
+	}
+
+[View Battle]
+	{
+	Chinese=查看战斗;
+	}
+
+[Join Battle]
+	{
+	Chinese=加入战斗;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Chinese=休闲;
+	}
+
+[Crusades Units Testing]
+	{
+	Chinese=远征单位测试;
+	}
+
+[Revised Balance]
+	{
+	Chinese=修订平衡;
+	}
+
+[Creon Game]
+	{
+	Chinese=克里昂游戏;
+	}
+
+[Unknown]
+	{
+	Chinese=未知;
+	}
+
+[DeathMatch]
+	{
+	Chinese=死亡竞赛;
+	}
+
+[Game Time: Not Available]
+	{
+	Chinese=游戏时间：未知;
+	}
+
+[{count} Minutes]
+	{
+	Chinese={count}分钟;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Chinese=曾经名为“{game}”的游戏已不复存在;
+	}
+
+[User already in game]
+	{
+	Chinese=用户已在游戏中;
+	}
+
+[Wrong password for game]
+	{
+	Chinese=游戏密码错误;
+	}
+
+[Game is full]
+	{
+	Chinese=游戏已满员;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Chinese=你不能加入这场战斗。不允许恐怖对恐怖、荣誉对荣誉的战斗。;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Chinese=你不能加入这局游戏。其中与你同一归属的远征者已经太多。;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Chinese=内部错误：该玩家的类型不正确，不能在该战斗区域创建或加入所请求类型的游戏;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Chinese=内部错误：区域ID无效，或用户所在区域不正确;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Chinese=内部错误：未能创建游戏信息结构，或未能将其加入游戏字典;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Chinese=内部错误：用户指定的某些选项与所请求的游戏类型不符;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Chinese=内部错误：原因不明的失败;
+	}
+
+[Favourite map]
+	{
+	Chinese=偏好地图;
+	}
+
+[Any side]
+	{
+	Chinese=任意阵营;
+	}
+
+[Any map]
+	{
+	Chinese=任意地图;
+	}
+
+[Stop searching]
+	{
+	Chinese=停止搜索;
+	}
+
+[Searching for a battle...]
+	{
+	Chinese=正在搜索战斗……;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Chinese=快速游戏未对此账号开放。;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Chinese=此区域不允许这种战斗。;
+	}
+
+[You are already in a battle.]
+	{
+	Chinese=你已在一场战斗中。;
+	}
+
+[That battle has filled.]
+	{
+	Chinese=该战斗已满员。;
+	}
+
+[That battle was abandoned.]
+	{
+	Chinese=该战斗已被放弃。;
+	}
+
+[The queue dropped this search.]
+	{
+	Chinese=队列已取消此次搜索。;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Chinese=这些设置无法排队。;
+	}
+
+[The search could not be started.]
+	{
+	Chinese=无法开始搜索。;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Chinese=概览;
+	}
+
+[Achievements]
+	{
+	Chinese=成就;
+	}
+
+[Page Member]
+	{
+	Chinese=传呼成员;
+	}
+
+[Set Champion]
+	{
+	Chinese=指定勇士;
+	}
+
+[Boot Member]
+	{
+	Chinese=踢出成员;
+	}
+
+[Pledge Fealty]
+	{
+	Chinese=宣誓效忠;
+	}
+
+[Set Leader]
+	{
+	Chinese=指定族长;
+	}
+
+[Reject User]
+	{
+	Chinese=拒绝用户;
+	}
+
+[Leave House]
+	{
+	Chinese=退出家族;
+	}
+
+[Boot User: {player}?]
+	{
+	Chinese=踢出用户：{player}？;
+	}
+
+[Make {player} the house champion?]
+	{
+	Chinese=让{player}成为家族勇士？;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Chinese=让{player}成为你家族的族长？你仍会作为成员留在家族中。;
+	}
+
+[Reject {player} from your house?]
+	{
+	Chinese=拒绝{player}加入你的家族？;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Chinese=拒绝所有等待加入你家族的人？;
+	}
+
+[Invite {player} into your House?]
+	{
+	Chinese=邀请{player}加入你的家族？;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Chinese={player}接受或拒绝你的邀请时，你会收到通知。;
+	}
+
+[Leave the house {house}?]
+	{
+	Chinese=退出家族{house}？;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Chinese=家族的勇士将成为族长。;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Chinese=最早加入的成员将成为族长。;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Chinese=你是唯一的成员，因此家族将解散。;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Chinese=你已受邀加入家族{house}。;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Chinese=创建自己的家族后，此邀请即告失效。;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Chinese={player}获得了家族勇士的荣誉。;
+	}
+
+[Your answer:]
+	{
+	Chinese=你的答复：;
+	}
+
+[Join the House]
+	{
+	Chinese=加入家族;
+	}
+
+[Decline]
+	{
+	Chinese=谢绝;
+	}
+
+[Answer Later]
+	{
+	Chinese=稍后答复;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Chinese=你的家族成员资格正在等待批准。你可以创建自己的家族，但这会取消正在等待的资格。;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Chinese=你的家族成员资格正在等待批准。你必须达到第4军阶才能创建自己的家族。;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Chinese=加入家族须由其成员邀请。你可以创建自己的家族。;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Chinese=加入家族须由其成员邀请。你必须达到第4军阶才能创建家族。;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Chinese=目前无法加入此家族。邀请可能已失效。;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Chinese=目前无法谢绝此邀请。它可能已失效。;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Chinese=目前无法退出家族。请稍后再试。;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Chinese=目前无法指定族长。请稍后再试。;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Chinese=目前无法指定家族勇士。请稍后再试。;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Chinese=目前无法拒绝此用户加入你的家族。请稍后再试。;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Chinese=目前无法宣誓效忠。请稍后再试。;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Chinese=目前无法踢出此用户。别担心，以后仍可将其踢出。;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Chinese=目前无法提名此用户。请稍后再试。;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Chinese=无法设置家族成员数据。请稍后再试。;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Chinese=你选择的纹章已被占用。请另选一个。;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Chinese=你输入的家族名称已被占用，请另选一个。;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Chinese=你的家族名称和纹章都已被占用。请另选名称和纹章。;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Chinese=无法创建家族。请稍后再试。;
+	}
+
+[Could not find a valid default house]
+	{
+	Chinese=找不到有效的默认家族;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Chinese=警告：无法设置家族信息。请稍后再次设置。;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Chinese=此版本尚不能传呼家族。;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Chinese=此版本尚不能传呼成员。;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Chinese=用户“{player}”不在此排行榜中。;
+	}
+
+[{player}'s Profile]
+	{
+	Chinese={player}的个人资料;
+	}
+
+[Edit Profile]
+	{
+	Chinese=编辑个人资料;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Chinese=归属已更改。;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Chinese=无法更改归属。;
+	}
+
+[Profile updated successfully.]
+	{
+	Chinese=个人资料已更新。;
+	}
+
+[Profile could not be updated.]
+	{
+	Chinese=无法更新个人资料。;
+	}
+
+[Registration updated successfully.]
+	{
+	Chinese=注册信息已更新。;
+	}
+
+[Registration could not be updated.]
+	{
+	Chinese=无法更新注册信息。;
+	}
+
+[Try again later.]
+	{
+	Chinese=请稍后再试。;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Chinese=更改归属会使你降一级军阶。按“确定”继续。;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Chinese=你目前是家族成员。身为家族成员时不能更改归属。要退出家族，请按“确定”。;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Chinese=你即将退出你的家族。按“确定”确认。;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Chinese=恭喜你走到了这一步。可惜这部分还没做完。别难过，去找Jeff聊聊，他会请你喝咖啡;
+	}
+
+[Search News]
+	{
+	Chinese=搜索新闻;
+	}
+
+[Search Ladders]
+	{
+	Chinese=搜索排行榜;
+	}
+
+[Help Keyword]
+	{
+	Chinese=帮助关键词;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Chinese=正在等待目录加载。;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Chinese=正在等待从互联网加载目录。;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Chinese=无法加载目录。;
+	}
+
+[The page could not be loaded.]
+	{
+	Chinese=无法加载页面。;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Chinese=要查看某个家族的详情，请在列表中选择它。;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Chinese=用筛选按钮缩小搜索范围。;
+	}
+
+[You must enter a ladder name]
+	{
+	Chinese=必须输入排行榜名称;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Chinese=找不到关键词：{word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Chinese=自你上次来访之后，;
+	}
+
+[begun anew since your last]
+	{
+	Chinese=达里恩远征已重新开始。;
+	}
+
+[visit. Click this button to]
+	{
+	Chinese=点击此按钮，;
+	}
+
+[see what you missed.]
+	{
+	Chinese=看看你错过了什么。;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Chinese=这是争夺中的领地，;
+	}
+
+[only place where battles may be fought.]
+	{
+	Chinese=只有在这样的领地上才能战斗。;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Chinese=你的胜负将决定;
+	}
+
+[control of this land. Right click on the]
+	{
+	Chinese=这片土地归谁控制。;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Chinese=右键点击领地，即可在此战斗。;
+	}
+
+[cycle through additional information]
+	{
+	Chinese=按~键可依次显示;
+	}
+
+[about the territories.]
+	{
+	Chinese=各领地的更多信息。;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Chinese=这片领地目前无人争夺，;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Chinese=今天不能在此战斗。;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Chinese=绿色和蓝色领地;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Chinese=由荣誉骑士团控制，;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Chinese=棕色和米色领地由恐怖议会控制。;
+	}
+
+[This gives additional information about the contested]
+	{
+	Chinese=这里显示你所选的争夺中领地的更多信息。;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Chinese=底部的标尺表示这片领地;
+	}
+
+[measures how close the territory is from being]
+	{
+	Chinese=距离被荣誉（绿色）或恐怖（棕色）;
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Chinese=占领还有多远。;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Chinese=此版本不提供远征服务。;
+	}
+
+[Land]
+	{
+	Chinese=陆地;
+	}
+
+[Coastal]
+	{
+	Chinese=沿海;
+	}
+
+[Enter Territory]
+	{
+	Chinese=进入领地;
+	}
+
+[Details]
+	{
+	Chinese=详情;
+	}
+
+[Go to Battles]
+	{
+	Chinese=前往战斗;
+	}
+
+[Contested]
+	{
+	Chinese=争夺中;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Chinese={side}占优（{lead} / {all}）;
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Chinese=已争夺{days}天{hours}小时{minutes}分;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Chinese={days}天{hours}小时{minutes}分钟;
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Chinese={territory}现由{side}控制。{holder}享有此地的最高荣誉。;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Chinese=战争结束了——荣誉一方获胜。;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Chinese=战争结束了——恐怖一方获胜。;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Chinese=无法登录达里恩远征。请稍后再试;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Chinese=无法退出远征。请稍后再试;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Chinese=警告：尝试登录远征时，你已处于登录状态;
+	}
+
+[Peace]
+	{
+	Chinese=和平;
+	}
+
+[Not Today]
+	{
+	Chinese=不在今日;
+	}
+
+[Not in Darien]
+	{
+	Chinese=不在达里恩;
+	}
+
+[Darien]
+	{
+	Chinese=达里恩;
+	}
+
+[Darien is at War]
+	{
+	Chinese=达里恩战火已起;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Chinese=阵线已经划定;
+	}
+
+[Sir, News from the East...]
+	{
+	Chinese=大人，东方来报……;
+	}
+
+[The Dead Walk]
+	{
+	Chinese=亡者行走;
+	}
+
+[My Lord, they are Coming]
+	{
+	Chinese=大人，他们来了;
+	}
+
+[They are Here]
+	{
+	Chinese=他们已在眼前;
+	}
+
+[The end will come...]
+	{
+	Chinese=末日将至……;
+	}
+
+[Choose your side wisely]
+	{
+	Chinese=慎选你的阵营;
+	}
+
+[Welcome to the]
+	{
+	Chinese=欢迎来到;
+	}
+
+[Silence]
+	{
+	Chinese=寂静;
+	}
+
+[The War is Over]
+	{
+	Chinese=战争结束了;
+	}
+
+[The Order of Honor]
+	{
+	Chinese=荣誉骑士团;
+	}
+
+[Lies in Ruins!]
+	{
+	Chinese=已成废墟！;
+	}
+
+[The Council of Terror]
+	{
+	Chinese=恐怖议会;
+	}
+
+[Reigns Supreme]
+	{
+	Chinese=君临天下;
+	}
+
+[Has been Crushed!]
+	{
+	Chinese=已被粉碎！;
+	}
+
+[Downloading {file}...]
+	{
+	Chinese=正在下载{file}……;
+	}
+
+[No replay is available for this war.]
+	{
+	Chinese=这场战争没有回放。;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Chinese=HTTP错误：请稍后再试;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Chinese=桌面;
+	}
+
+[Custom]
+	{
+	Chinese=自定义;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Chinese=Boneyards免费在线对战。自认身手不凡？证明给大家看。;
+	}
+
+[A game is already open.]
+	{
+	Chinese=已有一局游戏打开。;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Chinese=无法公布Kingdoms游戏。;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Chinese=无法向主持者请求地图。;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Chinese=无法停止Kingdoms游戏接受新玩家。;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Chinese=无法确认加入者的设置。;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Chinese=无法加入Kingdoms游戏。;
+	}
+
+[Could not open the network connection.]
+	{
+	Chinese=无法打开网络连接。;
+	}
+
+[Could not register the local player.]
+	{
+	Chinese=无法登记本机玩家。;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Chinese=无法解析本机或主持者的地址。;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Chinese=无法搜索Kingdoms游戏。;
+	}
+
+[Could not send the changed setting.]
+	{
+	Chinese=无法发送更改后的设置。;
+	}
+
+[Could not send the chat line.]
+	{
+	Chinese=无法发送聊天消息。;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Chinese=无法发送加入者的游戏文件检查结果。;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Chinese=无法发送加入者的设置。;
+	}
+
+[Could not send the mission settings.]
+	{
+	Chinese=无法发送任务设置。;
+	}
+
+[Could not send the player's settings.]
+	{
+	Chinese=无法发送玩家的设置。;
+	}
+
+[Could not send the selected colour.]
+	{
+	Chinese=无法发送所选颜色。;
+	}
+
+[Could not send the selected map.]
+	{
+	Chinese=无法发送所选地图。;
+	}
+
+[Could not send the selected side.]
+	{
+	Chinese=无法发送所选阵营。;
+	}
+
+[Could not send the selected team.]
+	{
+	Chinese=无法发送所选队伍。;
+	}
+
+[Could not send the unit limit.]
+	{
+	Chinese=无法发送单位上限。;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Chinese=无法发送本机的单位数据。;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Chinese=无法告知玩家谁被移出了房间。;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Chinese=未能交换所选单位的名称。;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Chinese=未能交换单位数据。;
+	}
+
+[Invalid network unit name.]
+	{
+	Chinese=网络单位名称无效。;
+	}
+
+[Invalid team selection.]
+	{
+	Chinese=队伍选择无效。;
+	}
+
+[Missing starting commander.]
+	{
+	Chinese=缺少开局的君主。;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Chinese=此任务没有单位目录。;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Chinese=开战前只有主持者可以更改设置。;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Chinese=开战前只有主持者可以选择地图。;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Chinese=开战前只有主持者可以设置单位上限。;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Chinese=只有已入座的加入者可以更改准备状态。;
+	}
+
+[The battle room was not kept.]
+	{
+	Chinese=战斗房间未能保留。;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Chinese=游戏密码超过15个字符。;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Chinese=主持者无法开始已启动的战斗。;
+	}
+
+[The host did not send the map.]
+	{
+	Chinese=主持者没有发送地图。;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Chinese=主持者使用的是原版游戏，无法配合模组配置进行游戏。;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Chinese=主持者已将本玩家移出战斗房间。;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Chinese=主持者的模组、配置和变异器尚未送达，主持者就已开始。;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Chinese=主持者的变异器列表没有完整送达。;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Chinese=无法发送最后的加载记录。;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Chinese=此启动的地图名称超出了房间的长度限制。;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Chinese=此启动的名称超出了房间的长度限制。;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Chinese=此启动的密码超出了房间的长度限制。;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Chinese=此启动的规则在房间打开之后才送达。;
+	}
+
+[The network match did not finish loading.]
+	{
+	Chinese=网络对局未能完成加载。;
+	}
+
+[The network mission is not selected.]
+	{
+	Chinese=尚未选择网络任务。;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Chinese=另一名Kingdoms玩家没有开始加载。;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Chinese=另一名玩家使用的是原版游戏，无法配合模组配置进行游戏。;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Chinese=另一名玩家使用的是原版游戏，无法使用变异器。;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Chinese=无法放置对方的君主。;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Chinese=玩家名称超过12个字符。;
+	}
+
+[The players selected different unit files.]
+	{
+	Chinese=玩家们选择的单位文件不同。;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Chinese=录像将以日期、时间和地图命名。;
+	}
+
+[The recording will be named {name}.]
+	{
+	Chinese=录像将命名为{name}。;
+	}
+
+[The room has no such setting.]
+	{
+	Chinese=房间没有这项设置。;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Chinese=所选地图在此房间中不可用。;
+	}
+
+[There is no chat line to send.]
+	{
+	Chinese=没有可发送的聊天消息。;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Chinese=战斗房间里没有其他玩家。;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Chinese=正在将本局游戏录制为{name}。;
+	}
+
+[This game is not being recorded.]
+	{
+	Chinese=本局游戏没有录制。;
+	}
+
+[This installation has no online battle room.]
+	{
+	Chinese=此安装没有在线战斗房间。;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Chinese=无法发送本机的模组、配置或变异器。;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Chinese=等待主持者的地图超时。;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Chinese=等待另一名Kingdoms玩家超时。;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Chinese=等待另一名玩家的单位数据超时。;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Chinese=等待对方的单位目录超时。;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Chinese=N;
 	}
