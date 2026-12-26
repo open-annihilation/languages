@@ -1,0 +1,9536 @@
+// SPDX-FileCopyrightText: The Open Annihilation Authors; see COPYRIGHT
+// SPDX-License-Identifier: GPL-3.0-only
+//
+// Total Annihilation: Kingdoms' texts in Portuguese (PT), keyed by the game's
+// string ids.
+
+// Menus, buttons and hints.
+
+[DEATH1]
+	{
+	Portuguese=%s tombou em combate.;
+	}
+
+[DEATH2]
+	{
+	Portuguese=O jogador %s foi vencido.;
+	}
+
+[DEATH3]
+	{
+	Portuguese=%s já não existe.;
+	}
+
+[DEATH4]
+	{
+	Portuguese=O jogador %s foi derrotado.;
+	}
+
+[Activate]
+	{
+	Portuguese=Ativar;
+	}
+
+[Attack]
+	{
+	Portuguese=Atacar;
+	}
+
+[Clear]
+	{
+	Portuguese=Limpar;
+	}
+
+[Cloak]
+	{
+	Portuguese=Camuflar;
+	}
+
+[Closed]
+	{
+	Portuguese=Fechado;
+	}
+
+[Deactivate]
+	{
+	Portuguese=Desativar;
+	}
+
+[Defensive]
+	{
+	Portuguese=Defensivo;
+	}
+
+[Game Speed Normal]
+	{
+	Portuguese=Velocidade normal do jogo;
+	}
+
+[Game Time]
+	{
+	Portuguese=Tempo de jogo;
+	}
+
+[Guard]
+	{
+	Portuguese=Proteger;
+	}
+
+[Heal]
+	{
+	Portuguese=Curar;
+	}
+
+[Load]
+	{
+	Portuguese=Carregar;
+	}
+
+[Move]
+	{
+	Portuguese=Mover;
+	}
+
+[Offensive]
+	{
+	Portuguese=Ofensivo;
+	}
+
+[Open]
+	{
+	Portuguese=Aberto;
+	}
+
+[Passive]
+	{
+	Portuguese=Passivo;
+	}
+
+[Patrol]
+	{
+	Portuguese=Patrulhar;
+	}
+
+[Stop]
+	{
+	Portuguese=Parar;
+	}
+
+[UnCloak]
+	{
+	Portuguese=Descamuflar;
+	}
+
+[Unload]
+	{
+	Portuguese=Descarregar;
+	}
+
+[Adjust maximum number of units]
+	{
+	Portuguese=Ajustar o número máximo de unidades;
+	}
+
+[Allow non-playing observers]
+	{
+	Portuguese=Permitir espetadores;
+	}
+
+[Blocked]
+	{
+	Portuguese=Bloqueado;
+	}
+
+[Click to create teams]
+	{
+	Portuguese=Clique para formar equipas;
+	}
+
+[Click to select color]
+	{
+	Portuguese=Clique para escolher a cor;
+	}
+
+[Click to select side]
+	{
+	Portuguese=Clique para escolher o lado;
+	}
+
+[Click when ready to play]
+	{
+	Portuguese=Clique quando estiver pronto para jogar;
+	}
+
+[Color]
+	{
+	Portuguese=Cor;
+	}
+
+[_MPColor_]
+	{
+	Portuguese=Cor;
+	}
+
+[Empty]
+	{
+	Portuguese=Vazio;
+	}
+
+[Fog of War]
+	{
+	Portuguese=Nevoeiro de guerra;
+	}
+
+[Game continues if monarch is killed]
+	{
+	Portuguese=O jogo continua se o monarca morrer;
+	}
+
+[Game Information]
+	{
+	Portuguese=Dados da partida;
+	}
+
+[Go]
+	{
+	Portuguese=OK;
+	}
+
+[_MPGo_]
+	{
+	Portuguese=OK;
+	}
+
+[LOCALLY_HOSTED_AI]
+	{
+	Portuguese=IA local;
+	}
+
+[Line of Sight]
+	{
+	Portuguese=Linha de visão;
+	}
+
+[Map Revealed]
+	{
+	Portuguese=Mapa revelado;
+	}
+
+[Maximum number of units]
+	{
+	Portuguese=Número máximo de unidades;
+	}
+
+[Monarch Expendable]
+	{
+	Portuguese=Monarca dispensável;
+	}
+
+[Monarchs placed at random on map]
+	{
+	Portuguese=Monarcas em locais aleatórios do mapa;
+	}
+
+[Name]
+	{
+	Portuguese=Nome;
+	}
+
+[_MPName_]
+	{
+	Portuguese=Nome;
+	}
+
+[Network latency]
+	{
+	Portuguese=Latência da rede;
+	}
+
+[Options]
+	{
+	Portuguese=Opções;
+	}
+
+[Permanent alliances]
+	{
+	Portuguese=Alianças permanentes;
+	}
+
+[Ping]
+	{
+	Portuguese=Ping;
+	}
+
+[_MPPing_]
+	{
+	Portuguese=Ping;
+	}
+
+[Play custom scenario]
+	{
+	Portuguese=Jogar cenário personalizado;
+	}
+
+[Player]
+	{
+	Portuguese=Jogador;
+	}
+
+[Previous Screen]
+	{
+	Portuguese=Ecrã anterior;
+	}
+
+[Random Start Locations]
+	{
+	Portuguese=Posições aleatórias;
+	}
+
+[REMOTELY_HOSTED_AI]
+	{
+	Portuguese=IA remota;
+	}
+
+[Select Map]
+	{
+	Portuguese=Escolher;
+	}
+
+[Select map]
+	{
+	Portuguese=Escolher mapa;
+	}
+
+[Selected map]
+	{
+	Portuguese=Mapa escolhido;
+	}
+
+[GENERIC_PLAYER_HELPTEXT]
+	{
+	Portuguese=Escolher jogador ou IA;
+	}
+
+[Select player or AI]
+	{
+	Portuguese=Escolher jogador ou IA;
+	}
+
+[Side]
+	{
+	Portuguese=Lado;
+	}
+
+[_MPSide_]
+	{
+	Portuguese=Lado;
+	}
+
+[Start Game]
+	{
+	Portuguese=Iniciar;
+	}
+
+[Team]
+	{
+	Portuguese=Equipa;
+	}
+
+[Team 1]
+	{
+	Portuguese=Eq. 1;
+	}
+
+[Team 2]
+	{
+	Portuguese=Eq. 2;
+	}
+
+[Team 3]
+	{
+	Portuguese=Eq. 3;
+	}
+
+[Team 4]
+	{
+	Portuguese=Eq. 4;
+	}
+
+[_MPTeam_]
+	{
+	Portuguese=Equipa;
+	}
+
+[Terrain is visible at start of game]
+	{
+	Portuguese=O terreno é visível desde o início da partida;
+	}
+
+[Unbreakable Teams]
+	{
+	Portuguese=Equipas inseparáveis;
+	}
+
+[Unit los reveals map]
+	{
+	Portuguese=A visão das unidades revela o mapa;
+	}
+
+[Units]
+	{
+	Portuguese=Unid.;
+	}
+
+[_MPUnits_]
+	{
+	Portuguese=Unid.;
+	}
+
+[Use Map Script]
+	{
+	Portuguese=Script do mapa;
+	}
+
+[View Map]
+	{
+	Portuguese=Ver mapa;
+	}
+
+[Watching]
+	{
+	Portuguese=Espetadores;
+	}
+
+[_SPColor_]
+	{
+	Portuguese=Cor;
+	}
+
+[Map description]
+	{
+	Portuguese=Descrição do mapa;
+	}
+
+[Map Name]
+	{
+	Portuguese=Nome do mapa;
+	}
+
+[Map view]
+	{
+	Portuguese=Vista do mapa;
+	}
+
+[_SPName_]
+	{
+	Portuguese=Nome;
+	}
+
+[Power Codes]
+	{
+	Portuguese=Batotas;
+	}
+
+[Power codes are allowed]
+	{
+	Portuguese=As batotas são permitidas;
+	}
+
+[_SPSide_]
+	{
+	Portuguese=Lado;
+	}
+
+[_SPTeam_]
+	{
+	Portuguese=Equipa;
+	}
+
+[Book of]
+	{
+	Portuguese=Livro de;
+	}
+
+[C]
+	{
+	Portuguese=C;
+	}
+
+[HAPTER]
+	{
+	Portuguese=APÍTULO;
+	}
+
+[Change User Name]
+	{
+	Portuguese=Mudar nome do jogador;
+	}
+
+[Load Game]
+	{
+	Portuguese=Carregar;
+	}
+
+[Next Chapter]
+	{
+	Portuguese=Capítulo seguinte;
+	}
+
+[Player Name]
+	{
+	Portuguese=Nome do jogador;
+	}
+
+[Previous Chapter]
+	{
+	Portuguese=Capítulo anterior;
+	}
+
+[Map]
+	{
+	Portuguese=Mapa;
+	}
+
+[Kills]
+	{
+	Portuguese=Abates;
+	}
+
+[Losses]
+	{
+	Portuguese=Perdas;
+	}
+
+[Main Menu]
+	{
+	Portuguese=Menu principal;
+	}
+
+[Score]
+	{
+	Portuguese=Pontos;
+	}
+
+[Time]
+	{
+	Portuguese=Tempo;
+	}
+
+[Defeat]
+	{
+	Portuguese=Derrota;
+	}
+
+[Paused]
+	{
+	Portuguese=Em pausa;
+	}
+
+[Reject]
+	{
+	Portuguese=Expulsar;
+	}
+
+[Victory]
+	{
+	Portuguese=Vitória;
+	}
+
+[Chat]
+	{
+	Portuguese=Chat;
+	}
+
+[Mana]
+	{
+	Portuguese=Mana;
+	}
+
+[None]
+	{
+	Portuguese=Nada;
+	}
+
+[Share]
+	{
+	Portuguese=Partilhar;
+	}
+
+[Team Victory]
+	{
+	Portuguese=Vitória da equipa;
+	}
+
+[_DIPUnits_]
+	{
+	Portuguese=Unid.;
+	}
+
+[Vision]
+	{
+	Portuguese=Visão;
+	}
+
+[Cancel]
+	{
+	Portuguese=Cancelar;
+	}
+
+[Enter Password]
+	{
+	Portuguese=Introduza a palavra-passe;
+	}
+
+[OK]
+	{
+	Portuguese=OK;
+	}
+
+[Enter IP Address]
+	{
+	Portuguese=Introduza o endereço IP;
+	}
+
+[Leave blank to search subnet]
+	{
+	Portuguese=Vazio: procura na sub-rede;
+	}
+
+[Control]
+	{
+	Portuguese=Controlo;
+	}
+
+[Diplomacy]
+	{
+	Portuguese=Diplomacia;
+	}
+
+[Quit Game]
+	{
+	Portuguese=Sair da partida;
+	}
+
+[Resume Game]
+	{
+	Portuguese=Continuar;
+	}
+
+[Exit]
+	{
+	Portuguese=Sair;
+	}
+
+[Exit/Restart Game]
+	{
+	Portuguese=Sair ou reiniciar;
+	}
+
+[Save Game]
+	{
+	Portuguese=Guardar;
+	}
+
+[Briefing]
+	{
+	Portuguese=Briefing;
+	}
+
+[Fixed]
+	{
+	Portuguese=Fixa;
+	}
+
+[Game Attribute]
+	{
+	Portuguese=Atributo da partida;
+	}
+
+[Game Settings]
+	{
+	Portuguese=Definições da partida;
+	}
+
+[Line of Sight:]
+	{
+	Portuguese=Linha de visão:;
+	}
+
+[Map Revealed:]
+	{
+	Portuguese=Mapa revelado:;
+	}
+
+[Max Units:]
+	{
+	Portuguese=Máx. de unidades:;
+	}
+
+[Monarch Expendable:]
+	{
+	Portuguese=Monarca dispensável:;
+	}
+
+[Random]
+	{
+	Portuguese=Aleatória;
+	}
+
+[Setting]
+	{
+	Portuguese=Valor;
+	}
+
+[Start Locations:]
+	{
+	Portuguese=Posição inicial:;
+	}
+
+[Game Name]
+	{
+	Portuguese=Nome da partida;
+	}
+
+[Password]
+	{
+	Portuguese=Palavra-passe;
+	}
+
+[Default Settings]
+	{
+	Portuguese=Repor predefinições;
+	}
+
+[Game Speed]
+	{
+	Portuguese=Velocidade;
+	}
+
+[Right-Click Interface]
+	{
+	Portuguese=Ordens: botão direito;
+	}
+
+[Scroll Speed]
+	{
+	Portuguese=Deslocação;
+	}
+
+[Text Delay]
+	{
+	Portuguese=Tempo texto;
+	}
+
+[Text Lines]
+	{
+	Portuguese=Linhas texto;
+	}
+
+[Unit Chat On]
+	{
+	Portuguese=Fala da tropa;
+	}
+
+[Delete selected game]
+	{
+	Portuguese=Eliminar o jogo escolhido;
+	}
+
+[Game Time:]
+	{
+	Portuguese=Tempo:;
+	}
+
+[Map:]
+	{
+	Portuguese=Mapa:;
+	}
+
+[Side:]
+	{
+	Portuguese=Lado:;
+	}
+
+[Exit to Windows]
+	{
+	Portuguese=Sair para o sistema;
+	}
+
+[Play an Opponent]
+	{
+	Portuguese=Defrontar um oponente;
+	}
+
+[Play the Adventure]
+	{
+	Portuguese=Viver a aventura;
+	}
+
+[Play the Machine]
+	{
+	Portuguese=Defrontar a máquina;
+	}
+
+[v]
+	{
+	Portuguese=v;
+	}
+
+[Allow Watching]
+	{
+	Portuguese=Permitir espetadores;
+	}
+
+[Boot]
+	{
+	Portuguese=Expulsar;
+	}
+
+[Exit Battle]
+	{
+	Portuguese=Sair da batalha;
+	}
+
+[Exit Program]
+	{
+	Portuguese=Sair do programa;
+	}
+
+[Music On]
+	{
+	Portuguese=Música;
+	}
+
+[Music Volume]
+	{
+	Portuguese=Vol. música;
+	}
+
+[Interface]
+	{
+	Portuguese=Interface;
+	}
+
+[Music]
+	{
+	Portuguese=Música;
+	}
+
+[Sound]
+	{
+	Portuguese=Som;
+	}
+
+[Visual]
+	{
+	Portuguese=Imagem;
+	}
+
+[Chapter]
+	{
+	Portuguese=Capítulo;
+	}
+
+[Delete user name]
+	{
+	Portuguese=Eliminar nome do jogador;
+	}
+
+[Enter Your Name]
+	{
+	Portuguese=O seu nome;
+	}
+
+[List of user names]
+	{
+	Portuguese=Lista de nomes de jogadores;
+	}
+
+[Game Name:]
+	{
+	Portuguese=Nome da partida:;
+	}
+
+[Connect to Boneyards]
+	{
+	Portuguese=Jogo gratuito na Internet com a Cavedog;
+	}
+
+[Death:]
+	{
+	Portuguese=Morte:;
+	}
+
+[Find Game Using IP Address]
+	{
+	Portuguese=Procurar partida pelo endereço IP;
+	}
+
+[Game:]
+	{
+	Portuguese=Partida:;
+	}
+
+[Game Continues]
+	{
+	Portuguese=Jogo continua;
+	}
+
+[Game Ends]
+	{
+	Portuguese=Fim de jogo;
+	}
+
+[Host]
+	{
+	Portuguese=Anfitrião;
+	}
+
+[Host:]
+	{
+	Portuguese=Anfitrião:;
+	}
+
+[Host a Game]
+	{
+	Portuguese=Criar partida;
+	}
+
+[Join Selected Game]
+	{
+	Portuguese=Entrar na partida escolhida;
+	}
+
+[LoS:]
+	{
+	Portuguese=Visão:;
+	}
+
+[Mapping:]
+	{
+	Portuguese=Terreno:;
+	}
+
+[Mplayer.com]
+	{
+	Portuguese=Jogo gratuito na Internet na Mplayer.com;
+	}
+
+[Off]
+	{
+	Portuguese=Não;
+	}
+
+[On]
+	{
+	Portuguese=Sim;
+	}
+
+[Players:]
+	{
+	Portuguese=Jogad.:;
+	}
+
+[Scripted:]
+	{
+	Portuguese=Script:;
+	}
+
+[Status:]
+	{
+	Portuguese=Estado:;
+	}
+
+[Update List]
+	{
+	Portuguese=Atualizar lista;
+	}
+
+[Restart]
+	{
+	Portuguese=Reiniciar;
+	}
+
+[Sound On]
+	{
+	Portuguese=Som;
+	}
+
+[Master Volume]
+	{
+	Portuguese=Volume geral;
+	}
+
+[Unit Sounds]
+	{
+	Portuguese=Vol. unidades;
+	}
+
+[Anti-Aliasing]
+	{
+	Portuguese=Anti-aliasing;
+	}
+
+[Hardware Cursor]
+	{
+	Portuguese=Cursor hardware;
+	}
+
+[Health Bars]
+	{
+	Portuguese=Barras de vida;
+	}
+
+[Screen Size]
+	{
+	Portuguese=Resolução;
+	}
+
+[Shading]
+	{
+	Portuguese=Sombreado;
+	}
+
+[Shadows]
+	{
+	Portuguese=Sombras;
+	}
+
+[Show Blood]
+	{
+	Portuguese=Mostrar sangue;
+	}
+
+[No]
+	{
+	Portuguese=Não;
+	}
+
+[Yes]
+	{
+	Portuguese=Sim;
+	}
+
+[Campaign]
+	{
+	Portuguese=Campanha;
+	}
+
+[List of campaign names]
+	{
+	Portuguese=Lista de nomes das campanhas;
+	}
+
+[List of campaigns]
+	{
+	Portuguese=Lista de campanhas;
+	}
+
+[CHANGE_USER_CAMPAIGN_BUTTON_HELP]
+	{
+	Portuguese=Mudar jogador ou campanha;
+	}
+
+[INSERT_IRONPLAGUE_CD]
+	{
+	Portuguese=Insira o CD-ROM de A Praga de Ferro e tente novamente.;
+	}
+
+[book of darien.tdf]
+	{
+	Portuguese=O Livro de Darien;
+	}
+
+[the iron plague.tdf]
+	{
+	Portuguese=A Praga de Ferro;
+	}
+
+[Creon:]
+	{
+	Portuguese=Creon:;
+	}
+
+[Allow Creon]
+	{
+	Portuguese=Com Creon;
+	}
+
+[Allowed]
+	{
+	Portuguese=Permitido;
+	}
+
+[Not Allowed]
+	{
+	Portuguese=Não permitido;
+	}
+
+[NEED_EXPANSION_TO_PLAY]
+	{
+	Portuguese=Tem de ter a expansão A Praga de Ferro instalada para entrar numa partida que permite Creon.;
+	}
+
+[Crusades Balance]
+	{
+	Portuguese=Regras das Cruzadas;
+	}
+
+[Use Crusades Units]
+	{
+	Portuguese=Usar as unidades das Cruzadas;
+	}
+
+[LEADERBOARD_NAME]
+	{
+	Portuguese=Nome;
+	}
+
+[LEADERBOARD_SCORE]
+	{
+	Portuguese=Pontos;
+	}
+
+[LEADERBOARD_KILLS]
+	{
+	Portuguese=Abates;
+	}
+
+[LEADERBOARD_LOSSES]
+	{
+	Portuguese=Perdas;
+	}
+
+[LEADERBOARD_UNITS]
+	{
+	Portuguese=Unidades;
+	}
+
+[HAS_TAKEN_THE_LEAD]
+	{
+	Portuguese=assumiu a liderança;
+	}
+
+[LOAD_UNITLIST]
+	{
+	Portuguese=A obter a lista de unidades;
+	}
+
+[DOWNLOAD_MAP]
+	{
+	Portuguese=A transferir o mapa;
+	}
+
+[LOAD_TEXTURES]
+	{
+	Portuguese=Texturas;
+	}
+
+[LOAD_POCKY]
+	{
+	Portuguese=Dados do jogo;
+	}
+
+[LOAD_MAP]
+	{
+	Portuguese=Mapa;
+	}
+
+[LOAD_TERRAIN]
+	{
+	Portuguese=Terreno;
+	}
+
+[LOAD_MAPDATA]
+	{
+	Portuguese=Dados do mapa;
+	}
+
+[LOAD_UNITS]
+	{
+	Portuguese=Unidades;
+	}
+
+[LOAD_FEATURES]
+	{
+	Portuguese=Elementos;
+	}
+
+[LOAD_MOVEINFO]
+	{
+	Portuguese=Dados de movimento;
+	}
+
+[UNIT_LIST_WAIT]
+	{
+	Portuguese=A aguardar;
+	}
+
+[SLOWING DOWN]
+	{
+	Portuguese=A abrandar para esperar por;
+	}
+
+[DEFAULT_LOBBIED_GAME_NAME]
+	{
+	Portuguese=TA: Kingdoms;
+	}
+
+[DEFAULT_LOBBIED_HOST_NAME]
+	{
+	Portuguese=Anfitrião desconhecido;
+	}
+
+[MESG_BOX_YES]
+	{
+	Portuguese=Y;
+	}
+
+[MESG_BOX_CANCEL]
+	{
+	Portuguese=C;
+	}
+
+[MESG_BOX_OK]
+	{
+	Portuguese=O;
+	}
+
+[EL_BAD_DX_VERSION]
+	{
+	Portuguese=Não tem a versão correta do DirectX para jogar Kingdoms.  Instale o DX 6.1;
+	}
+
+[EL_INSTALL_ERROR]
+	{
+	Portuguese=Erro de instalação;
+	}
+
+[EL_NO_GAME_CD]
+	{
+	Portuguese=Não foi encontrado o CD do jogo TA: Kingdoms.  Insira-o na unidade de CD-ROM.;
+	}
+
+[EL_MISSING_DATA]
+	{
+	Portuguese=Faltam dados do jogo;
+	}
+
+[Slow Game]
+	{
+	Portuguese=Jogo mais lento;
+	}
+
+[Degrade Performance]
+	{
+	Portuguese=Reduz o desempenho;
+	}
+
+[Map Description]
+	{
+	Portuguese=Descrição do mapa;
+	}
+
+[Unit LOS reveals map]
+	{
+	Portuguese=A visão das unidades revela o mapa;
+	}
+
+[Select Map to Play]
+	{
+	Portuguese=Escolha o mapa da partida;
+	}
+
+[Game]
+	{
+	Portuguese=Jogo;
+	}
+
+[Searching for games...]
+	{
+	Portuguese=A procurar partidas...;
+	}
+
+[Host Name]
+	{
+	Portuguese=Nome do anfitrião;
+	}
+
+[Max Velocity]
+	{
+	Portuguese=Velocidade máx.;
+	}
+
+[Acceleration]
+	{
+	Portuguese=Aceleração;
+	}
+
+[Turn Rate]
+	{
+	Portuguese=Rotação;
+	}
+
+[Unit Info]
+	{
+	Portuguese=Dados da unidade;
+	}
+
+[Bilinear Filter]
+	{
+	Portuguese=Filtro bilinear;
+	}
+
+[Bilinear Filtering]
+	{
+	Portuguese=Filtragem bilinear;
+	}
+
+// Messages.
+
+[%s will be rejected in %d seconds]
+	{
+	Portuguese=%s será expulso em %d segundos;
+	}
+
+[DIFFERENT_MAPS_SAME_NAME]
+	{
+	Portuguese=Nem todos os jogadores têm a mesma versão deste mapa;
+	}
+
+[CREATOR_REJECTED_YOU]
+	{
+	Portuguese=Foi expulso da partida pelo anfitrião.;
+	}
+
+[TOO_MANY_PLAYERS]
+	{
+	Portuguese=Este mapa só comporta %d jogadores.;
+	}
+
+[NO_HUMAN_PLAYER_IN_BATTLEROOM]
+	{
+	Portuguese=Não há jogadores humanos na sala de batalha.;
+	}
+
+[NO_OPPONENT_IN_BATTLEROOM]
+	{
+	Portuguese=Não há oponentes na sala de batalha.;
+	}
+
+[INSERT_CD]
+	{
+	Portuguese=Insira o CD-ROM de TA: Kingdoms e tente novamente.;
+	}
+
+[IN-GAME_CHAT_OFF]
+	{
+	Portuguese=Desligado;
+	}
+
+[ENTER_VALID_FILENAME]
+	{
+	Portuguese=O nome de ficheiro introduzido não é válido.;
+	}
+
+[CONFIRM_HARDWARE_CURSOR]
+	{
+	Portuguese=O cursor por hardware foi ativado.  Se não vir o cursor, ou se ele se mover aos saltos, prima ESC para anular a alteração.  Caso contrário, clique em OK para continuar.;
+	}
+
+[AI_NAME]
+	{
+	Portuguese=IA %s;
+	}
+
+[BAD_MAP_SET_TO_DEFAULT]
+	{
+	Portuguese=O ficheiro de configuração indica um mapa desconhecido.  Foi escolhido o mapa predefinido.;
+	}
+
+[DELETE_CONFIRMATION]
+	{
+	Portuguese=Pretende mesmo eliminar o jogador '%s'?;
+	}
+
+[EVERYONE_ON_SAME_TEAM]
+	{
+	Portuguese=Todos os jogadores estão na mesma equipa. A partida não vai começar.;
+	}
+
+[MULTI_GAME_SELECT]
+	{
+	Portuguese=Escolha de partida multijogador;
+	}
+
+[GAME_LAUNCH]
+	{
+	Portuguese=Sistema de início de partidas;
+	}
+
+[SKIRMISH_BATTLE_ROOM]
+	{
+	Portuguese=Sala de batalha da escaramuça;
+	}
+
+[REPLAY_MISSION]
+	{
+	Portuguese=Repetir a missão;
+	}
+
+[PLAY_NEXT_MISSION]
+	{
+	Portuguese=Jogar a missão seguinte;
+	}
+
+[PLAY_VICTORY_MOVIE]
+	{
+	Portuguese=Ver o vídeo da vitória;
+	}
+
+[CONTROL_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Portuguese=O menu Controlo foi reposto porque o número de jogadores mudou.;
+	}
+
+[DIPLOMACY_RESET_AFTER_PLAYER_NUM_CHANGE]
+	{
+	Portuguese=O menu Diplomacia foi reposto porque o número de jogadores mudou.;
+	}
+
+[CHOOSEMAP_NO_APPROPRIATE_MAPS]
+	{
+	Portuguese=Não há mapas adequados para escolher.;
+	}
+
+[SEARCHING_SUBNET_FOR_GAMES]
+	{
+	Portuguese=A procurar partidas...;
+	}
+
+[SEARCHING_ADDRESS_FOR_GAMES]
+	{
+	Portuguese=A procurar partidas no endereço TCP/IP %s...;
+	}
+
+[DO_YOU_WANT_TO_WATCH_GAME]
+	{
+	Portuguese=Perdeu!  Pretende assistir à partida?;
+	}
+
+[WATCH_MODE]
+	{
+	Portuguese=Foi colocado em modo de espetador porque está a alojar jogadores IA que ainda estão vivos.  Se sair, serão terminados.;
+	}
+
+[SURRENDER_TO_MAIN_MENU]
+	{
+	Portuguese=Pretende render-se nesta batalha e voltar ao menu principal?;
+	}
+
+[EXIT_BATTLE_FROM_LOBBIED_GAME]
+	{
+	Portuguese=Sair da batalha?;
+	}
+
+[SURRENDER_BATTLE_TO_WINDOWS]
+	{
+	Portuguese=Pretende render-se nesta batalha e sair para o sistema?;
+	}
+
+[OLD_TED_FORMAT_NOT_SUPPORTED]
+	{
+	Portuguese=O antigo formato TED já não é suportado!;
+	}
+
+[NO_SAVED_GAMES]
+	{
+	Portuguese=Não existem jogos guardados.;
+	}
+
+[SAVED_GAME_CURRUPT]
+	{
+	Portuguese=O ficheiro do jogo guardado está danificado.;
+	}
+
+[CREATE_NEW_BOOK]
+	{
+	Portuguese=Tem de criar um novo livro antes de jogar.;
+	}
+
+[NO_MAPS_TO_CHOOSE]
+	{
+	Portuguese=Não existem mapas para escolher.;
+	}
+
+[NO_CAMPAIGNS_TO_CHOOSE_FROM]
+	{
+	Portuguese=Não existem campanhas para escolher.;
+	}
+
+[MISSION_DOESNT_EXIST]
+	{
+	Portuguese=A missão %s não existe.;
+	}
+
+[COULD_NOT_OPEN_QUICKSTART]
+	{
+	Portuguese=Não foi possível abrir o ficheiro Quickstart.tdf.  Lamentamos!;
+	}
+
+[CREATOR_REJECT_PLAYER]
+	{
+	Portuguese=Pretende mesmo expulsar este jogador?;
+	}
+
+[YOU_MUST_ENTER_A_GAME_NAME]
+	{
+	Portuguese=Introduza um nome para a partida.;
+	}
+
+[YOU_MUST_ENTER_A_NAME]
+	{
+	Portuguese=Introduza um nome.;
+	}
+
+[YOU_MUST_ENTER_YOUR_NAME]
+	{
+	Portuguese=Introduza o seu nome.;
+	}
+
+[ERROR_JOINING_GAME]
+	{
+	Portuguese=Ocorreu um erro ao entrar na partida.;
+	}
+
+[NOT_A_COMPATIBLE_VERSION]
+	{
+	Portuguese=A sua versão não é compatível com esta partida.\nA sua versão = %s (%i).\nVersão do anfitrião = %s (%i).;
+	}
+
+[MAP_DOESNT_EXIST]
+	{
+	Portuguese=O mapa %s não existe.;
+	}
+
+[YOU_DO_NOT_HAVE_THIS_MAP]
+	{
+	Portuguese=Não tem o mapa %s.;
+	}
+
+[PLAYER_X_DOES_NOT_HAVE_MAP]
+	{
+	Portuguese=O jogador %d não tem o mapa.;
+	}
+
+[CAMPAIGN_FILE_DOESNT_EXIST]
+	{
+	Portuguese=O ficheiro de campanha pedido, %s, não existe.;
+	}
+
+[MISSION_FILE_DOESNT_EXIST]
+	{
+	Portuguese=O ficheiro de missão pedido, %s, não existe.;
+	}
+
+[NO_MISSION_DEFINITION]
+	{
+	Portuguese=Não existe definição para a missão %s.;
+	}
+
+[MISSION_FILE_CORRUPT]
+	{
+	Portuguese=O ficheiro de missão %s está danificado (cabeçalho não encontrado).;
+	}
+
+[INGRIDS_FANTASY_STRING]
+	{
+	Portuguese=Esta é a frase inventada da Ingrid para testar mensagens estrangeiras bem compridas.;
+	}
+
+[CREATOR_WENT_AWAY]
+	{
+	Portuguese=O anfitrião saiu da partida.  A voltar ao ecrã de escolha.;
+	}
+
+[CREATOR_NEVER_ARRIVED]
+	{
+	Portuguese=O anfitrião não respondeu a tempo.  A voltar ao ecrã de escolha.;
+	}
+
+[WAITING_FOR_CREATOR]
+	{
+	Portuguese=A aguardar a resposta do anfitrião.;
+	}
+
+[TCPIP_ADDRESS_MALFORMED]
+	{
+	Portuguese=O endereço TCP/IP está mal escrito.;
+	}
+
+[TCPIP_ADDRESS_APPEARS_TO_BE_RESERVED]
+	{
+	Portuguese=O endereço TCP/IP parece ser um endereço reservado.;
+	}
+
+[TCPIP_ADDRESS_IS_VALID]
+	{
+	Portuguese=O endereço TCP/IP é válido.;
+	}
+
+[GAME_LOCKED_OR_IN_PROGRESS]
+	{
+	Portuguese=A partida está fechada ou a decorrer.;
+	}
+
+[PASSWORD_DOES_NOT_MATCH]
+	{
+	Portuguese=A palavra-passe introduzida está incorreta.;
+	}
+
+[UNIT_COST_HELPTEXT]
+	{
+	Portuguese=custo;
+	}
+
+[TRANSPORT_CARRYING_HELPTEXT]
+	{
+	Portuguese=A transportar;
+	}
+
+[CRYSTALBALL_MOGRIUM_MESSAGE]
+	{
+	Portuguese=Mana;
+	}
+
+[SOUND_INIT_ERROR_MESSAGE]
+	{
+	Portuguese=Não foi possível iniciar o sistema de som, que vai ser desativado. Tente fechar todos os outros programas e reiniciar o jogo. Código do erro:;
+	}
+
+[GENERIC_ERROR_TITLE]
+	{
+	Portuguese=Erro de TA: Kingdoms;
+	}
+
+[CRYSTALBALL_GNP_MESSAGE]
+	{
+	Portuguese=Em uso: %d\%d;
+	}
+
+[CRYSTALBALL_EFFICIENCY_MESSAGE]
+	{
+	Portuguese=Eficiência: %d%%;
+	}
+
+[REJECT_PLAYER]
+	{
+	Portuguese=Pretende mesmo expulsar %s?  Esta ação não pode ser anulada.;
+	}
+
+[ZON]
+	{
+	Portuguese=Zhon;
+	}
+
+[Zon]
+	{
+	Portuguese=Zhon;
+	}
+
+[No Narration]
+	{
+	Portuguese=Sem narração;
+	}
+
+[Narration]
+	{
+	Portuguese=Narração;
+	}
+
+[will be rejected in %d seconds]
+	{
+	Portuguese=será expulso em %d segundos;
+	}
+
+[You do not have a compatible version for this game.]
+	{
+	Portuguese=Não tem uma versão compatível com esta partida.;
+	}
+
+[is not responding]
+	{
+	Portuguese=não está a responder;
+	}
+
+[Timed out while connecting to DirectPlay lobby!]
+	{
+	Portuguese=Tempo de ligação ao lobby DirectPlay esgotado!;
+	}
+
+[Fault while trying to excecute button action.]
+	{
+	Portuguese=Falha ao executar a ação do botão.;
+	}
+
+[The "%s" service failed or took %stoo long. Please see the readmee%sfile for more information.]
+	{
+	Portuguese=O serviço "%s" falhou ou demorou %sdemasiado. Consulte o ficheiro%sreadme para obter mais informações.;
+	}
+
+[Unable to connect to DirectPlay lobby.]
+	{
+	Portuguese=Não foi possível ligar ao lobby DirectPlay.;
+	}
+
+[Unable to browse to URL: %s]
+	{
+	Portuguese=Não foi possível abrir o URL: %s;
+	}
+
+[Unable to invoke DLL: %s]
+	{
+	Portuguese=Não foi possível chamar a DLL: %s;
+	}
+
+[Unable to execute command: %s]
+	{
+	Portuguese=Não foi possível executar o comando: %s;
+	}
+
+[Could not match weapon type "%s" for synchronization!]
+	{
+	Portuguese=Não foi possível encontrar o tipo de arma "%s" para a sincronização!;
+	}
+
+[Updating...]
+	{
+	Portuguese=A atualizar...;
+	}
+
+[You must enter a game name]
+	{
+	Portuguese=Introduza um nome para a partida;
+	}
+
+[You must enter your name]
+	{
+	Portuguese=Introduza o seu nome;
+	}
+
+[You were rejected from the game]
+	{
+	Portuguese=Foi expulso da partida;
+	}
+
+[The %s service failed or took%stoo long. Please see the readme%sfile for more information.]
+	{
+	Portuguese=O serviço %s falhou ou demorou%sdemasiado. Consulte o ficheiro%sreadme para obter mais informações.;
+	}
+
+[Direct Connections]
+	{
+	Portuguese=Ligações diretas;
+	}
+
+[Internet Access]
+	{
+	Portuguese=Acesso à Internet;
+	}
+
+[There are no multiplayer games to choose from]
+	{
+	Portuguese=Não há partidas multijogador para escolher;
+	}
+
+[Player has left the game]
+	{
+	Portuguese=O jogador saiu da partida;
+	}
+
+[Player is joining the game]
+	{
+	Portuguese=Um jogador está a entrar na partida;
+	}
+
+[Player has disconnected]
+	{
+	Portuguese=O jogador desligou-se;
+	}
+
+[Player %s has disconnected]
+	{
+	Portuguese=O jogador %s desligou-se;
+	}
+
+[You did not have the correct password]
+	{
+	Portuguese=Palavra-passe incorreta;
+	}
+
+[Waiting for other players]
+	{
+	Portuguese=A aguardar os outros jogadores;
+	}
+
+[10 seconds]
+	{
+	Portuguese=10 segundos;
+	}
+
+[Please Select Provider]
+	{
+	Portuguese=Escolha a ligação;
+	}
+
+[Select Provider]
+	{
+	Portuguese=Escolher;
+	}
+
+[Warning!\n\nUnable to register %1 for DirectPlay.]
+	{
+	Portuguese=Atenção!\n\nNão foi possível registar %1 para o DirectPlay.;
+	}
+
+[Unidentified object]
+	{
+	Portuguese=Objeto não identificado;
+	}
+
+[Error]
+	{
+	Portuguese=Erro;
+	}
+
+[There are too many players enabled for this map]
+	{
+	Portuguese=Há demasiados jogadores ativados para este mapa;
+	}
+
+[There must be at least one human player and one AI opponent]
+	{
+	Portuguese=Tem de haver pelo menos um jogador humano e um oponente IA;
+	}
+
+[There must be at least one player and one computer opponent]
+	{
+	Portuguese=Tem de haver pelo menos um jogador e um oponente do computador;
+	}
+
+[You have lost connection with the game]
+	{
+	Portuguese=Perdeu a ligação à partida;
+	}
+
+[Lost connection with game]
+	{
+	Portuguese=Ligação à partida perdida;
+	}
+
+[You need a unit you don't have for this game]
+	{
+	Portuguese=Esta partida requer uma unidade que não tem;
+	}
+
+[You need a newer version of the game to enter]
+	{
+	Portuguese=Precisa de uma versão mais recente do jogo para entrar;
+	}
+
+[No watching is allowed for this game]
+	{
+	Portuguese=Esta partida não permite espetadores;
+	}
+
+[Out of memory! Your hard disk may be full.]
+	{
+	Portuguese=Memória insuficiente! O seu disco rígido pode estar cheio.;
+	}
+
+[The requested campaign file, %s, does not exist.]
+	{
+	Portuguese=O ficheiro de campanha pedido, %s, não existe.;
+	}
+
+[Error -- Unnamed Mission]
+	{
+	Portuguese=Erro: missão sem nome;
+	}
+
+[The requested mission file, %s, does not exist.]
+	{
+	Portuguese=O ficheiro de missão pedido, %s, não existe.;
+	}
+
+[No GlobalHeader block in mission file!]
+	{
+	Portuguese=Não existe nenhum bloco GlobalHeader no ficheiro da missão!;
+	}
+
+[No description available]
+	{
+	Portuguese=Sem descrição disponível;
+	}
+
+[No suitable schema type in mission file!]
+	{
+	Portuguese=Nenhum tipo de esquema adequado no ficheiro da missão!;
+	}
+
+[Very bad news!  No MSG!]
+	{
+	Portuguese=Péssimas notícias!  Sem MSG!;
+	}
+
+[Hey, hoser!  The default meteor shower data was bogus!]
+	{
+	Portuguese=Ei, palerma!  Os dados predefinidos da chuva de meteoros estavam errados!;
+	}
+
+[Could not open movie file, please check filename in INI.]
+	{
+	Portuguese=Não foi possível abrir o ficheiro de vídeo. Verifique o nome do ficheiro no INI.;
+	}
+
+[Could not setup Direct Draw to play movie.]
+	{
+	Portuguese=Não foi possível configurar o Direct Draw para reproduzir o vídeo.;
+	}
+
+[Unsupported pixel format.]
+	{
+	Portuguese=Formato de píxel não suportado.;
+	}
+
+[Smacker Error]
+	{
+	Portuguese=Erro do Smacker;
+	}
+
+[Summary]
+	{
+	Portuguese=Resumo;
+	}
+
+[getbuilt]
+	{
+	Portuguese=em construção;
+	}
+
+[TransportDrop]
+	{
+	Portuguese=Desembarque do transporte;
+	}
+
+[QueryTransport]
+	{
+	Portuguese=Pedido de transporte;
+	}
+
+[EndTransport]
+	{
+	Portuguese=Fim do transporte;
+	}
+
+[QueryLandingPad]
+	{
+	Portuguese=Pedido de plataforma de aterragem;
+	}
+
+[Landing aborted]
+	{
+	Portuguese=Aterragem abortada;
+	}
+
+[Invalid logo setting]
+	{
+	Portuguese=Definição de logótipo inválida;
+	}
+
+[Unable to start the thread!]
+	{
+	Portuguese=Não foi possível iniciar a thread!;
+	}
+
+[Record "%s" missing from feature files]
+	{
+	Portuguese=Registo "%s" em falta nos ficheiros de elementos;
+	}
+
+[An error occurred trying to use this service]
+	{
+	Portuguese=Ocorreu um erro ao tentar utilizar este serviço;
+	}
+
+[expecting int]
+	{
+	Portuguese=esperava-se int;
+	}
+
+[parse error reading AI profile %s\n%s\nlast string =]
+	{
+	Portuguese=erro de análise ao ler o perfil de IA %s\n%s\núltima string =;
+	}
+
+[Incompatible units found.  They will be ignored.  Please download the latest version of the game.]
+	{
+	Portuguese=Foram encontradas unidades incompatíveis.  Serão ignoradas.  Transfira a versão mais recente do jogo.;
+	}
+
+[Can't load MOVEINFO.TDF]
+	{
+	Portuguese=Não foi possível carregar MOVEINFO.TDF;
+	}
+
+[Can't load GAMEDATA.TDF]
+	{
+	Portuguese=Não foi possível carregar GAMEDATA.TDF;
+	}
+
+[Connecting  (ESC to abort)]
+	{
+	Portuguese=A ligar  (ESC para cancelar);
+	}
+
+[There are not enough game CDs present to play]
+	{
+	Portuguese=Não existem CDs de jogo suficientes para jogar;
+	}
+
+[You must select a map before starting]
+	{
+	Portuguese=Escolha um mapa antes de começar;
+	}
+
+[\nYou must select a map before starting\n\n]
+	{
+	Portuguese=\nEscolha um mapa antes de começar\n\n;
+	}
+
+[n/a]
+	{
+	Portuguese=n/d;
+	}
+
+[N/A]
+	{
+	Portuguese=N/D;
+	}
+
+[Could not find the multiplayer map!!]
+	{
+	Portuguese=Não foi possível encontrar o mapa multijogador!!;
+	}
+
+[does not have this map]
+	{
+	Portuguese=não tem este mapa;
+	}
+
+[There are no saved lists to choose from]
+	{
+	Portuguese=Não existem listas guardadas para escolher;
+	}
+
+[dropping a player due to TIMEOUT_SECS]
+	{
+	Portuguese=a remover um jogador por TIMEOUT_SECS;
+	}
+
+[%s is joining the game...]
+	{
+	Portuguese=%s está a entrar na partida...;
+	}
+
+[player dropped by DPSYS_]
+	{
+	Portuguese=jogador removido por DPSYS_;
+	}
+
+[player '%s' set to startpos %d\n]
+	{
+	Portuguese=jogador '%s' definido para a posição inicial %d\n;
+	}
+
+[You're out!  Continue Watching?]
+	{
+	Portuguese=Está fora!  Continuar a assistir?;
+	}
+
+[There are no skirmish maps to choose from]
+	{
+	Portuguese=Não existem mapas de escaramuça para escolher;
+	}
+
+[There are no multiplayer maps to choose from]
+	{
+	Portuguese=Não existem mapas multijogador para escolher;
+	}
+
+[The terrain for the selected map does not exist.]
+	{
+	Portuguese=O terreno do mapa selecionado não existe.;
+	}
+
+[All players may not be in the same allied group.]
+	{
+	Portuguese=Os jogadores não podem estar todos no mesmo grupo de aliados.;
+	}
+
+[Error:  Sound system initialization failed.]
+	{
+	Portuguese=Erro:  falha ao iniciar o sistema de som.;
+	}
+
+[%s has taken the lead with %d kills]
+	{
+	Portuguese=%s assumiu a liderança com %d abates;
+	}
+
+[has taken the lead with %d kills]
+	{
+	Portuguese=assumiu a liderança com %d abates;
+	}
+
+[has taken the lead with]
+	{
+	Portuguese=assumiu a liderança com;
+	}
+
+[Player number %d invalid for unit %s]
+	{
+	Portuguese=Número de jogador %d inválido para a unidade %s;
+	}
+
+[deg/s]
+	{
+	Portuguese=graus/s;
+	}
+
+[Invalid savegame file]
+	{
+	Portuguese=Ficheiro de jogo guardado inválido;
+	}
+
+[Unable to start the loading thread!]
+	{
+	Portuguese=Não foi possível iniciar a thread de carregamento!;
+	}
+
+[DirectPlay registration failed.]
+	{
+	Portuguese=Falha no registo do DirectPlay.;
+	}
+
+[Warning!  Your copy of Revision.GPF is the wrong version for this executable.  You may experience some problems if you continue playing.  Please download the latest version of the TA patch from www.cavedog.com and reinstall the patch.]
+	{
+	Portuguese=Atenção!  A sua cópia de Revision.GPF é da versão errada para este executável.  Poderá ter alguns problemas se continuar a jogar.  Transfira a versão mais recente do patch de TA em www.cavedog.com e reinstale o patch.;
+	}
+
+[Can't add another player when game is closed.]
+	{
+	Portuguese=Não é possível adicionar outro jogador com a partida fechada.;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-create the game session.\n]
+	{
+	Portuguese=O Direct Play não conseguiu adicionar o novo jogador.\n\nRecomenda-se que volte ao ecrã anterior e crie novamente a sessão de jogo.\n;
+	}
+
+[Direct Play failed to add new player.\n\nRecommended you go to previous screen and re-join the game session.\n]
+	{
+	Portuguese=O Direct Play não conseguiu adicionar o novo jogador.\n\nRecomenda-se que volte ao ecrã anterior e volte a entrar na sessão de jogo.\n;
+	}
+
+[has joined the]
+	{
+	Portuguese=entrou no grupo;
+	}
+
+[has left the]
+	{
+	Portuguese=saiu do grupo;
+	}
+
+[You are placed in watch mode because you are hosting AI players which are still alive.  If you exit, they will be terminated.]
+	{
+	Portuguese=Foi colocado em modo de espetador porque está a alojar jogadores IA que ainda estão vivos.  Se sair, serão terminados.;
+	}
+
+[Unable to initialize scores reporting.]
+	{
+	Portuguese=Não foi possível iniciar o envio de pontuações.;
+	}
+
+[No sound driver is available for use.\n]
+	{
+	Portuguese=Não existe nenhum controlador de som disponível.\n;
+	}
+
+[Debug:  You must be in full-screen mode to play a movie.]
+	{
+	Portuguese=Depuração:  tem de estar em ecrã inteiro para reproduzir um vídeo.;
+	}
+
+[Old TED format no longer supported!]
+	{
+	Portuguese=O antigo formato TED já não é suportado!;
+	}
+
+[Can not start game with all players on the same team.]
+	{
+	Portuguese=Não é possível iniciar a partida com todos os jogadores na mesma equipa.;
+	}
+
+// Orders and what a unit reports.
+
+[UNITCHATTER_REPAIRABORTED]
+	{
+	Portuguese=Reparação cancelada;
+	}
+
+[UNITCHATTER_REPAIRSUNSUCCESSFULL]
+	{
+	Portuguese=Reparação sem êxito;
+	}
+
+[UNITCHATTER_REPAIRMISSIONFAILED]
+	{
+	Portuguese=Missão de reparação falhou;
+	}
+
+[UNITCHATTER_CONSTRUCTIONSTOPPED]
+	{
+	Portuguese=Construção parada;
+	}
+
+[UNITCHATTER_CONSTRUCTIONTERMINATED]
+	{
+	Portuguese=Construção cancelada;
+	}
+
+[UNITCHATTER_NOMOREUNITS]
+	{
+	Portuguese=Limite de unidades atingido, não é possível criar mais;
+	}
+
+[UNITCHATTER_CANNOTREACHCONSTRUCTION]
+	{
+	Portuguese=Não consigo chegar ao local da construção;
+	}
+
+[UNITCHATTER_WAITFORTARGETTOCLEAR]
+	{
+	Portuguese=A aguardar que a área de destino fique livre;
+	}
+
+[UNITCHATTER_TARGETBLOCKED]
+	{
+	Portuguese=Área de destino bloqueada;
+	}
+
+[UNITCHATTER_CANNOTGETTHERE]
+	{
+	Portuguese=Não consigo chegar lá;
+	}
+
+[UNITCHATTER_RECLAIMFAILED]
+	{
+	Portuguese=A limpeza falhou;
+	}
+
+[UNITCHATTER_RESURRECTFAILED]
+	{
+	Portuguese=A ressurreição falhou;
+	}
+
+[UNITCHATTER_TRANSPORTFAILED]
+	{
+	Portuguese=Missão de transporte falhou;
+	}
+
+[UNITCHATTER_CANNOTTRANSPORTTARGET]
+	{
+	Portuguese=Não consigo transportar o alvo;
+	}
+
+[UNITMISSIONCODE_STANDBY]
+	{
+	Portuguese=Em espera;
+	}
+
+[UNITMISSIONCODE_WANDER]
+	{
+	Portuguese=A vaguear;
+	}
+
+[UNITMISSIONCODE_FORMATION]
+	{
+	Portuguese=A avançar em formação;
+	}
+
+[UNITMISSIONCODE_MOVE]
+	{
+	Portuguese=Em movimento;
+	}
+
+[UNITMISSIONCODE_SEEKTRANSPORT]
+	{
+	Portuguese=À procura de transporte;
+	}
+
+[UNITMISSIONCODE_GUARD]
+	{
+	Portuguese=A proteger;
+	}
+
+[UNITMISSIONCODE_SUPPRESS]
+	{
+	Portuguese=Fogo de supressão;
+	}
+
+[UNITMISSIONCODE_ATTACK]
+	{
+	Portuguese=A atacar;
+	}
+
+[UNITMISSIONCODE_PARK]
+	{
+	Portuguese=A estacionar;
+	}
+
+[UNITMISSIONCODE_PATROL]
+	{
+	Portuguese=A patrulhar;
+	}
+
+[UNITMISSIONCODE_LOAD]
+	{
+	Portuguese=A carregar;
+	}
+
+[UNITMISSIONCODE_UNLOAD]
+	{
+	Portuguese=A descarregar;
+	}
+
+[UNITMISSIONCODE_BUILD]
+	{
+	Portuguese=A conjurar;
+	}
+
+[Being Conjured]
+	{
+	Portuguese=Em conjuração;
+	}
+
+[UNITMISSIONCODE_REPAIR]
+	{
+	Portuguese=A reparar;
+	}
+
+[UNITMISSIONCODE_RESURRECT]
+	{
+	Portuguese=A erguer os mortos;
+	}
+
+[UNITMISSIONCODE_RECLAIM]
+	{
+	Portuguese=A limpar;
+	}
+
+[UNITMISSIONCODE_RECLAIMAREA]
+	{
+	Portuguese=A limpar a área;
+	}
+
+[UNITMISSIONCODE_FACING]
+	{
+	Portuguese=A virar-se;
+	}
+
+[UNITMISSIONCODE_STOP]
+	{
+	Portuguese=A parar;
+	}
+
+[UNITMISSIONCODE_ACTIVATE]
+	{
+	Portuguese=Ativar;
+	}
+
+[UNITMISSIONCODE_DEACTIVATE]
+	{
+	Portuguese=Desativar;
+	}
+
+[UNITMISSIONCODE_CLOAK]
+	{
+	Portuguese=A camuflar;
+	}
+
+[UNITMISSIONCODE_DECLOAK]
+	{
+	Portuguese=A sair da camuflagem;
+	}
+
+[UNITMISSIONCODE_ACKNOWLEDGE]
+	{
+	Portuguese=Entendido;
+	}
+
+[UNITMISSIONCODE_SELFDESTRUCT]
+	{
+	Portuguese=A deixar o seu comando;
+	}
+
+[SELF DESTRUCT ENGAGED]
+	{
+	Portuguese=A deixar o seu comando;
+	}
+
+[UNITMISSIONCODE_PARALYZED]
+	{
+	Portuguese=Paralisado;
+	}
+
+[UNITMISSIONCODE_BEINGBUILT]
+	{
+	Portuguese=Massa intangível;
+	}
+
+[UNITMISSIONCODE_BEINGTRANSPORTED]
+	{
+	Portuguese=Em transporte;
+	}
+
+[UNITMISSIONCODE_AVAILABLE]
+	{
+	Portuguese=Unidade disponível;
+	}
+
+[UNITMISSIONCODE_WAIT]
+	{
+	Portuguese=A aguardar;
+	}
+
+[UNITMISSIONCODE_WAITATTACK]
+	{
+	Portuguese=A aguardar ataque;
+	}
+
+[UNITMISSIONCODE_READY]
+	{
+	Portuguese=Pronto;
+	}
+
+[UNITMISSIONCODE_READYORDERS]
+	{
+	Portuguese=Pronto, com ordens;
+	}
+
+[UNITMISSIONCODE_AIRSTRIKE]
+	{
+	Portuguese=Ataque aéreo;
+	}
+
+[UNITMISSIONCODE_AIRATTACK]
+	{
+	Portuguese=A atacar o alvo;
+	}
+
+[UNITMISSIONCODE_EVADE]
+	{
+	Portuguese=Em evasão;
+	}
+
+[UNITMISSIONCODE_SEEKATTACK]
+	{
+	Portuguese=A ir atacar;
+	}
+
+[UNITMISSIONCODE_SEEKGUARD]
+	{
+	Portuguese=A ir proteger;
+	}
+
+[UNITMISSIONCODE_LAND]
+	{
+	Portuguese=A ir aterrar;
+	}
+
+[UNITMISSIONCODE_AVOIDAIRTRAFFIC]
+	{
+	Portuguese=A evitar o tráfego aéreo;
+	}
+
+// Campaign chapters.
+
+[CHAPTER]
+	{
+	Portuguese=Capítulo;
+	}
+
+[takx01_dh]
+	{
+	Portuguese=Sangue e Ouro;
+	}
+
+[takx02_ph]
+	{
+	Portuguese=Cascos Sombrios;
+	}
+
+[takx03_ph]
+	{
+	Portuguese=Juntem-se a Nós;
+	}
+
+[takx04_ph]
+	{
+	Portuguese=Pecados de Estado;
+	}
+
+[takx05_ph]
+	{
+	Portuguese=Deuses de Lata;
+	}
+
+[takx06_dh]
+	{
+	Portuguese=Em Mãos Inimigas;
+	}
+
+[takx07_ph]
+	{
+	Portuguese=Cerrar Fileiras;
+	}
+
+[takx08_ph]
+	{
+	Portuguese=Tempestade Sombria;
+	}
+
+[takx09_mt]
+	{
+	Portuguese=A Prova;
+	}
+
+[takx10_mt]
+	{
+	Portuguese=Brinquedos de Guerra;
+	}
+
+[takx11_mt]
+	{
+	Portuguese=Colinas de Kingsbarrow;
+	}
+
+[takx12_mt]
+	{
+	Portuguese=Segredos Desvendados;
+	}
+
+[takx13_mt]
+	{
+	Portuguese=Um Plano Ousado e Arriscado;
+	}
+
+[takx14_mt]
+	{
+	Portuguese=Casacas Amarelas;
+	}
+
+[takx15_dh]
+	{
+	Portuguese=Aliança;
+	}
+
+[takx16_mt]
+	{
+	Portuguese=Horrores Noturnos;
+	}
+
+[takx17_ph]
+	{
+	Portuguese=A Ciência Acima da Magia;
+	}
+
+[takx18_ph]
+	{
+	Portuguese=Uma Luz de Esperança;
+	}
+
+[takx19_dh]
+	{
+	Portuguese=Correntes Traiçoeiras;
+	}
+
+[takx20_dh]
+	{
+	Portuguese=Profanações Monstruosas;
+	}
+
+[takx21_dh]
+	{
+	Portuguese=O Regresso do Necromante;
+	}
+
+[takx22_mt]
+	{
+	Portuguese=O Filho de Garacaius;
+	}
+
+[takx23_ph]
+	{
+	Portuguese=Marcha ao Amanhecer;
+	}
+
+[takx24_mt]
+	{
+	Portuguese=Um Sábio Determinado;
+	}
+
+[takx25_dh]
+	{
+	Portuguese=Equilíbrio Perigoso;
+	}
+
+[takx26_dh]
+	{
+	Portuguese=Dia do Pai;
+	}
+
+[takmission01_mt]
+	{
+	Portuguese=O Inferno à Solta;
+	}
+
+[takmission02_mt]
+	{
+	Portuguese=Vítimas, Não Vencedores;
+	}
+
+[takmission03_mt]
+	{
+	Portuguese=A Ordem Subvertida;
+	}
+
+[takmission04_ph]
+	{
+	Portuguese=A Cunha;
+	}
+
+[takmission05_dh]
+	{
+	Portuguese=Paz Negra;
+	}
+
+[takmission06_ph]
+	{
+	Portuguese=Gritos na Selva;
+	}
+
+[takmission07_ph]
+	{
+	Portuguese=Purificação;
+	}
+
+[takmission08_dh]
+	{
+	Portuguese=Sem Piedade;
+	}
+
+[takmission09_dh]
+	{
+	Portuguese=Mãos Invisíveis;
+	}
+
+[takmission10_dh]
+	{
+	Portuguese=Legiões de Pesadelo;
+	}
+
+[takmission11_dh]
+	{
+	Portuguese=Demanda Profana;
+	}
+
+[takmission12_mt]
+	{
+	Portuguese=A Fúria do Éter;
+	}
+
+[takmission13_ph]
+	{
+	Portuguese=Loucura e Doença;
+	}
+
+[takmission14_ph]
+	{
+	Portuguese=Hóspedes Indesejados;
+	}
+
+[takmission15_ph]
+	{
+	Portuguese=Mares Revoltos;
+	}
+
+[takmission16_mt]
+	{
+	Portuguese=Uma Nova Frota;
+	}
+
+[takmission17_mt]
+	{
+	Portuguese=Torres que Andam;
+	}
+
+[takmission18_ph]
+	{
+	Portuguese=Guerra;
+	}
+
+[takmission19_ph]
+	{
+	Portuguese=Uma Só Espada;
+	}
+
+[takmission20_ph]
+	{
+	Portuguese=Desembarque;
+	}
+
+[takmission21_ph]
+	{
+	Portuguese=Navios da Perdição;
+	}
+
+[takmission22_ph]
+	{
+	Portuguese=Tiro ao Alvo;
+	}
+
+[takmission23_ph]
+	{
+	Portuguese=O Carniceiro de Zakum;
+	}
+
+[takmission24_mt]
+	{
+	Portuguese=Descoberta Terrível;
+	}
+
+[takmission25_dh]
+	{
+	Portuguese=Traição;
+	}
+
+[takmission26_dh]
+	{
+	Portuguese=O Futuro Somos Nós;
+	}
+
+[takmission27_mt]
+	{
+	Portuguese=Uma Terra Imprópria para Humanos;
+	}
+
+[takmission28_dh]
+	{
+	Portuguese=Enterrem os Mortos;
+	}
+
+[takmission29_dh]
+	{
+	Portuguese=Ruas Desertas;
+	}
+
+[takmission30_dh]
+	{
+	Portuguese=Esquadrões da Morte;
+	}
+
+[takmission31_dh]
+	{
+	Portuguese=O Massacre de Shekelesh;
+	}
+
+[takmission32_mt]
+	{
+	Portuguese=O Isco;
+	}
+
+[takmission33_mt]
+	{
+	Portuguese=Um Homem Calado;
+	}
+
+[takmission34_mt]
+	{
+	Portuguese=Vingança;
+	}
+
+[takmission35_mt]
+	{
+	Portuguese=A Mensagem de Emen;
+	}
+
+[takmission36_mt]
+	{
+	Portuguese=Gente do Povo;
+	}
+
+[takmission37_mt]
+	{
+	Portuguese=O Coração de Thesh;
+	}
+
+[takmission38_mt]
+	{
+	Portuguese=União de Forças;
+	}
+
+[takmission39a_mt]
+	{
+	Portuguese=Gravado a Fogo na História;
+	}
+
+[takmission39_mt]
+	{
+	Portuguese=Asas Esplendorosas;
+	}
+
+[takmission40_dh]
+	{
+	Portuguese=Colapso;
+	}
+
+[takmission41_dh]
+	{
+	Portuguese=Fuga;
+	}
+
+[takmission42_dh]
+	{
+	Portuguese=Carga Preciosa;
+	}
+
+[takmission43_ph]
+	{
+	Portuguese=O Laço Aperta-se;
+	}
+
+[takmission44_dh]
+	{
+	Portuguese=Rodeados de Perigos;
+	}
+
+[takmission45_ph]
+	{
+	Portuguese=O Coração de Elam;
+	}
+
+[takmission46_dh]
+	{
+	Portuguese=Sombra do Mar;
+	}
+
+[takmission47_ph]
+	{
+	Portuguese=Os Céus Hão de Tremer;
+	}
+
+// Units, weapons and what they leave.
+
+[Flying Builder]
+	{
+	Portuguese=Construtor Voador;
+	}
+
+[Builder Corpse]
+	{
+	Portuguese=Cadáver de Construtor;
+	}
+
+[Stone Builder]
+	{
+	Portuguese=Construtor Petrificado;
+	}
+
+[Grenadier]
+	{
+	Portuguese=Granadeiro;
+	}
+
+[Grenadier Corpse]
+	{
+	Portuguese=Cadáver de Granadeiro;
+	}
+
+[Stone Grenadier]
+	{
+	Portuguese=Granadeiro Petrificado;
+	}
+
+[Explosive]
+	{
+	Portuguese=Explosiva;
+	}
+
+[Incendiary]
+	{
+	Portuguese=Incendiária;
+	}
+
+[Stun]
+	{
+	Portuguese=Atordoante;
+	}
+
+[Rolling Tower]
+	{
+	Portuguese=Torre Rolante;
+	}
+
+[Ark]
+	{
+	Portuguese=Arca;
+	}
+
+[Alchemist]
+	{
+	Portuguese=Alquimista;
+	}
+
+[Alchemist Corpse]
+	{
+	Portuguese=Cadáver de Alquimista;
+	}
+
+[Stone Alchemist]
+	{
+	Portuguese=Alquimista Petrificado;
+	}
+
+[Ayla]
+	{
+	Portuguese=Ayla;
+	}
+
+[Ayla Corpse]
+	{
+	Portuguese=Cadáver de Ayla;
+	}
+
+[Stone Ayla]
+	{
+	Portuguese=Ayla Petrificada;
+	}
+
+[Basic Demon]
+	{
+	Portuguese=Demónio;
+	}
+
+[Demon Carcass]
+	{
+	Portuguese=Carcaça de Demónio;
+	}
+
+[Stone Demon]
+	{
+	Portuguese=Demónio Petrificado;
+	}
+
+[Beggar]
+	{
+	Portuguese=Mendigo;
+	}
+
+[Beggar Corpse]
+	{
+	Portuguese=Cadáver de Mendigo;
+	}
+
+[Stone Beggar]
+	{
+	Portuguese=Mendigo Petrificado;
+	}
+
+[Bird]
+	{
+	Portuguese=Pássaro;
+	}
+
+[Bird Carcass]
+	{
+	Portuguese=Carcaça de Pássaro;
+	}
+
+[Stone Bird]
+	{
+	Portuguese=Pássaro Petrificado;
+	}
+
+[Bottle Wagon]
+	{
+	Portuguese=Carroça da Garrafa;
+	}
+
+[Stone Bottle Wagon]
+	{
+	Portuguese=Carroça da Garrafa Petrificada;
+	}
+
+[Buck]
+	{
+	Portuguese=Gamo;
+	}
+
+[Buck Carcass]
+	{
+	Portuguese=Carcaça de Gamo;
+	}
+
+[Stone Buck]
+	{
+	Portuguese=Gamo Petrificado;
+	}
+
+[Cow]
+	{
+	Portuguese=Vaca;
+	}
+
+[Cow Carcass]
+	{
+	Portuguese=Carcaça de Vaca;
+	}
+
+[Stone Cow]
+	{
+	Portuguese=Vaca Petrificada;
+	}
+
+[Crow]
+	{
+	Portuguese=Corvo;
+	}
+
+[Crow Carcass]
+	{
+	Portuguese=Carcaça de Corvo;
+	}
+
+[Stone Crow]
+	{
+	Portuguese=Corvo Petrificado;
+	}
+
+[Deer]
+	{
+	Portuguese=Veado;
+	}
+
+[Deer Carcass]
+	{
+	Portuguese=Carcaça de Veado;
+	}
+
+[Stone Deer]
+	{
+	Portuguese=Veado Petrificado;
+	}
+
+[Devourer]
+	{
+	Portuguese=Devorador;
+	}
+
+[Devourer Carcass]
+	{
+	Portuguese=Carcaça de Devorador;
+	}
+
+[Stone Devourer]
+	{
+	Portuguese=Devorador Petrificado;
+	}
+
+[Duma Goh]
+	{
+	Portuguese=Duma Goh;
+	}
+
+[Duma Goh Corpse]
+	{
+	Portuguese=Cadáver de Duma Goh;
+	}
+
+[Stone Duma Goh]
+	{
+	Portuguese=Estátua de Duma Goh;
+	}
+
+[Emen the Messenger]
+	{
+	Portuguese=Emen, o Mensageiro;
+	}
+
+[Emen Corpse]
+	{
+	Portuguese=Cadáver de Emen;
+	}
+
+[Stone Emen]
+	{
+	Portuguese=Emen Petrificado;
+	}
+
+[Farmer]
+	{
+	Portuguese=Agricultor;
+	}
+
+[Farmer Corpse]
+	{
+	Portuguese=Cadáver de Agricultor;
+	}
+
+[Stone Farmer]
+	{
+	Portuguese=Agricultor Petrificado;
+	}
+
+[Feral Kandran]
+	{
+	Portuguese=Kandran Selvagem;
+	}
+
+[Kandran Carcass]
+	{
+	Portuguese=Carcaça de Kandran;
+	}
+
+[Stone Kandran]
+	{
+	Portuguese=Kandran Petrificado;
+	}
+
+[Field Hand]
+	{
+	Portuguese=Moço de Lavoura;
+	}
+
+[Field Hand Corpse]
+	{
+	Portuguese=Cadáver de Moço de Lavoura;
+	}
+
+[Stone Field Hand]
+	{
+	Portuguese=Moço de Lavoura Petrificado;
+	}
+
+[Flag]
+	{
+	Portuguese=Bandeira;
+	}
+
+[Flag Corpse]
+	{
+	Portuguese=Bandeira Caída;
+	}
+
+[Ghoul]
+	{
+	Portuguese=Carniçal;
+	}
+
+[Ghoul Carcass]
+	{
+	Portuguese=Carcaça de Carniçal;
+	}
+
+[Stone Ghoul]
+	{
+	Portuguese=Carniçal Petrificado;
+	}
+
+[Giant Boar]
+	{
+	Portuguese=Javali Gigante;
+	}
+
+[Boar Carcass]
+	{
+	Portuguese=Carcaça de Javali;
+	}
+
+[Stone Boar]
+	{
+	Portuguese=Javali Petrificado;
+	}
+
+[Gryphon]
+	{
+	Portuguese=Grifo;
+	}
+
+[Gryphon Carcass]
+	{
+	Portuguese=Carcaça de Grifo;
+	}
+
+[Stone Gryphon]
+	{
+	Portuguese=Grifo Petrificado;
+	}
+
+[Heart of Thesh]
+	{
+	Portuguese=Coração de Thesh;
+	}
+
+[Joreth of Heldain]
+	{
+	Portuguese=Joreth de Heldain;
+	}
+
+[Joreth]
+	{
+	Portuguese=Joreth;
+	}
+
+[Joreth Corpse]
+	{
+	Portuguese=Cadáver de Joreth;
+	}
+
+[Stone Joreth]
+	{
+	Portuguese=Joreth Petrificado;
+	}
+
+[Baron Leimar]
+	{
+	Portuguese=Barão Leimar;
+	}
+
+[Leim Corpse]
+	{
+	Portuguese=Cadáver de Leimar;
+	}
+
+[Stone Leim]
+	{
+	Portuguese=Leimar Petrificado;
+	}
+
+[Lord Buriash]
+	{
+	Portuguese=Lorde Buriash;
+	}
+
+[Lord Buriash Corpse]
+	{
+	Portuguese=Cadáver de Lorde Buriash;
+	}
+
+[Stone Buriash]
+	{
+	Portuguese=Buriash Petrificado;
+	}
+
+[Lordling Dernhest]
+	{
+	Portuguese=Lorde Dernhest;
+	}
+
+[Dernhest Corpse]
+	{
+	Portuguese=Cadáver de Dernhest;
+	}
+
+[Stone Dernhest]
+	{
+	Portuguese=Dernhest Petrificado;
+	}
+
+[Merchant]
+	{
+	Portuguese=Mercador;
+	}
+
+[Merchant Corpse]
+	{
+	Portuguese=Cadáver de Mercador;
+	}
+
+[Stone Merchant]
+	{
+	Portuguese=Mercador Petrificado;
+	}
+
+[Mirazi Heket]
+	{
+	Portuguese=Mirazi Heket;
+	}
+
+[Mirazi Heket Corpse]
+	{
+	Portuguese=Cadáver de Mirazi Heket;
+	}
+
+[Stone Heket]
+	{
+	Portuguese=Estátua de Heket;
+	}
+
+[Non-human Farmer]
+	{
+	Portuguese=Agricultor Inumano;
+	}
+
+[Non-human Corpse]
+	{
+	Portuguese=Cadáver Inumano;
+	}
+
+[Nyrian Hunter]
+	{
+	Portuguese=Caçador Nyriano;
+	}
+
+[Nyrian Corpse]
+	{
+	Portuguese=Cadáver de Nyriano;
+	}
+
+[Stone Hunter]
+	{
+	Portuguese=Caçador Petrificado;
+	}
+
+[Peasant]
+	{
+	Portuguese=Camponês;
+	}
+
+[Peasant Corpse]
+	{
+	Portuguese=Cadáver de Camponês;
+	}
+
+[Stone Peasant]
+	{
+	Portuguese=Camponês Petrificado;
+	}
+
+[Piranha]
+	{
+	Portuguese=Piranha;
+	}
+
+[Piranha Carcass]
+	{
+	Portuguese=Carcaça de Piranha;
+	}
+
+[Stone Piranha]
+	{
+	Portuguese=Piranha Petrificada;
+	}
+
+[Prisoner I]
+	{
+	Portuguese=Prisioneiro I;
+	}
+
+[Prisoner Corpse]
+	{
+	Portuguese=Cadáver de Prisioneiro;
+	}
+
+[Stone Prisoner]
+	{
+	Portuguese=Prisioneiro Petrificado;
+	}
+
+[Prisoner]
+	{
+	Portuguese=Prisioneiro;
+	}
+
+[Refugee]
+	{
+	Portuguese=Refugiado;
+	}
+
+[Refugee Corpse]
+	{
+	Portuguese=Cadáver de Refugiado;
+	}
+
+[Stone Refugee]
+	{
+	Portuguese=Refugiado Petrificado;
+	}
+
+[Restless Spirit]
+	{
+	Portuguese=Espírito Inquieto;
+	}
+
+[Dead Spirit]
+	{
+	Portuguese=Espírito Morto;
+	}
+
+[Stone Spirit]
+	{
+	Portuguese=Espírito Petrificado;
+	}
+
+[Saber Tooth Tiger]
+	{
+	Portuguese=Tigre-dentes-de-sabre;
+	}
+
+[Tiger Carcass]
+	{
+	Portuguese=Carcaça de Tigre;
+	}
+
+[Stone Tiger]
+	{
+	Portuguese=Tigre Petrificado;
+	}
+
+[Sailor]
+	{
+	Portuguese=Marinheiro;
+	}
+
+[Sailor Corpse]
+	{
+	Portuguese=Cadáver de Marinheiro;
+	}
+
+[Stone Sailor]
+	{
+	Portuguese=Marinheiro Petrificado;
+	}
+
+[Satyr]
+	{
+	Portuguese=Sátiro;
+	}
+
+[Satyr Carcass]
+	{
+	Portuguese=Carcaça de Sátiro;
+	}
+
+[Stone Satyr]
+	{
+	Portuguese=Sátiro Petrificado;
+	}
+
+[Seagull]
+	{
+	Portuguese=Gaivota;
+	}
+
+[Seagull Carcass]
+	{
+	Portuguese=Carcaça de Gaivota;
+	}
+
+[Stone Seagull]
+	{
+	Portuguese=Gaivota Petrificada;
+	}
+
+[Sea Shadow]
+	{
+	Portuguese=Sombra do Mar;
+	}
+
+[Serf]
+	{
+	Portuguese=Servo;
+	}
+
+[Serf Corpse]
+	{
+	Portuguese=Cadáver de Servo;
+	}
+
+[Stone Serf]
+	{
+	Portuguese=Servo Petrificado;
+	}
+
+[Ship Eater]
+	{
+	Portuguese=Engole-navios;
+	}
+
+[Ship Eater Carcass]
+	{
+	Portuguese=Carcaça de Engole-navios;
+	}
+
+[Stone Ship Eater]
+	{
+	Portuguese=Engole-navios Petrificado;
+	}
+
+[Shopkeeper]
+	{
+	Portuguese=Lojista;
+	}
+
+[Shopkeeper Corpse]
+	{
+	Portuguese=Cadáver de Lojista;
+	}
+
+[Stone Shopkeeper]
+	{
+	Portuguese=Lojista Petrificado;
+	}
+
+[Small Livestock]
+	{
+	Portuguese=Gado Miúdo;
+	}
+
+[Dead Livestock]
+	{
+	Portuguese=Gado Morto;
+	}
+
+[Stone Livestock]
+	{
+	Portuguese=Gado Petrificado;
+	}
+
+[Smuggler Ship]
+	{
+	Portuguese=Navio de Contrabando;
+	}
+
+[Solan Rixx Flagship]
+	{
+	Portuguese=Nau Capitânia de Solan Rixx;
+	}
+
+[Stone Solan Rixx]
+	{
+	Portuguese=Solan Rixx Petrificado;
+	}
+
+[Temple]
+	{
+	Portuguese=Templo;
+	}
+
+[Vagrant]
+	{
+	Portuguese=Vagabundo;
+	}
+
+[Vagrant Corpse]
+	{
+	Portuguese=Cadáver de Vagabundo;
+	}
+
+[Stone Vagrant]
+	{
+	Portuguese=Vagabundo Petrificado;
+	}
+
+[Wolf]
+	{
+	Portuguese=Lobo;
+	}
+
+[Wolf Carcass]
+	{
+	Portuguese=Carcaça de Lobo;
+	}
+
+[Stone Wolf]
+	{
+	Portuguese=Lobo Petrificado;
+	}
+
+[Wreckage]
+	{
+	Portuguese=Destroços;
+	}
+
+[Zhonian Tribesman]
+	{
+	Portuguese=Nativo de Zhon;
+	}
+
+[Zhonian Corpse]
+	{
+	Portuguese=Cadáver de Zhoniano;
+	}
+
+[Stone Tribesman]
+	{
+	Portuguese=Nativo Petrificado;
+	}
+
+[Rictus]
+	{
+	Portuguese=Rictus;
+	}
+
+[Stone Rictus]
+	{
+	Portuguese=Rictus Petrificado;
+	}
+
+[Dark Hand]
+	{
+	Portuguese=Mão Sombria;
+	}
+
+[Dark Hand Corpse]
+	{
+	Portuguese=Cadáver de Mão Sombria;
+	}
+
+[Archer]
+	{
+	Portuguese=Arqueiro;
+	}
+
+[Archer Corpse]
+	{
+	Portuguese=Cadáver de Arqueiro;
+	}
+
+[Stone Archer]
+	{
+	Portuguese=Arqueiro Petrificado;
+	}
+
+[Watch Tower]
+	{
+	Portuguese=Torre de Vigia;
+	}
+
+[Mage Archer]
+	{
+	Portuguese=Mago Arqueiro;
+	}
+
+[Mage Archer Corpse]
+	{
+	Portuguese=Cadáver de Mago Arqueiro;
+	}
+
+[Stone Mage Archer]
+	{
+	Portuguese=Mago Arqueiro Petrificado;
+	}
+
+[Barbarian]
+	{
+	Portuguese=Bárbaro;
+	}
+
+[Barbarian Corpse]
+	{
+	Portuguese=Cadáver de Bárbaro;
+	}
+
+[Stone Barbarian]
+	{
+	Portuguese=Bárbaro Petrificado;
+	}
+
+[Mage Builder]
+	{
+	Portuguese=Mago Construtor;
+	}
+
+[Mage Builder Corpse]
+	{
+	Portuguese=Cadáver de Mago Construtor;
+	}
+
+[Cannoneer]
+	{
+	Portuguese=Artilheiro;
+	}
+
+[Stone Cannoneer]
+	{
+	Portuguese=Artilheiro Petrificado;
+	}
+
+[Keep]
+	{
+	Portuguese=Torreão;
+	}
+
+[Gold Dragon]
+	{
+	Portuguese=Dragão Dourado;
+	}
+
+[Dragon Carcass]
+	{
+	Portuguese=Carcaça de Dragão;
+	}
+
+[Stone Gold Dragon]
+	{
+	Portuguese=Dragão Dourado Petrificado;
+	}
+
+[Spyhawk]
+	{
+	Portuguese=Falcão Espião;
+	}
+
+[Spyhawk Carcass]
+	{
+	Portuguese=Carcaça de Falcão Espião;
+	}
+
+[Stone Spyhawk]
+	{
+	Portuguese=Falcão Espião Petrificado;
+	}
+
+[Avatar of Anu]
+	{
+	Portuguese=Avatar de Anu;
+	}
+
+[Avatar Corpse]
+	{
+	Portuguese=Cadáver de Avatar;
+	}
+
+[Barracks]
+	{
+	Portuguese=Quartel;
+	}
+
+[Elsin]
+	{
+	Portuguese=Elsin;
+	}
+
+[Elsin Corpse]
+	{
+	Portuguese=Cadáver de Elsin;
+	}
+
+[Horseman]
+	{
+	Portuguese=Ginete;
+	}
+
+[Horseman Corpse]
+	{
+	Portuguese=Cadáver de Ginete;
+	}
+
+[Stone Horseman]
+	{
+	Portuguese=Ginete Petrificado;
+	}
+
+[Lodestone]
+	{
+	Portuguese=Pedra de Mana;
+	}
+
+[Divine Lodestone]
+	{
+	Portuguese=Pedra de Mana Divina;
+	}
+
+[Gate]
+	{
+	Portuguese=Portão;
+	}
+
+[Knight]
+	{
+	Portuguese=Cavaleiro;
+	}
+
+[Knight Corpse]
+	{
+	Portuguese=Cadáver de Cavaleiro;
+	}
+
+[Stone Knight]
+	{
+	Portuguese=Cavaleiro Petrificado;
+	}
+
+[Acolyte]
+	{
+	Portuguese=Acólito;
+	}
+
+[Acolyte Corpse]
+	{
+	Portuguese=Cadáver de Acólito;
+	}
+
+[Stone Acolyte]
+	{
+	Portuguese=Acólito Petrificado;
+	}
+
+[Acolyte of Anu]
+	{
+	Portuguese=Acólito de Anu;
+	}
+
+[Catapult]
+	{
+	Portuguese=Catapulta;
+	}
+
+[Stone Catapult]
+	{
+	Portuguese=Catapulta Petrificada;
+	}
+
+[Titan]
+	{
+	Portuguese=Titã;
+	}
+
+[Titan Corpse]
+	{
+	Portuguese=Cadáver de Titã;
+	}
+
+[Stone Titan]
+	{
+	Portuguese=Titã Petrificado;
+	}
+
+[Assassin]
+	{
+	Portuguese=Assassino;
+	}
+
+[Assassin Corpse]
+	{
+	Portuguese=Cadáver de Assassino;
+	}
+
+[Stone Assassin]
+	{
+	Portuguese=Assassino Petrificado;
+	}
+
+[Stronghold]
+	{
+	Portuguese=Fortaleza;
+	}
+
+[Swordsman]
+	{
+	Portuguese=Espadachim;
+	}
+
+[Swordsman Corpse]
+	{
+	Portuguese=Cadáver de Espadachim;
+	}
+
+[Stone Swordsman]
+	{
+	Portuguese=Espadachim Petrificado;
+	}
+
+[Trebuchet]
+	{
+	Portuguese=Trabuco;
+	}
+
+[Stone Trebuchet]
+	{
+	Portuguese=Trabuco Petrificado;
+	}
+
+[Stone Wall]
+	{
+	Portuguese=Muralha de Pedra;
+	}
+
+[War Galley]
+	{
+	Portuguese=Galé de Guerra;
+	}
+
+[Skeleton Archer]
+	{
+	Portuguese=Esqueleto Arqueiro;
+	}
+
+[Bones]
+	{
+	Portuguese=Ossos;
+	}
+
+[Stone Skeleton]
+	{
+	Portuguese=Esqueleto Petrificado;
+	}
+
+[Iron Beak]
+	{
+	Portuguese=Bico de Ferro;
+	}
+
+[Iron Beak Carcass]
+	{
+	Portuguese=Carcaça de Bico de Ferro;
+	}
+
+[Stone Iron Beak]
+	{
+	Portuguese=Bico de Ferro Petrificado;
+	}
+
+[Black Knight]
+	{
+	Portuguese=Cavaleiro Negro;
+	}
+
+[Black Knight Corpse]
+	{
+	Portuguese=Cadáver de Cavaleiro Negro;
+	}
+
+[Stone Black Knight]
+	{
+	Portuguese=Cavaleiro Negro Petrificado;
+	}
+
+[Caged Demon]
+	{
+	Portuguese=Demónio Enjaulado;
+	}
+
+[Cabal]
+	{
+	Portuguese=Cabala;
+	}
+
+[Blade Demon]
+	{
+	Portuguese=Demónio das Lâminas;
+	}
+
+[Stone Blade Demon]
+	{
+	Portuguese=Demónio das Lâminas Petrificado;
+	}
+
+[Black Dragon]
+	{
+	Portuguese=Dragão Negro;
+	}
+
+[Stone Black Dragon]
+	{
+	Portuguese=Dragão Negro Petrificado;
+	}
+
+[Abyss]
+	{
+	Portuguese=Abismo;
+	}
+
+[Fire Demon]
+	{
+	Portuguese=Demónio de Fogo;
+	}
+
+[Fire Demon Carcass]
+	{
+	Portuguese=Carcaça de Demónio de Fogo;
+	}
+
+[Stone Fire Demon]
+	{
+	Portuguese=Demónio de Fogo Petrificado;
+	}
+
+[Gargoyle]
+	{
+	Portuguese=Gárgula;
+	}
+
+[Gargoyle Carcass]
+	{
+	Portuguese=Carcaça de Gárgula;
+	}
+
+[Stone Gargoyle]
+	{
+	Portuguese=Gárgula Petrificada;
+	}
+
+[Spawn of Belial]
+	{
+	Portuguese=Cria de Belial;
+	}
+
+[Spawn Corpse]
+	{
+	Portuguese=Cadáver de Cria de Belial;
+	}
+
+[Sky Knight]
+	{
+	Portuguese=Cavaleiro Celeste;
+	}
+
+[Sky Knight Corpse]
+	{
+	Portuguese=Cadáver de Cavaleiro Celeste;
+	}
+
+[Stone Sky Knight]
+	{
+	Portuguese=Cavaleiro Celeste Petrificado;
+	}
+
+[Lich]
+	{
+	Portuguese=Lich;
+	}
+
+[Lich Carcass]
+	{
+	Portuguese=Carcaça de Lich;
+	}
+
+[Stone Lich]
+	{
+	Portuguese=Lich Petrificado;
+	}
+
+[Fire Mage]
+	{
+	Portuguese=Mago do Fogo;
+	}
+
+[Mage Carcass]
+	{
+	Portuguese=Cadáver de Mago;
+	}
+
+[Stone Fire Mage]
+	{
+	Portuguese=Mago do Fogo Petrificado;
+	}
+
+[Mind Mage]
+	{
+	Portuguese=Mago da Mente;
+	}
+
+[Mind Mage Carcass]
+	{
+	Portuguese=Cadáver de Mago da Mente;
+	}
+
+[Stone Mind Mage]
+	{
+	Portuguese=Mago da Mente Petrificado;
+	}
+
+[Lokken]
+	{
+	Portuguese=Lokken;
+	}
+
+[Lokken Corpse]
+	{
+	Portuguese=Cadáver de Lokken;
+	}
+
+[Dark Priest]
+	{
+	Portuguese=Sacerdote Sombrio;
+	}
+
+[Dark Priest Carcass]
+	{
+	Portuguese=Cadáver de Sacerdote Sombrio;
+	}
+
+[Stone Dark Priest]
+	{
+	Portuguese=Sacerdote Sombrio Petrificado;
+	}
+
+[Darkest Priest]
+	{
+	Portuguese=Sacerdote das Trevas;
+	}
+
+[Mage Tower]
+	{
+	Portuguese=Torre dos Magos;
+	}
+
+[Ghost Ship]
+	{
+	Portuguese=Navio Fantasma;
+	}
+
+[Fire Spout]
+	{
+	Portuguese=Tromba de Fogo;
+	}
+
+[Fire Spout Carcass]
+	{
+	Portuguese=Restos de Tromba de Fogo;
+	}
+
+[Stone Fire Spout]
+	{
+	Portuguese=Tromba de Fogo Petrificada;
+	}
+
+[Dark Mason]
+	{
+	Portuguese=Pedreiro Sombrio;
+	}
+
+[Dark Mason Corpse]
+	{
+	Portuguese=Cadáver de Pedreiro Sombrio;
+	}
+
+[Stone Dark Mason]
+	{
+	Portuguese=Pedreiro Sombrio Petrificado;
+	}
+
+[Executioner]
+	{
+	Portuguese=Carrasco;
+	}
+
+[Executioner Corpse]
+	{
+	Portuguese=Cadáver de Carrasco;
+	}
+
+[Stone Executioner]
+	{
+	Portuguese=Carrasco Petrificado;
+	}
+
+[Weather Witch]
+	{
+	Portuguese=Bruxa das Tempestades;
+	}
+
+[Witch Corpse]
+	{
+	Portuguese=Cadáver de Bruxa;
+	}
+
+[Stone Witch]
+	{
+	Portuguese=Bruxa Petrificada;
+	}
+
+[Zombie]
+	{
+	Portuguese=Zombie;
+	}
+
+[Zombie Carcass]
+	{
+	Portuguese=Cadáver de Zombie;
+	}
+
+[Stone Zombie]
+	{
+	Portuguese=Zombie Petrificado;
+	}
+
+[Crossbowman]
+	{
+	Portuguese=Besteiro;
+	}
+
+[Crossbowman Corpse]
+	{
+	Portuguese=Cadáver de Besteiro;
+	}
+
+[Stone Crossbowman]
+	{
+	Portuguese=Besteiro Petrificado;
+	}
+
+[Sea Fort]
+	{
+	Portuguese=Forte Marítimo;
+	}
+
+[Guard Tower]
+	{
+	Portuguese=Torre de Guarda;
+	}
+
+[Dirigible]
+	{
+	Portuguese=Dirigível;
+	}
+
+[Stone Dirigible]
+	{
+	Portuguese=Dirigível Petrificado;
+	}
+
+[Berserker]
+	{
+	Portuguese=Berserker;
+	}
+
+[Berserker Corpse]
+	{
+	Portuguese=Cadáver de Berserker;
+	}
+
+[Stone Berserker]
+	{
+	Portuguese=Berserker Petrificado;
+	}
+
+[Citadel]
+	{
+	Portuguese=Cidadela;
+	}
+
+[Crusader]
+	{
+	Portuguese=Cruzado;
+	}
+
+[Crusader Corpse]
+	{
+	Portuguese=Cadáver de Cruzado;
+	}
+
+[Stone Crusader]
+	{
+	Portuguese=Cruzado Petrificado;
+	}
+
+[Sea Dragon]
+	{
+	Portuguese=Dragão Marinho;
+	}
+
+[Stone Dragon]
+	{
+	Portuguese=Dragão Petrificado;
+	}
+
+[Flagship]
+	{
+	Portuguese=Nau Capitânia;
+	}
+
+[Floating Tower]
+	{
+	Portuguese=Torre Flutuante;
+	}
+
+[Angel of Lihr]
+	{
+	Portuguese=Anjo de Lihr;
+	}
+
+[Angel of Lihr Corpse]
+	{
+	Portuguese=Cadáver de Anjo de Lihr;
+	}
+
+[Harpoon Ship]
+	{
+	Portuguese=Navio Arpoador;
+	}
+
+[Enclave]
+	{
+	Portuguese=Enclave;
+	}
+
+[Amazon Knight]
+	{
+	Portuguese=Cavaleira Amazona;
+	}
+
+[Amazon Corpse]
+	{
+	Portuguese=Cadáver de Amazona;
+	}
+
+[Stone Amazon]
+	{
+	Portuguese=Amazona Petrificada;
+	}
+
+[Priestess]
+	{
+	Portuguese=Sacerdotisa;
+	}
+
+[Priestess Corpse]
+	{
+	Portuguese=Cadáver de Sacerdotisa;
+	}
+
+[Stone Priestess]
+	{
+	Portuguese=Sacerdotisa Petrificada;
+	}
+
+[Priest of Lihr]
+	{
+	Portuguese=Sacerdote de Lihr;
+	}
+
+[Priest of Lihr Corpse]
+	{
+	Portuguese=Cadáver de Sacerdote de Lihr;
+	}
+
+[Stone Priest]
+	{
+	Portuguese=Sacerdote Petrificado;
+	}
+
+[Kirenna]
+	{
+	Portuguese=Kirenna;
+	}
+
+[Kirenna Corpse]
+	{
+	Portuguese=Cadáver de Kirenna;
+	}
+
+[Man of War]
+	{
+	Portuguese=Nau de Guerra;
+	}
+
+[Mortar]
+	{
+	Portuguese=Morteiro;
+	}
+
+[Stone Mortar]
+	{
+	Portuguese=Morteiro Petrificado;
+	}
+
+[Musketeer]
+	{
+	Portuguese=Mosqueteiro;
+	}
+
+[Musketeer Corpse]
+	{
+	Portuguese=Cadáver de Mosqueteiro;
+	}
+
+[Stone Musketeer]
+	{
+	Portuguese=Mosqueteiro Petrificado;
+	}
+
+[Parrot]
+	{
+	Portuguese=Papagaio;
+	}
+
+[Parrot Carcass]
+	{
+	Portuguese=Carcaça de Papagaio;
+	}
+
+[Stone Parrot]
+	{
+	Portuguese=Papagaio Petrificado;
+	}
+
+[Pillar of Light]
+	{
+	Portuguese=Pilar de Luz;
+	}
+
+[Skiff]
+	{
+	Portuguese=Esquife;
+	}
+
+[Warrior]
+	{
+	Portuguese=Guerreiro;
+	}
+
+[Warrior Corpse]
+	{
+	Portuguese=Cadáver de Guerreiro;
+	}
+
+[Stone Warrior]
+	{
+	Portuguese=Guerreiro Petrificado;
+	}
+
+[Bastion]
+	{
+	Portuguese=Bastião;
+	}
+
+[Transport Ship]
+	{
+	Portuguese=Navio de Transporte;
+	}
+
+[Trebuchet Ship]
+	{
+	Portuguese=Navio com Trabuco;
+	}
+
+[Basilisk]
+	{
+	Portuguese=Basilisco;
+	}
+
+[Basilisk Carcass]
+	{
+	Portuguese=Carcaça de Basilisco;
+	}
+
+[Bat]
+	{
+	Portuguese=Morcego;
+	}
+
+[Bat Carcass]
+	{
+	Portuguese=Carcaça de Morcego;
+	}
+
+[Stone Bat]
+	{
+	Portuguese=Morcego Petrificado;
+	}
+
+[Ancient Dragon]
+	{
+	Portuguese=Dragão Ancião;
+	}
+
+[Drake]
+	{
+	Portuguese=Draco;
+	}
+
+[Drake Carcass]
+	{
+	Portuguese=Carcaça de Draco;
+	}
+
+[Stone Drake]
+	{
+	Portuguese=Draco Petrificado;
+	}
+
+[Sacred Fire]
+	{
+	Portuguese=Fogo Sagrado;
+	}
+
+[Wisp]
+	{
+	Portuguese=Fogo-fátuo;
+	}
+
+[Wisp Carcass]
+	{
+	Portuguese=Restos de Fogo-fátuo;
+	}
+
+[Stone Wisp]
+	{
+	Portuguese=Fogo-fátuo Petrificado;
+	}
+
+[Stone Giant]
+	{
+	Portuguese=Gigante de Pedra;
+	}
+
+[Stone Giant Carcass]
+	{
+	Portuguese=Restos de Gigante de Pedra;
+	}
+
+[Death Totem]
+	{
+	Portuguese=Totem da Morte;
+	}
+
+[Goblin]
+	{
+	Portuguese=Goblin;
+	}
+
+[Goblin Carcass]
+	{
+	Portuguese=Cadáver de Goblin;
+	}
+
+[Stone Goblin]
+	{
+	Portuguese=Goblin Petrificado;
+	}
+
+[Wrath of Tammuz]
+	{
+	Portuguese=Ira de Tamuz;
+	}
+
+[Wrath Corpse]
+	{
+	Portuguese=Cadáver de Ira de Tamuz;
+	}
+
+[Beast Handler]
+	{
+	Portuguese=Tratador de Feras;
+	}
+
+[Handler Corpse]
+	{
+	Portuguese=Cadáver de Tratador;
+	}
+
+[Stone Handler]
+	{
+	Portuguese=Tratador Petrificado;
+	}
+
+[Harpy]
+	{
+	Portuguese=Harpia;
+	}
+
+[Harpy Carcass]
+	{
+	Portuguese=Carcaça de Harpia;
+	}
+
+[Stone Harpy]
+	{
+	Portuguese=Harpia Petrificada;
+	}
+
+[Thirsha]
+	{
+	Portuguese=Thirsha;
+	}
+
+[Thirsha Corpse]
+	{
+	Portuguese=Cadáver de Thirsha;
+	}
+
+[Injured Thirsha]
+	{
+	Portuguese=Thirsha Ferida;
+	}
+
+[Kraken]
+	{
+	Portuguese=Kraken;
+	}
+
+[Kraken Carcass]
+	{
+	Portuguese=Carcaça de Kraken;
+	}
+
+[Stone Kraken]
+	{
+	Portuguese=Kraken Petrificado;
+	}
+
+[Beast Lord]
+	{
+	Portuguese=Senhor das Feras;
+	}
+
+[Beast Lord Corpse]
+	{
+	Portuguese=Cadáver de Senhor das Feras;
+	}
+
+[Stone Beast Lord]
+	{
+	Portuguese=Senhor das Feras Petrificado;
+	}
+
+[Jungle Orc]
+	{
+	Portuguese=Orc da Selva;
+	}
+
+[Jungle Orc Carcass]
+	{
+	Portuguese=Cadáver de Orc da Selva;
+	}
+
+[Stone Orc]
+	{
+	Portuguese=Orc Petrificado;
+	}
+
+[Roc]
+	{
+	Portuguese=Roca;
+	}
+
+[Roc Carcass]
+	{
+	Portuguese=Carcaça de Roca;
+	}
+
+[Stone Roc]
+	{
+	Portuguese=Roca Petrificada;
+	}
+
+[Shaman]
+	{
+	Portuguese=Xamã;
+	}
+
+[Shaman Corpse]
+	{
+	Portuguese=Cadáver de Xamã;
+	}
+
+[Stone Shaman]
+	{
+	Portuguese=Xamã Petrificado;
+	}
+
+[Hunter]
+	{
+	Portuguese=Caçador;
+	}
+
+[Hunter Corpse]
+	{
+	Portuguese=Cadáver de Caçador;
+	}
+
+[Beast Tamer]
+	{
+	Portuguese=Domador de Feras;
+	}
+
+[Beast Tamer Corpse]
+	{
+	Portuguese=Cadáver de Domador de Feras;
+	}
+
+[Stone Beast Tamer]
+	{
+	Portuguese=Domador de Feras Petrificado;
+	}
+
+[Troll]
+	{
+	Portuguese=Troll;
+	}
+
+[Troll Carcass]
+	{
+	Portuguese=Cadáver de Troll;
+	}
+
+[Stone Troll]
+	{
+	Portuguese=Troll Petrificado;
+	}
+
+[Standard Arrow]
+	{
+	Portuguese=Flecha Comum;
+	}
+
+[Tracking Arrow]
+	{
+	Portuguese=Flecha Teleguiada;
+	}
+
+[Paralyze Arrow]
+	{
+	Portuguese=Flecha Paralisante;
+	}
+
+[Fire Breath]
+	{
+	Portuguese=Sopro de Fogo;
+	}
+
+[Fire Ball]
+	{
+	Portuguese=Bola de Fogo;
+	}
+
+[Earthquake]
+	{
+	Portuguese=Terramoto;
+	}
+
+[Lightning]
+	{
+	Portuguese=Relâmpago;
+	}
+
+[Meteor]
+	{
+	Portuguese=Meteoro;
+	}
+
+[Earthen Wave]
+	{
+	Portuguese=Onda de Terra;
+	}
+
+[Hail Shower]
+	{
+	Portuguese=Chuva de Granizo;
+	}
+
+[Turn To Stone]
+	{
+	Portuguese=Petrificar;
+	}
+
+[Ring of Fire]
+	{
+	Portuguese=Anel de Fogo;
+	}
+
+[Death Breath]
+	{
+	Portuguese=Sopro da Morte;
+	}
+
+[Fire Swirl]
+	{
+	Portuguese=Remoinho de Fogo;
+	}
+
+[Fire Storm]
+	{
+	Portuguese=Tempestade de Fogo;
+	}
+
+[Area Mind Control]
+	{
+	Portuguese=Controlo Mental em Área;
+	}
+
+[Individual Mind Control]
+	{
+	Portuguese=Controlo Mental Individual;
+	}
+
+[Guided Fire Ball]
+	{
+	Portuguese=Bola de Fogo Teleguiada;
+	}
+
+[Fire Wave]
+	{
+	Portuguese=Onda de Fogo;
+	}
+
+[Ball Lightning]
+	{
+	Portuguese=Relâmpago Globular;
+	}
+
+[Fire Bomb]
+	{
+	Portuguese=Bomba de Fogo;
+	}
+
+[Tornado]
+	{
+	Portuguese=Tornado;
+	}
+
+[Thunderbolt]
+	{
+	Portuguese=Raio;
+	}
+
+[Ice Storm]
+	{
+	Portuguese=Tempestade de Gelo;
+	}
+
+[Water Ball]
+	{
+	Portuguese=Bola de Água;
+	}
+
+[Tsunami]
+	{
+	Portuguese=Tsunami;
+	}
+
+[Water Burst]
+	{
+	Portuguese=Explosão de Água;
+	}
+
+[Water Blast]
+	{
+	Portuguese=Jato de Água;
+	}
+
+[Lightning Ball]
+	{
+	Portuguese=Bola de Relâmpagos;
+	}
+
+[Shockring]
+	{
+	Portuguese=Anel de Choque;
+	}
+
+[Wind Wave]
+	{
+	Portuguese=Onda de Vento;
+	}
+
+[Ballista]
+	{
+	Portuguese=Balista;
+	}
+
+[Stone Ballista]
+	{
+	Portuguese=Balista Petrificada;
+	}
+
+[Centaur]
+	{
+	Portuguese=Centauro;
+	}
+
+[Centaur Carcass]
+	{
+	Portuguese=Carcaça de Centauro;
+	}
+
+[Stone Centaur]
+	{
+	Portuguese=Centauro Petrificado;
+	}
+
+[Lighthouse]
+	{
+	Portuguese=Farol;
+	}
+
+[Flame Beam]
+	{
+	Portuguese=Feixe de Chamas;
+	}
+
+[Paralyze Beam]
+	{
+	Portuguese=Feixe Paralisante;
+	}
+
+[Mer Warrior]
+	{
+	Portuguese=Guerreiro Marinho;
+	}
+
+[Mer Warrior Corpse]
+	{
+	Portuguese=Cadáver de Guerreiro Marinho;
+	}
+
+[Stone Mer Warrior]
+	{
+	Portuguese=Guerreiro Marinho Petrificado;
+	}
+
+[Giant Orm]
+	{
+	Portuguese=Orm Gigante;
+	}
+
+[Orm Carcass]
+	{
+	Portuguese=Carcaça de Orm;
+	}
+
+[Stone Orm]
+	{
+	Portuguese=Orm Petrificado;
+	}
+
+[Giant Barracuda]
+	{
+	Portuguese=Barracuda Gigante;
+	}
+
+[Barracuda Carcass]
+	{
+	Portuguese=Carcaça de Barracuda;
+	}
+
+[Stone Barracuda]
+	{
+	Portuguese=Barracuda Petrificada;
+	}
+
+[Trapdoor Spider]
+	{
+	Portuguese=Aranha-de-alçapão;
+	}
+
+[Spider Carcass]
+	{
+	Portuguese=Carcaça de Aranha;
+	}
+
+[Swamp Beast]
+	{
+	Portuguese=Fera do Pântano;
+	}
+
+[Swamp Beast Carcass]
+	{
+	Portuguese=Carcaça de Fera do Pântano;
+	}
+
+[Stone Swamp Beast]
+	{
+	Portuguese=Fera do Pântano Petrificada;
+	}
+
+[Spirit Wolf]
+	{
+	Portuguese=Lobo Espectral;
+	}
+
+[Stone Spirit Wolf]
+	{
+	Portuguese=Lobo Espectral Petrificado;
+	}
+
+[Risen Wolf]
+	{
+	Portuguese=Lobo Ressurgido;
+	}
+
+[Bow and Arrows]
+	{
+	Portuguese=Arco e Flechas;
+	}
+
+[Arrow]
+	{
+	Portuguese=Flecha;
+	}
+
+[Sword]
+	{
+	Portuguese=Espada;
+	}
+
+[Hammer of the Masonic Temple]
+	{
+	Portuguese=Martelo do Templo Maçónico;
+	}
+
+[Cannon]
+	{
+	Portuguese=Canhão;
+	}
+
+[Magical Sword]
+	{
+	Portuguese=Espada Mágica;
+	}
+
+[Flail]
+	{
+	Portuguese=Mangual;
+	}
+
+[Cannonball]
+	{
+	Portuguese=Bala de Canhão;
+	}
+
+[Mounted Ballista]
+	{
+	Portuguese=Balista Montada;
+	}
+
+[Anti-Air Arrows]
+	{
+	Portuguese=Flechas Antiaéreas;
+	}
+
+[Hammer]
+	{
+	Portuguese=Martelo;
+	}
+
+[Deadly Dagger]
+	{
+	Portuguese=Adaga Mortal;
+	}
+
+[ARASSH Cannonballs]
+	{
+	Portuguese=Balas de Canhão ARASSH;
+	}
+
+[cannon]
+	{
+	Portuguese=canhão;
+	}
+
+[Academy]
+	{
+	Portuguese=Academia;
+	}
+
+[Aerial Juggernaut]
+	{
+	Portuguese=Colosso Aéreo;
+	}
+
+[anti-air arrows]
+	{
+	Portuguese=flechas antiaéreas;
+	}
+
+[Automaton]
+	{
+	Portuguese=Autómato;
+	}
+
+[Barnstormer]
+	{
+	Portuguese=Acrobata Aéreo;
+	}
+
+[Beast Rider]
+	{
+	Portuguese=Ginete de Feras;
+	}
+
+[Beast Claws]
+	{
+	Portuguese=Garras de Fera;
+	}
+
+[Bomb Sprinkler]
+	{
+	Portuguese=Semeador de Bombas;
+	}
+
+[Chief Engineer]
+	{
+	Portuguese=Engenheiro-chefe;
+	}
+
+[Taser]
+	{
+	Portuguese=Arma de Choque;
+	}
+
+[Freeze Blast]
+	{
+	Portuguese=Rajada Congelante;
+	}
+
+[Long Term Stun]
+	{
+	Portuguese=Atordoamento Prolongado;
+	}
+
+[Neo Dragon]
+	{
+	Portuguese=Neodragão;
+	}
+
+[Blue Flame]
+	{
+	Portuguese=Chama Azul;
+	}
+
+[Freezing Breath]
+	{
+	Portuguese=Sopro Congelante;
+	}
+
+[Freezing Storm]
+	{
+	Portuguese=Tempestade Congelante;
+	}
+
+[Fire Wagon]
+	{
+	Portuguese=Carroça de Fogo;
+	}
+
+[Real fire]
+	{
+	Portuguese=Fogo a sério;
+	}
+
+[Gatling Crossbow]
+	{
+	Portuguese=Besta Gatling;
+	}
+
+[Ghost of Garacaius]
+	{
+	Portuguese=Fantasma de Garacaius;
+	}
+
+[Supernatural Staff]
+	{
+	Portuguese=Cajado Sobrenatural;
+	}
+
+[Earthquakes]
+	{
+	Portuguese=Terramotos;
+	}
+
+[Ice Storms]
+	{
+	Portuguese=Tempestades de Gelo;
+	}
+
+[Iron Clad]
+	{
+	Portuguese=Couraçado;
+	}
+
+[Mana Refinery]
+	{
+	Portuguese=Refinaria de Mana;
+	}
+
+[Mana Amplifier]
+	{
+	Portuguese=Amplificador de Mana;
+	}
+
+[Mechanic]
+	{
+	Portuguese=Mecânico;
+	}
+
+[Freeze Beam]
+	{
+	Portuguese=Feixe Congelante;
+	}
+
+[Navy Yard]
+	{
+	Portuguese=Estaleiro Naval;
+	}
+
+[Prismatic Mirror]
+	{
+	Portuguese=Espelho Prismático;
+	}
+
+[Lightbeam]
+	{
+	Portuguese=Feixe de Luz;
+	}
+
+[Sage]
+	{
+	Portuguese=Sábio;
+	}
+
+[Energy Blast]
+	{
+	Portuguese=Rajada de Energia;
+	}
+
+[Shock Trooper]
+	{
+	Portuguese=Soldado de Choque;
+	}
+
+[Smithy]
+	{
+	Portuguese=Forja;
+	}
+
+[Stern Wheeler]
+	{
+	Portuguese=Vapor de Roda de Popa;
+	}
+
+[Submersible]
+	{
+	Portuguese=Submersível;
+	}
+
+[Marine Mortar]
+	{
+	Portuguese=Morteiro Naval;
+	}
+
+[Tortoise]
+	{
+	Portuguese=Tartaruga;
+	}
+
+[Claws]
+	{
+	Portuguese=Garras;
+	}
+
+[Tusks]
+	{
+	Portuguese=Presas;
+	}
+
+[Arms]
+	{
+	Portuguese=Braços;
+	}
+
+[Sea Serpent]
+	{
+	Portuguese=Serpente Marinha;
+	}
+
+[Mummy]
+	{
+	Portuguese=Múmia;
+	}
+
+[Fist]
+	{
+	Portuguese=Punho;
+	}
+
+[Teeth]
+	{
+	Portuguese=Dentes;
+	}
+
+[Staff]
+	{
+	Portuguese=Cajado;
+	}
+
+[Dagger]
+	{
+	Portuguese=Adaga;
+	}
+
+[Hoe]
+	{
+	Portuguese=Enxada;
+	}
+
+[Chains]
+	{
+	Portuguese=Correntes;
+	}
+
+[Gibberish]
+	{
+	Portuguese=Algaravia;
+	}
+
+[Axe]
+	{
+	Portuguese=Machado;
+	}
+
+[Fallen Angel]
+	{
+	Portuguese=Anjo Caído;
+	}
+
+[Death Sword]
+	{
+	Portuguese=Espada da Morte;
+	}
+
+[Wrath]
+	{
+	Portuguese=Ira;
+	}
+
+[Flame Arrow]
+	{
+	Portuguese=Flecha Flamejante;
+	}
+
+[Egg Bomb]
+	{
+	Portuguese=Ovo-bomba;
+	}
+
+[fireball]
+	{
+	Portuguese=bola de fogo;
+	}
+
+[Fireball]
+	{
+	Portuguese=Bola de Fogo;
+	}
+
+[Cult of Lokken Ship]
+	{
+	Portuguese=Navio do Culto de Lokken;
+	}
+
+[Fire Ball of Gloom]
+	{
+	Portuguese=Bola de Fogo das Sombras;
+	}
+
+[Claws of Belial]
+	{
+	Portuguese=Garras de Belial;
+	}
+
+[Fire Vortex]
+	{
+	Portuguese=Vórtice de Fogo;
+	}
+
+[Swinging Melee]
+	{
+	Portuguese=Golpe Giratório;
+	}
+
+[Heligrin]
+	{
+	Portuguese=Heligrin;
+	}
+
+[Kamikaze Rat]
+	{
+	Portuguese=Rato Kamikaze;
+	}
+
+[Bite]
+	{
+	Portuguese=Dentada;
+	}
+
+[fire_breath]
+	{
+	Portuguese=sopro de fogo;
+	}
+
+[Death Aura]
+	{
+	Portuguese=Aura da Morte;
+	}
+
+[lightning]
+	{
+	Portuguese=relâmpago;
+	}
+
+[Ghost Cannon]
+	{
+	Portuguese=Canhão Fantasma;
+	}
+
+[Mean Swordy]
+	{
+	Portuguese=Espadinha Malvada;
+	}
+
+[Knuckle Samwich]
+	{
+	Portuguese=Sandes de Punhos;
+	}
+
+[Bolt]
+	{
+	Portuguese=Virote;
+	}
+
+[dropped cannonball of love]
+	{
+	Portuguese=bala de canhão lançada com amor;
+	}
+
+[Axe/Sword]
+	{
+	Portuguese=Machado/Espada;
+	}
+
+[harpoon]
+	{
+	Portuguese=arpão;
+	}
+
+[Trident of the Angel]
+	{
+	Portuguese=Tridente do Anjo;
+	}
+
+[Water Vortex]
+	{
+	Portuguese=Vórtice de Água;
+	}
+
+[Spear]
+	{
+	Portuguese=Lança;
+	}
+
+[Trident]
+	{
+	Portuguese=Tridente;
+	}
+
+[Musket]
+	{
+	Portuguese=Mosquete;
+	}
+
+[Rocky in the Sky]
+	{
+	Portuguese=Pedrinha no Céu;
+	}
+
+[arrow]
+	{
+	Portuguese=flecha;
+	}
+
+[trebuchet]
+	{
+	Portuguese=trabuco;
+	}
+
+[Individual Turn To Stone]
+	{
+	Portuguese=Petrificar um Alvo;
+	}
+
+[Flying Stones]
+	{
+	Portuguese=Pedras Voadoras;
+	}
+
+[Dead Guy Bone]
+	{
+	Portuguese=Osso de Defunto;
+	}
+
+[Hurricane]
+	{
+	Portuguese=Furacão;
+	}
+
+[Throwing spear]
+	{
+	Portuguese=Lança de arremesso;
+	}
+
+[Whip]
+	{
+	Portuguese=Chicote;
+	}
+
+[bolo]
+	{
+	Portuguese=boleadeiras;
+	}
+
+[South Paw Sally]
+	{
+	Portuguese=Sally Canhota;
+	}
+
+[spear]
+	{
+	Portuguese=lança;
+	}
+
+[Axe Thingy]
+	{
+	Portuguese=Uma Espécie de Machado;
+	}
+
+[Blade]
+	{
+	Portuguese=Lâmina;
+	}
+
+[Aramon]
+	{
+	Portuguese=Aramon;
+	}
+
+[Taros]
+	{
+	Portuguese=Taros;
+	}
+
+[Veruna]
+	{
+	Portuguese=Veruna;
+	}
+
+[Zhon]
+	{
+	Portuguese=Zhon;
+	}
+
+[Creon]
+	{
+	Portuguese=Creon;
+	}
+
+// Things on a map.
+
+[Abandoned Cart]
+	{
+	Portuguese=Carroça Abandonada;
+	}
+
+[Ancient Temple]
+	{
+	Portuguese=Templo Antigo;
+	}
+
+[Bonfire]
+	{
+	Portuguese=Fogueira;
+	}
+
+[Building]
+	{
+	Portuguese=Edifício;
+	}
+
+[Cart]
+	{
+	Portuguese=Carroça;
+	}
+
+[Cheese Factory]
+	{
+	Portuguese=Fábrica de Queijo;
+	}
+
+[Corn Stalks]
+	{
+	Portuguese=Pés de Milho;
+	}
+
+[Damaged Building]
+	{
+	Portuguese=Edifício Danificado;
+	}
+
+[Damaged Factory]
+	{
+	Portuguese=Fábrica Danificada;
+	}
+
+[Damaged Impaler]
+	{
+	Portuguese=Empalador Danificado;
+	}
+
+[Damaged Prison]
+	{
+	Portuguese=Prisão Danificada;
+	}
+
+[Damaged Temple]
+	{
+	Portuguese=Templo Danificado;
+	}
+
+[Damaged Tent]
+	{
+	Portuguese=Tenda Danificada;
+	}
+
+[Damaged Tower]
+	{
+	Portuguese=Torre Danificada;
+	}
+
+[Damaged Wall]
+	{
+	Portuguese=Muralha Danificada;
+	}
+
+[Dead Fern]
+	{
+	Portuguese=Fetos Secos;
+	}
+
+[Dead Groundcover]
+	{
+	Portuguese=Vegetação Rasteira Seca;
+	}
+
+[Dead Ivy]
+	{
+	Portuguese=Hera Seca;
+	}
+
+[Dead Lettuce]
+	{
+	Portuguese=Alface Murcha;
+	}
+
+[Dead Plant]
+	{
+	Portuguese=Planta Seca;
+	}
+
+[Dead Tree]
+	{
+	Portuguese=Árvore Morta;
+	}
+
+[Debris]
+	{
+	Portuguese=Destroços;
+	}
+
+[Desert Fern]
+	{
+	Portuguese=Fetos do Deserto;
+	}
+
+[Destroyed Building]
+	{
+	Portuguese=Edifício Destruído;
+	}
+
+[Destroyed Cart]
+	{
+	Portuguese=Carroça Destruída;
+	}
+
+[Destroyed Crops]
+	{
+	Portuguese=Colheita Destruída;
+	}
+
+[Destroyed Gibbet]
+	{
+	Portuguese=Forca Destruída;
+	}
+
+[Destroyed Hovel]
+	{
+	Portuguese=Casebre Destruído;
+	}
+
+[Destroyed Hut]
+	{
+	Portuguese=Cabana Destruída;
+	}
+
+[Destroyed Impaler]
+	{
+	Portuguese=Empalador Destruído;
+	}
+
+[Destroyed Lamp]
+	{
+	Portuguese=Candeeiro Destruído;
+	}
+
+[Destroyed Plant]
+	{
+	Portuguese=Planta Destruída;
+	}
+
+[Destroyed Shed]
+	{
+	Portuguese=Barracão Destruído;
+	}
+
+[Destroyed Stocks]
+	{
+	Portuguese=Cepo Destruído;
+	}
+
+[Destroyed Tent]
+	{
+	Portuguese=Tenda Destruída;
+	}
+
+[Destroyed Tomb]
+	{
+	Portuguese=Túmulo Destruído;
+	}
+
+[Dock]
+	{
+	Portuguese=Cais;
+	}
+
+[Fence]
+	{
+	Portuguese=Vedação;
+	}
+
+[Fir Tree]
+	{
+	Portuguese=Abeto;
+	}
+
+[Fire Ring]
+	{
+	Portuguese=Círculo de Fogueira;
+	}
+
+[Fountain]
+	{
+	Portuguese=Fonte;
+	}
+
+[Gibbet]
+	{
+	Portuguese=Forca;
+	}
+
+[Granary]
+	{
+	Portuguese=Celeiro;
+	}
+
+[Grass]
+	{
+	Portuguese=Erva;
+	}
+
+[Groundcover]
+	{
+	Portuguese=Vegetação Rasteira;
+	}
+
+[Guillotine]
+	{
+	Portuguese=Guilhotina;
+	}
+
+[Haystack]
+	{
+	Portuguese=Monte de Feno;
+	}
+
+[House]
+	{
+	Portuguese=Casa;
+	}
+
+[Hovel]
+	{
+	Portuguese=Casebre;
+	}
+
+[Hut]
+	{
+	Portuguese=Cabana;
+	}
+
+[Impaler]
+	{
+	Portuguese=Empalador;
+	}
+
+[Ivy]
+	{
+	Portuguese=Hera;
+	}
+
+[Kandran Ruins]
+	{
+	Portuguese=Ruínas Kandran;
+	}
+
+[Kandran Tomb]
+	{
+	Portuguese=Túmulo Kandran;
+	}
+
+[Lamp]
+	{
+	Portuguese=Candeeiro;
+	}
+
+[Lettuce]
+	{
+	Portuguese=Alface;
+	}
+
+[Pillaged House]
+	{
+	Portuguese=Casa Pilhada;
+	}
+
+[Plant]
+	{
+	Portuguese=Planta;
+	}
+
+[Plundered Building]
+	{
+	Portuguese=Edifício Pilhado;
+	}
+
+[Plundered Factory]
+	{
+	Portuguese=Fábrica Pilhada;
+	}
+
+[Prison]
+	{
+	Portuguese=Prisão;
+	}
+
+[Pumpkin Patch]
+	{
+	Portuguese=Aboboral;
+	}
+
+[Pumpkins]
+	{
+	Portuguese=Abóboras;
+	}
+
+[Ransacked Building]
+	{
+	Portuguese=Edifício Revirado;
+	}
+
+[Rock]
+	{
+	Portuguese=Rocha;
+	}
+
+[Rubble]
+	{
+	Portuguese=Entulho;
+	}
+
+[Ruined Building]
+	{
+	Portuguese=Edifício em Ruínas;
+	}
+
+[Ruined Fence]
+	{
+	Portuguese=Vedação em Ruínas;
+	}
+
+[Ruined Fountain]
+	{
+	Portuguese=Fonte em Ruínas;
+	}
+
+[Ruined Granary]
+	{
+	Portuguese=Celeiro em Ruínas;
+	}
+
+[Ruined Guillotine]
+	{
+	Portuguese=Guilhotina em Ruínas;
+	}
+
+[Ruined Haystack]
+	{
+	Portuguese=Monte de Feno Desfeito;
+	}
+
+[Ruined House]
+	{
+	Portuguese=Casa em Ruínas;
+	}
+
+[Ruined Hovel]
+	{
+	Portuguese=Casebre em Ruínas;
+	}
+
+[Ruined Temple]
+	{
+	Portuguese=Templo em Ruínas;
+	}
+
+[Ruined Well]
+	{
+	Portuguese=Poço em Ruínas;
+	}
+
+[Sacked Dock]
+	{
+	Portuguese=Cais Saqueado;
+	}
+
+[Sacked Granary]
+	{
+	Portuguese=Celeiro Saqueado;
+	}
+
+[Sacked House]
+	{
+	Portuguese=Casa Saqueada;
+	}
+
+[Sacred Stone]
+	{
+	Portuguese=Pedra Sagrada;
+	}
+
+[Sand]
+	{
+	Portuguese=Areia;
+	}
+
+[Shed]
+	{
+	Portuguese=Barracão;
+	}
+
+[Smooshed Pumpkins]
+	{
+	Portuguese=Abóboras Esborrachadas;
+	}
+
+[Spire]
+	{
+	Portuguese=Pináculo;
+	}
+
+[Standing Stones]
+	{
+	Portuguese=Menires;
+	}
+
+[Stocks]
+	{
+	Portuguese=Cepo;
+	}
+
+[Temple of Anu]
+	{
+	Portuguese=Templo de Anu;
+	}
+
+[Temple of Belial]
+	{
+	Portuguese=Templo de Belial;
+	}
+
+[Tent]
+	{
+	Portuguese=Tenda;
+	}
+
+[Termite Mound]
+	{
+	Portuguese=Termiteira;
+	}
+
+[Tower]
+	{
+	Portuguese=Torre;
+	}
+
+[Tree]
+	{
+	Portuguese=Árvore;
+	}
+
+[Wall]
+	{
+	Portuguese=Muralha;
+	}
+
+[Waves]
+	{
+	Portuguese=Ondas;
+	}
+
+[Well]
+	{
+	Portuguese=Poço;
+	}
+
+[Wretched Hovel]
+	{
+	Portuguese=Casebre Miserável;
+	}
+
+[Frozen Archer]
+	{
+	Portuguese=Arqueiro Congelado;
+	}
+
+[Frozen Mage Archer]
+	{
+	Portuguese=Mago Arqueiro Congelado;
+	}
+
+[Frozen Barbarian]
+	{
+	Portuguese=Bárbaro Congelado;
+	}
+
+[Frozen Builder]
+	{
+	Portuguese=Construtor Congelado;
+	}
+
+[Frozen Grenadier]
+	{
+	Portuguese=Granadeiro Congelado;
+	}
+
+[Frozen Acolyte]
+	{
+	Portuguese=Acólito Congelado;
+	}
+
+[Frozen Catapult]
+	{
+	Portuguese=Catapulta Congelada;
+	}
+
+[Frozen Titan]
+	{
+	Portuguese=Titã Congelado;
+	}
+
+[Frozen Assassin]
+	{
+	Portuguese=Assassino Congelado;
+	}
+
+[Frozen Beast Rider]
+	{
+	Portuguese=Ginete de Feras Congelado;
+	}
+
+[Stone Beast Rider]
+	{
+	Portuguese=Ginete de Feras Petrificado;
+	}
+
+[Frozen Engineer]
+	{
+	Portuguese=Engenheiro Congelado;
+	}
+
+[Stone Chief Engineer]
+	{
+	Portuguese=Engenheiro-chefe Petrificado;
+	}
+
+[Frozen Fire Wagon]
+	{
+	Portuguese=Carroça de Fogo Congelada;
+	}
+
+[Stone Fire Wagon]
+	{
+	Portuguese=Carroça de Fogo Petrificada;
+	}
+
+[Frozen Mechanic]
+	{
+	Portuguese=Mecânico Congelado;
+	}
+
+[Stone Mechanic]
+	{
+	Portuguese=Mecânico Petrificado;
+	}
+
+[Frozen Trooper]
+	{
+	Portuguese=Soldado Congelado;
+	}
+
+[Stone Shock Trooper]
+	{
+	Portuguese=Soldado de Choque Petrificado;
+	}
+
+[Frozen Cow]
+	{
+	Portuguese=Vaca Congelada;
+	}
+
+[Frozen Deer]
+	{
+	Portuguese=Veado Congelado;
+	}
+
+[Frozen Tiger]
+	{
+	Portuguese=Tigre Congelado;
+	}
+
+[Frozen Wolf]
+	{
+	Portuguese=Lobo Congelado;
+	}
+
+[Frozen Boar]
+	{
+	Portuguese=Javali Congelado;
+	}
+
+[Frozen Devourer]
+	{
+	Portuguese=Devorador Congelado;
+	}
+
+[Frozen Ghoul]
+	{
+	Portuguese=Carniçal Congelado;
+	}
+
+[Frozen Mummy]
+	{
+	Portuguese=Múmia Congelada;
+	}
+
+[Stone Mummy]
+	{
+	Portuguese=Múmia Petrificada;
+	}
+
+[Frozen Alchemist]
+	{
+	Portuguese=Alquimista Congelado;
+	}
+
+[Frozen Ayla]
+	{
+	Portuguese=Ayla Congelada;
+	}
+
+[Frozen Beggar]
+	{
+	Portuguese=Mendigo Congelado;
+	}
+
+[Frozen Farmer]
+	{
+	Portuguese=Agricultor Congelado;
+	}
+
+[Frozen Heket]
+	{
+	Portuguese=Heket sob o Gelo;
+	}
+
+[Frozen Hunter]
+	{
+	Portuguese=Caçador Congelado;
+	}
+
+[Frozen Leim]
+	{
+	Portuguese=Leimar Congelado;
+	}
+
+[Frozen Peasant]
+	{
+	Portuguese=Camponês Congelado;
+	}
+
+[Frozen Prisoner]
+	{
+	Portuguese=Prisioneiro Congelado;
+	}
+
+[Frozen Refugee]
+	{
+	Portuguese=Refugiado Congelado;
+	}
+
+[Frozen Sailor]
+	{
+	Portuguese=Marinheiro Congelado;
+	}
+
+[Frozen Shopkeeper]
+	{
+	Portuguese=Lojista Congelado;
+	}
+
+[Frozen Tribesman]
+	{
+	Portuguese=Nativo Congelado;
+	}
+
+[Frozen Skeleton]
+	{
+	Portuguese=Esqueleto Congelado;
+	}
+
+[Frozen Rictus]
+	{
+	Portuguese=Rictus Congelado;
+	}
+
+[Frozen Blade Demon]
+	{
+	Portuguese=Demónio das Lâminas Congelado;
+	}
+
+[Frozen Fire Demon]
+	{
+	Portuguese=Demónio de Fogo Congelado;
+	}
+
+[Stone Dark Hand]
+	{
+	Portuguese=Mão Sombria Petrificada;
+	}
+
+[Frozen Kamikaze Rat]
+	{
+	Portuguese=Rato Kamikaze Congelado;
+	}
+
+[Stone Kamikaze Rat]
+	{
+	Portuguese=Rato Kamikaze Petrificado;
+	}
+
+[Frozen Lich]
+	{
+	Portuguese=Lich Congelado;
+	}
+
+[Frozen Fire Mage]
+	{
+	Portuguese=Mago do Fogo Congelado;
+	}
+
+[Frozen Mind Mage]
+	{
+	Portuguese=Mago da Mente Congelado;
+	}
+
+[Frozen Fire Spout]
+	{
+	Portuguese=Tromba de Fogo Congelada;
+	}
+
+[Frozen Dark Mason]
+	{
+	Portuguese=Pedreiro Sombrio Congelado;
+	}
+
+[Frozen Witch]
+	{
+	Portuguese=Bruxa Congelada;
+	}
+
+[Frozen Zombie]
+	{
+	Portuguese=Zombie Congelado;
+	}
+
+[Frozen Crossbowman]
+	{
+	Portuguese=Besteiro Congelado;
+	}
+
+[Frozen Ballista]
+	{
+	Portuguese=Balista Congelada;
+	}
+
+[Frozen Berserker]
+	{
+	Portuguese=Berserker Congelado;
+	}
+
+[Frozen Centaur]
+	{
+	Portuguese=Centauro Congelado;
+	}
+
+[Frozen Priestess]
+	{
+	Portuguese=Sacerdotisa Congelada;
+	}
+
+[Frozen Priest]
+	{
+	Portuguese=Sacerdote Congelado;
+	}
+
+[Frozen Mer Warrior]
+	{
+	Portuguese=Guerreiro Marinho Congelado;
+	}
+
+[Frozen Musketeer]
+	{
+	Portuguese=Mosqueteiro Congelado;
+	}
+
+[Frozen Orm]
+	{
+	Portuguese=Orm Congelado;
+	}
+
+[Frozen Basilisk]
+	{
+	Portuguese=Basilisco Congelado;
+	}
+
+[Frozen Goblin]
+	{
+	Portuguese=Goblin Congelado;
+	}
+
+[Frozen Handler]
+	{
+	Portuguese=Tratador Congelado;
+	}
+
+[Frozen Beast Lord]
+	{
+	Portuguese=Senhor das Feras Congelado;
+	}
+
+[Frozen Orc]
+	{
+	Portuguese=Orc Congelado;
+	}
+
+[Frozen Shaman]
+	{
+	Portuguese=Xamã Congelado;
+	}
+
+[Frozen Swamp Beast]
+	{
+	Portuguese=Fera do Pântano Congelada;
+	}
+
+[Frozen Beast Tamer]
+	{
+	Portuguese=Domador de Feras Congelado;
+	}
+
+[Frozen Spirit Wolf]
+	{
+	Portuguese=Lobo Espectral Congelado;
+	}
+
+[Stone Tribal Wolf]
+	{
+	Portuguese=Lobo Tribal Petrificado;
+	}
+
+[Jungle Sound]
+	{
+	Portuguese=Sons da Selva;
+	}
+
+[Seatown Sound]
+	{
+	Portuguese=Sons de Cidade Portuária;
+	}
+
+[Spooky Sound]
+	{
+	Portuguese=Sons Sinistros;
+	}
+
+[Town Sound]
+	{
+	Portuguese=Sons de Cidade;
+	}
+
+[Waves Sound]
+	{
+	Portuguese=Som das Ondas;
+	}
+
+[Wind Sound]
+	{
+	Portuguese=Som do Vento;
+	}
+
+[Woodland Sound]
+	{
+	Portuguese=Sons do Bosque;
+	}
+
+[Stalagmite]
+	{
+	Portuguese=Estalagmite;
+	}
+
+[Chest of Gold]
+	{
+	Portuguese=Arca de Ouro;
+	}
+
+[Automaton Corpse]
+	{
+	Portuguese=Restos de Autómato;
+	}
+
+[Beast Rider Corpse]
+	{
+	Portuguese=Cadáver de Ginete de Feras;
+	}
+
+[Chief Engineer Corpse]
+	{
+	Portuguese=Cadáver de Engenheiro-chefe;
+	}
+
+[Mechanic Corpse]
+	{
+	Portuguese=Cadáver de Mecânico;
+	}
+
+[Sea Serpent Carcass]
+	{
+	Portuguese=Carcaça de Serpente Marinha;
+	}
+
+[Mummy Corpse]
+	{
+	Portuguese=Restos de Múmia;
+	}
+
+[Sea Shadow Wreck]
+	{
+	Portuguese=Destroços da Sombra do Mar;
+	}
+
+[Dead Heart of Thesh]
+	{
+	Portuguese=Coração de Thesh Morto;
+	}
+
+[Helagrin Corpse]
+	{
+	Portuguese=Cadáver de Heligrin;
+	}
+
+[Centaur Corpse]
+	{
+	Portuguese=Carcaça de Centauro;
+	}
+
+[Palace]
+	{
+	Portuguese=Palácio;
+	}
+
+[Damaged Palace]
+	{
+	Portuguese=Palácio Danificado;
+	}
+
+[Destroyed Palace]
+	{
+	Portuguese=Palácio Destruído;
+	}
+
+[Great Hall]
+	{
+	Portuguese=Grande Salão;
+	}
+
+[Damaged Great Hall]
+	{
+	Portuguese=Grande Salão Danificado;
+	}
+
+[Destroyed Great Hall]
+	{
+	Portuguese=Grande Salão Destruído;
+	}
+
+[Senate]
+	{
+	Portuguese=Senado;
+	}
+
+[Damaged Senate]
+	{
+	Portuguese=Senado Danificado;
+	}
+
+[Destroyed Senate]
+	{
+	Portuguese=Senado Destruído;
+	}
+
+[Institute]
+	{
+	Portuguese=Instituto;
+	}
+
+[Damaged Institute]
+	{
+	Portuguese=Instituto Danificado;
+	}
+
+[Destroyed Institute]
+	{
+	Portuguese=Instituto Destruído;
+	}
+
+[Coliseum]
+	{
+	Portuguese=Coliseu;
+	}
+
+[Damaged Coliseum]
+	{
+	Portuguese=Coliseu Danificado;
+	}
+
+[Destroyed Coliseum]
+	{
+	Portuguese=Coliseu Destruído;
+	}
+
+[Observatory]
+	{
+	Portuguese=Observatório;
+	}
+
+[Hurt Observatory]
+	{
+	Portuguese=Observatório Danificado;
+	}
+
+[Ruined Observatory]
+	{
+	Portuguese=Observatório em Ruínas;
+	}
+
+[Embassy]
+	{
+	Portuguese=Embaixada;
+	}
+
+[Damaged Embassy]
+	{
+	Portuguese=Embaixada Danificada;
+	}
+
+[Destroyed Embassy]
+	{
+	Portuguese=Embaixada Destruída;
+	}
+
+[Stable]
+	{
+	Portuguese=Estábulo;
+	}
+
+[Ruined Stable]
+	{
+	Portuguese=Estábulo em Ruínas;
+	}
+
+[Manor]
+	{
+	Portuguese=Solar;
+	}
+
+[Ruined Manor]
+	{
+	Portuguese=Solar em Ruínas;
+	}
+
+[Villa]
+	{
+	Portuguese=Casa de Campo;
+	}
+
+[Destroyed Villa]
+	{
+	Portuguese=Casa de Campo Destruída;
+	}
+
+[Destroyed House]
+	{
+	Portuguese=Casa Destruída;
+	}
+
+[Distillery]
+	{
+	Portuguese=Destilaria;
+	}
+
+[Ruined Distillery]
+	{
+	Portuguese=Destilaria em Ruínas;
+	}
+
+[Extractor]
+	{
+	Portuguese=Extrator;
+	}
+
+[Destroyed Extractor]
+	{
+	Portuguese=Extrator Destruído;
+	}
+
+[Refinery]
+	{
+	Portuguese=Refinaria;
+	}
+
+[Destroyed Refinery]
+	{
+	Portuguese=Refinaria Destruída;
+	}
+
+[Argus Generator]
+	{
+	Portuguese=Gerador Argus;
+	}
+
+[Destroyed Generator]
+	{
+	Portuguese=Gerador Destruído;
+	}
+
+[Ruined Cart]
+	{
+	Portuguese=Carroça em Pedaços;
+	}
+
+[Destroyed Fence]
+	{
+	Portuguese=Vedação Destruída;
+	}
+
+[Ruined Shed]
+	{
+	Portuguese=Barracão em Ruínas;
+	}
+
+[Tomb of Garacaius]
+	{
+	Portuguese=Túmulo de Garacaius;
+	}
+
+[waves]
+	{
+	Portuguese=ondas;
+	}
+
+[Kandran Altar]
+	{
+	Portuguese=Altar Kandran;
+	}
+
+// The Boneyards.
+
+[BYGame Name]
+	{
+	Portuguese=Nome da partida;
+	}
+
+[BYName]
+	{
+	Portuguese=Nome;
+	}
+
+[BYGame Continues]
+	{
+	Portuguese=Jogo continua;
+	}
+
+[BYGame Ends]
+	{
+	Portuguese=Fim de jogo;
+	}
+
+[BYPassword]
+	{
+	Portuguese=Palavra-passe;
+	}
+
+[BYKills]
+	{
+	Portuguese=Abates;
+	}
+
+[BYLosses]
+	{
+	Portuguese=Perdas;
+	}
+
+[BYPlayer]
+	{
+	Portuguese=Jogador;
+	}
+
+[BYGame]
+	{
+	Portuguese=Jogo;
+	}
+
+[BYStatus]
+	{
+	Portuguese=Estado;
+	}
+
+[BYHouse]
+	{
+	Portuguese=Casa;
+	}
+
+[BYPlayer Name]
+	{
+	Portuguese=Nome do jogador;
+	}
+
+[BYHost a Game]
+	{
+	Portuguese=Criar partida;
+	}
+
+[LAUNCH_MPLAYER]
+	{
+	Portuguese=Jogo gratuito na Internet na Mplayer.com;
+	}
+
+[UPDATE_TEST_FAILED_ERROR %d %d]
+	{
+	Portuguese=O teste de atualização falhou.  Erro: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_VERIFICATION]
+	{
+	Portuguese=Não foi possível iniciar a verificação.;
+	}
+
+[%3.1fM_BYTES_ARE_REQUIRED_ON_DRIVE_%c:]
+	{
+	Portuguese=São necessários %3.1fM bytes na unidade %c:;
+	}
+
+[AN_UPDATE_IS_AVAILABLE_(%3.1fM_BYTES)]
+	{
+	Portuguese=Há uma atualização disponível (%3.1fM bytes);
+	}
+
+[UNABLE_TO_START_UPDATE.__ERROR:_%d:%d]
+	{
+	Portuguese=Não foi possível iniciar a atualização.  Erro: %d:%d;
+	}
+
+[UNABLE_TO_INITIATE_FULL_UPDATE]
+	{
+	Portuguese=Não foi possível iniciar a atualização completa;
+	}
+
+[RESETLOCALVERIFIES_FAILED.__ERROR:_%d:%d]
+	{
+	Portuguese=ResetLocalVerifies falhou.  Erro: %d:%d;
+	}
+
+[INTERNAL_ERROR.]
+	{
+	Portuguese=Erro interno.;
+	}
+
+[A_FULL_UPDATE_IS_REQUIRED]
+	{
+	Portuguese=É necessária uma atualização completa;
+	}
+
+[AUTO-RESTART_STILL_RUNNING.]
+	{
+	Portuguese=O reinício automático ainda está a decorrer.;
+	}
+
+[SERIOUS_UPDATE_PROBLEMS.__REINSTALLATION_MAY_BE_REQUIRED.]
+	{
+	Portuguese=Problemas graves na atualização.  Poderá ser necessário reinstalar o jogo.  Visite www.cavedog.com/boneyards/support.;
+	}
+
+[DLL_LOAD_FAILED]
+	{
+	Portuguese="FALHA AO CARREGAR A DLL";
+	}
+
+[VER_%d_INTERFACE_NEWER_THAN_%S_(VER_%d)]
+	{
+	Portuguese=a interface da versão %d é mais recente do que %s (versão %d);
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(VERSION).]
+	{
+	Portuguese=Não foi possível atualizar o atualizador (versão).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_NAME).]
+	{
+	Portuguese=Não foi possível atualizar o atualizador (nome do pacote).;
+	}
+
+[UNABLE_TO_UPDATE_THE_UPDATER_(PACKAGE_VERSION).]
+	{
+	Portuguese=Não foi possível atualizar o atualizador (versão do pacote).;
+	}
+
+[MISSING_DLL:_%s]
+	{
+	Portuguese=DLL em falta: %s;
+	}
+
+[UNABLE_TO_LOAD_DLL:_%s_(ERRCODE_=_%xh)]
+	{
+	Portuguese=Não foi possível carregar a DLL: %s (código do erro = %xh);
+	}
+
+[BUNDLE_ERROR_%ld:_%s]
+	{
+	Portuguese=Erro de pacote %ld: %s;
+	}
+
+[MOVE_ERROR_%d:_%s]
+	{
+	Portuguese=Erro ao mover %d: %s;
+	}
+
+[TRANSFER_ERROR_%d:_%s]
+	{
+	Portuguese=Erro de transferência %d: %s;
+	}
+
+[OPEN_ERROR_%d:_%s]
+	{
+	Portuguese=Erro ao abrir %d: %s;
+	}
+
+[VERIFY_ERROR_%d:_%s]
+	{
+	Portuguese=Erro de verificação %d: %s;
+	}
+
+[UNABLE_TO_OPEN_SOURCE:_%s]
+	{
+	Portuguese=Não foi possível abrir a origem: %s;
+	}
+
+[READING_METAMAP...]
+	{
+	Portuguese=A ler o metamapa...;
+	}
+
+[TRANSFER_UNDERWAY_(SIZE_UNKNOWN)]
+	{
+	Portuguese=Transferência em curso (tamanho desconhecido);
+	}
+
+[TRANSFERRING_(%ld_BYTES)]
+	{
+	Portuguese=A transferir (%ld bytes);
+	}
+
+[%s_(%ld_BYTES)]
+	{
+	Portuguese=%s (%ld bytes);
+	}
+
+[PROCESSING_%ld_BYTES_(%s)]
+	{
+	Portuguese=a processar %ld bytes (%s);
+	}
+
+[%ld%%_COMPLETE_(%s)]
+	{
+	Portuguese=%ld%% concluído (%s);
+	}
+
+[INSUFFICIENT_DISK_SPACE_ON_DRIVE_%c.]
+	{
+	Portuguese=Espaço insuficiente em disco na unidade %c.;
+	}
+
+[INSUFFICIENT_DISK_SPACE]
+	{
+	Portuguese=Espaço insuficiente em disco;
+	}
+
+[PROCESSING_ERROR_%d:_%s]
+	{
+	Portuguese=erro de processamento %d: %s;
+	}
+
+[WARNING_(CODE_%d):_%s]
+	{
+	Portuguese=ATENÇÃO (código %d): %s;
+	}
+
+[CONNECTING_TO_%s:%ld]
+	{
+	Portuguese=A ligar a %s:%ld;
+	}
+
+[CONNECTING_TO_%s]
+	{
+	Portuguese=A ligar a %s;
+	}
+
+[NOT_CONNECTED_TO_INTERNET]
+	{
+	Portuguese=Parece não haver ligação à Internet.  Se tiver a certeza de que está ligado, prima 'sim' para continuar.;
+	}
+
+[BONEYARDS_HOST_TIMEOUT]
+	{
+	Portuguese=O anfitrião não iniciou a partida a tempo.;
+	}
+
+[BYPAGE_USERNAME_TOO_LONG]
+	{
+	Portuguese=Nome de jogador inválido (demasiado longo): %s;
+	}
+
+[BYPAGE_REQ_SENT]
+	{
+	Portuguese=Chamada enviada para %s.;
+	}
+
+[BYPAGE_REQ_SENT_TRUNCATED]
+	{
+	Portuguese=Chamada enviada para %s (abreviada).;
+	}
+
+[BYPAGE_NOT_BONEYARDS]
+	{
+	Portuguese=O comando de chamada só funciona em partidas iniciadas nos Boneyards.;
+	}
+
+[BYPAGE_SYNTAX]
+	{
+	Portuguese=Comando de chamada: +page <jogador> <texto>;
+	}
+
+[DIRECTPLAY_LOBBY_CONNECT_TIMEOUT]
+	{
+	Portuguese=Tempo de ligação ao lobby DirectPlay esgotado!;
+	}
+
+[UNABLE_TO_INIT_EXT_SCORES_REPORTING]
+	{
+	Portuguese=Não foi possível iniciar o envio externo de pontuações.  Erro %d.;
+	}
+
+[FAILED_DOWNLOAD]
+	{
+	Portuguese=A sair porque a transferência falhou;
+	}
+
+[ADD_PLAYER_JOINER]
+	{
+	Portuguese=O Direct Play não conseguiu adicionar o novo jogador.  Recomenda-se que volte ao ecrã anterior e volte a entrar na sessão de jogo.;
+	}
+
+[ADD_PLAYER_HOST]
+	{
+	Portuguese=O Direct Play não conseguiu adicionar o novo jogador.  Recomenda-se que volte ao ecrã anterior e crie novamente a sessão de jogo.;
+	}
+
+[BONEYARDS_WAITING_FOR_HOST]
+	{
+	Portuguese=A aguardar o anfitrião.\n\nPrima 'Ok' para cancelar a espera.;
+	}
+
+[Accept All]
+	{
+	Portuguese=Aceitar todos;
+	}
+
+[Reject All]
+	{
+	Portuguese=Negar todos;
+	}
+
+[Game Type]
+	{
+	Portuguese=Tipo de partida;
+	}
+
+[Players Connected]
+	{
+	Portuguese=Jogadores ligados;
+	}
+
+[Number of Players]
+	{
+	Portuguese=Número de jogadores;
+	}
+
+[On Monarch Death]
+	{
+	Portuguese=Na morte do monarca;
+	}
+
+[Novice]
+	{
+	Portuguese=Novato;
+	}
+
+[Seasoned]
+	{
+	Portuguese=Experiente;
+	}
+
+[Expert]
+	{
+	Portuguese=Perito;
+	}
+
+[Password (optional)]
+	{
+	Portuguese=Palavra-passe (opc.);
+	}
+
+[Player Skill]
+	{
+	Portuguese=Nível dos jogadores;
+	}
+
+[On Monarch Death:]
+	{
+	Portuguese=Se o monarca morrer:;
+	}
+
+[Public Chat]
+	{
+	Portuguese=Chat público;
+	}
+
+[In Gathering]
+	{
+	Portuguese=Nesta reunião;
+	}
+
+[Order of Honor]
+	{
+	Portuguese=Ordem da Honra;
+	}
+
+[Council of Terror]
+	{
+	Portuguese=Conselho do Terror;
+	}
+
+[Login Password]
+	{
+	Portuguese=Palavra-passe de acesso;
+	}
+
+[Email Address]
+	{
+	Portuguese=E-mail;
+	}
+
+[Unfiltered]
+	{
+	Portuguese=Sem filtro;
+	}
+
+[Houses of]
+	{
+	Portuguese=Casas de;
+	}
+
+[Less than]
+	{
+	Portuguese=Menos de;
+	}
+
+[Greater than]
+	{
+	Portuguese=Mais de;
+	}
+
+[Members]
+	{
+	Portuguese=Membros;
+	}
+
+[Win %]
+	{
+	Portuguese=% vitórias;
+	}
+
+[Stability]
+	{
+	Portuguese=Estabilidade;
+	}
+
+[Wins]
+	{
+	Portuguese=Vitórias;
+	}
+
+[Terror]
+	{
+	Portuguese=Terror;
+	}
+
+[Honor]
+	{
+	Portuguese=Honra;
+	}
+
+[Gathering Name]
+	{
+	Portuguese=Nome da reunião;
+	}
+
+[Description of Gathering]
+	{
+	Portuguese=Descrição da reunião;
+	}
+
+[Custom gatherings require at least one player. Empty gatherings will need to be recreated.]
+	{
+	Portuguese=Uma reunião própria precisa de, pelo menos, um jogador. Se ficar vazia, terá de ser criada novamente.;
+	}
+
+[House Creed]
+	{
+	Portuguese=Credo da casa;
+	}
+
+[Orders of the Day]
+	{
+	Portuguese=Ordens do dia;
+	}
+
+[Creed]
+	{
+	Portuguese=Credo;
+	}
+
+[Optional]
+	{
+	Portuguese=Opcional;
+	}
+
+[House Description]
+	{
+	Portuguese=Descrição da casa;
+	}
+
+[Contact Information]
+	{
+	Portuguese=Dados de contacto;
+	}
+
+[Find Closest Match]
+	{
+	Portuguese=Procurar o mais parecido;
+	}
+
+[Previous]
+	{
+	Portuguese=Anterior;
+	}
+
+[Next]
+	{
+	Portuguese=Seguinte;
+	}
+
+[Icon]
+	{
+	Portuguese=Ícone;
+	}
+
+[Icon Color]
+	{
+	Portuguese=Cor do ícone;
+	}
+
+[Secondary Color]
+	{
+	Portuguese=Cor secund.;
+	}
+
+[Primary Color]
+	{
+	Portuguese=Cor principal;
+	}
+
+[Shield]
+	{
+	Portuguese=Escudo;
+	}
+
+[House Name]
+	{
+	Portuguese=Nome da casa;
+	}
+
+[Exit Boneyards]
+	{
+	Portuguese=Sair dos Boneyards;
+	}
+
+[Darien Crusades]
+	{
+	Portuguese=Cruzadas de Darien;
+	}
+
+[War Room]
+	{
+	Portuguese=Sala de guerra;
+	}
+
+[News and Information]
+	{
+	Portuguese=Notícias e informações;
+	}
+
+[Quickplay]
+	{
+	Portuguese=Partida rápida;
+	}
+
+[Boneyards Help]
+	{
+	Portuguese=Ajuda dos Boneyards;
+	}
+
+[Search]
+	{
+	Portuguese=Procurar;
+	}
+
+[Help]
+	{
+	Portuguese=Ajuda;
+	}
+
+[Crusades War Room]
+	{
+	Portuguese=Sala de guerra das Cruzadas;
+	}
+
+[Member List]
+	{
+	Portuguese=Lista de membros;
+	}
+
+[House Overview]
+	{
+	Portuguese=Visão geral da casa;
+	}
+
+[Members Online]
+	{
+	Portuguese=Membros online;
+	}
+
+[Members Pending]
+	{
+	Portuguese=Membros pendentes;
+	}
+
+[You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
+	{
+	Portuguese=Não é membro de nenhuma casa. Para abrir a secção das casas, entre numa casa existente ou crie a sua.;
+	}
+
+[Take me to:]
+	{
+	Portuguese=Ir para:;
+	}
+
+[Recruitment]
+	{
+	Portuguese=Recrutamento;
+	}
+
+[Lists of Houses]
+	{
+	Portuguese=Listas de casas;
+	}
+
+[Help on Houses]
+	{
+	Portuguese=Ajuda das casas;
+	}
+
+[Create a House]
+	{
+	Portuguese=Criar uma casa;
+	}
+
+[Search String]
+	{
+	Portuguese=Texto a procurar;
+	}
+
+[Server]
+	{
+	Portuguese=Servidor;
+	}
+
+[Register]
+	{
+	Portuguese=Registar-se;
+	}
+
+[Guest Login]
+	{
+	Portuguese=Convidado;
+	}
+
+[Allow Persistant Units]
+	{
+	Portuguese=Unidades persistentes;
+	}
+
+[Public War Room]
+	{
+	Portuguese=Sala de guerra pública;
+	}
+
+[House Information]
+	{
+	Portuguese=Dados da casa;
+	}
+
+[Territory Details]
+	{
+	Portuguese=Sobre o território;
+	}
+
+[Crusades Room]
+	{
+	Portuguese=Sala das Cruzadas;
+	}
+
+[Crusades Overview]
+	{
+	Portuguese=Panorama das Cruzadas;
+	}
+
+[Checking Crusade Status...]
+	{
+	Portuguese=A verificar a situação das Cruzadas...;
+	}
+
+[Territory Name]
+	{
+	Portuguese=Nome do território;
+	}
+
+[Players in Chat:]
+	{
+	Portuguese=No chat:;
+	}
+
+[Games Forming:]
+	{
+	Portuguese=Em formação:;
+	}
+
+[Games in Progress:]
+	{
+	Portuguese=A decorrer:;
+	}
+
+[Map Type:]
+	{
+	Portuguese=Mapa:;
+	}
+
+[Darien History]
+	{
+	Portuguese=História de Darien;
+	}
+
+[You are about to exit the Darien Crusades.  Are you sure you want to do this?]
+	{
+	Portuguese=Está prestes a sair das Cruzadas de Darien.  Pretende mesmo sair?;
+	}
+
+[Don't show me this again.]
+	{
+	Portuguese=Não mostrar novamente.;
+	}
+
+[Done]
+	{
+	Portuguese=Concluído;
+	}
+
+[People]
+	{
+	Portuguese=Pessoas;
+	}
+
+[Gatherings]
+	{
+	Portuguese=Reuniões;
+	}
+
+[Battles]
+	{
+	Portuguese=Batalhas;
+	}
+
+[Locator]
+	{
+	Portuguese=Localizador;
+	}
+
+[Find Player/Game]
+	{
+	Portuguese=Procurar jogador ou partida;
+	}
+
+[Create a Gathering]
+	{
+	Portuguese=Criar uma reunião;
+	}
+
+[Page a Player]
+	{
+	Portuguese=Chamar um jogador;
+	}
+
+[Play]
+	{
+	Portuguese=Jogar;
+	}
+
+[Pause]
+	{
+	Portuguese=Pausa;
+	}
+
+[News Article]
+	{
+	Portuguese=Notícia;
+	}
+
+[Ladders]
+	{
+	Portuguese=Classificações;
+	}
+
+[News]
+	{
+	Portuguese=Notícias;
+	}
+
+[Profile]
+	{
+	Portuguese=Perfil;
+	}
+
+[Reply to Page]
+	{
+	Portuguese=Responder à chamada;
+	}
+
+[Contact Info]
+	{
+	Portuguese=Contacto;
+	}
+
+[Biography]
+	{
+	Portuguese=Biografia;
+	}
+
+[Edit Registration]
+	{
+	Portuguese=Editar registo;
+	}
+
+[In Game Pages Ok]
+	{
+	Portuguese=Aceitar chamadas;
+	}
+
+[Obscenity Filter On]
+	{
+	Portuguese=Filtro de palavrões;
+	}
+
+[The information collected by this site is strictly for internal use. Cavedog will not sell nor distribute the information that you provide.]
+	{
+	Portuguese=As informações recolhidas neste site destinam-se exclusivamente a uso interno. A Cavedog não venderá nem distribuirá as informações que fornecer.;
+	}
+
+[CD Key]
+	{
+	Portuguese=Código do CD;
+	}
+
+[Boneyardian Update]
+	{
+	Portuguese=Atualização dos Boneyards;
+	}
+
+[Cancel Update]
+	{
+	Portuguese=Cancelar atualização;
+	}
+
+[Quick Play]
+	{
+	Portuguese=Partida rápida;
+	}
+
+[Recipient]
+	{
+	Portuguese=Destinatário;
+	}
+
+[Message]
+	{
+	Portuguese=Mensagem;
+	}
+
+[Recipient of Message]
+	{
+	Portuguese=Destinatário da mensagem;
+	}
+
+[Message to Send]
+	{
+	Portuguese=Mensagem a enviar;
+	}
+
+[Page all House Members]
+	{
+	Portuguese=Chamar todos da casa;
+	}
+
+// Maps and their sizes.
+
+[abnar's terrace]
+	{
+	Portuguese=Terraço de Abnar;
+	}
+
+[9 x 7  4 Player  32MB]
+	{
+	Portuguese=9 x 7, 4 jogadores, 32 MB;
+	}
+
+[9 x 7, 2-4 players, 32MB]
+	{
+	Portuguese=9 x 7, 2-4 jogadores, 32 MB;
+	}
+
+[adamantine gate]
+	{
+	Portuguese=Portão de Adamante;
+	}
+
+[6 x 6, 2-4 players, 32MB]
+	{
+	Portuguese=6 x 6, 2-4 jogadores, 32 MB;
+	}
+
+[aibel's seaport]
+	{
+	Portuguese=Porto de Aibel;
+	}
+
+[9 x 9, 2-4 players, 32MB]
+	{
+	Portuguese=9 x 9, 2-4 jogadores, 32 MB;
+	}
+
+[alchemist glen]
+	{
+	Portuguese=Vale do Alquimista;
+	}
+
+[5 x 5, 2 players, 32MB]
+	{
+	Portuguese=5 x 5, 2 jogadores, 32 MB;
+	}
+
+[arches of zhon]
+	{
+	Portuguese=Arcos de Zhon;
+	}
+
+[12 x 10, 2-6 players, 32MB]
+	{
+	Portuguese=12 x 10, 2-6 jogadores, 32 MB;
+	}
+
+[barb coast]
+	{
+	Portuguese=Costa Farpada;
+	}
+
+[8 x 8, 2 players, 32MB]
+	{
+	Portuguese=8 x 8, 2 jogadores, 32 MB;
+	}
+
+[bay of mist]
+	{
+	Portuguese=Baía das Brumas;
+	}
+
+[14 x 14, 2-4 players, 32MB]
+	{
+	Portuguese=14 x 14, 2-4 jogadores, 32 MB;
+	}
+
+[bell toll]
+	{
+	Portuguese=Portagem do Sino;
+	}
+
+[10 x 8, 2-4 players, 32MB]
+	{
+	Portuguese=10 x 8, 2-4 jogadores, 32 MB;
+	}
+
+[black forest]
+	{
+	Portuguese=Floresta Negra;
+	}
+
+[8 x 8, 2-4 players, 32MB]
+	{
+	Portuguese=8 x 8, 2-4 jogadores, 32 MB;
+	}
+
+[blood feud]
+	{
+	Portuguese=Rixa de Sangue;
+	}
+
+[12 x 12, 2-5 players, 32MB]
+	{
+	Portuguese=12 x 12, 2-5 jogadores, 32 MB;
+	}
+
+[brandon's woods]
+	{
+	Portuguese=Bosque de Brandon;
+	}
+
+[7 x 7, 2-4 players, 32MB]
+	{
+	Portuguese=7 x 7, 2-4 jogadores, 32 MB;
+	}
+
+[burial mound]
+	{
+	Portuguese=Túmulo Sagrado;
+	}
+
+[caer conlin]
+	{
+	Portuguese=Caer Conlin;
+	}
+
+[11 x 11, 2-4 players, 32MB]
+	{
+	Portuguese=11 x 11, 2-4 jogadores, 32 MB;
+	}
+
+[canal crossing]
+	{
+	Portuguese=Travessia do Canal;
+	}
+
+[10 x 10, 2-4 players, 32MB]
+	{
+	Portuguese=10 x 10, 2-4 jogadores, 32 MB;
+	}
+
+[canal walls]
+	{
+	Portuguese=Muros do Canal;
+	}
+
+[cauldron waters]
+	{
+	Portuguese=Águas do Caldeirão;
+	}
+
+[clan village]
+	{
+	Portuguese=Aldeia do Clã;
+	}
+
+[crab cove]
+	{
+	Portuguese=Enseada do Caranguejo;
+	}
+
+[11 x 7, 2-4 players, 32MB]
+	{
+	Portuguese=11 x 7, 2-4 jogadores, 32 MB;
+	}
+
+[crash barrens]
+	{
+	Portuguese=Ermo dos Naufrágios;
+	}
+
+[crossings]
+	{
+	Portuguese=Cruzamentos;
+	}
+
+[cursed temple]
+	{
+	Portuguese=Templo Amaldiçoado;
+	}
+
+[dancing river]
+	{
+	Portuguese=Rio Dançante;
+	}
+
+[9 x 7, 2 players, 32MB]
+	{
+	Portuguese=9 x 7, 2 jogadores, 32 MB;
+	}
+
+[dan'gel ravine]
+	{
+	Portuguese=Ravina de Dan'gel;
+	}
+
+[6 x 8, 2-4 players, 32MB]
+	{
+	Portuguese=6 x 8, 2-4 jogadores, 32 MB;
+	}
+
+[drake point]
+	{
+	Portuguese=Ponta do Draco;
+	}
+
+[dreadrock canal]
+	{
+	Portuguese=Canal da Rocha Temível;
+	}
+
+[6 x 4, 2 players, 32MB]
+	{
+	Portuguese=6 x 4, 2 jogadores, 32 MB;
+	}
+
+[drialia's cliffs]
+	{
+	Portuguese=Falésias de Drialia;
+	}
+
+[dry ring]
+	{
+	Portuguese=Anel Seco;
+	}
+
+[east kaluen]
+	{
+	Portuguese=Kaluen Oriental;
+	}
+
+[12 x 12, 2-4 players, 64MB]
+	{
+	Portuguese=12 x 12, 2-4 jogadores, 64 MB;
+	}
+
+[edmont's field]
+	{
+	Portuguese=Campo de Edmont;
+	}
+
+[endocott isle]
+	{
+	Portuguese=Ilha Endocott;
+	}
+
+[ensign's lament]
+	{
+	Portuguese=Lamento do Guarda-marinha;
+	}
+
+[12 x 10, 2-4 players, 32MB]
+	{
+	Portuguese=12 x 10, 2-4 jogadores, 32 MB;
+	}
+
+[evergreen ridge]
+	{
+	Portuguese=Serra Sempre-verde;
+	}
+
+[extinct volcano]
+	{
+	Portuguese=Vulcão Extinto;
+	}
+
+[9 x 8, 2-4 players, 32MB]
+	{
+	Portuguese=9 x 8, 2-4 jogadores, 32 MB;
+	}
+
+[fallow fields]
+	{
+	Portuguese=Campos em Pousio;
+	}
+
+[fel doom]
+	{
+	Portuguese=A Ruína de Fel;
+	}
+
+[fey citadel]
+	{
+	Portuguese=Cidadela das Fadas;
+	}
+
+[16 x 8, 2 players or 2 teams, 64MB]
+	{
+	Portuguese=16 x 8, 2 jogadores ou 2 equipas, 64 MB;
+	}
+
+[field of dasanko]
+	{
+	Portuguese=Campo de Dasanko;
+	}
+
+[fire ant field]
+	{
+	Portuguese=Campo das Formigas-de-fogo;
+	}
+
+[9 x 9, 2-8 players, 32MB]
+	{
+	Portuguese=9 x 9, 2-8 jogadores, 32 MB;
+	}
+
+[fossil cleft]
+	{
+	Portuguese=Fenda dos Fósseis;
+	}
+
+[11 x 11, 2-8 players, 32MB]
+	{
+	Portuguese=11 x 11, 2-8 jogadores, 32 MB;
+	}
+
+[fountainhead]
+	{
+	Portuguese=Fontanário;
+	}
+
+[14 x 14, 2-4 players, 64MB]
+	{
+	Portuguese=14 x 14, 2-4 jogadores, 64 MB;
+	}
+
+[four barracks]
+	{
+	Portuguese=Quatro Quartéis;
+	}
+
+[15 x 16, 2-4 players, 32MB]
+	{
+	Portuguese=15 x 16, 2-4 jogadores, 32 MB;
+	}
+
+[gaerion wood]
+	{
+	Portuguese=Bosque de Gaerion;
+	}
+
+[ghost shipping]
+	{
+	Portuguese=Rota dos Fantasmas;
+	}
+
+[6 x 20, 2-4 players, 32MB]
+	{
+	Portuguese=6 x 20, 2-4 jogadores, 32 MB;
+	}
+
+[green island]
+	{
+	Portuguese=Ilha Verde;
+	}
+
+[6 x 6, 2 players, 32MB]
+	{
+	Portuguese=6 x 6, 2 jogadores, 32 MB;
+	}
+
+[greenstone point]
+	{
+	Portuguese=Ponta da Pedra Verde;
+	}
+
+[greenwater]
+	{
+	Portuguese=Água Verde;
+	}
+
+[5 x 9, 2-4 players, 32MB]
+	{
+	Portuguese=5 x 4, 2-4 jogadores, 32 MB;
+	}
+
+[grimm farms]
+	{
+	Portuguese=Quintas Grimm;
+	}
+
+[hall of heroes]
+	{
+	Portuguese=Salão dos Heróis;
+	}
+
+[10 x 11, 2-4 players, 32MB]
+	{
+	Portuguese=10 x 11, 2-4 jogadores, 32 MB;
+	}
+
+[hallowed river]
+	{
+	Portuguese=Rio Sagrado;
+	}
+
+[6 x 16, 2 players, 32MB]
+	{
+	Portuguese=6 x 16, 2 jogadores, 32 MB;
+	}
+
+[hanging gardens]
+	{
+	Portuguese=Jardins Suspensos;
+	}
+
+[8 x 12, 2-4 players, 32MB]
+	{
+	Portuguese=8 x 12, 2-4 jogadores, 32 MB;
+	}
+
+[harsh dunes]
+	{
+	Portuguese=Dunas Cruéis;
+	}
+
+[8 x 10, 2-4 players, 32MB]
+	{
+	Portuguese=8 x 10, 2-4 jogadores, 32 MB;
+	}
+
+[highland village]
+	{
+	Portuguese=Aldeia das Terras Altas;
+	}
+
+[hedgemaze]
+	{
+	Portuguese=Labirinto de Sebes;
+	}
+
+[hillspire vista]
+	{
+	Portuguese=Vista de Hillspire;
+	}
+
+[human menagerie]
+	{
+	Portuguese=Jardim Zoológico Humano;
+	}
+
+[7 x 9, 2-4 players, 32MB]
+	{
+	Portuguese=7 x 9, 2-4 jogadores, 32 MB;
+	}
+
+[Icy Peaks]
+	{
+	Portuguese=Picos Gelados;
+	}
+
+[ihom coast]
+	{
+	Portuguese=Costa dos Ihom;
+	}
+
+[ill fens]
+	{
+	Portuguese=Charcos Malsãos;
+	}
+
+[12 x 10, 2 players, 32MB]
+	{
+	Portuguese=12 x 10, 2 jogadores, 32 MB;
+	}
+
+[inclined forest]
+	{
+	Portuguese=Floresta Inclinada;
+	}
+
+[into the woods]
+	{
+	Portuguese=Bosque Adentro;
+	}
+
+[10 x 10, 2-8 players, 32MB]
+	{
+	Portuguese=10 x 10, 2-8 jogadores, 32 MB;
+	}
+
+[invasion bluffs]
+	{
+	Portuguese=Escarpas da Invasão;
+	}
+
+[9 x 12, 2 players, 32MB]
+	{
+	Portuguese=9 x 12, 2 jogadores, 32 MB;
+	}
+
+[inwaari temple]
+	{
+	Portuguese=Templo dos Inwaari;
+	}
+
+[14 x 14, 2-7 players, 64MB]
+	{
+	Portuguese=14 x 14, 2-7 jogadores, 64 MB;
+	}
+
+[inzacata]
+	{
+	Portuguese=Inzacata;
+	}
+
+[iobar's theatre]
+	{
+	Portuguese=Teatro de Iobar;
+	}
+
+[irontaste lake]
+	{
+	Portuguese=Lago Sabor a Ferro;
+	}
+
+[isle of sand]
+	{
+	Portuguese=Ilha de Areia;
+	}
+
+[9 x 6, 2-3 players, 32MB]
+	{
+	Portuguese=9 x 6, 2-3 jogadores, 32 MB;
+	}
+
+[ivy mountains]
+	{
+	Portuguese=Montanhas da Hera;
+	}
+
+[13 x 13, 2-4 players, 32MB]
+	{
+	Portuguese=13 x 13, 2-4 jogadores, 32 MB;
+	}
+
+[jungle adventure]
+	{
+	Portuguese=Aventura na Selva;
+	}
+
+[15 x 15, 2-4 players, 64MB]
+	{
+	Portuguese=15 x 15, 2-4 jogadores, 64 MB;
+	}
+
+[jungle hunt]
+	{
+	Portuguese=Caçada na Selva;
+	}
+
+[jungle island]
+	{
+	Portuguese=Ilha da Selva;
+	}
+
+[kandran moat]
+	{
+	Portuguese=Fosso Kandran;
+	}
+
+[12 x 12, 2-4 players, 32MB]
+	{
+	Portuguese=12 x 12, 2-4 jogadores, 32 MB;
+	}
+
+[kraken temple]
+	{
+	Portuguese=Templo do Kraken;
+	}
+
+[7 x 6, 2-4 players, 32MB]
+	{
+	Portuguese=7 x 6, 2-4 jogadores, 32 MB;
+	}
+
+[lantern district]
+	{
+	Portuguese=Bairro das Lanternas;
+	}
+
+[lieber's project]
+	{
+	Portuguese=Projeto de Lieber;
+	}
+
+[living wastes]
+	{
+	Portuguese=Ermo Vivo;
+	}
+
+[lobster manor]
+	{
+	Portuguese=Solar da Lagosta;
+	}
+
+[loch brynn]
+	{
+	Portuguese=Loch Brynn;
+	}
+
+[long canal]
+	{
+	Portuguese=Canal Comprido;
+	}
+
+[7 x 18, 2-6 players, 32MB]
+	{
+	Portuguese=7 x 18, 2-6 jogadores, 32 MB;
+	}
+
+[lost river valley]
+	{
+	Portuguese=Vale do Rio Perdido;
+	}
+
+[mana quarry]
+	{
+	Portuguese=Pedreira de Mana;
+	}
+
+[manorhome]
+	{
+	Portuguese=Casa Senhorial;
+	}
+
+[marina largo]
+	{
+	Portuguese=Marina Largo;
+	}
+
+[16 x 9, 2-4 players, 32MB]
+	{
+	Portuguese=16 x 9, 2-4 jogadores, 32 MB;
+	}
+
+[marlok bay]
+	{
+	Portuguese=Baía de Marlok;
+	}
+
+[15 x 15, 2-4 players, 32MB]
+	{
+	Portuguese=15 x 15, 2-4 jogadores, 32 MB;
+	}
+
+[mateo grasslands]
+	{
+	Portuguese=Pradarias de Mateo;
+	}
+
+[m'hari outskirts]
+	{
+	Portuguese=Arredores de M'hari;
+	}
+
+[10 x 12, 2-4 players, 64MB]
+	{
+	Portuguese=10 x 12, 2-4 jogadores, 64 MB;
+	}
+
+[mithril run]
+	{
+	Portuguese=Veio de Mithril;
+	}
+
+[mogrium mound]
+	{
+	Portuguese=Outeiro de Mogrium;
+	}
+
+[mountain madness]
+	{
+	Portuguese=Loucura nas Montanhas;
+	}
+
+[14 x 14, 2-6 players, 32MB]
+	{
+	Portuguese=14 x 14, 2-6 jogadores, 32 MB;
+	}
+
+[mountain temple]
+	{
+	Portuguese=Templo da Montanha;
+	}
+
+[8 x 8, 2-8 players, 32MB]
+	{
+	Portuguese=8 x 8, 2-8 jogadores, 32 MB;
+	}
+
+[mud fern lakes]
+	{
+	Portuguese=Lagos dos Fetos Lamacentos;
+	}
+
+[mukiltrom valley]
+	{
+	Portuguese=Vale de Mukiltrom;
+	}
+
+[6 x 10, 2-4 players, 32MB]
+	{
+	Portuguese=6 x 10, 2-4 jogadores, 32 MB;
+	}
+
+[narmer harbor]
+	{
+	Portuguese=Porto de Narmer;
+	}
+
+[navigator island]
+	{
+	Portuguese=Ilha do Navegador;
+	}
+
+[neegam's pass]
+	{
+	Portuguese=Passo de Neegam;
+	}
+
+[new hindigal]
+	{
+	Portuguese=Nova Hindigal;
+	}
+
+[12 x 13, 2-4 players, 32MB]
+	{
+	Portuguese=12 x 13, 2-4 jogadores, 32 MB;
+	}
+
+[oggin landing]
+	{
+	Portuguese=Desembarque de Oggin;
+	}
+
+[oldhenge]
+	{
+	Portuguese=Oldhenge;
+	}
+
+[oracle at pentus]
+	{
+	Portuguese=Oráculo de Pentus;
+	}
+
+[11 x 11, 2-5 players, 32MB]
+	{
+	Portuguese=11 x 11, 2-5 jogadores, 32 MB;
+	}
+
+[orc rocks]
+	{
+	Portuguese=Rochas dos Orcs;
+	}
+
+[overseer island]
+	{
+	Portuguese=Ilha do Capataz;
+	}
+
+[overseer plateau]
+	{
+	Portuguese=Planalto do Capataz;
+	}
+
+[parched sea]
+	{
+	Portuguese=Mar Ressequido;
+	}
+
+[path of pardu]
+	{
+	Portuguese=Caminho de Pardu;
+	}
+
+[peasant grove]
+	{
+	Portuguese=Arvoredo dos Camponeses;
+	}
+
+[10 x 10, 2-4 players, 64MB]
+	{
+	Portuguese=10 x 10, 2-4 jogadores, 64 MB;
+	}
+
+[peninsular vina]
+	{
+	Portuguese=Península de Vina;
+	}
+
+[10 x 14, 2-6 players, 32MB]
+	{
+	Portuguese=10 x 14, 2-6 jogadores, 32 MB;
+	}
+
+[peream land]
+	{
+	Portuguese=Terras de Peream;
+	}
+
+[phantom crest]
+	{
+	Portuguese=Crista Fantasma;
+	}
+
+[plateau aerinarr]
+	{
+	Portuguese=Planalto de Aerinarr;
+	}
+
+[10 x 8, 2-3 players, 32MB]
+	{
+	Portuguese=10 x 8, 2-3 jogadores, 32 MB;
+	}
+
+[precipices]
+	{
+	Portuguese=Precipícios;
+	}
+
+[8 x 6, 2-4 players, 32MB]
+	{
+	Portuguese=8 x 6, 2-4 jogadores, 32 MB;
+	}
+
+[qinzi plazas]
+	{
+	Portuguese=Praças de Qinzi;
+	}
+
+[quartz springs]
+	{
+	Portuguese=Nascentes de Quartzo;
+	}
+
+[red rivers]
+	{
+	Portuguese=Rios Vermelhos;
+	}
+
+[12 x 12, 2-6 players, 32MB]
+	{
+	Portuguese=12 x 12, 2-6 jogadores, 32 MB;
+	}
+
+[riverfork wood]
+	{
+	Portuguese=Bosque da Forquilha do Rio;
+	}
+
+[7 x 7, 2 players, 32MB]
+	{
+	Portuguese=7 x 7, 2 jogadores, 32 MB;
+	}
+
+[riverlook]
+	{
+	Portuguese=Miradouro do Rio;
+	}
+
+[robber road]
+	{
+	Portuguese=Estrada dos Ladrões;
+	}
+
+[rump's roost]
+	{
+	Portuguese=Poleiro de Rump;
+	}
+
+[11 x 8, 2-6 players, 32MB]
+	{
+	Portuguese=11 x 8, 2-6 jogadores, 32 MB;
+	}
+
+[rynn's valley]
+	{
+	Portuguese=Vale de Rynn;
+	}
+
+[15 x 6, 2 players, 32MB]
+	{
+	Portuguese=15 x 6, 2 jogadores, 32 MB;
+	}
+
+[salt pillars]
+	{
+	Portuguese=Pilares de Sal;
+	}
+
+[10 x 6, 2 players, 32MB]
+	{
+	Portuguese=10 x 6, 2 jogadores, 32 MB;
+	}
+
+[sandy shore]
+	{
+	Portuguese=Praia Arenosa;
+	}
+
+[8 x 5, 2 players, 32MB]
+	{
+	Portuguese=8 x 5, 2 jogadores, 32 MB;
+	}
+
+[sardonic isles]
+	{
+	Portuguese=Ilhas Sardónicas;
+	}
+
+[savage isle]
+	{
+	Portuguese=Ilha Selvagem;
+	}
+
+[scribe's slough]
+	{
+	Portuguese=Pântano do Escriba;
+	}
+
+[sea castle]
+	{
+	Portuguese=Castelo do Mar;
+	}
+
+[sea snake]
+	{
+	Portuguese=Cobra-do-mar;
+	}
+
+[15 x 15, 2-6 players, 32MB]
+	{
+	Portuguese=15 x 15, 2-6 jogadores, 32 MB;
+	}
+
+[seas of flame]
+	{
+	Portuguese=Mares de Chamas;
+	}
+
+[9 x 10, 2-4 players, 32MB]
+	{
+	Portuguese=9 x 10, 2-4 jogadores, 32 MB;
+	}
+
+[seygon canal]
+	{
+	Portuguese=Canal de Seygon;
+	}
+
+[shiaugh lakes]
+	{
+	Portuguese=Lagos Shiaugh;
+	}
+
+[shifting sands]
+	{
+	Portuguese=Areias Movediças;
+	}
+
+[5 x 7, 2 players, 32MB]
+	{
+	Portuguese=5 x 7, 2 jogadores, 32 MB;
+	}
+
+[sinibad's cove]
+	{
+	Portuguese=Enseada de Sinibad;
+	}
+
+[siren rocks]
+	{
+	Portuguese=Rochedos das Sereias;
+	}
+
+[14 x 12, 2-4 players, 32MB]
+	{
+	Portuguese=14 x 12, 2-5 jogadores, 32 MB;
+	}
+
+[slaver den]
+	{
+	Portuguese=Covil dos Negreiros;
+	}
+
+[soulspit]
+	{
+	Portuguese=Cuspo da Alma;
+	}
+
+[sparkly bay]
+	{
+	Portuguese=Baía Cintilante;
+	}
+
+[spectre keep]
+	{
+	Portuguese=Torreão do Espetro;
+	}
+
+[still lake]
+	{
+	Portuguese=Lago Parado;
+	}
+
+[stone baths]
+	{
+	Portuguese=Banhos de Pedra;
+	}
+
+[streets of pain]
+	{
+	Portuguese=Ruas da Dor;
+	}
+
+[4 x 7, 2 players, 32MB]
+	{
+	Portuguese=4 x 7, 2 jogadores, 32 MB;
+	}
+
+[syphon channels]
+	{
+	Portuguese=Canais do Sifão;
+	}
+
+[16 x 16, 2-6 players, 64MB]
+	{
+	Portuguese=16 x 16, 2-6 jogadores, 64 MB;
+	}
+
+[talgath's toll]
+	{
+	Portuguese=Tributo de Talgath;
+	}
+
+[9 x 8, 2-6 players, 32MB]
+	{
+	Portuguese=9 x 8, 2-6 jogadores, 32 MB;
+	}
+
+[tartaglia narrows]
+	{
+	Portuguese=Estreito de Tartaglia;
+	}
+
+[tarza's river]
+	{
+	Portuguese=Rio de Tarza;
+	}
+
+[temple of blood]
+	{
+	Portuguese=Templo do Sangue;
+	}
+
+[Scripted Multiplayer Only]
+	{
+	Portuguese=Só multijogador com script;
+	}
+
+[tenfinger road]
+	{
+	Portuguese=Estrada dos Dez Dedos;
+	}
+
+[12 x 9, 2-4 players, 32MB]
+	{
+	Portuguese=12 x 9, 2-4 jogadores, 32 MB;
+	}
+
+[terror hamlet]
+	{
+	Portuguese=Lugarejo do Terror;
+	}
+
+[7 x 7, 2-4 players, 64MB]
+	{
+	Portuguese=7 x 7, 2-4 jogadores, 64 MB;
+	}
+
+[terror town]
+	{
+	Portuguese=Cidade do Terror;
+	}
+
+[9 x 9, 2-4 players, 96MB]
+	{
+	Portuguese=9 x 9, 2-4 jogadores, 96 MB;
+	}
+
+[the glavnos]
+	{
+	Portuguese=Os Glavnos;
+	}
+
+[the lochs]
+	{
+	Portuguese=Os Lochs;
+	}
+
+[the magic knot]
+	{
+	Portuguese=O Nó Mágico;
+	}
+
+[5 x 5, 2-4 players, 32MB]
+	{
+	Portuguese=5 x 5, 2-4 jogadores, 32 MB;
+	}
+
+[the muldoons]
+	{
+	Portuguese=Os Muldoons;
+	}
+
+[the quandary]
+	{
+	Portuguese=O Dilema;
+	}
+
+[14 x 10, 2-3 players, 32MB]
+	{
+	Portuguese=14 x 10, 2-3 jogadores, 32 MB;
+	}
+
+[the sea wood]
+	{
+	Portuguese=O Bosque do Mar;
+	}
+
+[10 x 8, 2-5 players, 32MB]
+	{
+	Portuguese=10 x 8, 2-5 jogadores, 32 MB;
+	}
+
+[the vault]
+	{
+	Portuguese=O Cofre;
+	}
+
+[7 x 10, 2 players, 32MB]
+	{
+	Portuguese=7 x 10, 2 jogadores, 32 MB;
+	}
+
+[theatre of cruelty]
+	{
+	Portuguese=Teatro da Crueldade;
+	}
+
+[thorn boscage]
+	{
+	Portuguese=Mata de Espinhos;
+	}
+
+[three jewels]
+	{
+	Portuguese=Três Joias;
+	}
+
+[20 x 20, 2-4 players, 32MB]
+	{
+	Portuguese=20 x 20, 2-4 jogadores, 32 MB;
+	}
+
+[toad river]
+	{
+	Portuguese=Rio dos Sapos;
+	}
+
+[treehenge]
+	{
+	Portuguese=Treehenge;
+	}
+
+[tribal shores]
+	{
+	Portuguese=Costas Tribais;
+	}
+
+[10 x 12, 2-4 players, 32MB]
+	{
+	Portuguese=10 x 12, 2-4 jogadores, 32 MB;
+	}
+
+[tribelands]
+	{
+	Portuguese=Terras Tribais;
+	}
+
+[troubled waters]
+	{
+	Portuguese=Águas Agitadas;
+	}
+
+[5 x 4, 2 players, 32MB]
+	{
+	Portuguese=5 x 4, 2 jogadores, 32 MB;
+	}
+
+[twisted grove]
+	{
+	Portuguese=Arvoredo Retorcido;
+	}
+
+[twitching rock]
+	{
+	Portuguese=Rocha Trémula;
+	}
+
+[two sins]
+	{
+	Portuguese=Dois Pecados;
+	}
+
+[9 x 13, 2 players, 32MB]
+	{
+	Portuguese=9 x 13, 2 jogadores, 32 MB;
+	}
+
+[ulasem]
+	{
+	Portuguese=Ulasem;
+	}
+
+[unholy purpose]
+	{
+	Portuguese=Propósito Profano;
+	}
+
+[urban riverside]
+	{
+	Portuguese=Beira-rio Urbana;
+	}
+
+[valysia city]
+	{
+	Portuguese=Cidade de Valysia;
+	}
+
+[15 x 15, 2-8 players, 96MB]
+	{
+	Portuguese=15 x 15, 2-8 jogadores, 96 MB;
+	}
+
+[verdun cliffs]
+	{
+	Portuguese=Falésias de Verdun;
+	}
+
+[volcanic isles]
+	{
+	Portuguese=Ilhas Vulcânicas;
+	}
+
+[16 x 16, 2 players, 32MB]
+	{
+	Portuguese=16 x 16, 2 jogadores, 32 MB;
+	}
+
+[volcanic stone]
+	{
+	Portuguese=Pedra Vulcânica;
+	}
+
+[voyager isles]
+	{
+	Portuguese=Ilhas do Viajante;
+	}
+
+[15 x 15, 2 players, 32MB]
+	{
+	Portuguese=15 x 15, 2 jogadores, 32 MB;
+	}
+
+[walls of carin vel]
+	{
+	Portuguese=Muralhas de Carin Vel;
+	}
+
+[walls of elam]
+	{
+	Portuguese=Muralhas de Elam;
+	}
+
+[waterworks]
+	{
+	Portuguese=Obras Hidráulicas;
+	}
+
+[18 x 14, 2 players, 64MB]
+	{
+	Portuguese=18 x 4, 2 jogadores, 32 MB;
+	}
+
+[whispering wood]
+	{
+	Portuguese=Bosque dos Sussurros;
+	}
+
+[windswept isle]
+	{
+	Portuguese=Ilha dos Ventos;
+	}
+
+[worm wood]
+	{
+	Portuguese=Bosque dos Vermes;
+	}
+
+[yew wood]
+	{
+	Portuguese=Bosque dos Teixos;
+	}
+
+[zhon highlands]
+	{
+	Portuguese=Terras Altas de Zhon;
+	}
+
+[zhorl valley]
+	{
+	Portuguese=Vale de Zhorl;
+	}
+
+[zirra channel]
+	{
+	Portuguese=Canal de Zirra;
+	}
+
+[living dead]
+	{
+	Portuguese=Mortos-vivos;
+	}
+
+[trick or treat]
+	{
+	Portuguese=Doçura ou Travessura;
+	}
+
+[home cookin']
+	{
+	Portuguese=Comida Caseira;
+	}
+
+[pilgrims' passage]
+	{
+	Portuguese=Passagem dos Peregrinos;
+	}
+
+[black heart jungle]
+	{
+	Portuguese=Selva do Coração Negro;
+	}
+
+[10 x 10  8 Player  32MB]
+	{
+	Portuguese=10 x 10, 8 jogadores, 32 MB;
+	}
+
+[blood and roses]
+	{
+	Portuguese=Sangue e Rosas;
+	}
+
+[16 x 17  4 Player  32MB]
+	{
+	Portuguese=16 x 17, 4 jogadores, 32 MB;
+	}
+
+[crusader's keep]
+	{
+	Portuguese=Torreão do Cruzado;
+	}
+
+[15 x 13  6 Player  32MB]
+	{
+	Portuguese=15 x 13, 6 jogadores, 32 MB;
+	}
+
+[eye of belial]
+	{
+	Portuguese=Olho de Belial;
+	}
+
+[11 x 11  4 Player  32MB]
+	{
+	Portuguese=11 x 11, 4 jogadores, 32 MB;
+	}
+
+[gemini run]
+	{
+	Portuguese=Corrida de Gémeos;
+	}
+
+[10 x 10  4 Player  32MB]
+	{
+	Portuguese=10 x 10, 4 jogadores, 32 MB;
+	}
+
+[haunted waterworks]
+	{
+	Portuguese=Obras Hidráulicas Assombradas;
+	}
+
+[12 x 12  6 Player  32MB]
+	{
+	Portuguese=12 x 12, 6 jogadores, 32 MB;
+	}
+
+[islands of the mer warrior]
+	{
+	Portuguese=Ilhas do Guerreiro Marinho;
+	}
+
+[13 x 13  5 Player  64MB]
+	{
+	Portuguese=13 x 13, 5 jogadores, 64 MB;
+	}
+
+[isle of palms]
+	{
+	Portuguese=Ilha das Palmeiras;
+	}
+
+[10 x 10  2 Player  32MB]
+	{
+	Portuguese=10 x 10, 2 jogadores, 32 MB;
+	}
+
+[lake cuhmoniwanakilya]
+	{
+	Portuguese=Lago Chumoniwanakilya;
+	}
+
+[15 x 15  5 Player  64MB]
+	{
+	Portuguese=15 x 15, 5 jogadores, 64 MB;
+	}
+
+[lost lake]
+	{
+	Portuguese=Lago Perdido;
+	}
+
+[10 x 10  3 Player  32MB]
+	{
+	Portuguese=10 x 10, 3 jogadores, 32 MB;
+	}
+
+[no zhonian is an island]
+	{
+	Portuguese=Nenhum Zhoniano é uma Ilha;
+	}
+
+[12 x 12  4 Player  64MB]
+	{
+	Portuguese=12 x 12, 4 jogadores, 64 MB;
+	}
+
+[nobia's temple]
+	{
+	Portuguese=Templo de Nobia;
+	}
+
+[12 x 12  4 Player  32MB]
+	{
+	Portuguese=12 x 12, 4 jogadores, 32 MB;
+	}
+
+[rival hill]
+	{
+	Portuguese=Colina dos Rivais;
+	}
+
+[8 x 8  2 Player  32MB]
+	{
+	Portuguese=8 x 8, 2 jogadores, 32 MB;
+	}
+
+[sand river plain]
+	{
+	Portuguese=Planície do Rio de Areia;
+	}
+
+[14 x 14  8 Player  16MB]
+	{
+	Portuguese=14 x 14, 8 jogadores, 16 MB;
+	}
+
+[the gardens of atys]
+	{
+	Portuguese=Os Jardins de Atys;
+	}
+
+[11 x 11  6 Player  16MB]
+	{
+	Portuguese=11 x 11, 6 jogadores, 16 MB;
+	}
+
+[ulasem arena]
+	{
+	Portuguese=Arena de Ulasem;
+	}
+
+[20 x 20  8 Player  32MB]
+	{
+	Portuguese=20 x 20, 8 jogadores, 32 MB;
+	}
+
+[whisper hills pass]
+	{
+	Portuguese=Passo das Colinas Sussurrantes;
+	}
+
+[10 x 7  4 Player  16MB]
+	{
+	Portuguese=10 x 7, 4 jogadores, 16 MB;
+	}
+
+[theion's island]
+	{
+	Portuguese=Ilha de Theion;
+	}
+
+[yaviza]
+	{
+	Portuguese=Yaviza;
+	}
+
+[11 X 11 3 Player  32MB]
+	{
+	Portuguese=11 x 11, 3 jogadores, 32 MB;
+	}
+
+[moka's fingers]
+	{
+	Portuguese=Dedos de Moka;
+	}
+
+[14 X 14  5 Player  32MB]
+	{
+	Portuguese=14 x 14, 5 jogadores, 32 MB;
+	}
+
+[alkhest quadrille]
+	{
+	Portuguese=Quadrilha de Alkhest;
+	}
+
+[dinfrost pass]
+	{
+	Portuguese=Passo de Dinfrost;
+	}
+
+[the drafis bridge]
+	{
+	Portuguese=A Ponte de Drafis;
+	}
+
+[kaf's pit]
+	{
+	Portuguese=Poço de Kaf;
+	}
+
+[rift of grief]
+	{
+	Portuguese=Fenda do Pesar;
+	}
+
+[15 x 15  4 Player  32MB]
+	{
+	Portuguese=15 x 15, 4 jogadores, 32 MB;
+	}
+
+[angvir's maze]
+	{
+	Portuguese=Labirinto de Angvir;
+	}
+
+[athri cay]
+	{
+	Portuguese=Ilhota Athri;
+	}
+
+[cairbray coast landing]
+	{
+	Portuguese=Desembarque na Costa de Cairbray;
+	}
+
+[castle]
+	{
+	Portuguese=Castelo;
+	}
+
+[17 x 17  8 Player  128MB]
+	{
+	Portuguese=17 x 17, 8 jogadores, 128 MB;
+	}
+
+[fortresses of laingen]
+	{
+	Portuguese=Fortalezas de Laingen;
+	}
+
+[12 x 12  3 Player  64MB]
+	{
+	Portuguese=12 x 12, 3 jogadores, 64 MB;
+	}
+
+[frey river plain]
+	{
+	Portuguese=Planície do Rio Frey;
+	}
+
+[ground war]
+	{
+	Portuguese=Guerra em Terra;
+	}
+
+[iapur narrows]
+	{
+	Portuguese=Estreito de Iapur;
+	}
+
+[16 x 4  3 Player  32MB]
+	{
+	Portuguese=16 x 4, 3 jogadores, 32 MB;
+	}
+
+[increasing strength]
+	{
+	Portuguese=Força Crescente;
+	}
+
+[inner circle]
+	{
+	Portuguese=Círculo Interior;
+	}
+
+[6 x 6  4 Player  32MB]
+	{
+	Portuguese=6 x 6, 4 jogadores, 32 MB;
+	}
+
+[king of the hill]
+	{
+	Portuguese=Rei da Colina;
+	}
+
+[Multiplayer scripted map]
+	{
+	Portuguese=Só multijogador com script;
+	}
+
+[lake ferrix_jm]
+	{
+	Portuguese=Lago Ferrix;
+	}
+
+[15 x 12  8 Players  64MB]
+	{
+	Portuguese=15 x 12, 8 jogadores, 64 MB;
+	}
+
+[lake lokken]
+	{
+	Portuguese=Lago Lokken;
+	}
+
+[15 x 15  4 Player  64MB]
+	{
+	Portuguese=15 x 15, 4 jogadores, 64 MB;
+	}
+
+[ladron's tarn]
+	{
+	Portuguese=Lagoa de Ladron;
+	}
+
+[14 x 10  8 Player  64MB]
+	{
+	Portuguese=14 x 10, 8 jogadores, 64 MB;
+	}
+
+[lern forrest lakes_jm]
+	{
+	Portuguese=Lagos da Floresta de Lern;
+	}
+
+[12 x 8  6 Players  32MB]
+	{
+	Portuguese=12 x 8, 6 jogadores, 32 MB;
+	}
+
+[meredoc keys_jm]
+	{
+	Portuguese=Ilhotas Meredoc;
+	}
+
+[6 x 13  5 Players  32MB]
+	{
+	Portuguese=6 x 13, 5 jogadores, 32 MB;
+	}
+
+[muntil's ford guard]
+	{
+	Portuguese=Guarda do Vau de Muntil;
+	}
+
+[11 x 7  6 Player  32MB]
+	{
+	Portuguese=11 x 7, 6 jogadores, 32 MB;
+	}
+
+[per mare per terras]
+	{
+	Portuguese=Per Mare Per Terras;
+	}
+
+[riparian conflict]
+	{
+	Portuguese=Conflito Ribeirinho;
+	}
+
+[savannah hunt]
+	{
+	Portuguese=Caçada na Savana;
+	}
+
+[8 X 8  8 Player (Scripted)]
+	{
+	Portuguese=Só multijogador com script;
+	}
+
+[sea dragon spine]
+	{
+	Portuguese=Dorso do Dragão Marinho;
+	}
+
+[sewers of elam]
+	{
+	Portuguese=Esgotos de Elam;
+	}
+
+[8 X 8  8 players  32MB]
+	{
+	Portuguese=8 x 8, 8 jogadores, 32 MB;
+	}
+
+[tarosian plain]
+	{
+	Portuguese=Planície Tarosiana;
+	}
+
+[the old riverbed]
+	{
+	Portuguese=O Antigo Leito do Rio;
+	}
+
+[6 x 6  3 Player  32MB]
+	{
+	Portuguese=6 x 6, 3 jogadores, 32 MB;
+	}
+
+[threesacharm]
+	{
+	Portuguese=À Terceira É de Vez;
+	}
+
+[two castles]
+	{
+	Portuguese=Dois Castelos;
+	}
+
+[12 x 12  2 Player  32MB]
+	{
+	Portuguese=12 x 12, 2 jogadores, 32 MB;
+	}
+
+[ulin's folly]
+	{
+	Portuguese=A Loucura de Ulin;
+	}
+
+[12 x 10  3 Players  64MB]
+	{
+	Portuguese=12 x 10, 3 jogadores, 64 MB;
+	}
+
+[varro passage]
+	{
+	Portuguese=Passagem de Varro;
+	}
+
+[10 x 6  2 Player  32MB (Scripted)]
+	{
+	Portuguese=Só multijogador com script;
+	}
+
+[10 X 10  4 Player  32MB]
+	{
+	Portuguese=10 x 10, 4 jogadores, 32 MB;
+	}
+
+[10 x 10  4 player  32MB]
+	{
+	Portuguese=10 x 10, 4 jogadores, 32 MB;
+	}
+
+[10 X 10  8 Player  32MB]
+	{
+	Portuguese=10 x 10, 8 jogadores, 32 MB;
+	}
+
+[16 x 17  4 player 32MB]
+	{
+	Portuguese=16 x 17, 4 jogadores, 32 MB;
+	}
+
+[15 X 13  6 Player  32MB]
+	{
+	Portuguese=15 x 13, 6 jogadores, 32 MB;
+	}
+
+[11 X 11  4 players  32MB]
+	{
+	Portuguese=11 x 11, 4 jogadores, 32 MB;
+	}
+
+[10 X 10  2-4 Player  32MB]
+	{
+	Portuguese=10 x 10, 2-4 jogadores, 32 MB;
+	}
+
+[12 X 12  32MB  2 - 6 Player]
+	{
+	Portuguese=12 x 12, 2-6 jogadores, 32 MB;
+	}
+
+[4 Player 13 x 13 64Mb]
+	{
+	Portuguese=13 x 13, 4 jogadores, 64 MB;
+	}
+
+[10 X 10  2 players  32MB]
+	{
+	Portuguese=10 x 10, 2 jogadores, 32 MB;
+	}
+
+[15 X 15  4 players  32MB]
+	{
+	Portuguese=15 x 15, 4 jogadores, 32 MB;
+	}
+
+[10 X 10  3 Player  32MB]
+	{
+	Portuguese=10 x 10, 3 jogadores, 32 MB;
+	}
+
+[12 X 12  2 - 4 Player  64MB]
+	{
+	Portuguese=12 x 12, 2-4 jogadores, 64 MB;
+	}
+
+[12 X 12  4 Player  32MB]
+	{
+	Portuguese=12 x 12, 4 jogadores, 32 MB;
+	}
+
+[15 X 15  4 Player  32MB]
+	{
+	Portuguese=15 x 15, 4 jogadores, 32 MB;
+	}
+
+[8 X 8  2 player  32MB]
+	{
+	Portuguese=8 x 8, 2 jogadores, 32 MB;
+	}
+
+[14 X 14  2 - 8 Player  16MB]
+	{
+	Portuguese=14 x 14, 2-8 jogadores, 16 MB;
+	}
+
+[11 X 11  6 players  16MB]
+	{
+	Portuguese=11 x 11, 6 jogadores, 16 MB;
+	}
+
+[20 X 20  8 player 128MB]
+	{
+	Portuguese=20 x 20, 8 jogadores, 128 MB;
+	}
+
+[10 X 7 2-4 Player 16MB]
+	{
+	Portuguese=10 x 7, 2-4 jogadores, 16 MB;
+	}
+
+[8 x 9, 2-4 players, 32MB]
+	{
+	Portuguese=8 x 9, 2-4 jogadores, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 64MB]
+	{
+	Portuguese=14 x 14, 2-8 jogadores, 64 MB;
+	}
+
+[12 x 16, 2-7 players, 32MB]
+	{
+	Portuguese=12 x 16, 2-7 jogadores, 32 MB;
+	}
+
+[14 x 14, 2-8 players, 32MB]
+	{
+	Portuguese=14 x 14, 2-8 jogadores, 32 MB;
+	}
+
+[12 x 14, 2-4 players, 32MB]
+	{
+	Portuguese=12 x 14, 2-4 jogadores, 32 MB;
+	}
+
+[14 x 12, 2-5 players, 32MB]
+	{
+	Portuguese=14 x 12, 2-5 jogadores, 32 MB;
+	}
+
+[6 x 10, 2 players, 32MB]
+	{
+	Portuguese=6 x 10, 2 jogadores, 32 MB;
+	}
+
+[18 x 4, 2 players, 32MB]
+	{
+	Portuguese=18 x 4, 2 jogadores, 32 MB;
+	}

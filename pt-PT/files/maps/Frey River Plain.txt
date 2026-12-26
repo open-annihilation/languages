@@ -1,0 +1,5 @@
+Cenário de Aramon para três jogadores. Ganha o primeiro a cumprir uma das seguintes tarefas:
+1) Construir uma Torre de Vigia em cada uma das três pontes.
+2) Construir três Torres de Vigia na montanha central.
+3) Eliminar os quatro Agricultores do oponente.
+4) Controlar o maior número de Espadachins aos 45 minutos de jogo.

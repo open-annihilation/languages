@@ -677,3 +677,79 @@ left is Brazil's; write the right one.
   de cérebros. Step one tick: Avançar um tick, as photo mode's Step a tick.
   Next / Previous seat's view: Vista do lugar seguinte, Vista do lugar
   anterior.
+
+## Kingdoms
+
+The rules for every pack are in [kingdoms.md](kingdoms.md); these are the
+European Portuguese words, chosen for this pack and not taken from the
+Brazilian one. The voice is fantasy war: the briefings give plain orders in the imperative (Proteja, Conjure, Avance), the maps'
+stories read like a chronicle, and buttons and messages keep the voice of
+Total Annihilation's. Never `você` and never `tu`, but in the bard Neegam's
+song, where a child is spoken to. Must is ter de (tem de sobreviver).
+
+- **Sides:** Aramon, Taros, Veruna, Zhon, Creon and Darien as written, with
+  no article of their own (de Aramon, em Taros); all of one is toda a terra
+  de Veruna. Adjectives and people: aramoniano, tarosiano, verunano, zhoniano, creoniano, in lower case in a sentence. Kandran does
+  not change (origem kandran, Ruínas Kandran).
+- **People** as written. Elsin, Lokken, Emen, Joreth, Dernhest, Buriash and
+  Leimar are he, Kirenna, Thirsha and Ayla she. What Heligrin, Duma Goh and
+  Mirazi Heket are is not known: write no form that shows it (Estátua de
+  Heket, Não deixe Heligrin morrer). Lord and Lordling are both Lorde,
+  Baron Barão, Baroness Baronesa, the Sage o Sábio.
+- **Gods:** Anu, Lihr, Garacaius, Belial as written, Tammuz Tamuz.
+- **Places** as written, with the ordinary word translated: Porto de Narmer,
+  Dedos de Ullin, Coração de Thesh.
+- **Mana:** o mana, masculine, since a mana is a sister in Portugal;
+  Lodestone Pedra de Mana, Divine Lodestone Pedra de Mana Divina, Sacred Stone Pedra Sagrada, sacred site local
+  sagrado, mana site fonte de mana.
+- **Making:** conjurar, conjuração for what mages make; invocar for soldiers
+  and beasts called up; construir where hands build. Intangible Mass Massa
+  intangível. Raising dead: erguer os mortos. Clear is limpar.
+- **Monarch** monarca (o or a, by the person). **Crusades** Cruzadas, Darien
+  Crusades Cruzadas de Darien. The Iron Plague A Praga de Ferro, The Book of
+  Darien O Livro de Darien; a player's Book of is Livro de.
+- **The Boneyards** stays, with os (Sair dos Boneyards); House casa, House
+  Creed Credo da casa, War Room Sala de guerra, Gathering reunião, Order of
+  Honor Ordem da Honra, Council of Terror Conselho do Terror, Territory
+  território, page chamada, chamar. Novice, Seasoned, Expert: Novato,
+  Experiente, Perito.
+- **Creator, host:** anfitrião. A scripted map is com script.
+- **Buildings:** Keep Torreão, Stronghold Fortaleza, Citadel Cidadela,
+  Bastion Bastião, Castle Castelo, Sea Fort Forte Marítimo, Barracks
+  Quartel, Cabal Cabala, Abyss Abismo, Enclave Enclave, Watch Tower Torre de
+  Vigia, Guard Tower Torre de Guarda, Floating Tower Torre Flutuante, Navy
+  Yard Estaleiro Naval, Wall Muralha, Gate Portão.
+- **Mages and priests:** Mago Arqueiro, Mago Construtor, Mago do Fogo, Mago
+  da Mente, Torre dos Magos; Acólito, Sacerdote, Sacerdotisa, Sacerdote
+  Sombrio, Sacerdote das Trevas (Darkest). Dark is Sombrio in a unit's name
+  (Pedreiro Sombrio, Mão Sombria), Black Negro.
+- **Riders:** Horseman Ginete, Knight Cavaleiro, Sky Knight Cavaleiro
+  Celeste, Amazon Knight Cavaleira Amazona, Beast Rider Ginete de Feras.
+- **Beasts and their masters:** beast fera; Tratador de Feras (Handler),
+  Domador de Feras (Tamer), Senhor das Feras (Lord), Ginete de Feras
+  (Rider); Roc Roca, Drake Draco, Wisp Fogo-fátuo, Ghoul Carniçal, Trapdoor
+  Spider Aranha-de-alçapão, Spirit Wolf Lobo Espectral, Orm Orm.
+- **People of the land:** Farmer Agricultor, Field Hand Moço de Lavoura
+  (plural Moços de Lavoura), Peasant Camponês, Serf Servo, Vagrant Vagabundo,
+  Beggar Mendigo. Deer Veado, Buck Gamo. Zombie Zombie.
+- **Weapons:** Lightning Relâmpago, Thunderbolt Raio, Beam Feixe, Blast
+  Rajada, Breath Sopro; Trebuchet Trabuco, Ballista Balista, Crossbow Besta,
+  Arrow Flecha, Bolt Virote.
+- **What a unit leaves:** Cadáver de X for a corpse, Carcaça de X for a
+  beast's carcass, Restos de X for a flame, a stone or a machine.
+  Petrificado and Congelado agree with the unit (Harpia Petrificada).
+- **Things on a map:** Damaged danificado, Destroyed destruído, Ruined em
+  Ruínas, Sacked saqueado, Pillaged and Plundered pilhado, Ransacked
+  revirado. Units and things have their main words in capitals.
+- **A map's size** is `9 x 7, 2-4 jogadores, 32 MB`, in the Crusades followed
+  by `, mapa das Cruzadas de Darien.` and the story. Miles are léguas.
+- **Results:** Kills Abates, Losses Perdas, Score Pontos. A seat's Empty is
+  Vazio, Blocked Bloqueado; the Gate's Open and Closed are Aberto and
+  Fechado. The ready mark is OK.
+- **Portugal's own words:** Fern Fetos (in the plural), Shed Barracão, Fence
+  Vedação, Lamp Candeeiro, Grass Erva, Manor Solar, Toll Portagem, sea cliffs
+  falésias, Bait O Isco, brown castanho, Earthquake Terramoto, Smithy Forja,
+  magick magia negra where it is dark.
+- **Narrow captions:** Unid. for the units' columns, Eq. 1 to Eq. 4, Jogad.:,
+  Tempo texto, Linhas texto, Vol. música, Vol. unidades, Resolução for Screen
+  Size, Negar todos for Reject All, Palavra-passe (opc.).
