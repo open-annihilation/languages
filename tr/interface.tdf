@@ -20356,3 +20356,2398 @@
 	{
 	tr=%d saniye içinde reddedilecek;
 	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	tr=Varsayılanlara dön;
+	}
+
+[More maps…]
+	{
+	tr=Daha fazla harita…;
+	}
+
+[Sound]
+	{
+	tr=Ses;
+	}
+
+[Left-click orders]
+	{
+	tr=Sol tuşla emir;
+	}
+
+[Open Annihilation settings]
+	{
+	tr=Open Annihilation ayarları;
+	}
+
+// The choice between Total Annihilation and Kingdoms, and each game's row in the settings.
+
+[Atlas]
+	{
+	tr=Atlas;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	tr=İki oyun ve onlara eklediğin modlar, haritalar ve diğer ekler.;
+	}
+
+[Choose a game]
+	{
+	tr=Bir oyun seç;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	tr=İki oyunu da oynamak için Total Annihilation'ın bulunduğu klasörü seç.;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	tr=Creon, Demir Veba seferi ve haritaları kullanılabilir.;
+	}
+
+[Demo only]
+	{
+	tr=Yalnızca demo;
+	}
+
+[Exit to the system]
+	{
+	tr=Sisteme çık;
+	}
+
+[Found]
+	{
+	tr=Bulundu;
+	}
+
+[Found at {folder}]
+	{
+	tr=Bulunduğu yer: {folder};
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	tr=Kingdoms kapanır. Total Annihilation ana menüsünde başlar. Her oyun kendi ayarlarını, kayıtlı oyunlarını ve kayıtlarını saklar.;
+	}
+
+[Kingdoms folder]
+	{
+	tr=Kingdoms klasörü;
+	}
+
+[Kingdoms key bindings]
+	{
+	tr=Kingdoms tuş atamaları;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	tr=Emirlerine ve menülerine tuşlarını veren, Kingdoms'ın kendi tuş tablosu.;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	tr=Oyun sırasında kilitli. Oyunu ana menüden değiştir.;
+	}
+
+[MODS]
+	{
+	tr=MODLAR;
+	}
+
+[Mods folder]
+	{
+	tr=Mod klasörü;
+	}
+
+[Not installed]
+	{
+	tr=Kurulu değil;
+	}
+
+[Not set up]
+	{
+	tr=Hazırlanmadı;
+	}
+
+[Off or Basic]
+	{
+	tr=Kapalı veya Temel;
+	}
+
+[Play Total Annihilation]
+	{
+	tr=Total Annihilation oyna;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	tr=Total Annihilation: Kingdoms oyna;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	tr=Total Annihilation'ın başka bir kopyasıyla oyna.;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	tr=Oyunun başka bir kopyasıyla oyna. Kingdoms seçtiğin klasörden yeniden başlar.;
+	}
+
+[Play the Demo]
+	{
+	tr=Demoyu oyna;
+	}
+
+[Play this game]
+	{
+	tr=Bu oyunu oyna;
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	tr=Kurulu oyun klasörünü göster veya demoyu oyna.;
+	}
+
+[Record network games]
+	{
+	tr=Ağ oyunlarını kaydet;
+	}
+
+[Recordings]
+	{
+	tr=Kayıtlar;
+	}
+
+[Set up…]
+	{
+	tr=Hazırla…;
+	}
+
+[Speech]
+	{
+	tr=Seslendirme;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	tr=Oyunu istediğin zaman Kitaplık'ta Oyunlar bölümünden değiştirebilirsin.;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	tr=Total Annihilation: Kingdoms oyununa geçilsin mi?;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	tr=Total Annihilation oyununa geçilsin mi?;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	tr=Bu TA: Kingdoms klasöründe Demir Veba kurulu değil. Creon, Demir Veba seferi ve haritaları kullanılamaz ve Creon'a izin veren oyunlara katılınamaz.;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	tr=Bu klasördeki Kingdoms modları, Kurallar satırının seçenekleridir.;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	tr=Oyunun Darien'i, krallıklarını ve yerlerini anlatan kendi sayfaları.;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	tr=Oyunun kendi kuralları, 4.0BB nasıl oynatıyorsa öyle.;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	tr=Sendeki oyun kopyasının konuştuğu dil.;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	tr=Sendeki oyun kopyasının konuştuğu dil. Eksikleri İngilizcedir.;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	tr=Bu başlatmada oyunun hangi klasörden oynanacağı bildirildi. Başka birini seçmek için Open Annihilation'ı kendi simgesinden başlat.;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	tr=Hazırlamak için ana menüye git ve Ayarlar'da oyunun klasörünü seç.;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	tr=Hazırlamak için Open Annihilation'ı kendi simgesinden başlat ve oyunun klasörünü burada seç.;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	tr=Total Annihilation kapanır. Total Annihilation: Kingdoms ana menüsünde başlar. Her oyun kendi ayarlarını, kayıtlı oyunlarını ve kayıtlarını saklar.;
+	}
+
+[Total Annihilation folder]
+	{
+	tr=Total Annihilation klasörü;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	tr=Kayıt yerlerini ve aynaları Total Annihilation'ın Kitaplığı ekler. İki oyun da aynılarını kullanır.;
+	}
+
+[You already have this version or a later one.]
+	{
+	tr=Bu sürüm veya daha yenisi sende zaten var.;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	tr={name} ile oynuyorsun. Önce Kapat ile kapat, sonra güncelle.;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	tr=Sende başka bir yerden gelen bir kopya var. Onu kaldır, sonra yeniden dene.;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	tr=Yeniden izleyebilmen için kaydedilen ağ oyunların.;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	tr=v4.0BB · GOG 30BB, esas alınan yapı;
+	}
+
+// The first start: the games, where their files come from, and the demo.
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	tr=İlk kez bir şey indirdiğinde oluşan rastgele bir sayı. İndirme yaptığın her siteye ayrı bir sayı verilir ve bu sayı yalnızca o siteden indirirken gönderilir. Ayarlar'dan kapatırsan OA sayıyı unutur ve o siteden indirmeler durur.;
+	}
+
+[Add another…]
+	{
+	tr=Bir tane daha ekle…;
+	}
+
+[Application]
+	{
+	tr=Uygulama;
+	}
+
+[Checking the files… {percent}%]
+	{
+	tr=Dosyalar denetleniyor… {percent}%;
+	}
+
+[Choose Your Games]
+	{
+	tr=Oyunlarını seç;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	tr=Kopyalamak için diski, kurulum programını veya klasörü seç.;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	tr=Oyunun kurulu olduğu klasörü seç.;
+	}
+
+[Choose where to copy from…]
+	{
+	tr=Kopyalanacak yeri seç…;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	tr=Kopyalar Belgeler › Open Annihilation içine gider · toplam {size};
+	}
+
+[Copy from a disc or installer]
+	{
+	tr=Diskten veya kurulum programından kopyala;
+	}
+
+[Copy the games]
+	{
+	tr=Oyunları kopyala;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	tr=Total Annihilation: Kingdoms kopyalanıyor;
+	}
+
+[Copying {name}]
+	{
+	tr={name} kopyalanıyor;
+	}
+
+[Demo installer]
+	{
+	tr=Demo kurulum programı;
+	}
+
+[Disk image]
+	{
+	tr=Disk görüntüsü;
+	}
+
+[Downloads and updates]
+	{
+	tr=İndirmeler ve güncellemeler;
+	}
+
+[Every file was checked.]
+	{
+	tr=Her dosya denetlendi.;
+	}
+
+[Folder]
+	{
+	tr=Klasör;
+	}
+
+[GOG installer]
+	{
+	tr=GOG kurulum programı;
+	}
+
+[Game {n} of {count}]
+	{
+	tr=Oyun {n} / {count};
+	}
+
+[Installer]
+	{
+	tr=Kurulum programı;
+	}
+
+[Library › Games can set it up later.]
+	{
+	tr=Kitaplık › Oyunlar onu sonra hazırlayabilir.;
+	}
+
+[Locate…]
+	{
+	tr=Bul…;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	tr=OA güncellemeleri kendi denetler ve Core Prime üzerinden indirme yapabilirsin.;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	tr=OA güncellemeleri başlarken ve Kitaplık açılınca denetler.;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	tr=OA güncellemeleri denetlemez ve Core Prime indirmeleri kapalıdır. Onları Ayarlar'dan açabilirsin.;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	tr=Open Annihilation, kopyasını hazırlamak için modsuz temiz bir Kingdoms kurulumu ister. Hiçbir şey kopyalanmadı. Kopyalanacak başka bir yer seç.;
+	}
+
+[Opening {place}…]
+	{
+	tr={place} açılıyor…;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	tr=Diğer diller Core Prime üzerinden indirilir.;
+	}
+
+[Play the demo]
+	{
+	tr=Demoyu oyna;
+	}
+
+[Plays from {folder}]
+	{
+	tr=Oynatıldığı klasör: {folder};
+	}
+
+[Press Locate… to find {game}.]
+	{
+	tr={game} oyununu bulmak için Bul… düğmesine bas.;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	tr={game} demosunu almak için Demoyu oyna düğmesine bas.;
+	}
+
+[Press {button} to find {game}.]
+	{
+	tr={game} oyununu bulmak için {button} düğmesine bas.;
+	}
+
+[Reading the list of languages…]
+	{
+	tr=Dil listesi okunuyor…;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	tr=Bazı dosyaları Kingdoms 4.0 ve Demir Veba'daki boyutta değil. Bir mod veya başka bir program onları değiştirmiş olabilir.;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	tr=Oyunlar arasında buradan geç. Mod, harita paketi ve dil al, güncelle ve aralarında geç. Sayı, oyununla birlikte kopyalanan genişlemeler dışında kaç paket eklediğini gösterir.;
+	}
+
+[The copy is starting.]
+	{
+	tr=Kopyalama başlıyor.;
+	}
+
+[The demo is ready to play.]
+	{
+	tr=Demo oynamaya hazır.;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	tr=İlk indirme rastgele bir kurulum kimliği oluşturur. Sonraki bir adım bunu açıklar.;
+	}
+
+[Tick a game to go on.]
+	{
+	tr=Devam etmek için bir oyun işaretle.;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	tr=Hazırlanacak her oyunu işaretle. Dışarıda bırakılan bir oyun sonra eklenebilir.;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	tr=Belgeler › Open Annihilation › Kingdoms içine;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	tr=Belgeler › Open Annihilation içindeki Games and Expansions klasörüne;
+	}
+
+[Total Annihilation is ready]
+	{
+	tr=Total Annihilation hazır;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	tr=Total Annihilation: Kingdoms hazır;
+	}
+
+[Wait for the check of the copy.]
+	{
+	tr=Kopyanın denetlenmesini bekle.;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	tr={game} demosunun inmesini bekle.;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	tr=Dilin inmesini bekle veya indirmeyi iptal et.;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	tr=Kingdoms kopyan değişti;
+	}
+
+[{game} is next.]
+	{
+	tr=Sırada {game} var.;
+	}
+
+[{size} copied]
+	{
+	tr={size} kopyalandı;
+	}
+
+// A game's files: the choice of a folder or an installer, the copy, and what stopped it.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	tr=Tam bir kopya yaklaşık 1 GB yer kaplar. Filmler isteğe bağlıdır.;
+	}
+
+[Add your TA: Kingdoms files]
+	{
+	tr=TA: Kingdoms dosyalarını ekle;
+	}
+
+[Atlas of Darien]
+	{
+	tr=Darien Atlası;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	tr=GOG'un Mac disk görüntüsünü veya uygulamasını ya da demonun kurulum programını seç.;
+	}
+
+[Choose a game folder]
+	{
+	tr=Bir oyun klasörü seç;
+	}
+
+[Choose an installer]
+	{
+	tr=Bir kurulum programı seç;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	tr=data.hpi bulunan Kingdoms klasörünü seç: {places}.;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	tr=data.hpi bulunan Kingdoms klasörünü seç.;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	tr=Oyun klasörünü Open Annihilation klasörünün içine kopyala ve adını Kingdoms yap. Kopyalamanın bitmesini bekle.;
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	tr={size} kopyalanıyor. Kopyalama bitene kadar Open Annihilation'ı açık tut.;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	tr=Core Prime'a ulaşılamadı. Bir klasör veya kurulum programı seç ya da sonra yeniden dene.;
+	}
+
+[Demo downloads are off.]
+	{
+	tr=Demo indirmeleri kapalı.;
+	}
+
+[Download demo]
+	{
+	tr=Demoyu indir;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	tr={demo} oyununu Core Prime üzerinden indir ({size}).;
+	}
+
+[Downloading the demo]
+	{
+	tr=Demo indiriliyor;
+	}
+
+[Enter this code on the verification page.]
+	{
+	tr=Bu kodu doğrulama sayfasına yaz.;
+	}
+
+[Extra maps]
+	{
+	tr=Ek haritalar;
+	}
+
+[Game folder found]
+	{
+	tr=Oyun klasörü bulundu;
+	}
+
+[Iron Plague]
+	{
+	tr=Demir Veba;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	tr=Kingdoms kurulum programları henüz açılamıyor. Onun yerine kurulu bir oyun klasörü seç.;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	tr=Open Annihilation oyunu kopyalamadan kurulu klasöründen oynatır.;
+	}
+
+[TA: Kingdoms]
+	{
+	tr=TA: Kingdoms;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	tr=Boneyards ve Darien Haçlı Seferleri;
+	}
+
+[The demo download could not start.]
+	{
+	tr=Demo indirmesi başlatılamadı.;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	tr=data.hpi bulunan klasör: {places}.;
+	}
+
+[The game files are checked at every start.]
+	{
+	tr=Oyun dosyaları her başlangıçta denetlenir.;
+	}
+
+[Tilesets from the developer]
+	{
+	tr=Geliştiricinin karo takımları;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	tr=Total Annihilation ve TA: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	tr=Total Annihilation: Kingdoms;
+	}
+
+[Unavailable]
+	{
+	tr=Kullanılamıyor;
+	}
+
+[Units from the developer]
+	{
+	tr=Geliştiricinin birimleri;
+	}
+
+[Unpacking the demo…]
+	{
+	tr=Demo açılıyor…;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	tr=Şimdilik kurulu bir Kingdoms klasörü kullan.;
+	}
+
+[extra maps]
+	{
+	tr=ek haritalar;
+	}
+
+[the Atlas of Darien]
+	{
+	tr=Darien Atlası;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	tr=Boneyards ve Darien Haçlı Seferleri;
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	tr={steps}, adı Kingdoms.;
+	}
+
+// Notices: the games and their files, recordings, and entering the Boneyards of Kingdoms.
+
+[Cannot use this folder]
+	{
+	tr=Bu klasör kullanılamaz;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	tr=Denetlendi. OA'nın kopyaladığı her dosya doğru.;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	tr=Denetlendi. Bazı dosyalar farklı. Onları yeniden kopyala.;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	tr=Kingdoms dosyaları denetleniyor…;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	tr=Daha yeni bir Open Annihilation aranıyor…;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	tr=İçinde okunabilir bir data.hpi olan bir Kingdoms kurulumu seç.;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	tr=Oynanabilir bir Total Annihilation kurulumu seç.;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	tr=GOG'un Kingdoms uygulamasını veya disk görüntüsünü seç.;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	tr=Kingdoms klasörünü seç;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	tr=Total Annihilation klasörünü seç;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	tr=Kingdoms klasörünü veya kurulum programını seç;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	tr=Total Annihilation klasörünü veya kurulum programını seç;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	tr=Kingdoms'ın veya kurulum programının bulunduğu klasörü seç;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	tr=Total Annihilation'ın veya kurulum programının bulunduğu klasörü seç;
+	}
+
+[Could not save {name}]
+	{
+	tr={name} kaydedilemedi;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	tr=Geliştirici kipi bu savaşın kurallarını değiştirir. Ayarlar › Geliştirici bölümünde geliştirici kipini kapat.;
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	tr=Unicode çok oyunculu sohbetini aç;
+	}
+
+[Enable developer mode]
+	{
+	tr=Geliştirici kipini aç;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	tr=Boneyards alınıyor… {percent}%;
+	}
+
+[File type registration]
+	{
+	tr=Dosya türü kaydı;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	tr=Tam 3D bu ekran kartında modelleri yerleştiremedi, bu yüzden görünüm çevrildiğinde onları artık işlemci yerleştiriyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	tr=Tam 3D çevrilmiş görünüm için bu ekran kartını kullanamadı, bu yüzden görünüm çevrilemiyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	tr={map} haritasında oynamak için {pack} harita paketini kur.;
+	}
+
+[Installed · not checked]
+	{
+	tr=Kuruldu · denetlenmedi;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	tr=Kingdoms için okunabilir bir data.hpi gerekir.;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	tr=Total Annihilation: Kingdoms oyun dosyalarını bul;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	tr=OA'nın denetlenecek kendi kopyası yok. Oyun kendi klasöründen oynanıyor.;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	tr=Oynatma duracak. Kayıt saklanacak.;
+	}
+
+[Quit Open Annihilation?]
+	{
+	tr=Open Annihilation'dan çıkılsın mı?;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	tr=Onarımı bitirmek için oyunu yeniden başlat.;
+	}
+
+[Starting {game}…]
+	{
+	tr={game} başlatılıyor…;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	tr=Modunu kapat. Harekat odası yalnızca Kingdoms ve Demir Veba ile savaş başlatır ve sonucunu bildirir.;
+	}
+
+[THE GAMES]
+	{
+	tr=OYUNLAR;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	tr=Boneyards içinde Kingdoms modsuz oynanır. {mod} kapatılıp Boneyards'a girilsin mi?;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	tr=Kingdoms klasöründe zaten bir oyun var.;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	tr=Harekat odası oyun dosyalarını ve kuralları denetleyemedi.;
+	}
+
+[The copy could not be read]
+	{
+	tr=Kopya okunamadı;
+	}
+
+[The copy could not be stored]
+	{
+	tr=Kopya saklanamadı;
+	}
+
+[The copy could not be written]
+	{
+	tr=Kopya yazılamadı;
+	}
+
+[The disk filled while the game was copied]
+	{
+	tr=Oyun kopyalanırken disk doldu;
+	}
+
+[The disk image could not be read]
+	{
+	tr=Disk görüntüsü okunamadı;
+	}
+
+[The file could not be found]
+	{
+	tr=Dosya bulunamadı;
+	}
+
+[The file could not be read]
+	{
+	tr=Dosya okunamadı;
+	}
+
+[The file could not be read.]
+	{
+	tr=Dosya okunamadı.;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	tr=Oyun buradan kopyalanamaz:;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	tr=Oyun Open Annihilation'a kopyalanamadı.;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	tr=Oyun Open Annihilation'a kopyalanamadı: {problem}.;
+	}
+
+[The game module could not be read.]
+	{
+	tr=Oyun modülü okunamadı.;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	tr=Oyunun klasörü veya diski ya da GOG'un Kingdoms uygulaması, disk görüntüsü veya kurulum programı.;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	tr=Oyunun klasörü veya diski ya da Commander Pack kurulum programı.;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	tr=Gelen oyun klasörü boşaltılamadı.;
+	}
+
+[The incoming game folder is a link.]
+	{
+	tr=Gelen oyun klasörü bir bağlantı.;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	tr=Diğer oyuncu özgün oyunla oynuyor, özgün oyun harita paketlerini oynatamaz. Başka bir harita seç.;
+	}
+
+[The package could not be installed.]
+	{
+	tr=Paket kurulamadı.;
+	}
+
+[The recording is incomplete.]
+	{
+	tr=Kayıt eksik.;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	tr=Oyunu Open Annihilation'a kopyalamak için yeterli boş yer yok. Yer aç ve oyunu yeniden başlat.;
+	}
+
+[This disk image does not contain the game files]
+	{
+	tr=Bu disk görüntüsünde oyun dosyaları yok;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	tr=Bu dosya eski Mac'ler için olan disk görüntüsü değil;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	tr=Bu klasörde bir Kingdoms kurulumu yok.;
+	}
+
+[This installer could not be read.]
+	{
+	tr=Bu kurulum programı okunamadı.;
+	}
+
+[This installer is not recognised.]
+	{
+	tr=Bu kurulum programı tanınmıyor.;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	tr=Bu, Kingdoms'ın tanınan GOG sürümü değil.;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	tr=Bu kayıtlı oyun {saved} için, bu oyun ise {now}, bu yüzden yüklenemez.;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	tr=Harekat odasında oynamak için Gelişmiş modu kapat.;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	tr=Görünümü çevirmek için bu makinede olmayan bir grafik desteği gerekir.;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	tr=Ek haritaları kopyalamak için şunu kullan: Ayarlar > Oyun içeriği > Yeniden kopyala...;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	tr=Ağ savaşından ayrılacak ve ordunun denetimini kaybedeceksin.;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	tr=Bu görevdeki kaydedilmemiş ilerlemen kaybolacak.;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	tr=Bu çatışmadaki kaydedilmemiş ilerlemen kaybolacak.;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	tr=Oyun dosyaların Kingdoms dosyalarından farklı, bu yüzden bu savaş başlayamaz. Savaştan çık ve dosyaları Ayarlar'da onar.;
+	}
+
+[a bundle could not be found]
+	{
+	tr=bir paket bulunamadı;
+	}
+
+[a copied file could not be stored]
+	{
+	tr=kopyalanan bir dosya saklanamadı;
+	}
+
+[a file could not be copied]
+	{
+	tr=bir dosya kopyalanamadı;
+	}
+
+[a file name cannot be stored]
+	{
+	tr=bir dosya adı saklanamıyor;
+	}
+
+[the copied file could not be read]
+	{
+	tr=kopyalanan dosya okunamadı;
+	}
+
+[the copied file's time could not be set]
+	{
+	tr=kopyalanan dosyanın zamanı ayarlanamadı;
+	}
+
+[the copy could not be read]
+	{
+	tr=kopya okunamadı;
+	}
+
+[the copy could not be stored]
+	{
+	tr=kopya saklanamadı;
+	}
+
+[the copy could not be written]
+	{
+	tr=kopya yazılamadı;
+	}
+
+[the disk filled while the game was copied]
+	{
+	tr=oyun kopyalanırken disk doldu;
+	}
+
+[the file could not be found]
+	{
+	tr=dosya bulunamadı;
+	}
+
+[the file could not be read]
+	{
+	tr=dosya okunamadı;
+	}
+
+[the file is not a known installer]
+	{
+	tr=dosya bilinen bir kurulum programı değil;
+	}
+
+[the folder could not be created]
+	{
+	tr=klasör oluşturulamadı;
+	}
+
+[the folder could not be read]
+	{
+	tr=klasör okunamadı;
+	}
+
+[the folder holds a link]
+	{
+	tr=klasörde bir bağlantı var;
+	}
+
+[the folder holds more files than an installation]
+	{
+	tr=klasörde bir kurulumdakinden fazla dosya var;
+	}
+
+[the folder is far larger than an installation]
+	{
+	tr=klasör bir kurulumdan çok daha büyük;
+	}
+
+[the installer could not be read]
+	{
+	tr=kurulum programı okunamadı;
+	}
+
+[the record could not be read]
+	{
+	tr=kayıt okunamadı;
+	}
+
+[the record could not be updated]
+	{
+	tr=kayıt güncellenemedi;
+	}
+
+[the record could not be written]
+	{
+	tr=kayıt yazılamadı;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	tr=bu dosya tanınan macOS kurulum programı değil;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	tr={folder} içindeki {file} Kingdoms dosyasıyla eşleşmiyor, bu yüzden Boneyards'a girilemez. Girmek için oyunu kendi kurulumundan veya CD'nden yeniden kopyala.;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	tr={folder} içindeki {file} Kingdoms dosyasıyla eşleşmiyor. Boneyards yalnızca Open Annihilation'ın kendi oyun kopyasıyla oynanır: girmek için onu kendi kurulumundan veya CD'nden kopyala.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	tr={folder} içindeki {file} Kingdoms dosyalarından biri değil, bu yüzden Boneyards'a girilemez. Girmek için onu kaldır.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	tr={folder} içindeki {file} Kingdoms dosyalarından biri değil. Boneyards yalnızca Open Annihilation'ın kendi oyun kopyasıyla oynanır: girmek için onu kendi kurulumundan veya CD'nden kopyala.;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	tr={folder} içindeki {file} Kingdoms'ın kendi dosyalarından biri değil. Harekat odasından ayrıl ve Ayarlar › Oyun içeriği bölümünde onar.;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	tr={player} oyun dosyaları Kingdoms dosyalarından farklı. Bu savaş başlamadan önce onarılmaları gerekir.;
+	}
+
+// Settings: Graphics, the interface, sound, downloads, registries, and the battles' limits.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	tr=Kilitlenen bir tuş anahtar gibi çalışır: bir kez basınca açılır, yeniden basınca kapanır. Hangilerinin açık olduğunu savaşta bir etiket gösterir.;
+	}
+
+[A zoomed-out view looks smooth.]
+	{
+	tr=Uzaklaştırılmış görüntü yumuşak görünür.;
+	}
+
+[Add mirror]
+	{
+	tr=Ayna ekle;
+	}
+
+[Add registry]
+	{
+	tr=Kayıt yeri ekle;
+	}
+
+[Address]
+	{
+	tr=Adres;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	tr=Uçakların gölgeleri daha yumuşaktır ve hiçbir birimin veya ağacın üstünü örtmez. Tam 3D gerekir.;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	tr=Yeni indirmelerden önce {registry} bunun otomatik bir program olmadığını denetlemek istiyor. Başka bir cihazda {address} adresine git ve şunu yaz:;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	tr=Yeni indirmelerden önce {registry} bunun otomatik bir program olmadığını denetlemek istiyor. Denetimi bu bilgisayarda aç veya herhangi bir cihazda {address} adresine git ve şunu yaz:;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	tr=Yakınlaştırma sonrası aşılınca birimler oyuncularının renginde noktalar olarak görünür.;
+	}
+
+[Check]
+	{
+	tr=Denetle;
+	}
+
+[Check that you're a person]
+	{
+	tr=İnsan olduğunu doğrula;
+	}
+
+[Check the files]
+	{
+	tr=Dosyaları denetle;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	tr=Oyunun yazıları için daha net harfler. Her dili gösterebilirler.;
+	}
+
+[Copy the files]
+	{
+	tr=Dosyaları kopyala;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	tr=Normal boyuttan daha uzakta noktalar. Daha yakında birimler model olarak çizilir.;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	tr=Normal boyutun iki katından daha uzakta noktalar. Daha yakında birimler model olarak çizilir.;
+	}
+
+[Every player in a game has the same.]
+	{
+	tr=Bir oyundaki her oyuncuda aynıdır.;
+	}
+
+[Fog of war]
+	{
+	tr=Savaş sisi;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	tr=Tam 3D kullanımda: modelleri işlemci yerleştirir.;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	tr=Tam 3D kullanımda: görünüm burada çevrilemez.;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	tr=Tam 3D: savaş alanını ekran kartı çizer.;
+	}
+
+[GRAPHICS PACKS]
+	{
+	tr=GRAFİK PAKETLERİ;
+	}
+
+[Game folder]
+	{
+	tr=Oyun klasörü;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	tr=GPU 2D kullanımda. Uzaklaştırınca daha pürüzlü görünür.;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	tr=GPU 2D büyük bir pencerede daha düzgün görünür.;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	tr=GPU 2D: görüntüyü ekran kartı ölçekler.;
+	}
+
+[Hardware cursor]
+	{
+	tr=Donanım imleci;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	tr=Yeni enkazların ne kadar parlak kor saçtığı. 100% normal, 200% en fazlasıdır.;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	tr=Nanotorna püskürtüsünün inşa ederken ne kadar parladığı. 100% normal, 200% en fazlasıdır.;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	tr=Gemilerin suya ne kadar net yansıdığı. 100% normal, 200% en fazlasıdır.;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	tr=Sıcak havanın görüntüyü ne kadar titrettiği. 100% normal, 200% en fazlasıdır.;
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	tr=Basılı bir kamera, hız veya sayfa tuşunun ne kadar hızlı yinelendiği.;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	tr=Bir kamera, hız veya sayfa tuşunun yinelenmeden önce ne kadar basılı tutulacağı.;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	tr=Kıyıya vuran köpüğün ne kadar güçlü olduğu. 100% normal, 200% en fazlasıdır.;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	tr=Atışların yeri kendi renkleriyle ne kadar güçlü aydınlattığı. 100% normal, 200% en fazlasıdır.;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	tr=Dalga ve dalgacıkların suyu ne kadar güçlü oynattığı. 100% normal, 200% en fazlasıdır.;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	tr=Suyun, altındakileri ne kadar güçlü renklendirip aydınlattığı. 100% normal, 200% en fazlasıdır.;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	tr=Simgeler henüz seçilemiyor.;
+	}
+
+[KB]
+	{
+	tr=KB;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	tr=Eski 3D artık Tam 3D oldu ve Eski 3D'nin çizdiği her şeyi çizer. OA ayarlarında Grafikler bölümünde başka bir oluşturucu seçebilirsin.;
+	}
+
+[Made at your first download.]
+	{
+	tr=İlk indirmende oluşur.;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	tr=Menüler ve paneller her pencere boyutunda düzgün görünür.;
+	}
+
+[More languages]
+	{
+	tr=Daha fazla dil;
+	}
+
+[Needs Full 3D]
+	{
+	tr=Tam 3D gerekir;
+	}
+
+[Needs Move overlays]
+	{
+	tr=Kaplamaları taşı gerekir;
+	}
+
+[Needs update checks]
+	{
+	tr=Güncelleme denetimi gerekir;
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	tr=OA ekibi incelemedi. Yalnızca güvendiğin kayıt yerlerini ekle. OA indirdiği her paketi denetler.;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	tr=OA daha yeni bir Open Annihilation aramaz.;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	tr=OA daha yeni bir Open Annihilation'ı yalnızca Şimdi denetle düğmesine basınca arar.;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	tr=OA dosyaları bulundukları yerden oynatır ve değiştirmez.;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	tr=OA ekranları net, modern bir yazı tipiyle.;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	tr=OA ekranları oyunun kendi biteşlem yazı tipleriyle. Onlarda bulunmayan bu dilin harfleri modern yazı tipiyle kalır.;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	tr=Bu bilgisayarda Yazılım ile aynı görünür.;
+	}
+
+[Open the Library…]
+	{
+	tr=Kitaplığı aç…;
+	}
+
+[Open the check]
+	{
+	tr=Denetimi aç;
+	}
+
+[Packages]
+	{
+	tr=Paketler;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	tr=Paneller ve yakınlaştırılmış görüntü düzgün görünür.;
+	}
+
+[Play music]
+	{
+	tr=Müzik çal;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	tr=Ekranda kayan haber satırını sesli okur. Aynı şeyleri tekrar tekrar söyler.;
+	}
+
+[SET BY THE GAME]
+	{
+	tr=OYUN BELİRLEDİ;
+	}
+
+[SET BY THE MOD]
+	{
+	tr=MOD BELİRLEDİ;
+	}
+
+[SOUND]
+	{
+	tr=SES;
+	}
+
+[Select Commander at Start]
+	{
+	tr=Başlangıçta Komutanı seç;
+	}
+
+[Self-Destruct Countdown]
+	{
+	tr=Kendini yok etme geri sayımı;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	tr=Yalnız etkinler ({active}/{total});
+	}
+
+[Show the files]
+	{
+	tr=Dosyaları göster;
+	}
+
+[Sides at most]
+	{
+	tr=En çok taraf;
+	}
+
+[Sound effects]
+	{
+	tr=Ses efektleri;
+	}
+
+[Takes effect when you press OK.]
+	{
+	tr=OK basılınca geçerli olur.;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	tr=Oyunun kendi yazısı ve birim adları, veride o dilde bulunanlar. Resimlerindeki sözcüklerin çoğu İngilizce kalır.;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	tr=Tuş listesi, sohbet satırı ve kilitli tuşların etiketleri koyduğun yerde durur.;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	tr=Görüntü düzgün, uzaklaştırınca yumuşak görünür.;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	tr=Sistem oyunun imlecini kendi işaretçisi olarak, özgün boyutunda çizer. Kapalıyken onu oyun çizer.;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	tr=Bu, OA'nın kendi kopyası. Kurulum kullanılmaz ve değişmez.;
+	}
+
+[This lasts until you close the game.]
+	{
+	tr=Bu, sen oyunu kapatana kadar sürer.;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	tr=Görünümü, oyundaki resimlerin çizildiği açıların ötesine çevir ve eğ.;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	tr=Emirleri sağ tıkla vermek için kapat.;
+	}
+
+[Unit Set]
+	{
+	tr=Birim seti;
+	}
+
+[Unit speech]
+	{
+	tr=Birim konuşmaları;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	tr=Uzaktaki birimler tam çizilir. Açıkken daha yalın çizilir ve büyük Gelişmiş mod savaşları daha hızlı çalışır.;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	tr=Uzaktaki birimler daha yalın çizilir, böylece büyük Gelişmiş mod savaşları daha hızlı çalışır. Biraz farklı görünürler.;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	tr=İmzasız · yalnızca Geliştirici kipinde kabul edilir;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	tr=Başlattığın veya kurduğun oyunlarda oyuncu başına en çok 10,000 birim ve özgün oyunun izin verdiğinden daha büyük savaşlar. Sonraki oyundan geçerli olur.;
+	}
+
+[Version {version}]
+	{
+	tr=Sürüm {version};
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	tr=Denetim bekleniyor. Burası kendiliğinden yenilenir.;
+	}
+
+[Weapon types at most]
+	{
+	tr=En çok silah türü;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	tr=3D'de çalışır: ekran kartı kenarlar pürüzsüz olsun diye görünümü daha ince çizer.;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	tr=Bu açıkken modda yaptığın kendi değişikliklerin geçerli olur.;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	tr=3D oluşturucuyla normal boyutun 1/6 kadarına, onsuz 1/2 kadarına uzaklaştırır.;
+	}
+
+// The Library, the mutator picker, the key editor, and sharing a recording.
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	tr=Core Prime henüz Kingdoms tekrarları sunmuyor.;
+	}
+
+[Core Prime is unavailable.]
+	{
+	tr=Core Prime şu anda kullanılamıyor.;
+	}
+
+[Could not read the side definitions.]
+	{
+	tr=Taraf tanımları okunamadı.;
+	}
+
+[Could not save the demo.]
+	{
+	tr=Demo kaydedilemedi.;
+	}
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	tr={name} {version} başlatılamadı. Koltuk: {n}.;
+	}
+
+[Couldn't reach]
+	{
+	tr=Ulaşılamadı;
+	}
+
+[Demo download failed. Try again.]
+	{
+	tr=Demo indirilemedi. Yeniden dene.;
+	}
+
+[Demo file failed verification.]
+	{
+	tr=Demo dosyası doğrulanamadı.;
+	}
+
+[Double-click: {role}]
+	{
+	tr=Çift tık: {role};
+	}
+
+[Download cancelled.]
+	{
+	tr=İndirme iptal edildi.;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	tr=Paylaştığını herkes izleyebilir ve indirebilir. Sohbet, yalnızca müttefiklere yazılanlar da dahil, kayıtta kalır. İzleyiciler ve savaştan önce ayrılanlar da dahil odadaki herkesin adı görünür. Core Prime özel bağlantı iletilerini, ağ adreslerini, oda parolasını ve bastığın tuşları çıkarır.;
+	}
+
+[Everything is up to date.]
+	{
+	tr=Her şey güncel.;
+	}
+
+[F]
+	{
+	tr=F;
+	}
+
+[Files not found]
+	{
+	tr=Dosyalar bulunamadı;
+	}
+
+[Hold: {role}]
+	{
+	tr=Basılı tut: {role};
+	}
+
+[Installed with the game, and always on.]
+	{
+	tr=Oyunla birlikte kurulur ve her zaman açıktır.;
+	}
+
+[Keep both]
+	{
+	tr=İkisini de tut;
+	}
+
+[Megamap and whiteboard]
+	{
+	tr=Mega harita ve beyaz tahta;
+	}
+
+[Menus and game text.]
+	{
+	tr=Menüler ve oyun yazıları.;
+	}
+
+[Needs {names} · not installed]
+	{
+	tr={names} gerekli · kurulu değil;
+	}
+
+[Never refreshed]
+	{
+	tr=Hiç yenilenmedi;
+	}
+
+[No expansion is installed.]
+	{
+	tr=Kurulu genişleme yok.;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	tr=Bu oyun için kurulu veya sunulan grafik paketi yok.;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	tr=Bu oyun için kurulu veya sunulan mutatör yok.;
+	}
+
+[Not enough space for the demo.]
+	{
+	tr=Demo için yeterli yer yok.;
+	}
+
+[Not installed · version {version}]
+	{
+	tr=Kurulu değil · sürüm {version};
+	}
+
+[OA couldn't reach the registries.]
+	{
+	tr=OA kayıt yerlerine ulaşamadı.;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	tr=OA ulaşamadı: {names}.;
+	}
+
+[On the megamap]
+	{
+	tr=Mega haritada;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	tr=Open Annihilation'ın kendi bilgisayar oyuncusu. Özgün oyununki gibi oynar.;
+	}
+
+[Refreshed {age}]
+	{
+	tr={age} yenilendi;
+	}
+
+[Rolling back]
+	{
+	tr=Geri alınıyor;
+	}
+
+[Search graphics packs]
+	{
+	tr=Grafik paketi ara;
+	}
+
+[Select attackers]
+	{
+	tr=Saldıran birimleri seç;
+	}
+
+[Select ballistic units]
+	{
+	tr=Balistik birimleri seç;
+	}
+
+[Select boats]
+	{
+	tr=Tekneleri seç;
+	}
+
+[Select builder units]
+	{
+	tr=İnşaatçı birimleri seç;
+	}
+
+[Select factory units]
+	{
+	tr=Fabrika birimlerini seç;
+	}
+
+[Select flying units]
+	{
+	tr=Uçan birimleri seç;
+	}
+
+[Select magic units]
+	{
+	tr=Büyülü birimleri seç;
+	}
+
+[Select melee units]
+	{
+	tr=Yakın dövüş birimlerini seç;
+	}
+
+[Select monarch]
+	{
+	tr=Hükümdarı seç;
+	}
+
+[Select naval units]
+	{
+	tr=Deniz birimlerini seç;
+	}
+
+[Select troops]
+	{
+	tr=Askerleri seç;
+	}
+
+[Sharing cancelled.]
+	{
+	tr=Paylaşım iptal edildi.;
+	}
+
+[Sign-in cancelled.]
+	{
+	tr=Oturum açma iptal edildi.;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	tr=Core Prime oturumu açıldı: {handle}.;
+	}
+
+[Signed out of Core Prime.]
+	{
+	tr=Core Prime oturumu kapatıldı.;
+	}
+
+[Special weapon]
+	{
+	tr=Özel silah;
+	}
+
+[Switch games from the main menu.]
+	{
+	tr=Oyunu ana menüden değiştir.;
+	}
+
+[The command line chose this run's game.]
+	{
+	tr=Bu çalıştırmanın oyununu komut satırı seçti.;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	tr=Şimdiki oyun kapanacak ve {demo} başlayacak.;
+	}
+
+[The demo is unavailable.]
+	{
+	tr=Demo kullanılamıyor.;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	tr=Mutatör veya gerektirdiği bir öğe okunamadı.;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	tr=Seçili birimler özel silahlarına geçer;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	tr=Bu kayıt henüz paylaşılamaz. Core Prime sürümünü tanımıyor.;
+	}
+
+[Total Annihilation Demo]
+	{
+	tr=Total Annihilation demosu;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	tr=Total Annihilation: Kingdoms demosu;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	tr=Total Annihilation: Kingdoms demosu;
+	}
+
+[Uninstalling]
+	{
+	tr=Kaldırılıyor;
+	}
+
+[Units already in the game]
+	{
+	tr=Oyunda zaten olan birimler;
+	}
+
+[Verification expired. Try again.]
+	{
+	tr=Doğrulamanın süresi doldu. Yeniden dene.;
+	}
+
+[by the developer]
+	{
+	tr=geliştiriciden;
+	}
+
+[select all of that type]
+	{
+	tr=o türden hepsini seç;
+	}
+
+[the developer]
+	{
+	tr=geliştirici;
+	}
+
+[{count} graphics pack]
+	{
+	tr={count} grafik paketi;
+	}
+
+[{count} graphics packs]
+	{
+	tr={count} grafik paketi;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	tr=Oyunun kendi tuş tablosunda {name}, {chord} tuşunu kaybeder.;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	tr={name} yalnızca bir fare düğmesi alır.;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	tr={name} yalnızca tekerlek hareketi alır.;
+	}
+
+// Installing a graphics pack or a shader from its file.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	tr=Başka bir Open Annihilation kopyası Graphics klasörünü değiştiriyor. Bitince yeniden dene.;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	tr=Başka bir Open Annihilation kopyası Shaders klasörünü değiştiriyor.;
+	}
+
+[Check oashader.yaml.]
+	{
+	tr=oashader.yaml dosyasını denetle.;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	tr=GRAFİK PAKETİ KURULDU;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	tr=GRAFİK PAKETİ KURULMADI;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	tr=GRAFİK PAKETİ GÜNCELLENDİ;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	tr=GRAFİK PAKETİNİ KUR;
+	}
+
+[INSTALL SHADER]
+	{
+	tr=GÖLGELENDİRİCİYİ KUR;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	tr=GRAFİK PAKETİ KURULUYOR;
+	}
+
+[INSTALLING SHADER]
+	{
+	tr=GÖLGELENDİRİCİ KURULUYOR;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	tr={name} {version} grafik paketi kurulsun mu?;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	tr={name} {version} gölgelendiricisi kurulsun mu?;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	tr=İçindeki klasör sayısı {limit} değerini aşıyor. Bu, bir grafik paketinin alabileceğinden fazla.;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	tr=En üstte veya en üstteki tek klasörde oagfx.yaml yok.;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	tr={size} boş gerekir ve Graphics klasörünün olduğu diskte {free} var.;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	tr={packed} açılınca {size} olur. Bu, bir grafik paketinin dosyalarından çok daha fazla.;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	tr=Açılınca {size} tutar. Bu, bir grafik paketinin alabileceği {limit} değerinden fazla.;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	tr=oagfx.yaml içinde hatalar var:;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	tr=oagfx.yaml 8 MiB boyutundan büyük.;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	tr=Pakette yalnızca oashader.yaml ve kaynak dosyası bulunur. Çıkarılacak dosya: {file}.;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	tr=GRAFİK PAKETİNİ YENİDEN KUR;
+	}
+
+[REINSTALL SHADER]
+	{
+	tr=GÖLGELENDİRİCİYİ YENİDEN KUR;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	tr=GRAFİK PAKETİNİ DEĞİŞTİR;
+	}
+
+[REPLACE SHADER]
+	{
+	tr=GÖLGELENDİRİCİYİ DEĞİŞTİR;
+	}
+
+[SHADER INSTALLED]
+	{
+	tr=GÖLGELENDİRİCİ KURULDU;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	tr=GÖLGELENDİRİCİ KURULMADI;
+	}
+
+[SHADER UPDATED]
+	{
+	tr=GÖLGELENDİRİCİ GÜNCELLENDİ;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	tr={name} klasöründe bu grafik paketi yok. Klasör olduğu gibi bırakılır.;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	tr={name} klasöründe bu gölgelendirici yok. Klasör olduğu gibi bırakılır.;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	tr=Paket {name} dosyasını sayıyor, ama içinde bu dosya yok.;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	tr=Pakette {name} var. Bu, bir grafik paketinin tutabileceği dosyaların dışında.;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	tr=Pakette, en üstte veya en üstteki tek klasörde oashader.yaml bulunmalı.;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	tr=Gölgelendirici kurulum sırasında değişti. Dosyayı yeniden aç.;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	tr=Gölgelendiricinin bildirim dosyası 64 KiB boyutundan büyük.;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	tr=Gölgelendirici paketi açılamayacak kadar büyük.;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	tr=Shaders klasörünün olduğu diskte çok az yer var.;
+	}
+
+[This pack has problems:]
+	{
+	tr=Bu paketin sorunları var:;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	tr=Bu gölgelendirici için {name} genişlemesi gerekir.;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	tr=GRAFİK PAKETİNİ GÜNCELLE;
+	}
+
+[UPDATE SHADER]
+	{
+	tr=GÖLGELENDİRİCİYİ GÜNCELLE;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	tr=Bu grafik paketi kurulurken Graphics klasörün değişti. Hiçbir şey değiştirilmedi. Dosyayı yeniden aç.;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	tr=Graphics klasöründe ona uygun boş bir klasör adı yok.;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	tr=Shaders klasöründe ona uygun boş bir klasör adı yok.;
+	}
+
+[{name} is installed.]
+	{
+	tr={name} kuruldu.;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	tr={name} kuruldu. Birimlerin çizimini değiştirir. Oyunu değiştirmez.;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	tr={title} {version} zaten kurulu. Dosyaları {file} içinden yeniden kurulsun mu?;
+	}
+
+// The buttons over the battle on a touch screen.
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	tr=Grup: seçmek için dokun, seçimi içine saklamak için basılı tut.;
+	}
+
+[HEAL]
+	{
+	tr=İYİLEŞTİR;
+	}
+
+[MONARCH]
+	{
+	tr=HÜKÜMDAR;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	tr=HÜKÜMDAR: hükümdarını seçer.;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	tr=DAHA: emir halkasını açar.;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	tr=Emir: hazırlamak için dokun, sonra gideceği yere dokun.;
+	}
+
+[SPECIAL]
+	{
+	tr=ÖZEL;
+	}
+
+// The houses of Kingdoms' Boneyards, and its War Room.
+
+[Answer Later]
+	{
+	tr=Sonra yanıtla;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	tr=Kendi haneni kurmak bu daveti sona erdirir.;
+	}
+
+[Decline]
+	{
+	tr=Geri çevir;
+	}
+
+[Downloading {file}...]
+	{
+	tr={file} indiriliyor...;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	tr=HTTP hatası: Sonra yeniden dene;
+	}
+
+[Its champion becomes its leader.]
+	{
+	tr=Şampiyonu lider olur.;
+	}
+
+[Join the House]
+	{
+	tr=Haneye katıl;
+	}
+
+[Leave the house {house}?]
+	{
+	tr={house} hanesinden ayrılmak istiyor musun?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	tr={player} hanenin lideri yapılsın mı? Sen üye olarak hanede kalırsın.;
+	}
+
+[No replay is available for this war.]
+	{
+	tr=Bu savaşın tekrarı yok.;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	tr=Hanene girmeyi bekleyen herkes reddedilsin mi?;
+	}
+
+[Search]
+	{
+	tr=Ara;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	tr=İlk katılan üye lider olur.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	tr=Bu davet şu anda geri çevrilemiyor. Sona ermiş olabilir.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	tr=Bu haneye şu anda katılamazsın. Davet sona ermiş olabilir.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	tr=Haneden şu anda ayrılamazsın. Sonra yeniden dene.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	tr=Hane lideri şu anda belirlenemiyor. Sonra yeniden dene.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	tr=Tek üyesi sensin, bu yüzden hane dağılır.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	tr=Bir haneye davet edildin: {house}.;
+	}
+
+[Your answer:]
+	{
+	tr=Yanıtın:;
+	}

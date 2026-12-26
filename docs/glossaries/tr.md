@@ -669,3 +669,43 @@ stories. No `â î û`, as in the rest of the pack.
 - **Results:** Kills Öldürme (Total Annihilation's is İmha: its units are
   machines), Losses Kayıp. The ready mark is Hzr, a seat's Empty is Boş.
 - **Chapter** Bölüm: the large letter is B and the rest ÖLÜM.
+- **Map: and Map Type:** are Harita: and Tür: on the Crusades' map, where they
+  stand together and the room is small. The types are Kara (Land) and Kıyı
+  (Coastal).
+
+### The War Room and the network messages
+
+- **A frequency** in a typed command or its answer is the War Room's gathering,
+  so it is meclis too. A planet is gezegen. A name that fills a place goes after
+  a colon (`Meclise girilemedi: '{gathering}'`), so it takes no ending.
+- **User** is oyuncu, **username** oyuncu adı, **guest** konuk, **registered**
+  kayıtlı. Register is Kaydol, registration kayıt, log in giriş yap (the
+  Boneyards) and sign in oturum aç (Core Prime).
+- **Whisper** fısılda, fısıltı; a whisper lock is fısıltı kilidi. Mute and
+  muzzle are both sustur. The locator is the bulucu, Recon Keşif.
+- **House:** champion şampiyon, leader lider, crest arma, fealty bağlılık
+  yemini, boot kov, reject reddet, decline geri çevir, rank rütbe, ladder
+  sıralama. An affiliation is taraf, a crusader haçlı.
+- **Battles:** Duel Düello, Winner Takes All Kazanan hepsini alır, Clash of
+  Nations Ulusların çatışması, For Fun Eğlencesine, Quick Play Hızlı oyun.
+  Contested çekişmeli.
+- **Network:** host kurucu, guest konuk, peer diğer oyuncu, the original game
+  özgün oyun, a unit catalogue birim kataloğu, a launch başlatma dosyası.
+- `MESG_BOX_NO` is `N`, the key that answers No, not a word.
+
+## Both games
+
+- **The two games** keep their names: Total Annihilation, Total Annihilation:
+  Kingdoms, TA: Kingdoms. Kingdoms alone takes an apostrophe (`Kingdoms'ın`).
+- **Graphics pack** grafik paketi, **shader** gölgelendirici, tileset karo
+  takımı, renderer oluşturucu. The folders Graphics and Shaders keep their
+  names.
+- **Disk image** disk görüntüsü, installer kurulum programı, game folder oyun
+  klasörü. Locate… is Bul…, Set up… Hazırla…, Not set up Hazırlanmadı.
+- **The developer** as an author is geliştirici: Geliştiricinin birimleri,
+  Geliştiricinin karo takımları.
+- **On a touch screen:** MONARCH HÜKÜMDAR, SPECIAL ÖZEL, HEAL İYİLEŞTİR.
+- **Effects:** a wreck's glow is kor, the nanolathe's spray püskürtü, foam
+  köpük. 100% normal, 200% en fazlası.
+- Unit Set (the standard units or the Crusades') is Birim seti. Speech is
+  Seslendirme, Unit speech Birim konuşmaları.

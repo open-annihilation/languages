@@ -5938,7 +5938,7 @@
 
 [Sacked Granary]
 	{
-	Turkish=Yağmalanmış ambar;
+	Turkish=Yağmalanmış tahıl ambarı;
 	}
 
 [Sacked House]
@@ -7425,7 +7425,7 @@
 
 [Map Type:]
 	{
-	Turkish=Harita:;
+	Turkish=Tür:;
 	}
 
 [Darien History]
@@ -9400,6 +9400,11 @@
 	Turkish=10 x 10, 4 oyuncu, 32 MB;
 	}
 
+[berms of glyn]
+	{
+	Turkish=Glyn Setleri;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Turkish=10 x 10, 4 oyuncu, 32 MB;
@@ -9500,9 +9505,19 @@
 	Turkish=8 x 9, 2-4 oyuncu, 32 MB;
 	}
 
+[icy peaks]
+	{
+	Turkish=Buzlu Zirveler;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Turkish=14 x 14, 2-8 oyuncu, 64 MB;
+	}
+
+[kingmaker isle]
+	{
+	Turkish=Kral Yapan Adası;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Turkish=12 x 14, 2-4 oyuncu, 32 MB;
 	}
 
+[signal pointe]
+	{
+	Turkish=İşaret Burnu;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Turkish=14 x 12, 2-5 oyuncu, 32 MB;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Turkish=18 x 4, 2 oyuncu, 32 MB;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Turkish=İki oyuncu;
+	}
+
+[Three Player]
+	{
+	Turkish=Üç oyuncu;
+	}
+
+[Clash of Nations]
+	{
+	Turkish=Ulusların çatışması;
+	}
+
+[Duel]
+	{
+	Turkish=Düello;
+	}
+
+[Winner Takes All]
+	{
+	Turkish=Kazanan hepsini alır;
+	}
+
+[About You ...]
+	{
+	Turkish=Senin hakkında ...;
+	}
+
+[Ladder Standings]
+	{
+	Turkish=Sıralama durumu;
+	}
+
+[Your Profile]
+	{
+	Turkish=Profilin;
+	}
+
+[Winner Take All]
+	{
+	Turkish=Kazanan hepsini alır;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Turkish=Darien haritasında 's' tuşuna bas, pişman olmayacaksın!;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Turkish=Darien haritasında '~' tuşu haritanın diğer bilgi kipleri arasında dolaşır;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Turkish=Kayan yazının sesi mi rahatsız ediyor? "+marqueesound" yazarak aç veya kapat;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Turkish=Zirvede kim var? Sohbet penceresinde "+sortpeoplebyrank" yaz;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Turkish=İpucu: Oyuncuları insanlar listesinin sağ tık menüsünden sustur;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Turkish=İpucu: Hızlıca fısıldamak için "+w <user>" yaz;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Turkish=Fare sana yavaş mı geliyor? Hızlı eylem için CTRL-Enter kullan;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Turkish=İpucu: Bağlantı sorunlarını azaltmak için en yakın sunucuya giriş yap;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Turkish=Birini bulamıyor musun? Ara veya çağır;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Turkish=İşini kolaylaştır, sağ tık menülerini kullan;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Turkish=Kingdoms becerini geliştir: gözün bağlı çalış;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Turkish=İpucu: Daha fazlası için bana tıkla;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Turkish=İşini kolaylaştır, panel değiştirmek için CTRL 1-4 tuşlarını kullan;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Turkish=Oyuncuları ara ve oyunlarına katıl. Seni bekliyoruz;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Turkish=Rütbem nasıl yükselir? Yardıma bak;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Turkish=Profiline bak. Profilini değiştir. Hepsi ve daha fazlası Haberler ve bilgiler bölümünde;
+	}
+
+[Disco is down, but not out]
+	{
+	Turkish=Disko yere düştü ama bitmedi;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Turkish=İpucu: Bakmadan önce hep atla;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Turkish=İster inan ister inanma, meclisi sen de değiştirebilirsin;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Turkish=Bütün son haberler Haberler ve bilgiler bölümünde;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Turkish=Taş Dev ile Altın Ejderha fıkrasını duydun mu? Yardıma bak;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Turkish=Güncellemeler denetleniyor...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Turkish=boneyards.hpi: doğrulama başlıyor (dosya boyutu: 460225);
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Turkish=boneyards2.hpi: doğrulama başlıyor (dosya boyutu: 48535);
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Turkish=Jersey.hpi: doğrulama başlıyor (dosya boyutu: 67469);
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Turkish=V2Rocket.hpi: doğrulama başlıyor (dosya boyutu: 486289);
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Turkish=V3Rocket.hpi: doğrulama başlıyor (dosya boyutu: 2735599);
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Turkish=meta.hpi: doğrulama başlıyor (dosya boyutu: 2105720);
+	}
+
+[Update sequence complete]
+	{
+	Turkish=Güncelleme tamamlandı;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Turkish=Boneyards'a hoş geldin.;
+	}
+
+[Enter your username and]
+	{
+	Turkish=Oyuncu adını ve parolanı;
+	}
+
+[password, or press the]
+	{
+	Turkish=yaz veya kaydolmak için;
+	}
+
+[Register button at the]
+	{
+	Turkish=ekranın sağ üst;
+	}
+
+[upper right corner to]
+	{
+	Turkish=köşesindeki Kaydol;
+	}
+
+[register.]
+	{
+	Turkish=düğmesine bas.;
+	}
+
+[If this is your first time]
+	{
+	Turkish=Buraya ilk kez geldiysen;
+	}
+
+[here, press the Register]
+	{
+	Turkish=kaydolmak için sağ üst;
+	}
+
+[button at the upper right]
+	{
+	Turkish=köşedeki Kaydol düğmesine;
+	}
+
+[corner to register.]
+	{
+	Turkish=bas.;
+	}
+
+[Searching for a Server]
+	{
+	Turkish=Sunucu aranıyor;
+	}
+
+[Server System Found...]
+	{
+	Turkish=Sunucu sistemi bulundu...;
+	}
+
+[Requesting Permission]
+	{
+	Turkish=İzin isteniyor;
+	}
+
+[Permission Granted]
+	{
+	Turkish=İzin verildi;
+	}
+
+[PERMISSION DENIED]
+	{
+	Turkish=İZİN VERİLMEDİ;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Turkish=Kayıtlı bir oyuncuysan oyuncu adını ve parolanı denetle.;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Turkish=Değilsen kaydolmak için Kaydol düğmesine bas.;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Turkish=Konuk girişi yok. Kaydol bir hesap açar.;
+	}
+
+[Type your username and password]
+	{
+	Turkish=Oyuncu adını ve parolanı yaz;
+	}
+
+[Signing in...]
+	{
+	Turkish=Oturum açılıyor...;
+	}
+
+[Contacting Central Command]
+	{
+	Turkish=Merkez Komuta aranıyor;
+	}
+
+[Contact Established]
+	{
+	Turkish=Bağlantı kuruldu;
+	}
+
+[Verifying Clearance]
+	{
+	Turkish=Yetki doğrulanıyor;
+	}
+
+[Transimision aborted by request.]
+	{
+	Turkish=Aktarım istek üzerine kesildi.;
+	}
+
+[Server Not responding]
+	{
+	Turkish=Sunucu yanıt vermiyor;
+	}
+
+[Try a different server or come back later]
+	{
+	Turkish=Başka bir sunucu dene veya sonra yeniden gel;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Turkish=Dosyana erişilemedi, giriş kesildi;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Turkish=Boneyards'a giriş yapılamadı, sonra yeniden dene.;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Turkish=Yazdığın oyuncu adı geçersiz (harf, rakam ve alt çizgi kullanılabilir).;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Turkish=Bu (konuk) oyuncu adını başka bir oyuncu kullanıyor, başka bir ad seç.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Turkish=Yazdığın parola bu oyuncu adına ait değil.  Yazdıklarını denetle ve yeniden dene.;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Turkish=Yazdığın parola bu oyuncu adına ait değil.  Yazdıklarını denetle ve yeniden dene. Unuttun mu? Şu adreste sıfırla: coreprime.net/forgot;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Turkish=Bu (kayıtlı) oyuncu adıyla biri zaten giriş yapmış.;
+	}
+
+[The registered username provided was not found.]
+	{
+	Turkish=Yazdığın kayıtlı oyuncu adı bulunamadı.;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Turkish=Konuk girişi şu anda kapalı.;
+	}
+
+[Please choose another username and try again.]
+	{
+	Turkish=Başka bir oyuncu adı seç ve yeniden dene.;
+	}
+
+[Open this page in your browser]
+	{
+	Turkish=Bu sayfayı tarayıcında aç;
+	}
+
+[Register here for the]
+	{
+	Turkish=Boneyards için burada;
+	}
+
+[Boneyards. If you've already]
+	{
+	Turkish=kaydol. Daha önce;
+	}
+
+[registered for TA97 you]
+	{
+	Turkish=TA97 için kaydolduysan;
+	}
+
+[may register with the same]
+	{
+	Turkish=aynı oyuncu adı ve parolayla;
+	}
+
+[username and password.]
+	{
+	Turkish=kaydolabilirsin.;
+	}
+
+[Submitting Registration Request]
+	{
+	Turkish=Kayıt isteği gönderiliyor;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Turkish=WEB'DE KAYDOL;
+	}
+
+[Scan the code, or open]
+	{
+	Turkish=Kodu tara veya adresi;
+	}
+
+[the address in a browser]
+	{
+	Turkish=bir tarayıcıda aç;
+	}
+
+[Then log in here]
+	{
+	Turkish=Sonra yeni adınla;
+	}
+
+[with your new name]
+	{
+	Turkish=buradan giriş yap;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Turkish=CD ANAHTARI GEREKMEZ;
+	}
+
+[No proof of ownership is asked]
+	{
+	Turkish=Sahiplik kanıtı istenmez;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Turkish=KAYDOLMAK İÇİN TARA;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Turkish=Bütün Core Prime sunucuları için tek adres.;
+	}
+
+[IN-GAME FORM]
+	{
+	Turkish=OYUN İÇİ FORM;
+	}
+
+[Back to login]
+	{
+	Turkish=Girişe dön;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Turkish=Parolan açık olarak değil, yalnızca özet olarak gönderilir.;
+	}
+
+[Ready to enlist.]
+	{
+	Turkish=Kayda hazır.;
+	}
+
+[Enter a name.]
+	{
+	Turkish=Bir ad yaz.;
+	}
+
+[The passwords do not match.]
+	{
+	Turkish=Parolalar aynı değil.;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Turkish=Parolada kesme işareti bulunamaz.;
+	}
+
+[Enter a password.]
+	{
+	Turkish=Bir parola yaz.;
+	}
+
+[Enter an e-mail address.]
+	{
+	Turkish=Bir e-posta adresi yaz.;
+	}
+
+[This server does not take]
+	{
+	Turkish=Bu sunucu henüz oyundan;
+	}
+
+[registrations from the game yet.]
+	{
+	Turkish=kayıt almıyor. Web sayfasını;
+	}
+
+[Please use the web page.]
+	{
+	Turkish=kullan.;
+	}
+
+[That name is taken.]
+	{
+	Turkish=Bu ad alınmış.;
+	}
+
+[Please choose another.]
+	{
+	Turkish=Başka bir ad seç.;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Turkish=Harekat odası yüklenemedi.;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Turkish=Harekat odasına bağlanılamadı. Diğer programları kapat ve yeniden dene.;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Turkish=Harekat odası başlatılamadı. Diğer programları kapat ve yeniden dene.;
+	}
+
+[An unexpected network]
+	{
+	Turkish=Ağ bağlantısı beklenmedik;
+	}
+
+[disconnect has occurred.]
+	{
+	Turkish=bir şekilde koptu.;
+	}
+
+[Unable to connect to]
+	{
+	Turkish=Bağlantı kurulamadı:;
+	}
+
+[login server.]
+	{
+	Turkish=giriş sunucusu.;
+	}
+
+[Boneyards server.]
+	{
+	Turkish=Boneyards sunucusu.;
+	}
+
+[Please try again later.]
+	{
+	Turkish=Sonra yeniden dene.;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Turkish=<TA Kingdoms Boneyards AÇIK BETA sürümüne hoş geldin. Takılırsan ekranın sağ alt köşesindeki yardımı kullan.>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Turkish=<Darien Haçlı Seferleri'ne hoş geldin.>;
+	}
+
+[War Room: {gathering}]
+	{
+	Turkish=Harekat odası: {gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Turkish=<Girilen meclis: {gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Turkish=<Meclise yeniden girilemedi. Sohbet geçici olarak kapalı>;
+	}
+
+[<Game: {text}>]
+	{
+	Turkish=<Oyun: {text}>;
+	}
+
+[<Whispered>]
+	{
+	Turkish=<Fısıltı>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Turkish=<Fısıldadığın oyuncu: {player}> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Turkish=<Çağırdığın oyuncu: {player}> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Turkish=<Çağrıyı yanıtla>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Turkish=<İnsanlar listesi ada göre sıralanıyor>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Turkish=<İnsanlar listesi rütbeye göre sıralanıyor>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Turkish=<İnsanlar listesi bağlı kalma süresine göre sıralanıyor>;
+	}
+
+[No Battles]
+	{
+	Turkish=Savaş yok;
+	}
+
+[{count} Battle]
+	{
+	Turkish={count} savaş;
+	}
+
+[{count} Battles]
+	{
+	Turkish={count} savaş;
+	}
+
+[View Profile]
+	{
+	Turkish=Profili gör;
+	}
+
+[Whisper Lock]
+	{
+	Turkish=Fısıltıyı kilitle;
+	}
+
+[Whisper UnLock]
+	{
+	Turkish=Fısıltı kilidini aç;
+	}
+
+[Mute User]
+	{
+	Turkish=Oyuncuyu sustur;
+	}
+
+[Un-Mute User]
+	{
+	Turkish=Susturmayı kaldır;
+	}
+
+[Invite into House]
+	{
+	Turkish=Haneye davet et;
+	}
+
+[View Gathering]
+	{
+	Turkish=Meclisi gör;
+	}
+
+[Enter Gathering]
+	{
+	Turkish=Meclise gir;
+	}
+
+[Hide Gathering]
+	{
+	Turkish=Meclisi gizle;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Turkish=Meclise girilemedi.;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Turkish=Önceki meclise dönülüyor.;
+	}
+
+[Returning to default gathering.]
+	{
+	Turkish=Varsayılan meclise dönülüyor.;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Turkish=Boneyards şu anda çok yoğun.;
+	}
+
+[Please try again, later.]
+	{
+	Turkish=Sonra yeniden dene.;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Turkish=Başka bir sunucuya geçmek bu yapıda yok.;
+	}
+
+[The gathering could not be created.]
+	{
+	Turkish=Meclis kurulamadı.;
+	}
+
+[Persistent]
+	{
+	Turkish=Kalıcı;
+	}
+
+[Debriefing]
+	{
+	Turkish=Savaş sonrası;
+	}
+
+[User Created]
+	{
+	Turkish=Oyuncunun kurduğu;
+	}
+
+[Invalid]
+	{
+	Turkish=Geçersiz;
+	}
+
+[Required]
+	{
+	Turkish=Gerekli;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Turkish=Onur ile dehşetin destansı savaşı, Darien Haçlı Seferleri, artık başlamaya hazır. Haydi, gel ve payını al!;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Turkish=Haneler (yakında);
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Turkish=Hızlı oyun (yakında);
+	}
+
+[Map of Darien]
+	{
+	Turkish=Darien haritası;
+	}
+
+[Entered '{gathering}']
+	{
+	Turkish=Girilen meclis: '{gathering}';
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Turkish=Meclise girilemedi: '{gathering}';
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Turkish=Meclise girilemedi: '{gathering}' - Varsayılan meclis deneniyor;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Turkish=Meclise girilemedi: '{gathering}' - Bu meclis artık yok;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Turkish=Bu gezegende sohbete girilemiyor. Başka bir gezegen dene.;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Turkish=Yeni meclis kurulamadı;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Turkish=Fısıltı kilidi açıldı;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Turkish=Fısıltı bu oyuncuya kilitlendi: '{player}';
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Turkish=Fısıltı başarısız - İleti gönderilmedi;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Turkish=<<<< Komut özeti >>>>>;
+	}
+
+[Show this list:]
+	{
+	Turkish=Bu listeyi göster:;
+	}
+
+[Whisper msg to user:]
+	{
+	Turkish=Oyuncuya ileti fısılda:;
+	}
+
+[Lock whisper on user:]
+	{
+	Turkish=Fısıltıyı oyuncuya kilitle:;
+	}
+
+[Clear whisper lock:]
+	{
+	Turkish=Fısıltı kilidini kaldır:;
+	}
+
+[Page msg to user:]
+	{
+	Turkish=Oyuncuya çağrı yolla:;
+	}
+
+[Muzzle user:]
+	{
+	Turkish=Oyuncuyu sustur:;
+	}
+
+[Stop muzzling user:]
+	{
+	Turkish=Susturmayı kaldır:;
+	}
+
+[Locate user:]
+	{
+	Turkish=Oyuncuyu bul:;
+	}
+
+[Create frequency:]
+	{
+	Turkish=Meclis kur:;
+	}
+
+[Create private frequency:]
+	{
+	Turkish=Özel meclis kur:;
+	}
+
+[Go to frequency:]
+	{
+	Turkish=Meclise git:;
+	}
+
+[Usage:]
+	{
+	Turkish=Kullanım:;
+	}
+
+[User name too long]
+	{
+	Turkish=Oyuncu adı çok uzun;
+	}
+
+[Room name too long]
+	{
+	Turkish=Meclis adı çok uzun;
+	}
+
+[Room password too long]
+	{
+	Turkish=Meclis parolası çok uzun;
+	}
+
+[Room description too long]
+	{
+	Turkish=Meclis açıklaması çok uzun;
+	}
+
+[Room creation failed]
+	{
+	Turkish=Meclis kurulamadı;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Turkish=Bu sohbet odasında böyle bir oyuncu yok: '{player}'.;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Turkish=Bu sohbet alanında böyle bir meclis yok: '{gathering}'.;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Turkish=Parola isteyen meclis: '{gathering}'.;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Turkish=Zaten bu meclistesin: '{gathering}';
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Turkish=Bu meclise zaten girilmeye çalışılıyor: '{gathering}';
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Turkish=Bu özelliği yalnızca kayıtlı oyuncular kullanabilir.;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Turkish=Kaydolmak için Kayıt konsoluna git.;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Turkish={player} şu anda çevrimiçi değil.;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Turkish={player} şu anda sohbette. Gezegen: {area}, meclis: {gathering}.;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Turkish={player} şu anda savaşlara bakıyor. Gezegen: {area}.;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Turkish={player} şu anda savaşta. Savaş: {game}, gezegen: {area}.;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Turkish={player} şu anda başka bir sunucuda: {server}.;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Turkish={player} diye biri yok.  Yazımı denetle ve yeniden dene.;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Turkish={player} şu anda Harita, Haberler, Yardım, Sıralamalar veya Keşif sayfasında.;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Turkish=Bulucuda bir sistem hatası oldu.  Sonra yeniden dene.;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Turkish=Oyuncu veya oyun aramak için hemen alttaki bulucu düğmesine bas.;
+	}
+
+[Right click for quick access.]
+	{
+	Turkish=Hızlı erişim için sağ tıkla.;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Turkish=Oyuncu bulunamadı: {player}.;
+	}
+
+[Unable to find game: {game}.]
+	{
+	Turkish=Oyun bulunamadı: {game}.;
+	}
+
+[This person is chatting.]
+	{
+	Turkish=Bu kişi sohbette.;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Turkish=Bu kişi Darien Haçlı Seferleri'nde.;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Turkish=Bu kişi Darien Haçlı Seferleri'nde ve şu an savaşta.;
+	}
+
+[This person is engaged in battle.]
+	{
+	Turkish=Bu kişi savaşta.;
+	}
+
+[This person is logged in on another server:]
+	{
+	Turkish=Bu kişi başka bir sunucuya giriş yapmış:;
+	}
+
+[This person is reading news or help.]
+	{
+	Turkish=Bu kişi haber veya yardım okuyor.;
+	}
+
+[This person does not exist.]
+	{
+	Turkish=Böyle biri yok.;
+	}
+
+[This person could not be found.]
+	{
+	Turkish=Bu kişi bulunamadı.;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Turkish=Bu bir Darien Haçlı Seferleri savaşı.;
+	}
+
+[Area: {area}]
+	{
+	Turkish=Bölge: {area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Turkish=Meclis: {gathering};
+	}
+
+[Go to]
+	{
+	Turkish=Git;
+	}
+
+[Go to Server]
+	{
+	Turkish=Sunucuya git;
+	}
+
+[Page]
+	{
+	Turkish=Çağır;
+	}
+
+[Page Person]
+	{
+	Turkish=Oyuncuyu çağır;
+	}
+
+[Find Battle]
+	{
+	Turkish=Savaşı bul;
+	}
+
+[View Battle]
+	{
+	Turkish=Savaşı gör;
+	}
+
+[Join Battle]
+	{
+	Turkish=Savaşa katıl;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Turkish=Eğlencesine;
+	}
+
+[Crusades Units Testing]
+	{
+	Turkish=Haçlı birimleri denemesi;
+	}
+
+[Revised Balance]
+	{
+	Turkish=Yenilenmiş denge;
+	}
+
+[Creon Game]
+	{
+	Turkish=Creon oyunu;
+	}
+
+[Unknown]
+	{
+	Turkish=Bilinmiyor;
+	}
+
+[DeathMatch]
+	{
+	Turkish=Ölüm maçı;
+	}
+
+[Game Time: Not Available]
+	{
+	Turkish=Oyun süresi: bilinmiyor;
+	}
+
+[{count} Minutes]
+	{
+	Turkish={count} dakika;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Turkish=Eskiden '{game}' diye bilinen oyun kapandı;
+	}
+
+[User already in game]
+	{
+	Turkish=Oyuncu zaten oyunda;
+	}
+
+[Wrong password for game]
+	{
+	Turkish=Oyunun parolası yanlış;
+	}
+
+[Game is full]
+	{
+	Turkish=Oyun dolu;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Turkish=Bu savaşa katılamazsın. Dehşet Dehşet'e, Onur Onur'a karşı savaşamaz.;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Turkish=Bu oyuna katılamazsın. Senin tarafından zaten çok fazla haçlı var.;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Turkish=İÇ HATA:  oyuncunun türü, bu savaş bölgesinde istenen oyunu kurmaya veya ona katılmaya uygun değil;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Turkish=İÇ HATA:  bölge kimliği hatalı veya oyuncu yanlış bölgede;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Turkish=İÇ HATA:  oyun bilgisi yapısı oluşturulamadı veya oyun sözlüğüne eklenemedi;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Turkish=İÇ HATA:  oyuncunun belirttiği bazı seçenekler istenen oyun türüne uymuyor;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Turkish=İÇ HATA:  bilinmeyen hata;
+	}
+
+[Favourite map]
+	{
+	Turkish=Sevilen harita;
+	}
+
+[Any side]
+	{
+	Turkish=Her taraf;
+	}
+
+[Any map]
+	{
+	Turkish=Her harita;
+	}
+
+[Stop searching]
+	{
+	Turkish=Aramayı durdur;
+	}
+
+[Searching for a battle...]
+	{
+	Turkish=Savaş aranıyor...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Turkish=Hızlı oyun bu hesaba açık değil.;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Turkish=Bu savaşa bu gezegende izin yok.;
+	}
+
+[You are already in a battle.]
+	{
+	Turkish=Zaten bir savaştasın.;
+	}
+
+[That battle has filled.]
+	{
+	Turkish=Bu savaş doldu.;
+	}
+
+[That battle was abandoned.]
+	{
+	Turkish=Bu savaştan vazgeçildi.;
+	}
+
+[The queue dropped this search.]
+	{
+	Turkish=Bu arama sıradan çıkarıldı.;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Turkish=Bu ayarlarla sıraya girilemez.;
+	}
+
+[The search could not be started.]
+	{
+	Turkish=Arama başlatılamadı.;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Turkish=Genel bakış;
+	}
+
+[Achievements]
+	{
+	Turkish=Başarılar;
+	}
+
+[Page Member]
+	{
+	Turkish=Üyeyi çağır;
+	}
+
+[Set Champion]
+	{
+	Turkish=Şampiyon yap;
+	}
+
+[Boot Member]
+	{
+	Turkish=Üyeyi kov;
+	}
+
+[Pledge Fealty]
+	{
+	Turkish=Bağlılık yemini et;
+	}
+
+[Set Leader]
+	{
+	Turkish=Lider yap;
+	}
+
+[Reject User]
+	{
+	Turkish=Oyuncuyu reddet;
+	}
+
+[Leave House]
+	{
+	Turkish=Haneden ayrıl;
+	}
+
+[Boot User: {player}?]
+	{
+	Turkish=Oyuncu kovulsun mu: {player}?;
+	}
+
+[Make {player} the house champion?]
+	{
+	Turkish={player} hanenin şampiyonu yapılsın mı?;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Turkish={player} hanenin lideri yapılsın mı? Sen üye olarak hanede kalırsın.;
+	}
+
+[Reject {player} from your house?]
+	{
+	Turkish={player} hanenden reddedilsin mi?;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Turkish=Hanene girmeyi bekleyen herkes reddedilsin mi?;
+	}
+
+[Invite {player} into your House?]
+	{
+	Turkish={player} hanene davet edilsin mi?;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Turkish={player} davetini kabul veya reddedince sana bildirilecek.;
+	}
+
+[Leave the house {house}?]
+	{
+	Turkish={house} hanesinden ayrılmak istiyor musun?;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Turkish=Şampiyonu lider olur.;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Turkish=İlk katılan üye lider olur.;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Turkish=Tek üyesi sensin, bu yüzden hane dağılır.;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Turkish=Bir haneye davet edildin: {house}.;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Turkish=Kendi haneni kurmak bu daveti sona erdirir.;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Turkish={player} Hane Şampiyonu onuruna layık görüldü.;
+	}
+
+[Your answer:]
+	{
+	Turkish=Yanıtın:;
+	}
+
+[Join the House]
+	{
+	Turkish=Haneye katıl;
+	}
+
+[Decline]
+	{
+	Turkish=Geri çevir;
+	}
+
+[Answer Later]
+	{
+	Turkish=Sonra yanıtla;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Turkish=Hane üyeliğin beklemede. Kendi haneni kurabilirsin. Kurarsan bekleyen üyeliğin iptal olur.;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Turkish=Hane üyeliğin beklemede. Kendi haneni kurmadan önce 4. rütbeye ulaşmalısın.;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Turkish=Bir haneye katılmak için bir hane üyesi seni davet etmeli. Kendi haneni kurabilirsin.;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Turkish=Bir haneye katılmak için bir hane üyesi seni davet etmeli. Hane kurmak için önce 4. rütbeye ulaşmalısın.;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Turkish=Bu haneye şu anda katılamazsın. Davet sona ermiş olabilir.;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Turkish=Bu davet şu anda geri çevrilemiyor. Sona ermiş olabilir.;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Turkish=Haneden şu anda ayrılamazsın. Sonra yeniden dene.;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Turkish=Hane lideri şu anda belirlenemiyor. Sonra yeniden dene.;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Turkish=Hane şampiyonu şu anda belirlenemiyor. Sonra yeniden dene.;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Turkish=Bu oyuncu şu anda hanenden reddedilemiyor. Sonra yeniden dene.;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Turkish=Şu anda bağlılık yemini edilemiyor. Sonra yeniden dene.;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Turkish=Oyuncu şu anda kovulamıyor. Merak etme, sonra yine kovabilirsin.;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Turkish=Bu oyuncu şu anda aday gösterilemiyor. Sonra yeniden dene.;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Turkish=Hane üyesinin bilgileri kaydedilemedi. Sonra yeniden dene.;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Turkish=Seçtiğin arma zaten alınmış. Başka bir arma seç.;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Turkish=Yazdığın hane adı zaten alınmış, başka bir ad seç.;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Turkish=Hem hane adın hem de arman zaten alınmış. Başka bir ad ve arma seç.;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Turkish=Hane kurulamadı. Sonra yeniden dene.;
+	}
+
+[Could not find a valid default house]
+	{
+	Turkish=Geçerli bir varsayılan hane bulunamadı;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Turkish=Uyarı: Hane bilgileri kaydedilemedi. Bu bilgileri sonra yeniden kaydetmeyi dene.;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Turkish=Bütün haneyi çağırmak bu yapıda yok.;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Turkish=Üye çağırmak bu yapıda yok.;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Turkish=“{player}” adlı oyuncu bu sıralamada yok.;
+	}
+
+[{player}'s Profile]
+	{
+	Turkish=Profil: {player};
+	}
+
+[Edit Profile]
+	{
+	Turkish=Profili düzenle;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Turkish=Taraf değiştirildi.;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Turkish=Taraf değiştirilemedi.;
+	}
+
+[Profile updated successfully.]
+	{
+	Turkish=Profil güncellendi.;
+	}
+
+[Profile could not be updated.]
+	{
+	Turkish=Profil güncellenemedi.;
+	}
+
+[Registration updated successfully.]
+	{
+	Turkish=Kayıt güncellendi.;
+	}
+
+[Registration could not be updated.]
+	{
+	Turkish=Kayıt güncellenemedi.;
+	}
+
+[Try again later.]
+	{
+	Turkish=Sonra yeniden dene.;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Turkish=Taraf değiştirmek sana bir rütbeye mal olur. Devam etmek için OK'e bas.;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Turkish=Şu anda bir hanenin üyesisin. Hane üyesiyken taraf değiştiremezsin. Hanenden ayrılmak için OK'e bas.;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Turkish=Hanenden ayrılmak üzeresin. Onaylamak için OK'e bas.;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Turkish=Tebrikler, buraya kadar geldin. Ama üzgünüz, bu kısım henüz bitmedi. Üzülme, git Jeff ile konuş, sana bir kahve ısmarlar;
+	}
+
+[Search News]
+	{
+	Turkish=Haber ara;
+	}
+
+[Search Ladders]
+	{
+	Turkish=Sıralama ara;
+	}
+
+[Help Keyword]
+	{
+	Turkish=Yardım konusu;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Turkish=İçindekiler listesinin yüklenmesi bekleniyor.;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Turkish=İçindekiler listesinin internetten yüklenmesi bekleniyor.;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Turkish=İçindekiler listesi yüklenemedi.;
+	}
+
+[The page could not be loaded.]
+	{
+	Turkish=Sayfa yüklenemedi.;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Turkish=Bir hanenin ayrıntıları için onu listeden seç.;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Turkish=Aramanı daraltmak için filtre düğmesini kullan.;
+	}
+
+[You must enter a ladder name]
+	{
+	Turkish=Bir sıralama adı yazmalısın;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Turkish=Anahtar kelime bulunamadı: {word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Turkish=Darien Haçlı Seferleri sen;
+	}
+
+[begun anew since your last]
+	{
+	Turkish=yokken yeniden başladı.;
+	}
+
+[visit. Click this button to]
+	{
+	Turkish=Kaçırdıklarını görmek için;
+	}
+
+[see what you missed.]
+	{
+	Turkish=bu düğmeye tıkla.;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Turkish=Burası çekişmeli bir bölge. Savaşlar;
+	}
+
+[only place where battles may be fought.]
+	{
+	Turkish=yalnızca böyle yerlerde yapılabilir.;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Turkish=Zaferlerin ve yenilgilerin bu toprağın;
+	}
+
+[control of this land. Right click on the]
+	{
+	Turkish=denetimini belirler. Savaşmak için;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Turkish=bölgeye sağ tıkla. ~ tuşuyla;
+	}
+
+[cycle through additional information]
+	{
+	Turkish=bölgeler hakkındaki ek bilgiler;
+	}
+
+[about the territories.]
+	{
+	Turkish=arasında dolaşırsın.;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Turkish=Burası çekişmesiz bir bölge. Bugün burada;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Turkish=savaşamazsın. Yeşil ve mavi bölgeleri;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Turkish=Onur Yoldaşlığı yönetir.;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Turkish=Kahverengi ve bej bölgeleri;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Turkish=Dehşet Konseyi yönetir.;
+	}
+
+[This gives additional information about the contested]
+	{
+	Turkish=Burada seçtiğin çekişmeli bölge hakkında ek bilgi;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Turkish=bulunur. Alttaki ölçek, bölgenin Onur (yeşil) veya;
+	}
+
+[measures how close the territory is from being]
+	{
+	Turkish=Dehşet (kahverengi) tarafından ele geçirilmeye ne;
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Turkish=kadar yakın olduğunu gösterir.;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Turkish=Haçlı Seferleri hizmeti bu yapıda yok.;
+	}
+
+[Land]
+	{
+	Turkish=Kara;
+	}
+
+[Coastal]
+	{
+	Turkish=Kıyı;
+	}
+
+[Enter Territory]
+	{
+	Turkish=Bölgeye gir;
+	}
+
+[Details]
+	{
+	Turkish=Ayrıntılar;
+	}
+
+[Go to Battles]
+	{
+	Turkish=Savaşlara git;
+	}
+
+[Contested]
+	{
+	Turkish=Çekişmeli;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Turkish=Üstün taraf: {side} ( {lead} / {all} );
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Turkish=Çekişme: {days} g {hours} sa {minutes} dk;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Turkish={days} gün {hours} saat ve {minutes} dakika;
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Turkish={territory} artık {side} denetiminde. Bu topraklarda en büyük onurun sahibi: {holder}.;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Turkish=Savaş bitti - Onur galip geldi.;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Turkish=Savaş bitti - Dehşet galip geldi.;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Turkish=Darien Haçlı Seferleri'ne giriş yapılamadı. Sonra yeniden dene;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Turkish=Haçlı Seferleri'nden çıkış yapılamadı. Sonra yeniden dene;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Turkish=Uyarı: Haçlı Seferleri'ne giriş yapmaya çalışırken zaten giriş yapmıştın;
+	}
+
+[Peace]
+	{
+	Turkish=Barış;
+	}
+
+[Not Today]
+	{
+	Turkish=Bugün değil;
+	}
+
+[Not in Darien]
+	{
+	Turkish=Darien'de değil;
+	}
+
+[Darien]
+	{
+	Turkish=Darien;
+	}
+
+[Darien is at War]
+	{
+	Turkish=Darien savaşta;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Turkish=Savaş hatları çizildi;
+	}
+
+[Sir, News from the East...]
+	{
+	Turkish=Efendim, doğudan haber var...;
+	}
+
+[The Dead Walk]
+	{
+	Turkish=Ölüler yürüyor;
+	}
+
+[My Lord, they are Coming]
+	{
+	Turkish=Lordum, geliyorlar;
+	}
+
+[They are Here]
+	{
+	Turkish=Geldiler;
+	}
+
+[The end will come...]
+	{
+	Turkish=Son yaklaşıyor...;
+	}
+
+[Choose your side wisely]
+	{
+	Turkish=Tarafını akıllıca seç;
+	}
+
+[Welcome to the]
+	{
+	Turkish=Hoş geldin, işte;
+	}
+
+[Silence]
+	{
+	Turkish=Sessizlik;
+	}
+
+[The War is Over]
+	{
+	Turkish=Savaş bitti;
+	}
+
+[The Order of Honor]
+	{
+	Turkish=Onur Yoldaşlığı;
+	}
+
+[Lies in Ruins!]
+	{
+	Turkish=yıkıntılar içinde!;
+	}
+
+[The Council of Terror]
+	{
+	Turkish=Dehşet Konseyi;
+	}
+
+[Reigns Supreme]
+	{
+	Turkish=mutlak hakim;
+	}
+
+[Has been Crushed!]
+	{
+	Turkish=ezildi!;
+	}
+
+[Downloading {file}...]
+	{
+	Turkish={file} indiriliyor...;
+	}
+
+[No replay is available for this war.]
+	{
+	Turkish=Bu savaşın tekrarı yok.;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Turkish=HTTP hatası: Sonra yeniden dene;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Turkish=Masaüstü;
+	}
+
+[Custom]
+	{
+	Turkish=Özel;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Turkish=Boneyards'ta ücretsiz internet oyunu. Çok mu iyisin? Kanıtla.;
+	}
+
+[A game is already open.]
+	{
+	Turkish=Zaten açık bir oyun var.;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Turkish=Kingdoms oyunu duyurulamadı.;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Turkish=Harita kurucudan istenemedi.;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Turkish=Kingdoms oyunu yeni oyunculara kapatılamadı.;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Turkish=Konuğun ayarları onaylanamadı.;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Turkish=Kingdoms oyununa katılınamadı.;
+	}
+
+[Could not open the network connection.]
+	{
+	Turkish=Ağ bağlantısı açılamadı.;
+	}
+
+[Could not register the local player.]
+	{
+	Turkish=Yerel oyuncu kaydedilemedi.;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Turkish=Yerel adres veya kurucunun adresi çözülemedi.;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Turkish=Kingdoms oyunları aranamadı.;
+	}
+
+[Could not send the changed setting.]
+	{
+	Turkish=Değişen ayar gönderilemedi.;
+	}
+
+[Could not send the chat line.]
+	{
+	Turkish=Sohbet satırı gönderilemedi.;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Turkish=Konuğun oyun dosyası denetimi gönderilemedi.;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Turkish=Konuğun ayarları gönderilemedi.;
+	}
+
+[Could not send the mission settings.]
+	{
+	Turkish=Görev ayarları gönderilemedi.;
+	}
+
+[Could not send the player's settings.]
+	{
+	Turkish=Oyuncunun ayarları gönderilemedi.;
+	}
+
+[Could not send the selected colour.]
+	{
+	Turkish=Seçilen renk gönderilemedi.;
+	}
+
+[Could not send the selected map.]
+	{
+	Turkish=Seçilen harita gönderilemedi.;
+	}
+
+[Could not send the selected side.]
+	{
+	Turkish=Seçilen taraf gönderilemedi.;
+	}
+
+[Could not send the selected team.]
+	{
+	Turkish=Seçilen takım gönderilemedi.;
+	}
+
+[Could not send the unit limit.]
+	{
+	Turkish=Birim sınırı gönderilemedi.;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Turkish=Bu makinenin birim verisi gönderilemedi.;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Turkish=Kimin odadan çıkarıldığı oyunculara bildirilemedi.;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Turkish=Seçilen birim adları karşılıklı aktarılamadı.;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Turkish=Birim verisi karşılıklı aktarılamadı.;
+	}
+
+[Invalid network unit name.]
+	{
+	Turkish=Ağdan gelen birim adı geçersiz.;
+	}
+
+[Invalid team selection.]
+	{
+	Turkish=Takım seçimi geçersiz.;
+	}
+
+[Missing starting commander.]
+	{
+	Turkish=Başlangıç hükümdarı eksik.;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Turkish=Bu görevin birim kataloğu yok.;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Turkish=Oyundan önce ayarları yalnızca kurucu değiştirebilir.;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Turkish=Oyundan önce haritayı yalnızca kurucu seçebilir.;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Turkish=Oyundan önce birim sınırını yalnızca kurucu belirleyebilir.;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Turkish=Hazır durumunu yalnızca yerini almış konuk değiştirebilir.;
+	}
+
+[The battle room was not kept.]
+	{
+	Turkish=Savaş odası korunmadı.;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Turkish=Oyunun parolası 15 karakterden uzun.;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Turkish=Kurucu, istenen savaşı başlatamadı.;
+	}
+
+[The host did not send the map.]
+	{
+	Turkish=Kurucu haritayı göndermedi.;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Turkish=Kurucu özgün oyunla oynuyor, özgün oyun mod profiliyle oynayamaz.;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Turkish=Kurucu bu oyuncuyu savaş odasından çıkardı.;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Turkish=Kurucu, modu, profili ve mutatörleri gelmeden oyunu başlattı.;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Turkish=Kurucunun mutatör listesi eksik geldi.;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Turkish=Son yükleme kayıtları gönderilemedi.;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Turkish=Başlatma dosyasındaki harita adı bir oda için çok uzun.;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Turkish=Başlatma dosyasındaki adlar bir oda için çok uzun.;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Turkish=Başlatma dosyasındaki parola bir oda için çok uzun.;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Turkish=Başlatma dosyasındaki kurallar oda açıldıktan sonra geldi.;
+	}
+
+[The network match did not finish loading.]
+	{
+	Turkish=Ağ maçının yüklenmesi tamamlanmadı.;
+	}
+
+[The network mission is not selected.]
+	{
+	Turkish=Ağ görevi seçilmedi.;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Turkish=Diğer Kingdoms oyuncusu yüklemeye başlamadı.;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Turkish=Diğer oyuncu özgün oyunla oynuyor, özgün oyun mod profiliyle oynayamaz.;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Turkish=Diğer oyuncu özgün oyunla oynuyor, özgün oyun mutatörlerle oynayamaz.;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Turkish=Diğer oyuncunun hükümdarı yerleştirilemedi.;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Turkish=Oyuncunun adı 12 karakterden uzun.;
+	}
+
+[The players selected different unit files.]
+	{
+	Turkish=Oyuncuların seçtiği birim dosyaları farklı.;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Turkish=Kayda tarih, saat ve haritaya göre ad verilecek.;
+	}
+
+[The recording will be named {name}.]
+	{
+	Turkish=Kaydın adı {name} olacak.;
+	}
+
+[The room has no such setting.]
+	{
+	Turkish=Odada böyle bir ayar yok.;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Turkish=Seçilen harita bu odada yok.;
+	}
+
+[There is no chat line to send.]
+	{
+	Turkish=Gönderilecek sohbet satırı yok.;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Turkish=Savaş odasında başka oyuncu yok.;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Turkish=Bu oyun {name} adıyla kaydediliyor.;
+	}
+
+[This game is not being recorded.]
+	{
+	Turkish=Bu oyun kaydedilmiyor.;
+	}
+
+[This installation has no online battle room.]
+	{
+	Turkish=Bu kurulumda çevrimiçi savaş odası yok.;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Turkish=Bu makinenin modu, profili veya mutatörleri gönderilemedi.;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Turkish=Kurucunun haritası beklenirken süre doldu.;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Turkish=Diğer Kingdoms oyuncusu beklenirken süre doldu.;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Turkish=Diğer oyuncunun birim verisi beklenirken süre doldu.;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Turkish=Diğer oyuncunun birim kataloğu beklenirken süre doldu.;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Turkish=N;
 	}
