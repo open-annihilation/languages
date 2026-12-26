@@ -1,0 +1,1 @@
+Partida de tamanho médio para sete jogadores, sem recursos. Capture os Lavradores verunanos que tentam se estabelecer nas savanas do norte. Use suas Harpias para capturar o maior número possível em 15 minutos. Eliminar as Harpias, os Caçadores, os Goblins e os Lavradores controlados pelo oponente também garante a vitória. O lugar 3 deve ser ocupado por um oponente IA.
