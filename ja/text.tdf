@@ -968,12 +968,12 @@
 
 [Anti-Aliasing]
 	{
-	Japanese=アンチエイリアス;
+	Japanese=ジャギー軽減;
 	}
 
 [Hardware Cursor]
 	{
-	Japanese=ハードウェアカーソル;
+	Japanese=ハードカーソル;
 	}
 
 [Health Bars]
@@ -1335,7 +1335,7 @@
 
 [CONFIRM_HARDWARE_CURSOR]
 	{
-	Japanese=ハードウェアカーソルに切り替えました。カーソルが見えない場合や動きがおかしい場合は、ESCを押すと元に戻ります。問題がなければOKをクリックしてください。;
+	Japanese=ハードカーソルに切り替えました。カーソルが見えない場合や動きがおかしい場合は、ESCを押すと元に戻ります。問題がなければOKをクリックしてください。;
 	}
 
 [AI_NAME]
@@ -7425,7 +7425,7 @@
 
 [Map Type:]
 	{
-	Japanese=マップ：;
+	Japanese=種類：;
 	}
 
 [Darien History]
@@ -9400,6 +9400,11 @@
 	Japanese=10 x 10、4人、32 MB;
 	}
 
+[berms of glyn]
+	{
+	Japanese=グリンの土手;
+	}
+
 [10 x 10  4 player  32MB]
 	{
 	Japanese=10 x 10、4人、32 MB;
@@ -9500,9 +9505,19 @@
 	Japanese=8 x 9、2-4人、32 MB;
 	}
 
+[icy peaks]
+	{
+	Japanese=氷の峰々;
+	}
+
 [14 x 14, 2-8 players, 64MB]
 	{
 	Japanese=14 x 14、2-8人、64 MB;
+	}
+
+[kingmaker isle]
+	{
+	Japanese=キングメーカー島;
 	}
 
 [12 x 16, 2-7 players, 32MB]
@@ -9520,6 +9535,11 @@
 	Japanese=12 x 14、2-4人、32 MB;
 	}
 
+[signal pointe]
+	{
+	Japanese=シグナル・ポイント;
+	}
+
 [14 x 12, 2-5 players, 32MB]
 	{
 	Japanese=14 x 12、2-5人、32 MB;
@@ -9533,4 +9553,2303 @@
 [18 x 4, 2 players, 32MB]
 	{
 	Japanese=18 x 4、2人、32 MB;
+	}
+
+// The War Room's lists and tips.
+
+[Two Player]
+	{
+	Japanese=2人対戦;
+	}
+
+[Three Player]
+	{
+	Japanese=3人対戦;
+	}
+
+[Clash of Nations]
+	{
+	Japanese=諸国の激突;
+	}
+
+[Duel]
+	{
+	Japanese=決闘;
+	}
+
+[Winner Takes All]
+	{
+	Japanese=勝者総取り;
+	}
+
+[About You ...]
+	{
+	Japanese=自分について...;
+	}
+
+[Ladder Standings]
+	{
+	Japanese=ランキング順位;
+	}
+
+[Your Profile]
+	{
+	Japanese=自分のプロフィール;
+	}
+
+[Winner Take All]
+	{
+	Japanese=勝者総取り;
+	}
+
+[Hit 's' on the Map of Darien - you won't regret it!]
+	{
+	Japanese=ダリエンの地図で「s」キーを押してみましょう。後悔はさせません！;
+	}
+
+[Hitting '~' on the Map of Darien cycles through alternate map info modes]
+	{
+	Japanese=ダリエンの地図で「~」キーを押すと、地図情報の表示が順に切り替わります;
+	}
+
+[Marquee sound bugging you? Use "+marqueesound" to toggle it on/off]
+	{
+	Japanese=流れる文字の音が気になりますか？「+marqueesound」でオン・オフを切り替えられます;
+	}
+
+[Who's on top? Use "+sortpeoplebyrank" in the chat window]
+	{
+	Japanese=いちばん強いのは誰？チャット欄で「+sortpeoplebyrank」を使いましょう;
+	}
+
+[Here's a tip - Mute users in the people right click menu]
+	{
+	Japanese=ヒント：プレイヤー一覧の右クリックメニューで、相手をミュートできます;
+	}
+
+[Here's a tip - Use "+w <user>" for a quick whisper]
+	{
+	Japanese=ヒント：「+w <user>」で、すばやくささやけます;
+	}
+
+[Is the mouse to slow for you? Use CTRL-Enter for quick action]
+	{
+	Japanese=マウスでは遅すぎますか？CTRL-Enterならすばやく操作できます;
+	}
+
+[Here's a tip - Login to the closest server to minimize your connection problems]
+	{
+	Japanese=ヒント：いちばん近いサーバーにログインすると、接続の問題が起きにくくなります;
+	}
+
+[Can't find someone? Use search or page them]
+	{
+	Japanese=相手が見つかりませんか？検索するか、呼び出してみましょう;
+	}
+
+[Simplify your life, use the right click menus]
+	{
+	Japanese=右クリックメニューを使えば、もっと楽になります;
+	}
+
+[Improve your Kingdoms skills - Practice blindfolded]
+	{
+	Japanese=Kingdomsの腕を磨くには、目隠しで練習しましょう;
+	}
+
+[Here's a tip - Click me for more]
+	{
+	Japanese=ヒント：ここをクリックすると、次のヒントが出ます;
+	}
+
+[Simplify your life, use hotkeys CTRL 1-4 to change panels]
+	{
+	Japanese=ホットキーのCTRL 1-4でパネルを切り替えれば、もっと楽になります;
+	}
+
+[Search for people and join their games. We're waiting for you]
+	{
+	Japanese=プレイヤーを探して、ゲームに参加しましょう。みんなが待っています;
+	}
+
+[How do I gain ranks? Check out the Help]
+	{
+	Japanese=階級を上げるには？ヘルプをご覧ください;
+	}
+
+[Check your profile. Change your profile. All this and more in News and Information]
+	{
+	Japanese=プロフィールの確認も変更も、すべて「ニュースとお知らせ」で;
+	}
+
+[Disco is down, but not out]
+	{
+	Japanese=ディスコは廃れても、まだ終わっていない;
+	}
+
+[Here's a tip, Always leap before you look]
+	{
+	Japanese=ヒント：見る前に必ず跳べ;
+	}
+
+[Believe it or not, You too can change gatherings]
+	{
+	Japanese=信じられないかもしれませんが、集会は移ることができます;
+	}
+
+[Hear all the latest in News & Information]
+	{
+	Japanese=最新の情報は「ニュースとお知らせ」で;
+	}
+
+[Hear the one about the Stone Giant and the Gold Dragon? Check out the Help]
+	{
+	Japanese=岩の巨人と黄金竜の話はもう聞きましたか？ヘルプをご覧ください;
+	}
+
+// Entering the War Room.
+
+[Checking for updates...]
+	{
+	Japanese=更新を確認中...;
+	}
+
+[boneyards.hpi: begin verify (file size: 460225)]
+	{
+	Japanese=boneyards.hpi：検証を開始（ファイルサイズ：460225）;
+	}
+
+[boneyards2.hpi: begin verify (file size: 48535)]
+	{
+	Japanese=boneyards2.hpi：検証を開始（ファイルサイズ：48535）;
+	}
+
+[Jersey.hpi: begin verify (file size: 67469)]
+	{
+	Japanese=Jersey.hpi：検証を開始（ファイルサイズ：67469）;
+	}
+
+[V2Rocket.hpi: begin verify (file size: 486289)]
+	{
+	Japanese=V2Rocket.hpi：検証を開始（ファイルサイズ：486289）;
+	}
+
+[V3Rocket.hpi: begin verify (file size: 2735599)]
+	{
+	Japanese=V3Rocket.hpi：検証を開始（ファイルサイズ：2735599）;
+	}
+
+[meta.hpi: begin verify (file size: 2105720)]
+	{
+	Japanese=meta.hpi：検証を開始（ファイルサイズ：2105720）;
+	}
+
+[Update sequence complete]
+	{
+	Japanese=更新が完了しました;
+	}
+
+[Welcome to the Boneyards.]
+	{
+	Japanese=Boneyardsへようこそ。;
+	}
+
+[Enter your username and]
+	{
+	Japanese=ユーザー名とパスワードを;
+	}
+
+[password, or press the]
+	{
+	Japanese=入力してください。;
+	}
+
+[Register button at the]
+	{
+	Japanese=未登録の方は、右上隅の;
+	}
+
+[upper right corner to]
+	{
+	Japanese=「登録」ボタンを押して;
+	}
+
+[register.]
+	{
+	Japanese=登録してください。;
+	}
+
+[If this is your first time]
+	{
+	Japanese=初めての方は、;
+	}
+
+[here, press the Register]
+	{
+	Japanese=右上隅にある;
+	}
+
+[button at the upper right]
+	{
+	Japanese=「登録」ボタンを押して;
+	}
+
+[corner to register.]
+	{
+	Japanese=登録してください。;
+	}
+
+[Searching for a Server]
+	{
+	Japanese=サーバーを検索中;
+	}
+
+[Server System Found...]
+	{
+	Japanese=サーバーを発見...;
+	}
+
+[Requesting Permission]
+	{
+	Japanese=接続の許可を要求中;
+	}
+
+[Permission Granted]
+	{
+	Japanese=許可されました;
+	}
+
+[PERMISSION DENIED]
+	{
+	Japanese=許可されませんでした;
+	}
+
+[If you are a registered user, check Username and/or Password for errors.]
+	{
+	Japanese=登録済みの方は、ユーザー名とパスワードに誤りがないか確認してください。;
+	}
+
+[Otherwise, press the register button to register.]
+	{
+	Japanese=未登録の方は、「登録」ボタンを押して登録してください。;
+	}
+
+[No guests. Register makes an account.]
+	{
+	Japanese=ゲストは利用できません。「登録」でアカウントを作れます。;
+	}
+
+[Type your username and password]
+	{
+	Japanese=ユーザー名とパスワードを入力してください;
+	}
+
+[Signing in...]
+	{
+	Japanese=ログイン中...;
+	}
+
+[Contacting Central Command]
+	{
+	Japanese=中央司令部に連絡中;
+	}
+
+[Contact Established]
+	{
+	Japanese=連絡がつきました;
+	}
+
+[Verifying Clearance]
+	{
+	Japanese=権限を確認中;
+	}
+
+[Transimision aborted by request.]
+	{
+	Japanese=要求により送信を中止しました。;
+	}
+
+[Server Not responding]
+	{
+	Japanese=サーバーが応答しません;
+	}
+
+[Try a different server or come back later]
+	{
+	Japanese=別のサーバーを試すか、しばらくしてから来てください;
+	}
+
+[Unable to access dossier, Login Aborted]
+	{
+	Japanese=登録情報を参照できないため、ログインを中止しました;
+	}
+
+[Unable to login to Boneyards, try again later.]
+	{
+	Japanese=Boneyardsにログインできません。しばらくしてからもう一度試してください。;
+	}
+
+[The username provided was invalid (letters, numbers, and the underscore are acceptable).]
+	{
+	Japanese=ユーザー名が無効です（使えるのは英字、数字、アンダースコアです）。;
+	}
+
+[Another player is already using that (guest) username, choose another.]
+	{
+	Japanese=その（ゲストの）ユーザー名はほかのプレイヤーが使用中です。別の名前を選んでください。;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again.]
+	{
+	Japanese=このユーザー名のパスワードが正しくありません。入力内容を確認して、もう一度試してください。;
+	}
+
+[The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
+	{
+	Japanese=このユーザー名のパスワードが正しくありません。入力内容を確認して、もう一度試してください。忘れた場合は、coreprime.net/forgotで再設定できます;
+	}
+
+[Someone is already logged in as that (registered) username.]
+	{
+	Japanese=その（登録済みの）ユーザー名で、すでに誰かがログインしています。;
+	}
+
+[The registered username provided was not found.]
+	{
+	Japanese=その登録ユーザー名は見つかりませんでした。;
+	}
+
+[Guest logins are currently disabled.]
+	{
+	Japanese=ゲストのログインは現在できません。;
+	}
+
+[Please choose another username and try again.]
+	{
+	Japanese=別のユーザー名を選んで、もう一度試してください。;
+	}
+
+[Open this page in your browser]
+	{
+	Japanese=このページをブラウザーで開く;
+	}
+
+[Register here for the]
+	{
+	Japanese=ここでBoneyardsに;
+	}
+
+[Boneyards. If you've already]
+	{
+	Japanese=登録します。;
+	}
+
+[registered for TA97 you]
+	{
+	Japanese=TA97に登録済みの方は、;
+	}
+
+[may register with the same]
+	{
+	Japanese=同じユーザー名と;
+	}
+
+[username and password.]
+	{
+	Japanese=パスワードで登録できます。;
+	}
+
+[Submitting Registration Request]
+	{
+	Japanese=登録の申請を送信中;
+	}
+
+[ENLIST ON THE WEB]
+	{
+	Japanese=ウェブで登録;
+	}
+
+[Scan the code, or open]
+	{
+	Japanese=コードを読み取るか、;
+	}
+
+[the address in a browser]
+	{
+	Japanese=アドレスをブラウザーで開く;
+	}
+
+[Then log in here]
+	{
+	Japanese=その後、新しい名前で;
+	}
+
+[with your new name]
+	{
+	Japanese=ここからログイン;
+	}
+
+[NO CD KEY NEEDED]
+	{
+	Japanese=CDキーは不要;
+	}
+
+[No proof of ownership is asked]
+	{
+	Japanese=所有の証明は求められません;
+	}
+
+[SCAN TO REGISTER]
+	{
+	Japanese=読み取って登録;
+	}
+
+[One address serves every Core Prime server.]
+	{
+	Japanese=1つのアドレスで、すべてのCore Primeサーバーを利用できます。;
+	}
+
+[IN-GAME FORM]
+	{
+	Japanese=ゲーム内で登録;
+	}
+
+[Back to login]
+	{
+	Japanese=ログインに戻る;
+	}
+
+[Your password travels as a digest, never in clear.]
+	{
+	Japanese=パスワードはダイジェストとして送信され、そのまま送られることはありません。;
+	}
+
+[Ready to enlist.]
+	{
+	Japanese=登録の準備ができました。;
+	}
+
+[Enter a name.]
+	{
+	Japanese=名前を入力してください。;
+	}
+
+[The passwords do not match.]
+	{
+	Japanese=パスワードが一致しません。;
+	}
+
+[A password cannot contain an apostrophe.]
+	{
+	Japanese=パスワードにアポストロフィは使えません。;
+	}
+
+[Enter a password.]
+	{
+	Japanese=パスワードを入力してください。;
+	}
+
+[Enter an e-mail address.]
+	{
+	Japanese=メールアドレスが必要です。;
+	}
+
+[This server does not take]
+	{
+	Japanese=このサーバーではまだ、;
+	}
+
+[registrations from the game yet.]
+	{
+	Japanese=ゲームから登録できません。;
+	}
+
+[Please use the web page.]
+	{
+	Japanese=ウェブページをご利用ください。;
+	}
+
+[That name is taken.]
+	{
+	Japanese=その名前は使われています。;
+	}
+
+[Please choose another.]
+	{
+	Japanese=別の名前を選んでください。;
+	}
+
+[The War Room could not be loaded.]
+	{
+	Japanese=作戦室を読み込めませんでした。;
+	}
+
+[The War Room could not be attached. Close other programs and try again.]
+	{
+	Japanese=作戦室に接続できませんでした。ほかのプログラムを閉じて、もう一度試してください。;
+	}
+
+[The War Room could not be started. Close other programs and try again.]
+	{
+	Japanese=作戦室を開始できませんでした。ほかのプログラムを閉じて、もう一度試してください。;
+	}
+
+[An unexpected network]
+	{
+	Japanese=ネットワーク接続が;
+	}
+
+[disconnect has occurred.]
+	{
+	Japanese=予期せず切断されました。;
+	}
+
+[Unable to connect to]
+	{
+	Japanese=次に接続できません：;
+	}
+
+[login server.]
+	{
+	Japanese=ログインサーバー;
+	}
+
+[Boneyards server.]
+	{
+	Japanese=Boneyardsサーバー;
+	}
+
+[Please try again later.]
+	{
+	Japanese=しばらくしてからもう一度試してください。;
+	}
+
+// Talk, people and gatherings.
+
+[<Welcome to the TA Kingdoms Boneyards OPEN BETA. Use the help in the lower right hand corner of the screen if you get stuck.>]
+	{
+	Japanese=<TA Kingdoms Boneyardsのオープンベータへようこそ。困ったときは、画面右下隅のヘルプをご利用ください。>;
+	}
+
+[<Welcome to the Darien Crusades.>]
+	{
+	Japanese=<ダリエン聖戦へようこそ。>;
+	}
+
+[War Room: {gathering}]
+	{
+	Japanese=作戦室：{gathering};
+	}
+
+[<Entered Gathering: {gathering}>]
+	{
+	Japanese=<集会に入りました：{gathering}>;
+	}
+
+[<Couldn't re-enter gathering. Chat temporarily disabled>]
+	{
+	Japanese=<集会に入り直せませんでした。チャットは一時的に使えません>;
+	}
+
+[<Game: {text}>]
+	{
+	Japanese=<ゲーム：{text}>;
+	}
+
+[<Whispered>]
+	{
+	Japanese=<ささやき>;
+	}
+
+[<You whispered to {player}> {text}]
+	{
+	Japanese=<{player}へのささやき> {text};
+	}
+
+[<You paged user {player}> {text}]
+	{
+	Japanese=<{player}を呼び出しました> {text};
+	}
+
+[<Reply to Page>]
+	{
+	Japanese=<呼び出しへの返信>;
+	}
+
+[<Sorting people list by Name>]
+	{
+	Japanese=<プレイヤー一覧を名前順に並べ替え>;
+	}
+
+[<Sorting people list by Rank>]
+	{
+	Japanese=<プレイヤー一覧を階級順に並べ替え>;
+	}
+
+[<Sorting people list by Time on>]
+	{
+	Japanese=<プレイヤー一覧を接続時間順に並べ替え>;
+	}
+
+[No Battles]
+	{
+	Japanese=戦闘なし;
+	}
+
+[{count} Battle]
+	{
+	Japanese=戦闘 {count}件;
+	}
+
+[{count} Battles]
+	{
+	Japanese=戦闘 {count}件;
+	}
+
+[View Profile]
+	{
+	Japanese=プロフィールを見る;
+	}
+
+[Whisper Lock]
+	{
+	Japanese=ささやきを固定;
+	}
+
+[Whisper UnLock]
+	{
+	Japanese=ささやきの固定を解除;
+	}
+
+[Mute User]
+	{
+	Japanese=ユーザーをミュート;
+	}
+
+[Un-Mute User]
+	{
+	Japanese=ミュートを解除;
+	}
+
+[Invite into House]
+	{
+	Japanese=家門に招待;
+	}
+
+[View Gathering]
+	{
+	Japanese=集会を見る;
+	}
+
+[Enter Gathering]
+	{
+	Japanese=集会に入る;
+	}
+
+[Hide Gathering]
+	{
+	Japanese=集会を隠す;
+	}
+
+[Failed to enter Gathering.]
+	{
+	Japanese=集会に入れませんでした。;
+	}
+
+[Returning to Previous Gathering.]
+	{
+	Japanese=前の集会に戻ります。;
+	}
+
+[Returning to default gathering.]
+	{
+	Japanese=既定の集会に戻ります。;
+	}
+
+[The Boneyards is too busy right now.]
+	{
+	Japanese=Boneyardsは現在混み合っています。;
+	}
+
+[Please try again, later.]
+	{
+	Japanese=しばらくしてからもう一度試してください。;
+	}
+
+[Going to another server is not in this build.]
+	{
+	Japanese=このビルドでは、別のサーバーに移れません。;
+	}
+
+[The gathering could not be created.]
+	{
+	Japanese=集会を作れませんでした。;
+	}
+
+[Persistent]
+	{
+	Japanese=常設;
+	}
+
+[Debriefing]
+	{
+	Japanese=戦果報告;
+	}
+
+[User Created]
+	{
+	Japanese=ユーザー作成;
+	}
+
+[Invalid]
+	{
+	Japanese=無効;
+	}
+
+[Required]
+	{
+	Japanese=必須;
+	}
+
+[The epic battle of honor and terror, the Darien Crusades, is now ready for action. Come and get it!]
+	{
+	Japanese=名誉と恐怖の壮大な戦い、ダリエン聖戦の準備が整いました。いざ参戦を！;
+	}
+
+[Houses (Coming Soon)]
+	{
+	Japanese=家門（近日公開）;
+	}
+
+[Quick Play (Coming Soon)]
+	{
+	Japanese=クイックプレイ（近日公開）;
+	}
+
+[Map of Darien]
+	{
+	Japanese=ダリエンの地図;
+	}
+
+[Entered '{gathering}']
+	{
+	Japanese=「{gathering}」に入りました;
+	}
+
+[Entry to '{gathering}' failed]
+	{
+	Japanese=「{gathering}」に入れませんでした;
+	}
+
+[Entry to '{gathering}' failed - Attempting a Default]
+	{
+	Japanese=「{gathering}」に入れませんでした - 既定の集会を試しています;
+	}
+
+[Entry to '{gathering}' failed - The frequency no longer exists]
+	{
+	Japanese=「{gathering}」に入れませんでした - そのチャンネルはもうありません;
+	}
+
+[Unable to enter chat on this planet. Please try another.]
+	{
+	Japanese=この惑星ではチャットに入れません。別の惑星を試してください。;
+	}
+
+[Unable to Create New Frequency]
+	{
+	Japanese=新しいチャンネルを作れません;
+	}
+
+[Whisper Lock Deactivated]
+	{
+	Japanese=ささやきの固定を解除しました;
+	}
+
+[Whisper Lock on '{player}' Activated]
+	{
+	Japanese=ささやきの相手を「{player}」に固定しました;
+	}
+
+[Whisper failed - Message Not Sent]
+	{
+	Japanese=ささやけませんでした - メッセージは送信されていません;
+	}
+
+// Typed commands.
+
+[<<<< Command Summary >>>>>]
+	{
+	Japanese=<<<< コマンド一覧 >>>>>;
+	}
+
+[Show this list:]
+	{
+	Japanese=この一覧を表示：;
+	}
+
+[Whisper msg to user:]
+	{
+	Japanese=ユーザーにささやく：;
+	}
+
+[Lock whisper on user:]
+	{
+	Japanese=ささやきの相手を固定：;
+	}
+
+[Clear whisper lock:]
+	{
+	Japanese=ささやきの固定を解除：;
+	}
+
+[Page msg to user:]
+	{
+	Japanese=ユーザーを呼び出す：;
+	}
+
+[Muzzle user:]
+	{
+	Japanese=ユーザーをミュート：;
+	}
+
+[Stop muzzling user:]
+	{
+	Japanese=ユーザーのミュートを解除：;
+	}
+
+[Locate user:]
+	{
+	Japanese=ユーザーを検索：;
+	}
+
+[Create frequency:]
+	{
+	Japanese=チャンネルを作る：;
+	}
+
+[Create private frequency:]
+	{
+	Japanese=非公開チャンネルを作る：;
+	}
+
+[Go to frequency:]
+	{
+	Japanese=チャンネルに移る：;
+	}
+
+[Usage:]
+	{
+	Japanese=使い方：;
+	}
+
+[User name too long]
+	{
+	Japanese=ユーザー名が長すぎます;
+	}
+
+[Room name too long]
+	{
+	Japanese=ルーム名が長すぎます;
+	}
+
+[Room password too long]
+	{
+	Japanese=ルームのパスワードが長すぎます;
+	}
+
+[Room description too long]
+	{
+	Japanese=ルームの説明が長すぎます;
+	}
+
+[Room creation failed]
+	{
+	Japanese=ルームを作れませんでした;
+	}
+
+[User '{player}' not found in this chat room.]
+	{
+	Japanese=このチャットルームにユーザー「{player}」は見つかりません。;
+	}
+
+[Frequency '{gathering}' not found in this chat area.]
+	{
+	Japanese=このチャットエリアにチャンネル「{gathering}」は見つかりません。;
+	}
+
+[Frequency '{gathering}' requires password.]
+	{
+	Japanese=チャンネル「{gathering}」にはパスワードが必要です。;
+	}
+
+[Already in frequency '{gathering}']
+	{
+	Japanese=すでにチャンネル「{gathering}」にいます;
+	}
+
+[Already trying to go to frequency '{gathering}']
+	{
+	Japanese=すでにチャンネル「{gathering}」へ移動中です;
+	}
+
+[Only registered users have access to this feature.]
+	{
+	Japanese=この機能を使えるのは登録ユーザーだけです。;
+	}
+
+[Visit the Registration console to register.]
+	{
+	Japanese=登録するには、登録画面を開いてください。;
+	}
+
+[{player} is not currently logged in.]
+	{
+	Japanese={player}は現在ログインしていません。;
+	}
+
+[{player} is currently chatting on Planet {area} Frequency {gathering}.]
+	{
+	Japanese={player}は現在、惑星{area}のチャンネル{gathering}でチャット中です。;
+	}
+
+[{player} is currently examining battles on Planet {area}.]
+	{
+	Japanese={player}は現在、惑星{area}の戦闘を見ています。;
+	}
+
+[{player} is currently engaged in Battle {game} on Planet {area}.]
+	{
+	Japanese={player}は現在、惑星{area}の戦闘{game}で交戦中です。;
+	}
+
+[{player} is currently on Server {server}.]
+	{
+	Japanese={player}は現在、サーバー{server}にいます。;
+	}
+
+[{player} does not exist.  Check spelling and try again.]
+	{
+	Japanese={player}は存在しません。つづりを確認して、もう一度試してください。;
+	}
+
+[{player} is currently viewing the Map, News, Help, Ladders, or Recon.]
+	{
+	Japanese={player}は現在、地図、ニュース、ヘルプ、ランキング、偵察のいずれかを見ています。;
+	}
+
+[There has been a locator system error.  Please try again later.]
+	{
+	Japanese=検索システムでエラーが発生しました。しばらくしてからもう一度試してください。;
+	}
+
+// The locator.
+
+[Press locator button located directly below to search for users or games.]
+	{
+	Japanese=すぐ下の検索ボタンを押すと、ユーザーやゲームを探せます。;
+	}
+
+[Right click for quick access.]
+	{
+	Japanese=右クリックですばやく操作できます。;
+	}
+
+[Unable to find user: {player}.]
+	{
+	Japanese=ユーザーが見つかりません：{player};
+	}
+
+[Unable to find game: {game}.]
+	{
+	Japanese=ゲームが見つかりません：{game};
+	}
+
+[This person is chatting.]
+	{
+	Japanese=この人はチャット中です。;
+	}
+
+[This person is in the Darien Crusades.]
+	{
+	Japanese=この人はダリエン聖戦に参加しています。;
+	}
+
+[This person is in the Darien Crusades and is engaged in battle.]
+	{
+	Japanese=この人はダリエン聖戦に参加し、交戦中です。;
+	}
+
+[This person is engaged in battle.]
+	{
+	Japanese=この人は交戦中です。;
+	}
+
+[This person is logged in on another server:]
+	{
+	Japanese=この人は別のサーバーにログインしています：;
+	}
+
+[This person is reading news or help.]
+	{
+	Japanese=この人はニュースかヘルプを読んでいます。;
+	}
+
+[This person does not exist.]
+	{
+	Japanese=この人は存在しません。;
+	}
+
+[This person could not be found.]
+	{
+	Japanese=この人は見つかりませんでした。;
+	}
+
+[This is a Darien Crusades battle.]
+	{
+	Japanese=これはダリエン聖戦の戦闘です。;
+	}
+
+[Area: {area}]
+	{
+	Japanese=エリア：{area};
+	}
+
+[Gathering: {gathering}]
+	{
+	Japanese=集会：{gathering};
+	}
+
+[Go to]
+	{
+	Japanese=移動;
+	}
+
+[Go to Server]
+	{
+	Japanese=サーバーへ移動;
+	}
+
+[Page]
+	{
+	Japanese=呼び出し;
+	}
+
+[Page Person]
+	{
+	Japanese=この人を呼び出す;
+	}
+
+[Find Battle]
+	{
+	Japanese=戦闘を探す;
+	}
+
+[View Battle]
+	{
+	Japanese=戦闘を見る;
+	}
+
+[Join Battle]
+	{
+	Japanese=戦闘に参加;
+	}
+
+// Battles and Quick Play.
+
+[For Fun]
+	{
+	Japanese=お楽しみ用;
+	}
+
+[Crusades Units Testing]
+	{
+	Japanese=聖戦ユニットのテスト;
+	}
+
+[Revised Balance]
+	{
+	Japanese=改訂バランス;
+	}
+
+[Creon Game]
+	{
+	Japanese=クレオンのゲーム;
+	}
+
+[Unknown]
+	{
+	Japanese=不明;
+	}
+
+[DeathMatch]
+	{
+	Japanese=デスマッチ;
+	}
+
+[Game Time: Not Available]
+	{
+	Japanese=ゲーム時間：不明;
+	}
+
+[{count} Minutes]
+	{
+	Japanese={count}分;
+	}
+
+[The game formerly known as '{game}' went away]
+	{
+	Japanese=「{game}」という名前だったゲームはなくなりました;
+	}
+
+[User already in game]
+	{
+	Japanese=ユーザーはすでにゲームにいます;
+	}
+
+[Wrong password for game]
+	{
+	Japanese=ゲームのパスワードが違います;
+	}
+
+[Game is full]
+	{
+	Japanese=ゲームは満員です;
+	}
+
+[You can not join this battle. Terror vs. Terror and Honor vs. Honor battles are not allowed.]
+	{
+	Japanese=この戦闘には参加できません。恐怖同士、名誉同士の戦闘は認められていません。;
+	}
+
+[You can not join this game. It already contains too many crusaders of your allegiance.]
+	{
+	Japanese=このゲームには参加できません。同じ陣営の聖戦士がすでに多すぎます。;
+	}
+
+[INTERNAL:  the player is not the correct type to start/join the requested type of game in that battle area]
+	{
+	Japanese=内部：この戦闘エリアで要求された種類のゲームを開始・参加できる種類のプレイヤーではありません;
+	}
+
+[INTERNAL:  bad area id or user in incorrect area]
+	{
+	Japanese=内部：エリアIDが正しくないか、ユーザーが別のエリアにいます;
+	}
+
+[INTERNAL:  failed to create the game info structure or add it to the gaem dictionary]
+	{
+	Japanese=内部：ゲーム情報の作成か、ゲーム一覧への追加に失敗しました;
+	}
+
+[INTERNAL:  some options specified by the user did not match the requested game type]
+	{
+	Japanese=内部：ユーザーが指定したオプションの一部が、要求されたゲームの種類と一致しません;
+	}
+
+[INTERNAL:  Unknown failure]
+	{
+	Japanese=内部：不明なエラー;
+	}
+
+[Favourite map]
+	{
+	Japanese=お気に入りのマップ;
+	}
+
+[Any side]
+	{
+	Japanese=陣営は自由;
+	}
+
+[Any map]
+	{
+	Japanese=マップは自由;
+	}
+
+[Stop searching]
+	{
+	Japanese=検索を中止;
+	}
+
+[Searching for a battle...]
+	{
+	Japanese=戦闘を検索中...;
+	}
+
+[QuickPlay is not open for this account.]
+	{
+	Japanese=このアカウントではクイックプレイを利用できません。;
+	}
+
+[That battle is not allowed on this planet.]
+	{
+	Japanese=この惑星では、その戦闘は認められていません。;
+	}
+
+[You are already in a battle.]
+	{
+	Japanese=すでに戦闘に参加しています。;
+	}
+
+[That battle has filled.]
+	{
+	Japanese=その戦闘は満員になりました。;
+	}
+
+[That battle was abandoned.]
+	{
+	Japanese=その戦闘は中止されました。;
+	}
+
+[The queue dropped this search.]
+	{
+	Japanese=この検索は待ち行列から外れました。;
+	}
+
+[Those settings cannot be queued.]
+	{
+	Japanese=その設定では待ち行列に入れません。;
+	}
+
+[The search could not be started.]
+	{
+	Japanese=検索を開始できませんでした。;
+	}
+
+// Houses of the Boneyards.
+
+[Overview]
+	{
+	Japanese=概要;
+	}
+
+[Achievements]
+	{
+	Japanese=功績;
+	}
+
+[Page Member]
+	{
+	Japanese=メンバーを呼び出す;
+	}
+
+[Set Champion]
+	{
+	Japanese=チャンピオンに任命;
+	}
+
+[Boot Member]
+	{
+	Japanese=メンバーを追放;
+	}
+
+[Pledge Fealty]
+	{
+	Japanese=忠誠を誓う;
+	}
+
+[Set Leader]
+	{
+	Japanese=当主に任命;
+	}
+
+[Reject User]
+	{
+	Japanese=ユーザーを拒否;
+	}
+
+[Leave House]
+	{
+	Japanese=家門を離れる;
+	}
+
+[Boot User: {player}?]
+	{
+	Japanese={player}を追放しますか？;
+	}
+
+[Make {player} the house champion?]
+	{
+	Japanese={player}を家門のチャンピオンに任命しますか？;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	Japanese={player}を家門の当主にしますか？自分はメンバーとして残ります。;
+	}
+
+[Reject {player} from your house?]
+	{
+	Japanese={player}の家門への加入を拒否しますか？;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	Japanese=家門への加入を待っている全員を拒否しますか？;
+	}
+
+[Invite {player} into your House?]
+	{
+	Japanese={player}を家門に招待しますか？;
+	}
+
+[You will be notified when {player} accepts/rejects your invitation.]
+	{
+	Japanese={player}が招待を承諾または辞退すると、お知らせします。;
+	}
+
+[Leave the house {house}?]
+	{
+	Japanese=家門{house}を離れますか？;
+	}
+
+[Its champion becomes its leader.]
+	{
+	Japanese=家門のチャンピオンが当主になります。;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	Japanese=最も早く加わったメンバーが当主になります。;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	Japanese=ほかにメンバーがいないため、家門は解散します。;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	Japanese=家門{house}への招待が届いています。;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	Japanese=自分の家門を作ると、この招待は無効になります。;
+	}
+
+[{player} has been awarded the honor of House Champion.]
+	{
+	Japanese={player}に家門のチャンピオンの栄誉が与えられました。;
+	}
+
+[Your answer:]
+	{
+	Japanese=返答：;
+	}
+
+[Join the House]
+	{
+	Japanese=家門に加わる;
+	}
+
+[Decline]
+	{
+	Japanese=辞退する;
+	}
+
+[Answer Later]
+	{
+	Japanese=後で返答する;
+	}
+
+[Your house membership is pending. You may create your own house. Doing so will cancel your pending membership.]
+	{
+	Japanese=家門への加入は承認待ちです。自分の家門を作ることもできますが、作ると加入の申請は取り消されます。;
+	}
+
+[Your house membership is pending. You must achieving the 4th rank before you can create your own house.]
+	{
+	Japanese=家門への加入は承認待ちです。自分の家門を作るには、階級4に達する必要があります。;
+	}
+
+[You must be invited by a house member to join a house. You may create your own house.]
+	{
+	Japanese=家門に加わるには、メンバーからの招待が必要です。自分の家門を作ることもできます。;
+	}
+
+[You must be invited by a house member to join a house. You must achieving the 4th rank before you can create a house.]
+	{
+	Japanese=家門に加わるには、メンバーからの招待が必要です。自分の家門を作るには、階級4に達する必要があります。;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	Japanese=現在、この家門に加われません。招待が終了している可能性があります。;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	Japanese=現在、この招待を辞退できません。招待が終了している可能性があります。;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	Japanese=現在、家門を離れられません。しばらくしてからもう一度試してください。;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	Japanese=現在、当主を任命できません。しばらくしてからもう一度試してください。;
+	}
+
+[Unable to set house champion at this time. Please try again later.]
+	{
+	Japanese=現在、家門のチャンピオンを任命できません。しばらくしてからもう一度試してください。;
+	}
+
+[Unable to reject this user from your house at this time. Please try again later.]
+	{
+	Japanese=現在、このユーザーの加入を拒否できません。しばらくしてからもう一度試してください。;
+	}
+
+[Unable to pledge fealty at this time. Please try again later.]
+	{
+	Japanese=現在、忠誠を誓えません。しばらくしてからもう一度試してください。;
+	}
+
+[Unable to boot user at this time. Don't worry - you can still boot him out later.]
+	{
+	Japanese=現在、ユーザーを追放できません。ご心配なく、後でまた追い出せます。;
+	}
+
+[Unable to nominate this user at this time. Please try again later.]
+	{
+	Japanese=現在、このユーザーを推薦できません。しばらくしてからもう一度試してください。;
+	}
+
+[Unable to set House Member data. Please try again later.]
+	{
+	Japanese=家門のメンバー情報を設定できません。しばらくしてからもう一度試してください。;
+	}
+
+[The crest you have selected is alrealdy reserved. Please select a different one.]
+	{
+	Japanese=選んだ紋章はすでに使われています。別の紋章を選んでください。;
+	}
+
+[The house name you have entered is already reserved, please select a different one.]
+	{
+	Japanese=入力した家門名はすでに使われています。別の名前を選んでください。;
+	}
+
+[Both your house name and crest are already taken. Please select a different name and crest.]
+	{
+	Japanese=家門名も紋章もすでに使われています。別の名前と紋章を選んでください。;
+	}
+
+[House could not be created. Please try again later.]
+	{
+	Japanese=家門を作れませんでした。しばらくしてからもう一度試してください。;
+	}
+
+[Could not find a valid default house]
+	{
+	Japanese=有効な既定の家門が見つかりませんでした;
+	}
+
+[Warning: House info could not be set. Please try to set this information again later.]
+	{
+	Japanese=警告：家門の情報を設定できませんでした。しばらくしてからもう一度設定してください。;
+	}
+
+[Paging a house is not in this build.]
+	{
+	Japanese=このビルドでは、家門を呼び出せません。;
+	}
+
+[Paging a member is not in this build.]
+	{
+	Japanese=このビルドでは、メンバーを呼び出せません。;
+	}
+
+// Profiles, news, ladders and help.
+
+[User “{player}” is not listed in this ladder.]
+	{
+	Japanese=ユーザー「{player}」はこのランキングに載っていません。;
+	}
+
+[{player}'s Profile]
+	{
+	Japanese={player}のプロフィール;
+	}
+
+[Edit Profile]
+	{
+	Japanese=プロフィールを編集;
+	}
+
+[Affiliation changed successfully.]
+	{
+	Japanese=所属を変更しました。;
+	}
+
+[Affiliation could not be changed.]
+	{
+	Japanese=所属を変更できませんでした。;
+	}
+
+[Profile updated successfully.]
+	{
+	Japanese=プロフィールを更新しました。;
+	}
+
+[Profile could not be updated.]
+	{
+	Japanese=プロフィールを更新できませんでした。;
+	}
+
+[Registration updated successfully.]
+	{
+	Japanese=登録情報を更新しました。;
+	}
+
+[Registration could not be updated.]
+	{
+	Japanese=登録情報を更新できませんでした。;
+	}
+
+[Try again later.]
+	{
+	Japanese=しばらくしてからもう一度試してください。;
+	}
+
+[Changing affiliations will cost you a rank. Press Ok to continue.]
+	{
+	Japanese=所属を変更すると、階級が1つ下がります。続けるにはOKを押してください。;
+	}
+
+[You are currently a member of a house. You may not change your affiliation while you are a house member. To resign from your house press ok.]
+	{
+	Japanese=現在、家門のメンバーです。家門に属している間は所属を変更できません。家門を離れるには、OKを押してください。;
+	}
+
+[You are about to leave your House. Press Ok to confirm.]
+	{
+	Japanese=家門を離れようとしています。確定するにはOKを押してください。;
+	}
+
+[Congrats, you got this far. But, sorry this part isn't done yet. Don't feel bad, go talk to Jeff - He'll buy you some coffee]
+	{
+	Japanese=おめでとう、よくここまで来ました。でも残念、ここはまだ完成していません。気を落とさず、ジェフに声をかけてください。コーヒーをおごってくれますよ;
+	}
+
+[Search News]
+	{
+	Japanese=ニュースを検索;
+	}
+
+[Search Ladders]
+	{
+	Japanese=ランキングを検索;
+	}
+
+[Help Keyword]
+	{
+	Japanese=ヘルプのキーワード;
+	}
+
+[Waiting for contents list to load.]
+	{
+	Japanese=目次の読み込みを待っています。;
+	}
+
+[Waiting for contents list to load from Internet.]
+	{
+	Japanese=インターネットから目次を読み込んでいます。;
+	}
+
+[The contents list could not be loaded.]
+	{
+	Japanese=目次を読み込めませんでした。;
+	}
+
+[The page could not be loaded.]
+	{
+	Japanese=ページを読み込めませんでした。;
+	}
+
+[For details on a house, select it from the list.]
+	{
+	Japanese=家門の詳細を見るには、一覧から選んでください。;
+	}
+
+[Use the filter button to narrow down your search.]
+	{
+	Japanese=フィルターボタンで検索結果を絞り込めます。;
+	}
+
+[You must enter a ladder name]
+	{
+	Japanese=ランキングの名前を入力してください;
+	}
+
+[Could not find keyword: {word}]
+	{
+	Japanese=キーワードが見つかりません：{word};
+	}
+
+// The Darien Crusades.
+
+[The Darien Crusades has]
+	{
+	Japanese=前回の訪問の後、;
+	}
+
+[begun anew since your last]
+	{
+	Japanese=ダリエン聖戦が新たに;
+	}
+
+[visit. Click this button to]
+	{
+	Japanese=始まりました。;
+	}
+
+[see what you missed.]
+	{
+	Japanese=このボタンで経過を確認。;
+	}
+
+[This is a contested territory. This is the]
+	{
+	Japanese=ここは争奪中の領地です。;
+	}
+
+[only place where battles may be fought.]
+	{
+	Japanese=戦闘ができるのは、争奪中の領地だけです。;
+	}
+
+[Your victories and defeats will count for]
+	{
+	Japanese=勝利と敗北が、この地の支配を左右します。;
+	}
+
+[control of this land. Right click on the]
+	{
+	Japanese=ここで戦うには、領地を右クリックします。;
+	}
+
+[territory to battle here. The ~ key will]
+	{
+	Japanese=~キーを押すたびに、;
+	}
+
+[cycle through additional information]
+	{
+	Japanese=領地についてのほかの情報が;
+	}
+
+[about the territories.]
+	{
+	Japanese=順に表示されます。;
+	}
+
+[This is an uncontested territory. You may]
+	{
+	Japanese=ここは争奪中の領地ではありません。;
+	}
+
+[not fight here this day. Green and blue]
+	{
+	Japanese=今日はここで戦えません。;
+	}
+
+[territories are controlled by the Order of]
+	{
+	Japanese=緑と青の領地は名誉騎士団が、;
+	}
+
+[Honor. Brown and beige lands are]
+	{
+	Japanese=茶色とベージュの領地は恐怖評議会が;
+	}
+
+[controlled by the Council of Terror.]
+	{
+	Japanese=支配しています。;
+	}
+
+[This gives additional information about the contested]
+	{
+	Japanese=選択した争奪中の領地の詳しい情報を表示します。;
+	}
+
+[territory you have selected. The scale at the bottom]
+	{
+	Japanese=下の目盛りは、領地が名誉（緑）と恐怖（茶）の;
+	}
+
+[measures how close the territory is from being]
+	{
+	Japanese=どちらに、どれだけ;
+	}
+
+[captured by Honor (green) or Terror (brown).]
+	{
+	Japanese=奪われかけているかを示します。;
+	}
+
+[The Crusades service is not available in this build.]
+	{
+	Japanese=このビルドでは、聖戦のサービスを利用できません。;
+	}
+
+[Land]
+	{
+	Japanese=陸地;
+	}
+
+[Coastal]
+	{
+	Japanese=沿岸;
+	}
+
+[Enter Territory]
+	{
+	Japanese=領地に入る;
+	}
+
+[Details]
+	{
+	Japanese=詳細;
+	}
+
+[Go to Battles]
+	{
+	Japanese=戦闘の一覧へ;
+	}
+
+[Contested]
+	{
+	Japanese=争奪中;
+	}
+
+[{side} has momentum ( {lead} / {all} )]
+	{
+	Japanese={side}が優勢（ {lead} / {all} ）;
+	}
+
+[{days}d {hours}h {minutes}m Contested]
+	{
+	Japanese=争奪中：{days}日{hours}時間{minutes}分;
+	}
+
+[{days} days {hours} hours and {minutes} minutes]
+	{
+	Japanese={days}日{hours}時間{minutes}分;
+	}
+
+[{territory} is now controlled by {side}. {holder} owns top honors in this land.]
+	{
+	Japanese={territory}は{side}の支配下に入りました。この地で最高の栄誉を手にしたのは{holder}です。;
+	}
+
+[The War is Over - Honor is Victorious.]
+	{
+	Japanese=戦争は終わった - 名誉の勝利だ。;
+	}
+
+[The War is Over - Terror is Victorious.]
+	{
+	Japanese=戦争は終わった - 恐怖の勝利だ。;
+	}
+
+[Could not login to the Darien Crusades. Please try back later]
+	{
+	Japanese=ダリエン聖戦にログインできませんでした。しばらくしてからもう一度試してください;
+	}
+
+[Could not logout of metagame. Please try again later]
+	{
+	Japanese=ダリエン聖戦からログアウトできませんでした。しばらくしてからもう一度試してください;
+	}
+
+[Warning: While attempting to login to metagame, you were already logged in]
+	{
+	Japanese=警告：ダリエン聖戦にログインしようとしましたが、すでにログインしています;
+	}
+
+[Peace]
+	{
+	Japanese=平和;
+	}
+
+[Not Today]
+	{
+	Japanese=今日はない;
+	}
+
+[Not in Darien]
+	{
+	Japanese=ダリエンにはない;
+	}
+
+[Darien]
+	{
+	Japanese=ダリエン;
+	}
+
+[Darien is at War]
+	{
+	Japanese=ダリエンは戦のさなか;
+	}
+
+[The Battle Lines are Drawn]
+	{
+	Japanese=戦線は引かれた;
+	}
+
+[Sir, News from the East...]
+	{
+	Japanese=閣下、東より知らせが...;
+	}
+
+[The Dead Walk]
+	{
+	Japanese=死者が歩く;
+	}
+
+[My Lord, they are Coming]
+	{
+	Japanese=わが君、奴らが来ます;
+	}
+
+[They are Here]
+	{
+	Japanese=奴らはここにいる;
+	}
+
+[The end will come...]
+	{
+	Japanese=終わりは来る...;
+	}
+
+[Choose your side wisely]
+	{
+	Japanese=賢く味方を選べ;
+	}
+
+[Welcome to the]
+	{
+	Japanese=ようこそ;
+	}
+
+[Silence]
+	{
+	Japanese=静寂;
+	}
+
+[The War is Over]
+	{
+	Japanese=戦争は終わった;
+	}
+
+[The Order of Honor]
+	{
+	Japanese=名誉騎士団;
+	}
+
+[Lies in Ruins!]
+	{
+	Japanese=もはや廃墟！;
+	}
+
+[The Council of Terror]
+	{
+	Japanese=恐怖評議会;
+	}
+
+[Reigns Supreme]
+	{
+	Japanese=頂点に君臨す;
+	}
+
+[Has been Crushed!]
+	{
+	Japanese=打ち砕かれる！;
+	}
+
+[Downloading {file}...]
+	{
+	Japanese={file}をダウンロード中...;
+	}
+
+[No replay is available for this war.]
+	{
+	Japanese=この戦争のリプレイはありません。;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	Japanese=HTTPエラー：しばらくしてからもう一度試してください;
+	}
+
+// The options of the picture.
+
+[Desktop]
+	{
+	Japanese=デスクトップ;
+	}
+
+[Custom]
+	{
+	Japanese=カスタム;
+	}
+
+// Before the menu and in network games.
+
+[Free internet play on the boneyards. Think you're pretty good? Prove it.]
+	{
+	Japanese=Boneyardsの無料インターネット対戦。腕に自信がありますか？証明してください。;
+	}
+
+[A game is already open.]
+	{
+	Japanese=すでにゲームが開いています。;
+	}
+
+[Could not advertise the Kingdoms game.]
+	{
+	Japanese=Kingdomsのゲームを公開できませんでした。;
+	}
+
+[Could not ask the host for the map.]
+	{
+	Japanese=ホストにマップを要求できませんでした。;
+	}
+
+[Could not close the Kingdoms game to new players.]
+	{
+	Japanese=Kingdomsのゲームへの新しいプレイヤーの参加を締め切れませんでした。;
+	}
+
+[Could not confirm the guest's settings.]
+	{
+	Japanese=ゲストの設定を確定できませんでした。;
+	}
+
+[Could not join the Kingdoms game.]
+	{
+	Japanese=Kingdomsのゲームに参加できませんでした。;
+	}
+
+[Could not open the network connection.]
+	{
+	Japanese=ネットワーク接続を開けませんでした。;
+	}
+
+[Could not register the local player.]
+	{
+	Japanese=自分のプレイヤーを登録できませんでした。;
+	}
+
+[Could not resolve the local or host address.]
+	{
+	Japanese=自分またはホストのアドレスを解決できませんでした。;
+	}
+
+[Could not search for Kingdoms games.]
+	{
+	Japanese=Kingdomsのゲームを検索できませんでした。;
+	}
+
+[Could not send the changed setting.]
+	{
+	Japanese=変更した設定を送信できませんでした。;
+	}
+
+[Could not send the chat line.]
+	{
+	Japanese=チャットを送信できませんでした。;
+	}
+
+[Could not send the guest's game file check.]
+	{
+	Japanese=ゲストのゲームファイルの確認結果を送信できませんでした。;
+	}
+
+[Could not send the guest's settings.]
+	{
+	Japanese=ゲストの設定を送信できませんでした。;
+	}
+
+[Could not send the mission settings.]
+	{
+	Japanese=ミッションの設定を送信できませんでした。;
+	}
+
+[Could not send the player's settings.]
+	{
+	Japanese=プレイヤーの設定を送信できませんでした。;
+	}
+
+[Could not send the selected colour.]
+	{
+	Japanese=選択した色を送信できませんでした。;
+	}
+
+[Could not send the selected map.]
+	{
+	Japanese=選択したマップを送信できませんでした。;
+	}
+
+[Could not send the selected side.]
+	{
+	Japanese=選択した陣営を送信できませんでした。;
+	}
+
+[Could not send the selected team.]
+	{
+	Japanese=選択したチームを送信できませんでした。;
+	}
+
+[Could not send the unit limit.]
+	{
+	Japanese=ユニット数の上限を送信できませんでした。;
+	}
+
+[Could not send this machine's unit data.]
+	{
+	Japanese=このマシンのユニットデータを送信できませんでした。;
+	}
+
+[Could not tell the players who was put out of the room.]
+	{
+	Japanese=誰がルームから出されたかを、プレイヤーに通知できませんでした。;
+	}
+
+[Failed to exchange the selected unit names.]
+	{
+	Japanese=選択したユニットの名前を交換できませんでした。;
+	}
+
+[Failed to exchange the unit data.]
+	{
+	Japanese=ユニットデータを交換できませんでした。;
+	}
+
+[Invalid network unit name.]
+	{
+	Japanese=ネットワークのユニット名が無効です。;
+	}
+
+[Invalid team selection.]
+	{
+	Japanese=チームの選択が無効です。;
+	}
+
+[Missing starting commander.]
+	{
+	Japanese=開始時の君主がいません。;
+	}
+
+[No unit catalogue for this mission.]
+	{
+	Japanese=このミッションのユニット一覧がありません。;
+	}
+
+[Only the host can change the settings before play.]
+	{
+	Japanese=開始前に設定を変更できるのはホストだけです。;
+	}
+
+[Only the host can select the map before play.]
+	{
+	Japanese=開始前にマップを選べるのはホストだけです。;
+	}
+
+[Only the host can set the unit limit before play.]
+	{
+	Japanese=開始前にユニット数の上限を設定できるのはホストだけです。;
+	}
+
+[Only the seated guest can change readiness.]
+	{
+	Japanese=準備の状態を変えられるのは、席に着いているゲストだけです。;
+	}
+
+[The battle room was not kept.]
+	{
+	Japanese=対戦ルームは保持されませんでした。;
+	}
+
+[The game password is longer than 15 characters.]
+	{
+	Japanese=ゲームのパスワードが15文字を超えています。;
+	}
+
+[The host could not start the launched battle.]
+	{
+	Japanese=ホストは、起動した戦闘を開始できませんでした。;
+	}
+
+[The host did not send the map.]
+	{
+	Japanese=ホストからマップが送られてきませんでした。;
+	}
+
+[The host plays the original game, which cannot play with a mod profile.]
+	{
+	Japanese=ホストは元のゲームを使っているため、MODプロファイルではプレイできません。;
+	}
+
+[The host put this player out of the battle room.]
+	{
+	Japanese=ホストがこのプレイヤーを対戦ルームから退出させました。;
+	}
+
+[The host started before its mod, profile and mutators arrived.]
+	{
+	Japanese=ホストのMOD、プロファイル、ミューテータが届く前に、ゲームが始まりました。;
+	}
+
+[The host's mutator list did not arrive whole.]
+	{
+	Japanese=ホストのミューテータの一覧が、完全には届きませんでした。;
+	}
+
+[The last loading records could not be sent.]
+	{
+	Japanese=最後の読み込み記録を送信できませんでした。;
+	}
+
+[The launch's map name is too long for a room.]
+	{
+	Japanese=起動ファイルのマップ名が、ルームには長すぎます。;
+	}
+
+[The launch's names are too long for a room.]
+	{
+	Japanese=起動ファイルの名前が、ルームには長すぎます。;
+	}
+
+[The launch's password is too long for a room.]
+	{
+	Japanese=起動ファイルのパスワードが、ルームには長すぎます。;
+	}
+
+[The launch's rules came after the room was opened.]
+	{
+	Japanese=起動ファイルのルールが、ルームを開いた後に届きました。;
+	}
+
+[The network match did not finish loading.]
+	{
+	Japanese=ネットワーク対戦の読み込みが終わりませんでした。;
+	}
+
+[The network mission is not selected.]
+	{
+	Japanese=ネットワークのミッションが選択されていません。;
+	}
+
+[The other Kingdoms player did not start loading.]
+	{
+	Japanese=相手のKingdomsプレイヤーが読み込みを始めませんでした。;
+	}
+
+[The other player plays the original game, which cannot play with a mod profile.]
+	{
+	Japanese=相手は元のゲームを使っているため、MODプロファイルではプレイできません。;
+	}
+
+[The other player plays the original game, which cannot play with mutators.]
+	{
+	Japanese=相手は元のゲームを使っているため、ミューテータではプレイできません。;
+	}
+
+[The peer's commander could not be placed.]
+	{
+	Japanese=相手の君主を配置できませんでした。;
+	}
+
+[The player's name is longer than 12 characters.]
+	{
+	Japanese=プレイヤー名が12文字を超えています。;
+	}
+
+[The players selected different unit files.]
+	{
+	Japanese=プレイヤーが選んだユニットファイルが異なります。;
+	}
+
+[The recording will be named after the date, time and map.]
+	{
+	Japanese=録画の名前は、日付、時刻、マップから付けられます。;
+	}
+
+[The recording will be named {name}.]
+	{
+	Japanese=録画の名前は{name}になります。;
+	}
+
+[The room has no such setting.]
+	{
+	Japanese=ルームにそのような設定はありません。;
+	}
+
+[The selected map is not available in this room.]
+	{
+	Japanese=選択したマップは、このルームでは使えません。;
+	}
+
+[There is no chat line to send.]
+	{
+	Japanese=送信するチャットがありません。;
+	}
+
+[There is no other player in the battle room.]
+	{
+	Japanese=対戦ルームにほかのプレイヤーがいません。;
+	}
+
+[This game is being recorded as {name}.]
+	{
+	Japanese=このゲームは{name}として録画中です。;
+	}
+
+[This game is not being recorded.]
+	{
+	Japanese=このゲームは録画されていません。;
+	}
+
+[This installation has no online battle room.]
+	{
+	Japanese=このインストールにはオンラインの対戦ルームがありません。;
+	}
+
+[This machine's mod, profile or mutators could not be sent.]
+	{
+	Japanese=このマシンのMOD、プロファイル、ミューテータを送信できませんでした。;
+	}
+
+[Timed out waiting for the host's map.]
+	{
+	Japanese=ホストのマップを待っている間にタイムアウトしました。;
+	}
+
+[Timed out waiting for the other Kingdoms player.]
+	{
+	Japanese=相手のKingdomsプレイヤーを待っている間にタイムアウトしました。;
+	}
+
+[Timed out waiting for the other player's unit data.]
+	{
+	Japanese=相手のユニットデータを待っている間にタイムアウトしました。;
+	}
+
+[Timed out waiting for the peer's unit catalogue.]
+	{
+	Japanese=相手のユニット一覧を待っている間にタイムアウトしました。;
+	}
+
+// Answers to a question by their key.
+
+[MESG_BOX_NO]
+	{
+	Japanese=N;
 	}

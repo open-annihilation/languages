@@ -20353,3 +20353,2394 @@
 	{
 	ja=は%d秒後に除外されます;
 	}
+
+// Words that Kingdoms shows too.
+
+[Restore defaults]
+	{
+	ja=初期設定に戻す;
+	}
+
+[More maps…]
+	{
+	ja=その他のマップ…;
+	}
+
+[Sound]
+	{
+	ja=サウンド;
+	}
+
+[Left-click orders]
+	{
+	ja=左クリックで命令;
+	}
+
+[Open Annihilation settings]
+	{
+	ja=Open Annihilationの設定;
+	}
+
+// The Boneyards: houses, sharing a replay, and entering with the right files.
+
+[Answer Later]
+	{
+	ja=後で返答する;
+	}
+
+[Core Prime does not offer Kingdoms replays yet.]
+	{
+	ja=Core Primeはまだ、Kingdomsのリプレイに対応していません。;
+	}
+
+[Creating a house of your own ends the invitation.]
+	{
+	ja=自分の家門を作ると、この招待は無効になります。;
+	}
+
+[Decline]
+	{
+	ja=辞退する;
+	}
+
+[Every player in a game has the same.]
+	{
+	ja=同じゲームのプレイヤーは、全員同じです。;
+	}
+
+[Everyone can watch and download what you share. Chat, even allies-only chat, stays in the recording. Everyone in the room is named, including watchers and those who left before the battle. Core Prime removes private connection messages, network addresses, the room password and the keys you pressed.]
+	{
+	ja=共有したものは、誰でも観戦とダウンロードができます。チャットは、味方だけに送ったものも録画に残ります。対戦ルームにいた全員の名前が、観戦者や対戦前に退出した人も含めて表示されます。Core Primeは、非公開の接続メッセージ、ネットワークアドレス、ルームのパスワード、押したキーを取り除きます。;
+	}
+
+[Its champion becomes its leader.]
+	{
+	ja=家門のチャンピオンが当主になります。;
+	}
+
+[Join the House]
+	{
+	ja=家門に加わる;
+	}
+
+[Leave the house {house}?]
+	{
+	ja=家門{house}を離れますか？;
+	}
+
+[Make {player} the leader of your house? You stay in it as a member.]
+	{
+	ja={player}を家門の当主にしますか？自分はメンバーとして残ります。;
+	}
+
+[No replay is available for this war.]
+	{
+	ja=この戦争のリプレイはありません。;
+	}
+
+[Reject everyone who waits for your house?]
+	{
+	ja=家門への加入を待っている全員を拒否しますか？;
+	}
+
+[Sharing cancelled.]
+	{
+	ja=共有をキャンセルしました。;
+	}
+
+[Sign-in cancelled.]
+	{
+	ja=サインインをキャンセルしました。;
+	}
+
+[Signed in to Core Prime as {handle}.]
+	{
+	ja={handle}としてCore Primeにサインインしました。;
+	}
+
+[Signed out of Core Prime.]
+	{
+	ja=Core Primeからサインアウトしました。;
+	}
+
+[Switch your mod off. The War Room launches and reports battles only on Kingdoms and The Iron Plague.]
+	{
+	ja=MODをオフにしてください。作戦室で戦闘を起動して報告できるのは、Kingdomsと「鉄の疫病」だけです。;
+	}
+
+[The Boneyards and the Darien Crusades]
+	{
+	ja=Boneyardsとダリエン聖戦;
+	}
+
+[The Boneyards plays Kingdoms without mods. Switch {mod} off and enter the Boneyards?]
+	{
+	ja=BoneyardsはMODなしのKingdomsでプレイします。{mod}をオフにしてBoneyardsに入りますか？;
+	}
+
+[The War Room could not check the game files and rules.]
+	{
+	ja=作戦室は、ゲームファイルとルールを確認できませんでした。;
+	}
+
+[The member who joined first becomes its leader.]
+	{
+	ja=最も早く加わったメンバーが当主になります。;
+	}
+
+[The recording is incomplete.]
+	{
+	ja=録画が不完全です。;
+	}
+
+[This recording cannot be shared yet. Core Prime does not know its version.]
+	{
+	ja=この録画はまだ共有できません。Core Primeがそのバージョンに対応していません。;
+	}
+
+[Turn Enhanced Mode off to play in the War Room.]
+	{
+	ja=作戦室でプレイするには、拡張モードをオフにしてください。;
+	}
+
+[Unable to decline this invitation at this time. It may have ended.]
+	{
+	ja=現在、この招待を辞退できません。招待が終了している可能性があります。;
+	}
+
+[Unable to join this house at this time. The invitation may have ended.]
+	{
+	ja=現在、この家門に加われません。招待が終了している可能性があります。;
+	}
+
+[Unable to leave the house at this time. Please try again later.]
+	{
+	ja=現在、家門を離れられません。しばらくしてからもう一度試してください。;
+	}
+
+[Unable to set house leader at this time. Please try again later.]
+	{
+	ja=現在、当主を任命できません。しばらくしてからもう一度試してください。;
+	}
+
+[You are its only member, so the house is disbanded.]
+	{
+	ja=ほかにメンバーがいないため、家門は解散します。;
+	}
+
+[You have been invited to join the house {house}.]
+	{
+	ja=家門{house}への招待が届いています。;
+	}
+
+[Your answer:]
+	{
+	ja=返答：;
+	}
+
+[the Boneyards and the Darien Crusades]
+	{
+	ja=Boneyardsとダリエン聖戦;
+	}
+
+[{file} in {folder} does not match Kingdoms', so the Boneyards cannot be entered. Copy the game again from your own install or CD to enter.]
+	{
+	ja={folder}の{file}がKingdomsのものと一致しないため、Boneyardsに入れません。入るには、自分のインストールまたはCDからゲームをもう一度コピーしてください。;
+	}
+
+[{file} in {folder} does not match Kingdoms'. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	ja={folder}の{file}がKingdomsのものと一致しません。Boneyardsでは、Open Annihilation自身のゲームのコピーだけを使います。入るには、自分のインストールまたはCDからコピーしてください。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files, so the Boneyards cannot be entered. Remove it to enter.]
+	{
+	ja={folder}の{file}はKingdomsのファイルではないため、Boneyardsに入れません。入るには、このファイルを取り除いてください。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' files. The Boneyards plays only Open Annihilation's own copy of the game: copy it from your own install or CD to enter.]
+	{
+	ja={folder}の{file}はKingdomsのファイルではありません。Boneyardsでは、Open Annihilation自身のゲームのコピーだけを使います。入るには、自分のインストールまたはCDからコピーしてください。;
+	}
+
+[{file} in {folder} is not one of Kingdoms' own files. Leave the War Room and repair it in Settings › Game Content.]
+	{
+	ja={folder}の{file}はKingdoms純正のファイルではありません。作戦室から退出して、設定 › ゲームコンテンツで修復してください。;
+	}
+
+// The two games: choosing one, finding its folder or installer, copying and checking its files, and the demo.
+
+[A full copy takes about 1 GB. Movies are optional.]
+	{
+	ja=完全なコピーには約1 GBが必要です。ムービーは任意です。;
+	}
+
+[Add your TA: Kingdoms files]
+	{
+	ja=TA: Kingdomsのファイルを追加;
+	}
+
+[Application]
+	{
+	ja=アプリケーション;
+	}
+
+[Atlas]
+	{
+	ja=アトラス;
+	}
+
+[Atlas of Darien]
+	{
+	ja=ダリエンのアトラス;
+	}
+
+[Both games, and the mods, maps and other extras you add to them.]
+	{
+	ja=両方のゲームと、追加したMOD、マップなどのコンテンツです。;
+	}
+
+[Cannot use this folder]
+	{
+	ja=このフォルダーは使用できません;
+	}
+
+[Check the files]
+	{
+	ja=ファイルを確認;
+	}
+
+[Checked. Every file OA copied is right.]
+	{
+	ja=確認しました。OAがコピーしたファイルはすべて正常です。;
+	}
+
+[Checked. Some files differ; copy them again.]
+	{
+	ja=確認しました。一致しないファイルがあります。もう一度コピーしてください。;
+	}
+
+[Checking Kingdoms' files…]
+	{
+	ja=Kingdomsのファイルを確認中…;
+	}
+
+[Checking the files… {percent}%]
+	{
+	ja=ファイルを確認中… {percent}%;
+	}
+
+[Choose Your Games]
+	{
+	ja=ゲームを選択;
+	}
+
+[Choose a GOG Mac disk image or application, or the demo's installer.]
+	{
+	ja=GOGのMac用ディスクイメージかアプリケーション、または体験版のインストーラーを選んでください。;
+	}
+
+[Choose a Kingdoms installation with a readable data.hpi.]
+	{
+	ja=data.hpiを読み取れるKingdomsのインストール先を選んでください。;
+	}
+
+[Choose a game]
+	{
+	ja=ゲームを選択;
+	}
+
+[Choose a game folder]
+	{
+	ja=ゲームフォルダーを選択;
+	}
+
+[Choose a playable Total Annihilation installation.]
+	{
+	ja=プレイできるTotal Annihilationのインストール先を選んでください。;
+	}
+
+[Choose an installer]
+	{
+	ja=インストーラーを選択;
+	}
+
+[Choose the GOG Kingdoms application or disk image.]
+	{
+	ja=GOG版Kingdomsのアプリケーションかディスクイメージを選んでください。;
+	}
+
+[Choose the Kingdoms folder]
+	{
+	ja=Kingdomsのフォルダーを選択;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi, {places}.]
+	{
+	ja=data.hpiがあるKingdomsのフォルダーを選んでください（{places}）。;
+	}
+
+[Choose the Kingdoms folder that holds data.hpi.]
+	{
+	ja=data.hpiがあるKingdomsのフォルダーを選んでください。;
+	}
+
+[Choose the Total Annihilation folder]
+	{
+	ja=Total Annihilationのフォルダーを選択;
+	}
+
+[Choose the disc, the installer or the folder to copy it from.]
+	{
+	ja=コピー元のディスク、インストーラー、またはフォルダーを選んでください。;
+	}
+
+[Choose the folder Total Annihilation is in to play both games.]
+	{
+	ja=両方のゲームをプレイするには、Total Annihilationがあるフォルダーを選んでください。;
+	}
+
+[Choose the folder or installer of Kingdoms]
+	{
+	ja=Kingdomsのフォルダーかインストーラーを選択;
+	}
+
+[Choose the folder or installer of Total Annihilation]
+	{
+	ja=Total Annihilationのフォルダーかインストーラーを選択;
+	}
+
+[Choose the folder that holds Kingdoms or its installer]
+	{
+	ja=Kingdomsかそのインストーラーがあるフォルダーを選択;
+	}
+
+[Choose the folder that holds Total Annihilation or its installer]
+	{
+	ja=Total Annihilationかそのインストーラーがあるフォルダーを選択;
+	}
+
+[Choose the folder the game is installed in.]
+	{
+	ja=ゲームがインストールされているフォルダーを選んでください。;
+	}
+
+[Choose where to copy from…]
+	{
+	ja=コピー元を選択…;
+	}
+
+[Copies go to Documents › Open Annihilation · {size} in all]
+	{
+	ja=コピー先：Documents › Open Annihilation · 合計{size};
+	}
+
+[Copy from a disc or installer]
+	{
+	ja=ディスクかインストーラーからコピー;
+	}
+
+[Copy the files]
+	{
+	ja=ファイルをコピー;
+	}
+
+[Copy the games]
+	{
+	ja=ゲームをコピー;
+	}
+
+[Copy your game folder into Open Annihilation's folder and name it Kingdoms. Wait for the copy to finish.]
+	{
+	ja=ゲームフォルダーをOpen Annihilationのフォルダーにコピーし、名前をKingdomsにしてください。コピーが終わるまでお待ちください。;
+	}
+
+[Copying Total Annihilation: Kingdoms]
+	{
+	ja=Total Annihilation: Kingdomsをコピー中;
+	}
+
+[Copying {name}]
+	{
+	ja={name}をコピー中;
+	}
+
+[Copying {size}. Keep Open Annihilation open until the copy ends.]
+	{
+	ja={size}をコピー中。コピーが終わるまでOpen Annihilationを閉じないでください。;
+	}
+
+[Core Prime could not be reached. Choose a folder or installer, or try again later.]
+	{
+	ja=Core Primeに接続できませんでした。フォルダーかインストーラーを選ぶか、しばらくしてからもう一度試してください。;
+	}
+
+[Core Prime is unavailable.]
+	{
+	ja=Core Primeを利用できません。;
+	}
+
+[Could not read the side definitions.]
+	{
+	ja=陣営の定義を読み取れませんでした。;
+	}
+
+[Could not save the demo.]
+	{
+	ja=体験版を保存できませんでした。;
+	}
+
+[Could not save {name}]
+	{
+	ja={name}を保存できませんでした;
+	}
+
+[Creon, the Iron Plague campaign and its maps are available.]
+	{
+	ja=クレオン、キャンペーン「鉄の疫病」とそのマップを利用できます。;
+	}
+
+[Demo download failed. Try again.]
+	{
+	ja=体験版をダウンロードできませんでした。もう一度試してください。;
+	}
+
+[Demo downloads are off.]
+	{
+	ja=体験版のダウンロードはオフです。;
+	}
+
+[Demo file failed verification.]
+	{
+	ja=体験版のファイルを検証できませんでした。;
+	}
+
+[Demo installer]
+	{
+	ja=体験版のインストーラー;
+	}
+
+[Demo only]
+	{
+	ja=体験版のみ;
+	}
+
+[Disk image]
+	{
+	ja=ディスクイメージ;
+	}
+
+[Download demo]
+	{
+	ja=体験版をダウンロード;
+	}
+
+[Download the {demo} from Core Prime ({size}).]
+	{
+	ja={demo}をCore Primeからダウンロードします（{size}）。;
+	}
+
+[Downloading the demo]
+	{
+	ja=体験版をダウンロード中;
+	}
+
+[Downloading {file}...]
+	{
+	ja={file}をダウンロード中...;
+	}
+
+[Every file was checked.]
+	{
+	ja=すべてのファイルを確認しました。;
+	}
+
+[Extra maps]
+	{
+	ja=追加マップ;
+	}
+
+[Files not found]
+	{
+	ja=ファイルが見つかりません;
+	}
+
+[Folder]
+	{
+	ja=フォルダー;
+	}
+
+[Found]
+	{
+	ja=見つかりました;
+	}
+
+[Found at {folder}]
+	{
+	ja={folder}で見つかりました;
+	}
+
+[GOG installer]
+	{
+	ja=GOGインストーラー;
+	}
+
+[Game folder]
+	{
+	ja=ゲームフォルダー;
+	}
+
+[Game folder found]
+	{
+	ja=ゲームフォルダーが見つかりました;
+	}
+
+[Game {n} of {count}]
+	{
+	ja=ゲーム{n}/{count};
+	}
+
+[Installed with the game, and always on.]
+	{
+	ja=ゲームと一緒にインストールされ、常にオンです。;
+	}
+
+[Installed · not checked]
+	{
+	ja=インストール済み · 未確認;
+	}
+
+[Installer]
+	{
+	ja=インストーラー;
+	}
+
+[Iron Plague]
+	{
+	ja=鉄の疫病;
+	}
+
+[Keep both]
+	{
+	ja=両方を残す;
+	}
+
+[Kingdoms closes. Total Annihilation starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	ja=Kingdomsを閉じ、Total Annihilationをメインメニューから開始します。設定、セーブデータ、録画はゲームごとに別々です。;
+	}
+
+[Kingdoms folder]
+	{
+	ja=Kingdomsのフォルダー;
+	}
+
+[Kingdoms installers cannot be opened yet. Choose an installed game folder instead.]
+	{
+	ja=Kingdomsのインストーラーはまだ開けません。代わりに、インストール済みのゲームフォルダーを選んでください。;
+	}
+
+[Kingdoms key bindings]
+	{
+	ja=Kingdomsのキー割り当て;
+	}
+
+[Kingdoms needs a readable data.hpi.]
+	{
+	ja=Kingdomsには、読み取り可能なdata.hpiが必要です。;
+	}
+
+[Kingdoms' own key table, which gives its orders and menus their keys.]
+	{
+	ja=Kingdoms本来のキー表です。命令とメニューにキーを割り当てます。;
+	}
+
+[Library › Games can set it up later.]
+	{
+	ja=後でライブラリ › ゲームで設定できます。;
+	}
+
+[Locate Total Annihilation: Kingdoms Game Files]
+	{
+	ja=Total Annihilation: Kingdomsのゲームファイルを探す;
+	}
+
+[Locate…]
+	{
+	ja=探す…;
+	}
+
+[Locked during a game. Switch games from the main menu.]
+	{
+	ja=ゲーム中は変更できません。ゲームの切り替えはメインメニューで行ってください。;
+	}
+
+[Not installed]
+	{
+	ja=未インストール;
+	}
+
+[Not set up]
+	{
+	ja=未設定;
+	}
+
+[OA has no copy of its own to check. The game plays from its own folder.]
+	{
+	ja=OAには確認する自分のコピーがありません。ゲームは元のフォルダーでプレイします。;
+	}
+
+[OA plays the files where they are and does not change them.]
+	{
+	ja=OAは元の場所にあるファイルでプレイし、変更はしません。;
+	}
+
+[Open Annihilation needs a fresh Kingdoms install, without mods, to set up its copy. Nothing has been copied. Choose another place to copy from.]
+	{
+	ja=Open Annihilationがコピーを用意するには、MODを入れていない、インストールしたままのKingdomsが必要です。まだ何もコピーしていません。別のコピー元を選んでください。;
+	}
+
+[Open Annihilation plays from your installed folder without copying it.]
+	{
+	ja=Open Annihilationは、コピーせずにインストール済みのフォルダーでプレイします。;
+	}
+
+[Opening {place}…]
+	{
+	ja={place}を開いています…;
+	}
+
+[Play Total Annihilation]
+	{
+	ja=Total Annihilationをプレイ;
+	}
+
+[Play Total Annihilation: Kingdoms]
+	{
+	ja=Total Annihilation: Kingdomsをプレイ;
+	}
+
+[Play another copy of Total Annihilation.]
+	{
+	ja=別のコピーのTotal Annihilationをプレイします。;
+	}
+
+[Play another copy of the game. Kingdoms starts again from the folder you choose.]
+	{
+	ja=別のコピーのゲームをプレイします。選んだフォルダーでKingdomsをもう一度起動します。;
+	}
+
+[Play music]
+	{
+	ja=音楽を再生;
+	}
+
+[Play the Demo]
+	{
+	ja=体験版をプレイ;
+	}
+
+[Play the demo]
+	{
+	ja=体験版をプレイ;
+	}
+
+[Play this game]
+	{
+	ja=このゲームをプレイ;
+	}
+
+[Plays from {folder}]
+	{
+	ja={folder}からプレイ;
+	}
+
+[Point at your installed game folder, or play the demo.]
+	{
+	ja=インストール済みのゲームフォルダーを指定するか、体験版をプレイしてください。;
+	}
+
+[Press Locate… to find {game}.]
+	{
+	ja={game}を探すには、「探す…」を押してください。;
+	}
+
+[Press Play the demo to get the demo of {game}.]
+	{
+	ja={game}の体験版を入手するには、「体験版をプレイ」を押してください。;
+	}
+
+[Press {button} to find {game}.]
+	{
+	ja={game}を探すには、「{button}」を押してください。;
+	}
+
+[Refreshed {age}]
+	{
+	ja={age}に更新;
+	}
+
+[Restart the game to finish the repair.]
+	{
+	ja=修復を完了するには、ゲームを再起動してください。;
+	}
+
+[Set up…]
+	{
+	ja=設定する…;
+	}
+
+[Show the files]
+	{
+	ja=ファイルを表示;
+	}
+
+[Some of its files are not the size they are in Kingdoms 4.0 and The Iron Plague. A mod or another program may have changed them.]
+	{
+	ja=一部のファイルのサイズが、Kingdoms 4.0と「鉄の疫病」のものと異なります。MODやほかのプログラムが変更した可能性があります。;
+	}
+
+[Starting {game}…]
+	{
+	ja={game}を起動中…;
+	}
+
+[Switch games any time in the Library, under Games.]
+	{
+	ja=ライブラリの「ゲーム」で、いつでもゲームを切り替えられます。;
+	}
+
+[Switch games from the main menu.]
+	{
+	ja=ゲームの切り替えはメインメニューで行ってください。;
+	}
+
+[Switch to Total Annihilation: Kingdoms?]
+	{
+	ja=Total Annihilation: Kingdomsに切り替えますか？;
+	}
+
+[Switch to Total Annihilation?]
+	{
+	ja=Total Annihilationに切り替えますか？;
+	}
+
+[TA: Kingdoms]
+	{
+	ja=TA: Kingdoms;
+	}
+
+[THE GAMES]
+	{
+	ja=ゲーム;
+	}
+
+[The Iron Plague is not installed in this TA: Kingdoms folder. Creon, the Iron Plague campaign and its maps are not available, and games that allow Creon cannot be joined.]
+	{
+	ja=このTA: Kingdomsのフォルダーには「鉄の疫病」がインストールされていません。クレオン、キャンペーン「鉄の疫病」とそのマップは利用できず、クレオンを許可しているゲームには参加できません。;
+	}
+
+[The Kingdoms folder already holds a game.]
+	{
+	ja=Kingdomsフォルダーには、すでにゲームがあります。;
+	}
+
+[The Kingdoms mods in this folder are the choices of Rules.]
+	{
+	ja=このフォルダーにあるKingdomsのMODは、「ルール」の選択肢になります。;
+	}
+
+[The command line chose this run's game.]
+	{
+	ja=今回の起動のゲームはコマンドラインで指定されています。;
+	}
+
+[The copy could not be read]
+	{
+	ja=コピーを読み取れませんでした;
+	}
+
+[The copy could not be stored]
+	{
+	ja=コピーを保存できませんでした;
+	}
+
+[The copy could not be written]
+	{
+	ja=コピーを書き込めませんでした;
+	}
+
+[The copy is starting.]
+	{
+	ja=コピーを開始しています。;
+	}
+
+[The current game will close and {demo} will start.]
+	{
+	ja=現在のゲームを閉じて、{demo}を開始します。;
+	}
+
+[The demo download could not start.]
+	{
+	ja=体験版のダウンロードを開始できませんでした。;
+	}
+
+[The demo is ready to play.]
+	{
+	ja=体験版をプレイする準備ができました。;
+	}
+
+[The demo is unavailable.]
+	{
+	ja=体験版を利用できません。;
+	}
+
+[The disk filled while the game was copied]
+	{
+	ja=ゲームのコピー中にディスクがいっぱいになりました;
+	}
+
+[The disk image could not be read]
+	{
+	ja=ディスクイメージを読み取れませんでした;
+	}
+
+[The file could not be found]
+	{
+	ja=ファイルが見つかりませんでした;
+	}
+
+[The file could not be read]
+	{
+	ja=ファイルを読み取れませんでした;
+	}
+
+[The file could not be read.]
+	{
+	ja=ファイルを読み取れませんでした。;
+	}
+
+[The folder that holds data.hpi: {places}.]
+	{
+	ja=data.hpiがあるフォルダー：{places}。;
+	}
+
+[The game cannot be copied from this place:]
+	{
+	ja=この場所からはゲームをコピーできません：;
+	}
+
+[The game could not be copied into Open Annihilation.]
+	{
+	ja=ゲームをOpen Annihilationにコピーできませんでした。;
+	}
+
+[The game could not be copied into Open Annihilation: {problem}.]
+	{
+	ja=ゲームをOpen Annihilationにコピーできませんでした：{problem}。;
+	}
+
+[The game files are checked at every start.]
+	{
+	ja=ゲームファイルは起動のたびに確認します。;
+	}
+
+[The game module could not be read.]
+	{
+	ja=ゲームモジュールを読み取れませんでした。;
+	}
+
+[The game's folder or disc, or GOG's application, disk image or installer of Kingdoms.]
+	{
+	ja=ゲームのフォルダーかディスク、またはGOG版Kingdomsのアプリケーション、ディスクイメージ、インストーラー。;
+	}
+
+[The game's folder or disc, or an installer of the Commander Pack.]
+	{
+	ja=ゲームのフォルダーかディスク、またはCommander Packのインストーラー。;
+	}
+
+[The game's own pages about Darien, its kingdoms and its places.]
+	{
+	ja=ダリエンとその王国、各地について書かれた、ゲーム本来のページです。;
+	}
+
+[The game's own rules, as 4.0BB plays them.]
+	{
+	ja=4.0BBと同じ、ゲーム本来のルールです。;
+	}
+
+[The game's own text and unit names, where its data has them in the language. Most words in its pictures stay English.]
+	{
+	ja=ゲーム本来のテキストとユニット名を、ゲームデータにその言語がある場合に使います。画像の中の文字は、ほとんどが英語のままです。;
+	}
+
+[The incoming game folder could not be cleared.]
+	{
+	ja=受け入れ用のゲームフォルダーを空にできませんでした。;
+	}
+
+[The incoming game folder is a link.]
+	{
+	ja=受け入れ用のゲームフォルダーがリンクになっています。;
+	}
+
+[The language your copy of the game speaks.]
+	{
+	ja=お使いのゲームの音声と同じ言語です。;
+	}
+
+[The language your copy of the game speaks. What it lacks is in English.]
+	{
+	ja=お使いのゲームの音声と同じ言語です。足りないものは英語になります。;
+	}
+
+[There is not enough free space to copy the game into Open Annihilation. Free some space and start the game again.]
+	{
+	ja=ゲームをOpen Annihilationにコピーするための空き容量が足りません。空きを増やしてから、もう一度ゲームを起動してください。;
+	}
+
+[This disk image does not contain the game files]
+	{
+	ja=このディスクイメージにはゲームファイルが入っていません;
+	}
+
+[This file is not the disk image for older Macs]
+	{
+	ja=このファイルは、古いMac用のディスクイメージではありません;
+	}
+
+[This folder does not hold a Kingdoms installation.]
+	{
+	ja=このフォルダーにはKingdomsがインストールされていません。;
+	}
+
+[This installer could not be read.]
+	{
+	ja=このインストーラーを読み取れませんでした。;
+	}
+
+[This installer is not recognised.]
+	{
+	ja=このインストーラーは認識できません。;
+	}
+
+[This is OA's own copy. The installation is not used or changed.]
+	{
+	ja=これはOA自身のコピーです。インストール先は使用も変更もしません。;
+	}
+
+[This is not the recognised GOG release of Kingdoms.]
+	{
+	ja=これは、認識できるGOG版Kingdomsではありません。;
+	}
+
+[This lasts until you close the game.]
+	{
+	ja=ゲームを閉じるまで有効です。;
+	}
+
+[This save is for {saved}, and this game is {now}, so it cannot be loaded.]
+	{
+	ja=このセーブデータは{saved}用ですが、現在のゲームは{now}のため、ロードできません。;
+	}
+
+[This start was told which folder to play from. Start Open Annihilation from its own icon to choose another.]
+	{
+	ja=今回の起動では、使用するフォルダーが指定されています。別のフォルダーを選ぶには、Open Annihilationを本体のアイコンから起動してください。;
+	}
+
+[Tick a game to go on.]
+	{
+	ja=続けるには、ゲームにチェックを入れてください。;
+	}
+
+[Tick each game to set up. A game left out can be added later.]
+	{
+	ja=設定するゲームにチェックを入れてください。入れなかったゲームは後で追加できます。;
+	}
+
+[To Documents › Open Annihilation › Kingdoms]
+	{
+	ja=Documents › Open Annihilation › Kingdomsへ;
+	}
+
+[To Games and Expansions in Documents › Open Annihilation]
+	{
+	ja=Documents › Open AnnihilationのGames and Expansionsへ;
+	}
+
+[To set it up, go to the main menu and choose the game's folder in Settings.]
+	{
+	ja=設定するには、メインメニューの設定でゲームのフォルダーを選んでください。;
+	}
+
+[To set it up, start Open Annihilation from its own icon and choose the game's folder here.]
+	{
+	ja=設定するには、Open Annihilationを本体のアイコンから起動し、ここでゲームのフォルダーを選んでください。;
+	}
+
+[Total Annihilation Demo]
+	{
+	ja=Total Annihilation体験版;
+	}
+
+[Total Annihilation and TA: Kingdoms]
+	{
+	ja=Total AnnihilationとTA: Kingdoms;
+	}
+
+[Total Annihilation closes. Total Annihilation: Kingdoms starts at its main menu. Each game keeps its own settings, saved games and recordings.]
+	{
+	ja=Total Annihilationを閉じ、Total Annihilation: Kingdomsをメインメニューから開始します。設定、セーブデータ、録画はゲームごとに別々です。;
+	}
+
+[Total Annihilation folder]
+	{
+	ja=Total Annihilationのフォルダー;
+	}
+
+[Total Annihilation is ready]
+	{
+	ja=Total Annihilationの準備ができました;
+	}
+
+[Total Annihilation's Library adds registries and mirrors. Both games use the same ones.]
+	{
+	ja=レジストリとミラーは、Total Annihilationのライブラリで追加します。両方のゲームが同じものを使います。;
+	}
+
+[Total Annihilation: Kingdoms]
+	{
+	ja=Total Annihilation: Kingdoms;
+	}
+
+[Total Annihilation: Kingdoms Demo]
+	{
+	ja=Total Annihilation: Kingdoms体験版;
+	}
+
+[Total Annihilation: Kingdoms demo]
+	{
+	ja=Total Annihilation: Kingdoms体験版;
+	}
+
+[Total Annihilation: Kingdoms is ready]
+	{
+	ja=Total Annihilation: Kingdomsの準備ができました;
+	}
+
+[Unavailable]
+	{
+	ja=利用不可;
+	}
+
+[Units already in the game]
+	{
+	ja=すでにあるユニット;
+	}
+
+[Use Settings > Game Content > Copy again from... to copy the extra maps.]
+	{
+	ja=追加マップをコピーするには、設定 > ゲームコンテンツ > 別の場所から再コピー...を使ってください。;
+	}
+
+[Use an installed Kingdoms folder for now.]
+	{
+	ja=今のところは、インストール済みのKingdomsフォルダーを使ってください。;
+	}
+
+[Wait for the check of the copy.]
+	{
+	ja=コピーの確認が終わるまでお待ちください。;
+	}
+
+[Wait for the demo of {game} to download.]
+	{
+	ja={game}の体験版のダウンロードが終わるまでお待ちください。;
+	}
+
+[Wait for the language to download, or cancel it.]
+	{
+	ja=言語のダウンロードが終わるまで待つか、キャンセルしてください。;
+	}
+
+[You have a copy from somewhere else. Uninstall it, then try again.]
+	{
+	ja=別の入手元のコピーがあります。アンインストールしてから、もう一度試してください。;
+	}
+
+[Your Kingdoms has been changed]
+	{
+	ja=Kingdomsが変更されています;
+	}
+
+[Your game files differ from Kingdoms', so this battle cannot start. Leave it and repair them in Settings.]
+	{
+	ja=ゲームファイルがKingdomsのものと異なるため、この戦闘を開始できません。退出して、設定で修復してください。;
+	}
+
+[a bundle could not be found]
+	{
+	ja=バンドルが見つかりませんでした;
+	}
+
+[a copied file could not be stored]
+	{
+	ja=コピーしたファイルを保存できませんでした;
+	}
+
+[a file could not be copied]
+	{
+	ja=ファイルをコピーできませんでした;
+	}
+
+[a file name cannot be stored]
+	{
+	ja=ファイル名を保存できません;
+	}
+
+[extra maps]
+	{
+	ja=追加マップ;
+	}
+
+[the Atlas of Darien]
+	{
+	ja=ダリエンのアトラス;
+	}
+
+[the copied file could not be read]
+	{
+	ja=コピーしたファイルを読み取れませんでした;
+	}
+
+[the copied file's time could not be set]
+	{
+	ja=コピーしたファイルの日時を設定できませんでした;
+	}
+
+[the copy could not be read]
+	{
+	ja=コピーを読み取れませんでした;
+	}
+
+[the copy could not be stored]
+	{
+	ja=コピーを保存できませんでした;
+	}
+
+[the copy could not be written]
+	{
+	ja=コピーを書き込めませんでした;
+	}
+
+[the disk filled while the game was copied]
+	{
+	ja=ゲームのコピー中にディスクがいっぱいになりました;
+	}
+
+[the file could not be found]
+	{
+	ja=ファイルが見つかりませんでした;
+	}
+
+[the file could not be read]
+	{
+	ja=ファイルを読み取れませんでした;
+	}
+
+[the file is not a known installer]
+	{
+	ja=既知のインストーラーではありません;
+	}
+
+[the folder could not be created]
+	{
+	ja=フォルダーを作成できませんでした;
+	}
+
+[the folder could not be read]
+	{
+	ja=フォルダーを読み取れませんでした;
+	}
+
+[the folder holds a link]
+	{
+	ja=フォルダーにリンクが含まれています;
+	}
+
+[the folder holds more files than an installation]
+	{
+	ja=フォルダー内のファイルが、インストール先にしては多すぎます;
+	}
+
+[the folder is far larger than an installation]
+	{
+	ja=フォルダーが、インストール先にしては大きすぎます;
+	}
+
+[the installer could not be read]
+	{
+	ja=インストーラーを読み取れませんでした;
+	}
+
+[the record could not be read]
+	{
+	ja=記録を読み取れませんでした;
+	}
+
+[the record could not be updated]
+	{
+	ja=記録を更新できませんでした;
+	}
+
+[the record could not be written]
+	{
+	ja=記録を書き込めませんでした;
+	}
+
+[this file is not the recognised macOS installer]
+	{
+	ja=認識できるmacOS用インストーラーではありません;
+	}
+
+[v4.0BB · GOG 30BB, the reference build]
+	{
+	ja=v4.0BB · GOG 30BB、基準となるビルド;
+	}
+
+[{game} is next.]
+	{
+	ja=次は{game}です。;
+	}
+
+[{player}'s game files differ from Kingdoms'; they must repair them before this battle can start.]
+	{
+	ja={player}のゲームファイルがKingdomsのものと異なります。修復が済むまで、この戦闘を開始できません。;
+	}
+
+[{size} copied]
+	{
+	ja={size}コピー済み;
+	}
+
+[{steps}, named Kingdoms.]
+	{
+	ja={steps}（名前はKingdoms）。;
+	}
+
+// Graphics packs and shaders, and what their installing says.
+
+[Another copy of Open Annihilation is changing your Graphics folder. Try again once it has finished.]
+	{
+	ja=別のOpen AnnihilationがGraphicsフォルダーを変更しています。完了してからもう一度試してください。;
+	}
+
+[Another copy of Open Annihilation is changing your Shaders folder.]
+	{
+	ja=別のOpen AnnihilationがShadersフォルダーを変更しています。;
+	}
+
+[Check oashader.yaml.]
+	{
+	ja=oashader.yamlを確認してください。;
+	}
+
+[GRAPHICS PACK INSTALLED]
+	{
+	ja=グラフィックパックインストール完了;
+	}
+
+[GRAPHICS PACK NOT INSTALLED]
+	{
+	ja=グラフィックパックのインストール中止;
+	}
+
+[GRAPHICS PACK UPDATED]
+	{
+	ja=グラフィックパック更新完了;
+	}
+
+[GRAPHICS PACKS]
+	{
+	ja=グラフィックパック;
+	}
+
+[INSTALL GRAPHICS PACK]
+	{
+	ja=グラフィックパックのインストール;
+	}
+
+[INSTALL SHADER]
+	{
+	ja=シェーダーのインストール;
+	}
+
+[INSTALLING GRAPHICS PACK]
+	{
+	ja=グラフィックパックをインストール中;
+	}
+
+[INSTALLING SHADER]
+	{
+	ja=シェーダーをインストール中;
+	}
+
+[Icons cannot be chosen yet.]
+	{
+	ja=アイコンはまだ選べません。;
+	}
+
+[Install map pack {pack} to play {map}.]
+	{
+	ja={map}をプレイするには、マップパック{pack}をインストールしてください。;
+	}
+
+[Install the graphics pack {name} {version}?]
+	{
+	ja=グラフィックパック{name} {version}をインストールしますか？;
+	}
+
+[Install the shader {name} {version}?]
+	{
+	ja=シェーダー{name} {version}をインストールしますか？;
+	}
+
+[It holds more than {limit} folders, more than a graphics pack may take.]
+	{
+	ja=フォルダーが{limit}個を超えており、グラフィックパックに許される数を超えています。;
+	}
+
+[It holds no oagfx.yaml at its top, or in a single folder at its top.]
+	{
+	ja=最上位にも、最上位の単一フォルダー内にもoagfx.yamlがありません。;
+	}
+
+[It needs {size} free, and the disk holding your Graphics folder has {free}.]
+	{
+	ja=空き容量が{size}必要ですが、Graphicsフォルダーのあるディスクの空きは{free}です。;
+	}
+
+[It unpacks to {size} from {packed}, far more than a graphics pack's files take.]
+	{
+	ja={packed}から展開すると{size}になり、グラフィックパックのファイルとしては大きすぎます。;
+	}
+
+[It unpacks to {size}, more than the {limit} a graphics pack may take.]
+	{
+	ja=展開すると{size}になり、グラフィックパックに許される{limit}を超えます。;
+	}
+
+[Its oagfx.yaml has errors:]
+	{
+	ja=oagfx.yamlにエラーがあります：;
+	}
+
+[Its oagfx.yaml is larger than 8 MiB.]
+	{
+	ja=oagfx.yamlが8 MiBを超えています。;
+	}
+
+[No graphics packs are installed or offered for this game.]
+	{
+	ja=このゲーム用のグラフィックパックは、インストール済みのものも入手できるものもありません。;
+	}
+
+[Only oashader.yaml and its source file belong in the package. Remove {file}.]
+	{
+	ja=パッケージに入れられるのは、oashader.yamlとそのソースファイルだけです。{file}を取り除いてください。;
+	}
+
+[REINSTALL GRAPHICS PACK]
+	{
+	ja=グラフィックパックの再インストール;
+	}
+
+[REINSTALL SHADER]
+	{
+	ja=シェーダーの再インストール;
+	}
+
+[REPLACE GRAPHICS PACK]
+	{
+	ja=グラフィックパックの置き換え;
+	}
+
+[REPLACE SHADER]
+	{
+	ja=シェーダーの置き換え;
+	}
+
+[SHADER INSTALLED]
+	{
+	ja=シェーダーインストール完了;
+	}
+
+[SHADER NOT INSTALLED]
+	{
+	ja=シェーダーのインストール中止;
+	}
+
+[SHADER UPDATED]
+	{
+	ja=シェーダー更新完了;
+	}
+
+[Search graphics packs]
+	{
+	ja=グラフィックパックを検索;
+	}
+
+[The folder {name} does not hold this graphics pack. It is left as it is.]
+	{
+	ja=フォルダー{name}にはこのグラフィックパックが入っていません。そのフォルダーには手を加えません。;
+	}
+
+[The folder {name} does not hold this shader. It is left as it is.]
+	{
+	ja=フォルダー{name}にはこのシェーダーが入っていません。そのフォルダーには手を加えません。;
+	}
+
+[The pack names {name}, and it does not hold that file.]
+	{
+	ja=パックには{name}が記載されていますが、そのファイルは含まれていません。;
+	}
+
+[The package could not be installed.]
+	{
+	ja=パッケージをインストールできませんでした。;
+	}
+
+[The package holds {name}, outside the files a graphics pack may hold.]
+	{
+	ja=パッケージに含まれる{name}は、グラフィックパックに入れられるファイルではありません。;
+	}
+
+[The package needs oashader.yaml at its top or inside one top folder.]
+	{
+	ja=パッケージには、最上位か、最上位の1つのフォルダー内にoashader.yamlが必要です。;
+	}
+
+[The shader changed during installation. Open the file again.]
+	{
+	ja=インストール中にシェーダーが変更されました。もう一度ファイルを開いてください。;
+	}
+
+[The shader manifest is larger than 64 KiB.]
+	{
+	ja=シェーダーのマニフェストが64 KiBを超えています。;
+	}
+
+[The shader package is too large to unpack.]
+	{
+	ja=シェーダーのパッケージが大きすぎて展開できません。;
+	}
+
+[There is too little space on the disk holding your Shaders folder.]
+	{
+	ja=Shadersフォルダーのあるディスクの空き容量が足りません。;
+	}
+
+[This pack has problems:]
+	{
+	ja=このパックには問題があります：;
+	}
+
+[This shader needs the {name} expansion.]
+	{
+	ja=このシェーダーには拡張パック{name}が必要です。;
+	}
+
+[UPDATE GRAPHICS PACK]
+	{
+	ja=グラフィックパックの更新;
+	}
+
+[UPDATE SHADER]
+	{
+	ja=シェーダーの更新;
+	}
+
+[Your Graphics folder changed while this graphics pack was being installed; nothing was changed. Open the file again.]
+	{
+	ja=このグラフィックパックのインストール中にGraphicsフォルダーが変更されたため、何も変更していません。もう一度ファイルを開いてください。;
+	}
+
+[Your Graphics folder has no free folder name for it.]
+	{
+	ja=Graphicsフォルダーに、これに使えるフォルダー名がありません。;
+	}
+
+[Your Shaders folder has no free folder name for it.]
+	{
+	ja=Shadersフォルダーに、これに使えるフォルダー名がありません。;
+	}
+
+[{count} graphics pack]
+	{
+	ja=グラフィックパック{count}個;
+	}
+
+[{count} graphics packs]
+	{
+	ja=グラフィックパック{count}個;
+	}
+
+[{title} {version} is already installed. Install its files again from {file}?]
+	{
+	ja={title} {version}はインストール済みです。{file}からファイルを再インストールしますか？;
+	}
+
+// The Library: registries, downloads, packages and updates.
+
+[A random number, made when you first download something. Each site you download from gets its own, and only when you download from it. Turn it off in Settings and OA forgets it, and downloads from that site stop.]
+	{
+	ja=何かを初めてダウンロードするときに作られるランダムな番号です。ダウンロード元のサイトごとに別の番号があり、そのサイトからダウンロードするときだけ送られます。設定でオフにすると、OAは番号を破棄し、そのサイトからのダウンロードは止まります。;
+	}
+
+[Add another…]
+	{
+	ja=別の場所を追加…;
+	}
+
+[Add mirror]
+	{
+	ja=ミラーを追加;
+	}
+
+[Add registry]
+	{
+	ja=レジストリを追加;
+	}
+
+[Address]
+	{
+	ja=アドレス;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Go to {address} on another device and enter:]
+	{
+	ja=続けてダウンロードするには、自動プログラムではないことを{registry}が確認する必要があります。別のデバイスで{address}を開き、次を入力してください：;
+	}
+
+[Before more downloads, {registry} needs to check this isn't an automated program. Open the check on this computer, or go to {address} on any device and enter:]
+	{
+	ja=続けてダウンロードするには、自動プログラムではないことを{registry}が確認する必要があります。このコンピューターで確認ページを開くか、お好きなデバイスで{address}を開き、次を入力してください：;
+	}
+
+[Check]
+	{
+	ja=確認;
+	}
+
+[Check that you're a person]
+	{
+	ja=人間であることの確認;
+	}
+
+[Checking for a newer Open Annihilation…]
+	{
+	ja=新しいOpen Annihilationを確認中…;
+	}
+
+[Couldn't reach]
+	{
+	ja=接続できませんでした;
+	}
+
+[Downloads and updates]
+	{
+	ja=ダウンロードと更新;
+	}
+
+[Enter this code on the verification page.]
+	{
+	ja=確認ページでこのコードを入力してください。;
+	}
+
+[Everything is up to date.]
+	{
+	ja=すべて最新です。;
+	}
+
+[Fetching the Boneyards… {percent}%]
+	{
+	ja=Boneyardsを取得中… {percent}%;
+	}
+
+[Made at your first download.]
+	{
+	ja=初回のダウンロード時に作成されます。;
+	}
+
+[More languages]
+	{
+	ja=ほかの言語;
+	}
+
+[Needs update checks]
+	{
+	ja=更新の確認が必要;
+	}
+
+[Needs {names} · not installed]
+	{
+	ja={names}が必要 · 未インストール;
+	}
+
+[Never refreshed]
+	{
+	ja=未更新;
+	}
+
+[No expansion is installed.]
+	{
+	ja=拡張パックはインストールされていません。;
+	}
+
+[No mutators are installed or offered for this game.]
+	{
+	ja=このゲーム用のミューテータは、インストール済みのものも入手できるものもありません。;
+	}
+
+[Not installed · version {version}]
+	{
+	ja=未インストール · バージョン{version};
+	}
+
+[Not reviewed by the OA team. Only add registries you trust. OA checks every package it downloads.]
+	{
+	ja=OAチームの審査を受けていません。信頼できるレジストリだけを追加してください。OAは、ダウンロードするすべてのパッケージを確認します。;
+	}
+
+[OA checks for updates by itself, and you can download from Core Prime.]
+	{
+	ja=OAは自動で更新を確認し、Core Primeからダウンロードできます。;
+	}
+
+[OA checks for updates when it starts and when the Library opens.]
+	{
+	ja=OAは、起動時とライブラリを開いたときに更新を確認します。;
+	}
+
+[OA couldn't reach the registries.]
+	{
+	ja=OAはレジストリに接続できませんでした。;
+	}
+
+[OA couldn't reach {names}.]
+	{
+	ja=OAは{names}に接続できませんでした。;
+	}
+
+[OA does not check for updates, and downloads from Core Prime are off. You can turn them on in Settings.]
+	{
+	ja=OAは更新を確認せず、Core Primeからのダウンロードはオフです。設定でオンにできます。;
+	}
+
+[OA doesn't look for a newer Open Annihilation.]
+	{
+	ja=OAは新しいOpen Annihilationを探しません。;
+	}
+
+[OA looks for a newer Open Annihilation only when you press Check now.]
+	{
+	ja=OAが新しいOpen Annihilationを探すのは、「今すぐ確認」を押したときだけです。;
+	}
+
+[Open the Library…]
+	{
+	ja=ライブラリを開く…;
+	}
+
+[Open the check]
+	{
+	ja=確認ページを開く;
+	}
+
+[Other languages download from Core Prime.]
+	{
+	ja=ほかの言語はCore Primeからダウンロードします。;
+	}
+
+[Packages]
+	{
+	ja=パッケージ;
+	}
+
+[Reading the list of languages…]
+	{
+	ja=言語の一覧を読み込み中…;
+	}
+
+[Rolling back]
+	{
+	ja=ロールバック中;
+	}
+
+[Search]
+	{
+	ja=検索;
+	}
+
+[Switch games here. Get, update and switch mods, map packs and languages. A number shows how many packages you have added, besides the expansions copied with your game.]
+	{
+	ja=ここでゲームを切り替えます。MOD、マップパック、言語を入手、更新、切り替えます。数字は、追加したパッケージの数です（ゲームと一緒にコピーした拡張パックは含みません）。;
+	}
+
+[The first download makes a random install ID, which a later step explains.]
+	{
+	ja=初回のダウンロード時にランダムなインストールIDが作られます。これについては後の手順で説明します。;
+	}
+
+[The mutator or a prerequisite could not be read.]
+	{
+	ja=ミューテータか、その前提となるものを読み取れませんでした。;
+	}
+
+[Tilesets from the developer]
+	{
+	ja=開発元のタイルセット;
+	}
+
+[Uninstalling]
+	{
+	ja=アンインストール中;
+	}
+
+[Units from the developer]
+	{
+	ja=開発元のユニット;
+	}
+
+[Unsigned · accepted in Developer mode only]
+	{
+	ja=署名なし · 開発者モードでのみ使用可;
+	}
+
+[Verification expired. Try again.]
+	{
+	ja=確認の有効期限が切れました。もう一度試してください。;
+	}
+
+[Version {version}]
+	{
+	ja=バージョン{version};
+	}
+
+[Waiting for the check. This updates by itself.]
+	{
+	ja=確認を待っています。この画面は自動で更新されます。;
+	}
+
+[You already have this version or a later one.]
+	{
+	ja=このバージョンか、より新しいバージョンがすでにあります。;
+	}
+
+[You are playing {name}. Switch it off first with Switch off, then update it.]
+	{
+	ja={name}をプレイ中です。先に「オフにする」でオフにしてから、更新してください。;
+	}
+
+[by the developer]
+	{
+	ja=開発元による;
+	}
+
+[the developer]
+	{
+	ja=開発元;
+	}
+
+[{name} is installed.]
+	{
+	ja={name}をインストールしました。;
+	}
+
+[{name} is installed. It changes how units are drawn. It does not change the game.]
+	{
+	ja={name}をインストールしました。変わるのはユニットの見た目だけです。ゲームの内容は変わりません。;
+	}
+
+// The settings: rows, choices and hints.
+
+[A zoomed-out view looks smooth.]
+	{
+	ja=ズームアウト時の画面がなめらかになります。;
+	}
+
+[Aircraft cast softer shadows, which never cover a unit or a tree. Needs Full 3D.]
+	{
+	ja=航空機の影が柔らかくなり、ユニットや木にかぶらなくなります。フル3Dが必要です。;
+	}
+
+[Beyond After zoom, units show as dots in their player's colour.]
+	{
+	ja=「切り替え倍率」より遠くでは、ユニットをプレイヤーの色の点で表示します。;
+	}
+
+[Clearer letters for the game's text. They can show every language.]
+	{
+	ja=ゲームのテキストをより読みやすい文字で表示します。すべての言語を表示できます。;
+	}
+
+[Developer Mode changes the rules of this battle. Turn Developer Mode off in Settings › Developer.]
+	{
+	ja=開発者モードはこの戦闘のルールを変えます。設定 › 開発者で開発者モードをオフにしてください。;
+	}
+
+[Dots farther out than normal size. Closer in, units are drawn as models.]
+	{
+	ja=通常のサイズより遠くでは点で表示します。それより近いと、ユニットはモデルで描画されます。;
+	}
+
+[Dots farther out than twice normal size. Closer in, units are drawn as models.]
+	{
+	ja=通常の2倍のサイズより遠くでは点で表示します。それより近いと、ユニットはモデルで描画されます。;
+	}
+
+[Enable Unicode multiplayer chat]
+	{
+	ja=Unicodeのマルチプレイチャットを有効にする;
+	}
+
+[Enable developer mode]
+	{
+	ja=開発者モードを有効にする;
+	}
+
+[File type registration]
+	{
+	ja=ファイルの種類の関連付け;
+	}
+
+[Fog of war]
+	{
+	ja=戦場の霧;
+	}
+
+[Full 3D could not place models on this graphics card, so the processor now places them when the view is turned. You can try it again under Graphics in the OA settings.]
+	{
+	ja=このグラフィックカードではフル3Dでモデルを配置できなかったため、視点を回転したときはプロセッサーが配置します。OAの設定の「グラフィック」で再度試せます。;
+	}
+
+[Full 3D could not use this graphics card for a turned view, so the view cannot be turned. You can try it again under Graphics in the OA settings.]
+	{
+	ja=フル3Dは、このグラフィックカードでは回転した画面を描画できないため、視点を回転できません。OAの設定の「グラフィック」で再度試せます。;
+	}
+
+[Full 3D in use: the processor places models.]
+	{
+	ja=フル3Dを使用中：プロセッサーがモデルを配置します。;
+	}
+
+[Full 3D in use: the view cannot turn here.]
+	{
+	ja=フル3Dを使用中：ここでは視点を回転できません。;
+	}
+
+[Full 3D: the graphics card draws the battlefield.]
+	{
+	ja=フル3D：グラフィックカードが戦場を描画します。;
+	}
+
+[Hardware 2D in use. Zoomed out, it looks rougher.]
+	{
+	ja=ハード2Dを使用中です。ズームアウト時は、画面が粗くなります。;
+	}
+
+[Hardware 2D looks more even in a large window.]
+	{
+	ja=大きなウィンドウでは、ハード2Dのほうが均等に表示されます。;
+	}
+
+[Hardware 2D: the graphics card scales the picture.]
+	{
+	ja=ハード2D：グラフィックカードが画面を拡大縮小します。;
+	}
+
+[Hardware cursor]
+	{
+	ja=ハードカーソル;
+	}
+
+[How brightly fresh wrecks glow. 100% is normal, 200% the most.]
+	{
+	ja=できたばかりの残骸の光の強さです。100%が標準、200%が最大です。;
+	}
+
+[How brightly the nanolathe's spray glows while it builds. 100% is normal, 200% the most.]
+	{
+	ja=建設中のナノ旋盤の噴射の光の強さです。100%が標準、200%が最大です。;
+	}
+
+[How clearly ships are mirrored in the water. 100% is normal, 200% the most.]
+	{
+	ja=水面への艦船の映り込みのはっきりさです。100%が標準、200%が最大です。;
+	}
+
+[How far hot air makes the picture shimmer. 100% is normal, 200% the most.]
+	{
+	ja=熱い空気で画面がゆらめく強さです。100%が標準、200%が最大です。;
+	}
+
+[How fast a held camera, speed or page key repeats.]
+	{
+	ja=カメラキー、速度キー、ページキーを押し続けたときに繰り返す速さです。;
+	}
+
+[How long you hold a camera, speed or page key before it repeats.]
+	{
+	ja=カメラキー、速度キー、ページキーを押し続けてから、繰り返しが始まるまでの時間です。;
+	}
+
+[How strong the foam that runs to the shore is. 100% is normal, 200% the most.]
+	{
+	ja=岸に打ち寄せる泡の強さです。100%が標準、200%が最大です。;
+	}
+
+[How strongly shots light the ground in their own colour. 100% is normal, 200% the most.]
+	{
+	ja=射撃がその色で地面を照らす強さです。100%が標準、200%が最大です。;
+	}
+
+[How strongly swells and ripples move the water. 100% is normal, 200% the most.]
+	{
+	ja=うねりと波紋が水面を動かす強さです。100%が標準、200%が最大です。;
+	}
+
+[How strongly the water tints and lights what is under it. 100% is normal, 200% the most.]
+	{
+	ja=水が、水中のものを色づけ、照らす強さです。100%が標準、200%が最大です。;
+	}
+
+[Legacy 3D is now Full 3D, which draws everything Legacy 3D drew. You can choose another renderer under Graphics in the OA settings.]
+	{
+	ja=レガシー3Dはフル3Dになりました。レガシー3Dが描いていたものは、フル3Dがすべて描きます。別のレンダラーは、OAの設定の「グラフィック」で選べます。;
+	}
+
+[Megamap and whiteboard]
+	{
+	ja=メガマップとホワイトボード;
+	}
+
+[Menus and game text.]
+	{
+	ja=メニューとゲームのテキストです。;
+	}
+
+[Menus and panels look even at any window size.]
+	{
+	ja=どのウィンドウサイズでも、メニューとパネルが均等に表示されます。;
+	}
+
+[Mods folder]
+	{
+	ja=MODフォルダー;
+	}
+
+[Needs Full 3D]
+	{
+	ja=フル3Dが必要;
+	}
+
+[Needs Move overlays]
+	{
+	ja=「オーバーレイを移動」が必要;
+	}
+
+[OA's screens in a clear modern type.]
+	{
+	ja=OAの画面を、明瞭なモダンフォントで表示します。;
+	}
+
+[OA's screens in the game's own bitmap fonts. They lack this language's letters, which stay in the modern fonts.]
+	{
+	ja=OAの画面を、ゲーム本来のビットマップフォントで表示します。このフォントにはこの言語の文字がないため、それらはモダンフォントのままです。;
+	}
+
+[Off or Basic]
+	{
+	ja=オフまたは基本;
+	}
+
+[On the megamap]
+	{
+	ja=メガマップ上;
+	}
+
+[On this computer it looks the same as Software.]
+	{
+	ja=このコンピューターでは、ソフトと同じ見た目です。;
+	}
+
+[Open Annihilation's own computer player. It plays as the original game's does.]
+	{
+	ja=Open Annihilation独自のコンピューターです。元のゲームのコンピューターと同じようにプレイします。;
+	}
+
+[Panels and a zoomed-in view look even.]
+	{
+	ja=パネルとズームイン時の画面が均等に表示されます。;
+	}
+
+[Reads the news line that runs across the screen aloud. It says the same things again and again.]
+	{
+	ja=画面を横に流れるニュースを読み上げます。同じ内容が何度も繰り返されます。;
+	}
+
+[Record network games]
+	{
+	ja=ネットワークゲームを録画;
+	}
+
+[Recordings]
+	{
+	ja=録画;
+	}
+
+[SET BY THE GAME]
+	{
+	ja=ゲームが設定;
+	}
+
+[SET BY THE MOD]
+	{
+	ja=MODが設定;
+	}
+
+[SOUND]
+	{
+	ja=サウンド;
+	}
+
+[Select Commander at Start]
+	{
+	ja=開始時にコマンダーを選択;
+	}
+
+[Show active only ({active}/{total})]
+	{
+	ja=有効なものだけを表示（{active}/{total}）;
+	}
+
+[Sides at most]
+	{
+	ja=陣営の上限;
+	}
+
+[Sound effects]
+	{
+	ja=効果音;
+	}
+
+[Speech]
+	{
+	ja=音声;
+	}
+
+[Takes effect when you press OK.]
+	{
+	ja=OKを押すと有効になります。;
+	}
+
+[The key list, the chat line and latched keys' labels show where you put them.]
+	{
+	ja=キー一覧、チャット行、固定したキーのラベルは、置いた場所に表示されます。;
+	}
+
+[The picture looks even, and smooth zoomed out.]
+	{
+	ja=画面が均等に表示され、ズームアウト時もなめらかです。;
+	}
+
+[The system draws the game's cursor as its own pointer, at its original size. Off, the game draws it.]
+	{
+	ja=ゲームのカーソルを、システムがポインターとして元の大きさで描画します。オフにすると、ゲームが描画します。;
+	}
+
+[Turn and tilt the view past the angles the game's pictures were drawn for.]
+	{
+	ja=ゲームの絵が描かれた角度を超えて、視点を回転したり傾けたりします。;
+	}
+
+[Turn off to give orders with a right-click.]
+	{
+	ja=オフにすると、右クリックで命令を出します。;
+	}
+
+[Turning the view needs graphics support this machine does not have.]
+	{
+	ja=視点の回転に必要なグラフィック機能が、このマシンにはありません。;
+	}
+
+[Unit Set]
+	{
+	ja=ユニットセット;
+	}
+
+[Unit speech]
+	{
+	ja=ユニットの音声;
+	}
+
+[Units far away are drawn in full. On draws them simpler, so large Enhanced Mode battles run faster.]
+	{
+	ja=遠いユニットも完全に描画します。オンにするとより単純に描き、大規模な拡張モードの戦闘が速くなります。;
+	}
+
+[Units far away are drawn simpler, so large Enhanced Mode battles run faster. They look a little different.]
+	{
+	ja=遠いユニットをより単純に描き、大規模な拡張モードの戦闘を速くします。見た目が少し変わります。;
+	}
+
+[Up to 10,000 units a player and larger battles than the original allows, in games you start or host. Applies from the next game.]
+	{
+	ja=自分で開始またはホストするゲームで、1人あたり最大10,000ユニットと、元のゲームの上限を超える大規模な戦闘が可能になります。次のゲームから有効になります。;
+	}
+
+[Weapon types at most]
+	{
+	ja=武器タイプの上限;
+	}
+
+[Works in 3D: the graphics card draws the view finer for smoother edges.]
+	{
+	ja=3Dで有効：グラフィックカードが画面をより細かく描画し、縁をなめらかにします。;
+	}
+
+[Your network games, recorded so that you can watch them again.]
+	{
+	ja=録画したネットワークゲームです。後でもう一度観戦できます。;
+	}
+
+[Your own changes to the mod apply while this is on.]
+	{
+	ja=オンの間は、MODに加えた自分の変更が適用されます。;
+	}
+
+[Zooms out to 1/6 of normal size with a 3D renderer, or to 1/2 without one.]
+	{
+	ja=3Dレンダラーなら通常の1/6、それ以外は1/2までズームアウトします。;
+	}
+
+// Keys, touch controls and orders.
+
+[A key that latches works as a switch: press once for on, again for off. A label in the battle shows which are on.]
+	{
+	ja=固定するキーはスイッチのように働きます。1回押すとオン、もう1回押すとオフになります。どれがオンかは、戦闘中にラベルで示します。;
+	}
+
+[Double-click: {role}]
+	{
+	ja=ダブルクリック：{role};
+	}
+
+[Group: tap to select it, hold to store the selection in it.]
+	{
+	ja=グループ：タップで選択、長押しで選択中のユニットを登録します。;
+	}
+
+[HEAL]
+	{
+	ja=回復;
+	}
+
+[Hold: {role}]
+	{
+	ja=長押し：{role};
+	}
+
+[MODS]
+	{
+	ja=MOD;
+	}
+
+[MONARCH]
+	{
+	ja=君主;
+	}
+
+[MONARCH: selects your monarch.]
+	{
+	ja=君主：自分の君主を選択します。;
+	}
+
+[MORE: opens the ring of orders.]
+	{
+	ja=その他：命令のリングを開きます。;
+	}
+
+[Order: tap to arm it, then tap where it goes.]
+	{
+	ja=命令：タップで選び、次に実行する場所をタップします。;
+	}
+
+[SPECIAL]
+	{
+	ja=特殊;
+	}
+
+[Select attackers]
+	{
+	ja=攻撃ユニットを選択;
+	}
+
+[Select ballistic units]
+	{
+	ja=弾道攻撃ユニットを選択;
+	}
+
+[Select boats]
+	{
+	ja=船を選択;
+	}
+
+[Select builder units]
+	{
+	ja=建設ユニットを選択;
+	}
+
+[Select factory units]
+	{
+	ja=生産施設を選択;
+	}
+
+[Select flying units]
+	{
+	ja=飛行ユニットを選択;
+	}
+
+[Select magic units]
+	{
+	ja=魔術ユニットを選択;
+	}
+
+[Select melee units]
+	{
+	ja=近接戦ユニットを選択;
+	}
+
+[Select monarch]
+	{
+	ja=君主を選択;
+	}
+
+[Select naval units]
+	{
+	ja=海軍ユニットを選択;
+	}
+
+[Select troops]
+	{
+	ja=兵士を選択;
+	}
+
+[Self-Destruct Countdown]
+	{
+	ja=自爆のカウントダウン;
+	}
+
+[Special weapon]
+	{
+	ja=特殊武器;
+	}
+
+[The selected units switch to their special weapon]
+	{
+	ja=選択中のユニットを特殊武器に切り替えます;
+	}
+
+[select all of that type]
+	{
+	ja=同じ種類をすべて選択;
+	}
+
+[{name} in the game's own key table loses {chord}.]
+	{
+	ja=ゲーム本来のキー表の「{name}」から、{chord}の割り当てが外れます。;
+	}
+
+[{name} takes only a mouse button.]
+	{
+	ja={name}に割り当てられるのは、マウスボタンだけです。;
+	}
+
+[{name} takes only a turn of the wheel.]
+	{
+	ja={name}に割り当てられるのは、ホイールの回転だけです。;
+	}
+
+// In a battle, on the way out, and the rest.
+
+[Could not start {name} {version} for seat {n}.]
+	{
+	ja=席{n}の{name} {version}を開始できませんでした。;
+	}
+
+[Download cancelled.]
+	{
+	ja=ダウンロードをキャンセルしました。;
+	}
+
+[Exit to the system]
+	{
+	ja=システムに戻る;
+	}
+
+[F]
+	{
+	ja=F;
+	}
+
+[HTTP Error: Please try again later]
+	{
+	ja=HTTPエラー：しばらくしてからもう一度試してください;
+	}
+
+[KB]
+	{
+	ja=KB;
+	}
+
+[Not enough space for the demo.]
+	{
+	ja=体験版に必要な空き容量がありません。;
+	}
+
+[Playback will stop. The recording will be kept.]
+	{
+	ja=再生を停止します。録画は残ります。;
+	}
+
+[Quit Open Annihilation?]
+	{
+	ja=Open Annihilationを終了しますか？;
+	}
+
+[The other player plays the original game, which cannot play map packs. Choose another map.]
+	{
+	ja=相手は元のゲームを使っており、マップパックをプレイできません。別のマップを選んでください。;
+	}
+
+[Unpacking the demo…]
+	{
+	ja=体験版を展開中…;
+	}
+
+[You will leave the network battle and lose control of your army.]
+	{
+	ja=ネットワークの戦闘から退出し、自軍を指揮できなくなります。;
+	}
+
+[You will lose unsaved progress in this mission.]
+	{
+	ja=このミッションの保存していない進行状況は失われます。;
+	}
+
+[You will lose unsaved progress in this skirmish.]
+	{
+	ja=このスカーミッシュの保存していない進行状況は失われます。;
+	}

@@ -586,10 +586,32 @@ plain nouns.
 - **Beasts and their masters:** 獣使い (Handler), 獣の調教師 (Tamer), 獣王 (Lord),
   獣騎兵 (Rider); ロック鳥, ドレイク, オルム, 貪食獣 (Devourer), 火吹き獣 (Fire
   Spout).
-- **Unit names** have at most 31 bytes, ten characters and one more byte.
+- **Unit names** are drawn whole however long they are. Short is still better:
+  ten characters at most where that reads well.
 - **What a unit leaves:** の死体 of a person, the undead among them, の死骸
   of a beast or a demon; 石化した and 凍りついた before the unit's name.
 - **A map's size** is `6 x 6、2-4人、32 MB`, in the Crusades followed by
   `、ダリエン聖戦マップ。` and the story.
 - **Narrow captions:** the Ready mark is 済. The big first letter of Chapter is
   チ and the rest ャプター. The columns of the game list are 人数, 地形, 視界.
+  Anti-Aliasing is ジャギー軽減 and Hardware Cursor ハードカーソル, as ハード2D.
+- **Map:** マップ, Map type 種類: the two stand together on the Crusades' map.
+- **The War Room's people:** ログイン, never サインイン, which is Core Prime's;
+  user ユーザー, guest ゲスト, rank 階級, ladder ランキング, profile プロフィール,
+  achievements 功績, affiliation 所属.
+- **Talk:** whisper ささやき, page 呼び出し, mute and muzzle ミュート, whisper lock
+  ささやきの固定. A frequency is a チャンネル, a planet 惑星, an area エリア.
+- **Houses:** the leader is 当主, the champion チャンピオン, a member メンバー, the
+  crest 紋章; to pledge fealty 忠誠を誓う. A house boots a member (追放) and rejects
+  who asks to come in (拒否); a host rejects a player (除外).
+- **The Crusades' map:** a contested territory is 争奪中; momentum 優勢. The map of
+  Darien is ダリエンの地図, a map to play on マップ. The Atlas is アトラス.
+- **The signs over the War Room** (Silence, The Dead Walk) are plain and solemn,
+  だ・である without です・ます.
+- **A line of a text of several lines** has at most half as many characters as
+  the English line's `COLUMNS`. The lines are read as one sentence, and a line
+  never begins with a particle.
+- **Both games' files:** the demo 体験版, the disc ディスク, a disk image
+  ディスクイメージ, an installation インストール先, OA's own copy OA自身のコピー,
+  the original game 元のゲーム.
+- **Graphics packs** グラフィックパック, shader シェーダー; the developer 開発元.
