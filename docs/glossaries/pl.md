@@ -794,6 +794,10 @@ the player's gender (`gotów`, `przegrałeś`).
   console nazwa użytkownika.
 - **MESG_BOX_NO** is the key N, not a word to translate.
 
+### Narrow places
+
+- **Team** over the players' list is Druż., as Drużyna meets Kolor.
+
 ## The words of 0.9.13
 
 These serve both games.

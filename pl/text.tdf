@@ -358,7 +358,7 @@
 
 [_MPTeam_]
 	{
-	Polish=Drużyna;
+	Polish=Druż.;
 	}
 
 [Terrain is visible at start of game]
@@ -443,7 +443,7 @@
 
 [_SPTeam_]
 	{
-	Polish=Drużyna;
+	Polish=Druż.;
 	}
 
 [Book of]
@@ -9966,7 +9966,7 @@
 
 [Submitting Registration Request]
 	{
-	Polish=Wysyłanie zgłoszenia rejestracji;
+	Polish=Wysyłanie zgłoszenia;
 	}
 
 [ENLIST ON THE WEB]
@@ -9976,7 +9976,7 @@
 
 [Scan the code, or open]
 	{
-	Polish=Zeskanuj kod albo otwórz;
+	Polish=Zeskanuj kod lub otwórz;
 	}
 
 [the address in a browser]
