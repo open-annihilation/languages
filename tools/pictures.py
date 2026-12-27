@@ -245,6 +245,9 @@ def kingdoms(args, word: str, name: str, packs: Path, only: set[str]) -> list[st
     engine = checks(args.engine_source)
     os.environ["OA_KINGDOMS_GAME_DIR"] = str(args.kingdoms)
     raw = args.out / "local"
+    names = {"ta", "war-room", *engine.WAR_ROOM, *kingdoms_scenes(engine, 640, 480, name)}
+    if only - names:
+        raise SystemExit(f"--only: no scene {', '.join(sorted(only - names))}; there are {', '.join(sorted(names))}")
     jobs = []
     for size in args.sizes:
         width, height = map(int, size.split("x"))
