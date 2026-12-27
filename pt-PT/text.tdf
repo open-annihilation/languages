@@ -7045,7 +7045,7 @@
 
 [Number of Players]
 	{
-	Portuguese=Número de jogadores;
+	Portuguese=N.º de jogadores;
 	}
 
 [On Monarch Death]
@@ -9911,7 +9911,7 @@
 
 [The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
 	{
-	Portuguese=A palavra-passe não corresponde ao nome de jogador.  Confirme ambos e tente novamente. Esqueceu-se dela? Reponha-a em coreprime.net/forgot;
+	Portuguese=A palavra-passe não corresponde ao nome de jogador.  Confirme ambos e tente de novo. Esqueceu-se? Crie outra em coreprime.net/forgot;
 	}
 
 [Someone is already logged in as that (registered) username.]
@@ -10011,7 +10011,7 @@
 
 [One address serves every Core Prime server.]
 	{
-	Portuguese=Um só endereço serve para todos os servidores do Core Prime.;
+	Portuguese=Um endereço para todos os servidores Core Prime.;
 	}
 
 [IN-GAME FORM]
@@ -10694,7 +10694,7 @@
 
 [Game Time: Not Available]
 	{
-	Portuguese=Tempo de jogo: não disponível;
+	Portuguese=Tempo de jogo: sem dados;
 	}
 
 [{count} Minutes]
@@ -11230,7 +11230,7 @@
 
 [Your victories and defeats will count for]
 	{
-	Portuguese=As suas vitórias e derrotas contam para o;
+	Portuguese=As vitórias e derrotas contam para o;
 	}
 
 [control of this land. Right click on the]
@@ -11265,12 +11265,12 @@
 
 [territories are controlled by the Order of]
 	{
-	Portuguese=verdes e azuis são da Ordem da Honra. As;
+	Portuguese=verdes e azuis são da Ordem da Honra.;
 	}
 
 [Honor. Brown and beige lands are]
 	{
-	Portuguese=terras castanhas e beges são do Conselho;
+	Portuguese=Os castanhos e beges são do Conselho;
 	}
 
 [controlled by the Council of Terror.]
@@ -11497,7 +11497,7 @@
 
 [Desktop]
 	{
-	Portuguese=Ambiente de trabalho;
+	Portuguese=Desktop;
 	}
 
 [Custom]

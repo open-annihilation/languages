@@ -9648,7 +9648,7 @@
 
 [Select builders]
 	{
-	pt-PT=Selecionar construtores;
+	pt-PT=Todos os construtores;
 	}
 
 [Select commander]
@@ -9668,7 +9668,7 @@
 
 [Select same type]
 	{
-	pt-PT=Selecionar o mesmo tipo;
+	pt-PT=Selecionar iguais;
 	}
 
 [Select {word}]
@@ -9710,47 +9710,47 @@
 
 [Add group 1]
 	{
-	pt-PT=Adicionar grupo 1;
+	pt-PT=+ grupo 1;
 	}
 
 [Add group 2]
 	{
-	pt-PT=Adicionar grupo 2;
+	pt-PT=+ grupo 2;
 	}
 
 [Add group 3]
 	{
-	pt-PT=Adicionar grupo 3;
+	pt-PT=+ grupo 3;
 	}
 
 [Add group 4]
 	{
-	pt-PT=Adicionar grupo 4;
+	pt-PT=+ grupo 4;
 	}
 
 [Add group 5]
 	{
-	pt-PT=Adicionar grupo 5;
+	pt-PT=+ grupo 5;
 	}
 
 [Add group 6]
 	{
-	pt-PT=Adicionar grupo 6;
+	pt-PT=+ grupo 6;
 	}
 
 [Add group 7]
 	{
-	pt-PT=Adicionar grupo 7;
+	pt-PT=+ grupo 7;
 	}
 
 [Add group 8]
 	{
-	pt-PT=Adicionar grupo 8;
+	pt-PT=+ grupo 8;
 	}
 
 [Add group 9]
 	{
-	pt-PT=Adicionar grupo 9;
+	pt-PT=+ grupo 9;
 	}
 
 [Adds group 1]
@@ -9845,47 +9845,47 @@
 
 [Menu page 1]
 	{
-	pt-PT=Página 1 do menu;
+	pt-PT=Página do menu 1;
 	}
 
 [Menu page 2]
 	{
-	pt-PT=Página 2 do menu;
+	pt-PT=Página do menu 2;
 	}
 
 [Menu page 3]
 	{
-	pt-PT=Página 3 do menu;
+	pt-PT=Página do menu 3;
 	}
 
 [Menu page 4]
 	{
-	pt-PT=Página 4 do menu;
+	pt-PT=Página do menu 4;
 	}
 
 [Menu page 5]
 	{
-	pt-PT=Página 5 do menu;
+	pt-PT=Página do menu 5;
 	}
 
 [Menu page 6]
 	{
-	pt-PT=Página 6 do menu;
+	pt-PT=Página do menu 6;
 	}
 
 [Menu page 7]
 	{
-	pt-PT=Página 7 do menu;
+	pt-PT=Página do menu 7;
 	}
 
 [Menu page 8]
 	{
-	pt-PT=Página 8 do menu;
+	pt-PT=Página do menu 8;
 	}
 
 [Menu page 9]
 	{
-	pt-PT=Página 9 do menu;
+	pt-PT=Página do menu 9;
 	}
 
 [Select group 1]
@@ -10132,12 +10132,12 @@
 
 [Pan left]
 	{
-	pt-PT=Deslocar para a esquerda;
+	pt-PT=Deslocar à esquerda;
 	}
 
 [Pan right]
 	{
-	pt-PT=Deslocar para a direita;
+	pt-PT=Deslocar à direita;
 	}
 
 [Pan up]
@@ -10506,22 +10506,22 @@
 
 [Damage bar mode 1]
 	{
-	pt-PT=Modo 1 das barras de dano;
+	pt-PT=Modo das barras de dano 1;
 	}
 
 [Damage bar mode 2]
 	{
-	pt-PT=Modo 2 das barras de dano;
+	pt-PT=Modo das barras de dano 2;
 	}
 
 [Damage bar mode 3]
 	{
-	pt-PT=Modo 3 das barras de dano;
+	pt-PT=Modo das barras de dano 3;
 	}
 
 [Damage bar mode 4]
 	{
-	pt-PT=Modo 4 das barras de dano;
+	pt-PT=Modo das barras de dano 4;
 	}
 
 [Damage bars]
@@ -22192,7 +22192,7 @@
 
 [Select ballistic units]
 	{
-	pt-PT=Selecionar unidades balísticas;
+	pt-PT=Unidades balísticas;
 	}
 
 [Select boats]
@@ -22202,7 +22202,7 @@
 
 [Select builder units]
 	{
-	pt-PT=Selecionar construtores;
+	pt-PT=Todos os construtores;
 	}
 
 [Select factory units]
@@ -22212,17 +22212,17 @@
 
 [Select flying units]
 	{
-	pt-PT=Selecionar unidades voadoras;
+	pt-PT=Unidades voadoras;
 	}
 
 [Select magic units]
 	{
-	pt-PT=Selecionar unidades mágicas;
+	pt-PT=Unidades mágicas;
 	}
 
 [Select melee units]
 	{
-	pt-PT=Selecionar unidades corpo a corpo;
+	pt-PT=Corpo a corpo;
 	}
 
 [Select monarch]
@@ -22232,7 +22232,7 @@
 
 [Select naval units]
 	{
-	pt-PT=Selecionar unidades navais;
+	pt-PT=Unidades navais;
 	}
 
 [Select troops]

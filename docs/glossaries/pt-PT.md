@@ -765,6 +765,13 @@ song, where a child is spoken to. Must is ter de (tem de sobreviver).
 - **A unit's name** is drawn whole however long it is. A short one still reads
   better on a button.
 
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) is narrow: Selecionar iguais
+  (Select same type), + grupo 1 (Add group), Todos os construtores,
+  Deslocar à esquerda.
+- The size **Desktop** stays Desktop.
+
 ## Words for two games
 
 - **the developer** (of a game) a produtora; graphics pack pacote de gráficos;
