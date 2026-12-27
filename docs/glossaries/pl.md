@@ -798,7 +798,7 @@ the player's gender (`gotów`, `przegrałeś`).
 
 - **Team** over the players' list is Druż., as Drużyna meets Kolor.
 
-## The words of 0.9.13
+## The words of 0.9.14
 
 These serve both games.
 

@@ -193,7 +193,7 @@ instrumental (`збудуйте жрицею`).
 - **Team** over the players' list is Ком.; the size Desktop is Роб. стіл.
 - The sizes S, M and L stay Latin.
 
-## The words of 0.9.13
+## The words of 0.9.14
 
 These serve both games and keep the interface's ти. The words of a house of
 the Boneyards are Kingdoms' alone and keep ви, the same in `text.tdf` and
