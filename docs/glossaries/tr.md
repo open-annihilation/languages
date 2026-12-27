@@ -693,6 +693,13 @@ stories. No `â î û`, as in the rest of the pack.
   özgün oyun, a unit catalogue birim kataloğu, a launch başlatma dosyası.
 - `MESG_BOX_NO` is `N`, the key that answers No, not a word.
 
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) leaves out a number that ends
+  a name: Gruba ata 1, Grubu seç 1, Gruba ekle 1, Yer imi koy 1, Yer imine
+  git 1.
+- **Host** over the list of games is the person, Kurucu; ready is OK.
+
 ## Both games
 
 - **The two games** keep their names: Total Annihilation, Total Annihilation:

@@ -9712,47 +9712,47 @@
 
 [Add group 1]
 	{
-	tr=Grup 1 ekle;
+	tr=Gruba ekle 1;
 	}
 
 [Add group 2]
 	{
-	tr=Grup 2 ekle;
+	tr=Gruba ekle 2;
 	}
 
 [Add group 3]
 	{
-	tr=Grup 3 ekle;
+	tr=Gruba ekle 3;
 	}
 
 [Add group 4]
 	{
-	tr=Grup 4 ekle;
+	tr=Gruba ekle 4;
 	}
 
 [Add group 5]
 	{
-	tr=Grup 5 ekle;
+	tr=Gruba ekle 5;
 	}
 
 [Add group 6]
 	{
-	tr=Grup 6 ekle;
+	tr=Gruba ekle 6;
 	}
 
 [Add group 7]
 	{
-	tr=Grup 7 ekle;
+	tr=Gruba ekle 7;
 	}
 
 [Add group 8]
 	{
-	tr=Grup 8 ekle;
+	tr=Gruba ekle 8;
 	}
 
 [Add group 9]
 	{
-	tr=Grup 9 ekle;
+	tr=Gruba ekle 9;
 	}
 
 [Adds group 1]
@@ -9802,47 +9802,47 @@
 
 [Assign group 1]
 	{
-	tr=Grup 1 ata;
+	tr=Gruba ata 1;
 	}
 
 [Assign group 2]
 	{
-	tr=Grup 2 ata;
+	tr=Gruba ata 2;
 	}
 
 [Assign group 3]
 	{
-	tr=Grup 3 ata;
+	tr=Gruba ata 3;
 	}
 
 [Assign group 4]
 	{
-	tr=Grup 4 ata;
+	tr=Gruba ata 4;
 	}
 
 [Assign group 5]
 	{
-	tr=Grup 5 ata;
+	tr=Gruba ata 5;
 	}
 
 [Assign group 6]
 	{
-	tr=Grup 6 ata;
+	tr=Gruba ata 6;
 	}
 
 [Assign group 7]
 	{
-	tr=Grup 7 ata;
+	tr=Gruba ata 7;
 	}
 
 [Assign group 8]
 	{
-	tr=Grup 8 ata;
+	tr=Gruba ata 8;
 	}
 
 [Assign group 9]
 	{
-	tr=Grup 9 ata;
+	tr=Gruba ata 9;
 	}
 
 [Menu page 1]
@@ -9892,47 +9892,47 @@
 
 [Select group 1]
 	{
-	tr=Grup 1 seç;
+	tr=Grubu seç 1;
 	}
 
 [Select group 2]
 	{
-	tr=Grup 2 seç;
+	tr=Grubu seç 2;
 	}
 
 [Select group 3]
 	{
-	tr=Grup 3 seç;
+	tr=Grubu seç 3;
 	}
 
 [Select group 4]
 	{
-	tr=Grup 4 seç;
+	tr=Grubu seç 4;
 	}
 
 [Select group 5]
 	{
-	tr=Grup 5 seç;
+	tr=Grubu seç 5;
 	}
 
 [Select group 6]
 	{
-	tr=Grup 6 seç;
+	tr=Grubu seç 6;
 	}
 
 [Select group 7]
 	{
-	tr=Grup 7 seç;
+	tr=Grubu seç 7;
 	}
 
 [Select group 8]
 	{
-	tr=Grup 8 seç;
+	tr=Grubu seç 8;
 	}
 
 [Select group 9]
 	{
-	tr=Grup 9 seç;
+	tr=Grubu seç 9;
 	}
 
 [Selects group 1; again centres on it]
@@ -10109,22 +10109,22 @@
 
 [Go to bookmark 1]
 	{
-	tr=1. yer imine git;
+	tr=Yer imine git 1;
 	}
 
 [Go to bookmark 2]
 	{
-	tr=2. yer imine git;
+	tr=Yer imine git 2;
 	}
 
 [Go to bookmark 3]
 	{
-	tr=3. yer imine git;
+	tr=Yer imine git 3;
 	}
 
 [Go to bookmark 4]
 	{
-	tr=4. yer imine git;
+	tr=Yer imine git 4;
 	}
 
 [Pan down]
@@ -10204,22 +10204,22 @@
 
 [Set bookmark 1]
 	{
-	tr=Yer imi 1 koy;
+	tr=Yer imi koy 1;
 	}
 
 [Set bookmark 2]
 	{
-	tr=Yer imi 2 koy;
+	tr=Yer imi koy 2;
 	}
 
 [Set bookmark 3]
 	{
-	tr=Yer imi 3 koy;
+	tr=Yer imi koy 3;
 	}
 
 [Set bookmark 4]
 	{
-	tr=Yer imi 4 koy;
+	tr=Yer imi koy 4;
 	}
 
 [Stores the view as bookmark 1]

@@ -193,12 +193,12 @@
 
 [Go]
 	{
-	Turkish=Hzr;
+	Turkish=OK;
 	}
 
 [_MPGo_]
 	{
-	Turkish=Hzr;
+	Turkish=OK;
 	}
 
 [LOCALLY_HOSTED_AI]
@@ -883,7 +883,7 @@
 
 [Host]
 	{
-	Turkish=Kur;
+	Turkish=Kurucu;
 	}
 
 [Host:]
@@ -9911,7 +9911,7 @@
 
 [The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
 	{
-	Turkish=Yazdığın parola bu oyuncu adına ait değil.  Yazdıklarını denetle ve yeniden dene. Unuttun mu? Şu adreste sıfırla: coreprime.net/forgot;
+	Turkish=Yazdığın parola bu oyuncu adına ait değil.  Yazdıklarını denetle ve yeniden dene. Unuttuysan şurada sıfırla: coreprime.net/forgot;
 	}
 
 [Someone is already logged in as that (registered) username.]
