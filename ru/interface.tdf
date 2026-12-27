@@ -9191,7 +9191,7 @@
 
 [Force attack]
 	{
-	ru=Принудительная атака;
+	ru=Принуд. атака;
 	}
 
 [Held: force-attack a unit or the ground]
@@ -9263,7 +9263,7 @@
 
 [Add to selection]
 	{
-	ru=Добавить к выделению;
+	ru=Доп. выделение;
 	}
 
 [Build add]
@@ -9493,7 +9493,7 @@
 
 [Select type on screen]
 	{
-	ru=Выделить тип на экране;
+	ru=Тип на экране;
 	}
 
 [Selects the unit under the pointer, or starts a box]
@@ -9640,7 +9640,7 @@
 
 [Select aircraft]
 	{
-	ru=Выделить авиацию;
+	ru=Вся авиация;
 	}
 
 [Select all]
@@ -9650,27 +9650,27 @@
 
 [Select builders]
 	{
-	ru=Выделить строителей;
+	ru=Все строители;
 	}
 
 [Select commander]
 	{
-	ru=Выделить командира;
+	ru=Мой Командир;
 	}
 
 [Select factories]
 	{
-	ru=Выделить заводы;
+	ru=Все заводы;
 	}
 
 [Select on screen]
 	{
-	ru=Выделить на экране;
+	ru=Все на экране;
 	}
 
 [Select same type]
 	{
-	ru=Выделить тот же тип;
+	ru=Все этого типа;
 	}
 
 [Select {word}]
@@ -9712,47 +9712,47 @@
 
 [Add group 1]
 	{
-	ru=Добавить группу 1;
+	ru=+ группа 1;
 	}
 
 [Add group 2]
 	{
-	ru=Добавить группу 2;
+	ru=+ группа 2;
 	}
 
 [Add group 3]
 	{
-	ru=Добавить группу 3;
+	ru=+ группа 3;
 	}
 
 [Add group 4]
 	{
-	ru=Добавить группу 4;
+	ru=+ группа 4;
 	}
 
 [Add group 5]
 	{
-	ru=Добавить группу 5;
+	ru=+ группа 5;
 	}
 
 [Add group 6]
 	{
-	ru=Добавить группу 6;
+	ru=+ группа 6;
 	}
 
 [Add group 7]
 	{
-	ru=Добавить группу 7;
+	ru=+ группа 7;
 	}
 
 [Add group 8]
 	{
-	ru=Добавить группу 8;
+	ru=+ группа 8;
 	}
 
 [Add group 9]
 	{
-	ru=Добавить группу 9;
+	ru=+ группа 9;
 	}
 
 [Adds group 1]
@@ -9802,47 +9802,47 @@
 
 [Assign group 1]
 	{
-	ru=Назначить группу 1;
+	ru=Задать группу 1;
 	}
 
 [Assign group 2]
 	{
-	ru=Назначить группу 2;
+	ru=Задать группу 2;
 	}
 
 [Assign group 3]
 	{
-	ru=Назначить группу 3;
+	ru=Задать группу 3;
 	}
 
 [Assign group 4]
 	{
-	ru=Назначить группу 4;
+	ru=Задать группу 4;
 	}
 
 [Assign group 5]
 	{
-	ru=Назначить группу 5;
+	ru=Задать группу 5;
 	}
 
 [Assign group 6]
 	{
-	ru=Назначить группу 6;
+	ru=Задать группу 6;
 	}
 
 [Assign group 7]
 	{
-	ru=Назначить группу 7;
+	ru=Задать группу 7;
 	}
 
 [Assign group 8]
 	{
-	ru=Назначить группу 8;
+	ru=Задать группу 8;
 	}
 
 [Assign group 9]
 	{
-	ru=Назначить группу 9;
+	ru=Задать группу 9;
 	}
 
 [Menu page 1]
@@ -10094,7 +10094,7 @@
 
 [Follow previous]
 	{
-	ru=Следовать за предыдущим;
+	ru=Следить: пред.;
 	}
 
 [Follows the next selected unit]
@@ -10109,22 +10109,22 @@
 
 [Go to bookmark 1]
 	{
-	ru=Перейти к закладке 1;
+	ru=К закладке 1;
 	}
 
 [Go to bookmark 2]
 	{
-	ru=Перейти к закладке 2;
+	ru=К закладке 2;
 	}
 
 [Go to bookmark 3]
 	{
-	ru=Перейти к закладке 3;
+	ru=К закладке 3;
 	}
 
 [Go to bookmark 4]
 	{
-	ru=Перейти к закладке 4;
+	ru=К закладке 4;
 	}
 
 [Pan down]
@@ -10204,22 +10204,22 @@
 
 [Set bookmark 1]
 	{
-	ru=Задать закладку 1;
+	ru=Закладка 1;
 	}
 
 [Set bookmark 2]
 	{
-	ru=Задать закладку 2;
+	ru=Закладка 2;
 	}
 
 [Set bookmark 3]
 	{
-	ru=Задать закладку 3;
+	ru=Закладка 3;
 	}
 
 [Set bookmark 4]
 	{
-	ru=Задать закладку 4;
+	ru=Закладка 4;
 	}
 
 [Stores the view as bookmark 1]
@@ -10789,7 +10789,7 @@
 
 [Full screen]
 	{
-	ru=Полноэкранный режим;
+	ru=Полный экран;
 	}
 
 [Full screen on or off]
@@ -11314,7 +11314,7 @@
 
 [{modifier}+/ or Escape closes this. More in Edit keys…]
 	{
-	ru={modifier}+/ или Escape закрывает это. Подробнее в «Изменить клавиши…».;
+	ru=Закрыть: {modifier}+/ или Escape. Ещё: «Редактор клавиш…»;
 	}
 
 [{n} unsaved]
@@ -13551,17 +13551,17 @@
 
 [Keys while placing a building]
 	{
-	ru=Клавиши при размещении здания;
+	ru=Клавиши стройки;
 	}
 
 [Keys while playing]
 	{
-	ru=Клавиши во время игры;
+	ru=Клавиши в игре;
 	}
 
 [Keys while watching]
 	{
-	ru=Клавиши при наблюдении;
+	ru=Клавиши зрителя;
 	}
 
 [Kills]
@@ -14271,7 +14271,7 @@
 
 [Self-destruct]
 	{
-	ru=Самоуничтожение;
+	ru=Самоуничтож.;
 	}
 
 [Self-destruct, surrender and quitting need a long press. A ring fills as you hold.]
@@ -14691,7 +14691,7 @@
 
 [Unlocked camera]
 	{
-	ru=Свободная камера;
+	ru=Своб. камера;
 	}
 
 [Unpacked the package]
@@ -21642,57 +21642,57 @@
 
 [Select attackers]
 	{
-	ru=Выделить атакующих;
+	ru=Все атакующие;
 	}
 
 [Select ballistic units]
 	{
-	ru=Выделить стреляющие юниты;
+	ru=Все стреляющие;
 	}
 
 [Select boats]
 	{
-	ru=Выделить лодки;
+	ru=Все лодки;
 	}
 
 [Select builder units]
 	{
-	ru=Выделить строителей;
+	ru=Все строители;
 	}
 
 [Select factory units]
 	{
-	ru=Выделить производящие юниты;
+	ru=Все мастерские;
 	}
 
 [Select flying units]
 	{
-	ru=Выделить летающие юниты;
+	ru=Все летающие;
 	}
 
 [Select magic units]
 	{
-	ru=Выделить магические юниты;
+	ru=Все магические;
 	}
 
 [Select melee units]
 	{
-	ru=Выделить юниты ближнего боя;
+	ru=Все рукопашные;
 	}
 
 [Select monarch]
 	{
-	ru=Выделить монарха;
+	ru=Мой монарх;
 	}
 
 [Select naval units]
 	{
-	ru=Выделить морские юниты;
+	ru=Все морские;
 	}
 
 [Select troops]
 	{
-	ru=Выделить войска;
+	ru=Все войска;
 	}
 
 [Special weapon]

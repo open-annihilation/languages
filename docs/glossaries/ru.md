@@ -692,6 +692,13 @@ stories, ё always written.
 - **S, M, L** stay Latin: the map browser's sizes are also the letters of three
   groups in the key editor, where one letter fits.
 
+- **The list of keys** (Ctrl+/ in a battle) has room for some 13 letters
+  beside a key held with Ctrl, 8 beside three keys, and leaves the rest out.
+  So its actions are short: Все лодки, Все на экране, Мой монарх, Задать
+  группу 1, + группа 1 (Add group), Закладка 1, К закладке 1, Самоуничтож.,
+  Принуд. атака, Полный экран, Своб. камера. In a sentence the words stay
+  самоуничтожение, принудительная атака, полноэкранный режим.
+
 ### The War Room and network games
 
 - A player's name follows игрок: Игрок {player} сейчас в чате. A count takes
