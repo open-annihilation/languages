@@ -9712,47 +9712,47 @@
 
 [Add group 1]
 	{
-	ko=1번 부대 추가;
+	ko=부대 추가 1;
 	}
 
 [Add group 2]
 	{
-	ko=2번 부대 추가;
+	ko=부대 추가 2;
 	}
 
 [Add group 3]
 	{
-	ko=3번 부대 추가;
+	ko=부대 추가 3;
 	}
 
 [Add group 4]
 	{
-	ko=4번 부대 추가;
+	ko=부대 추가 4;
 	}
 
 [Add group 5]
 	{
-	ko=5번 부대 추가;
+	ko=부대 추가 5;
 	}
 
 [Add group 6]
 	{
-	ko=6번 부대 추가;
+	ko=부대 추가 6;
 	}
 
 [Add group 7]
 	{
-	ko=7번 부대 추가;
+	ko=부대 추가 7;
 	}
 
 [Add group 8]
 	{
-	ko=8번 부대 추가;
+	ko=부대 추가 8;
 	}
 
 [Add group 9]
 	{
-	ko=9번 부대 추가;
+	ko=부대 추가 9;
 	}
 
 [Adds group 1]
@@ -9802,47 +9802,47 @@
 
 [Assign group 1]
 	{
-	ko=1번 부대 지정;
+	ko=부대 지정 1;
 	}
 
 [Assign group 2]
 	{
-	ko=2번 부대 지정;
+	ko=부대 지정 2;
 	}
 
 [Assign group 3]
 	{
-	ko=3번 부대 지정;
+	ko=부대 지정 3;
 	}
 
 [Assign group 4]
 	{
-	ko=4번 부대 지정;
+	ko=부대 지정 4;
 	}
 
 [Assign group 5]
 	{
-	ko=5번 부대 지정;
+	ko=부대 지정 5;
 	}
 
 [Assign group 6]
 	{
-	ko=6번 부대 지정;
+	ko=부대 지정 6;
 	}
 
 [Assign group 7]
 	{
-	ko=7번 부대 지정;
+	ko=부대 지정 7;
 	}
 
 [Assign group 8]
 	{
-	ko=8번 부대 지정;
+	ko=부대 지정 8;
 	}
 
 [Assign group 9]
 	{
-	ko=9번 부대 지정;
+	ko=부대 지정 9;
 	}
 
 [Menu page 1]
@@ -9892,47 +9892,47 @@
 
 [Select group 1]
 	{
-	ko=부대 1 선택;
+	ko=부대 선택 1;
 	}
 
 [Select group 2]
 	{
-	ko=부대 2 선택;
+	ko=부대 선택 2;
 	}
 
 [Select group 3]
 	{
-	ko=부대 3 선택;
+	ko=부대 선택 3;
 	}
 
 [Select group 4]
 	{
-	ko=부대 4 선택;
+	ko=부대 선택 4;
 	}
 
 [Select group 5]
 	{
-	ko=부대 5 선택;
+	ko=부대 선택 5;
 	}
 
 [Select group 6]
 	{
-	ko=부대 6 선택;
+	ko=부대 선택 6;
 	}
 
 [Select group 7]
 	{
-	ko=부대 7 선택;
+	ko=부대 선택 7;
 	}
 
 [Select group 8]
 	{
-	ko=부대 8 선택;
+	ko=부대 선택 8;
 	}
 
 [Select group 9]
 	{
-	ko=부대 9 선택;
+	ko=부대 선택 9;
 	}
 
 [Selects group 1; again centres on it]
@@ -10109,22 +10109,22 @@
 
 [Go to bookmark 1]
 	{
-	ko=북마크 1 이동;
+	ko=북마크 이동 1;
 	}
 
 [Go to bookmark 2]
 	{
-	ko=북마크 2 이동;
+	ko=북마크 이동 2;
 	}
 
 [Go to bookmark 3]
 	{
-	ko=북마크 3 이동;
+	ko=북마크 이동 3;
 	}
 
 [Go to bookmark 4]
 	{
-	ko=북마크 4 이동;
+	ko=북마크 이동 4;
 	}
 
 [Pan down]
@@ -10204,22 +10204,22 @@
 
 [Set bookmark 1]
 	{
-	ko=북마크 1 설정;
+	ko=북마크 설정 1;
 	}
 
 [Set bookmark 2]
 	{
-	ko=북마크 2 설정;
+	ko=북마크 설정 2;
 	}
 
 [Set bookmark 3]
 	{
-	ko=북마크 3 설정;
+	ko=북마크 설정 3;
 	}
 
 [Set bookmark 4]
 	{
-	ko=북마크 4 설정;
+	ko=북마크 설정 4;
 	}
 
 [Stores the view as bookmark 1]
@@ -11314,7 +11314,7 @@
 
 [{modifier}+/ or Escape closes this. More in Edit keys…]
 	{
-	ko={modifier}+/ 또는 Escape으로 닫습니다. 자세한 내용은 키 편집…에서 볼 수 있습니다.;
+	ko={modifier}+/ 또는 Escape로 닫기. 자세한 내용은 “키 편집…”에 있습니다.;
 	}
 
 [{n} unsaved]

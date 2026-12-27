@@ -145,6 +145,55 @@
 	Korean=CORE 캠페인;
 	}
 
+// Campaigns' names in the New Campaign and Any Mission lists, which 3.1c's
+// table does not hold: keyed by the campaign file's name, without the space
+// that ends Core Contingency's.
+
+[Arm Campaign - Core Contingency]
+	{
+	Korean=ARM 캠페인 - Core Contingency;
+	}
+[Core Campaign - Core Contingency]
+	{
+	Korean=CORE 캠페인 - Core Contingency;
+	}
+[Krogoth Encounter]
+	{
+	Korean=크로고스와의 조우;
+	}
+[Battle Tactics - Arm Very Short]
+	{
+	Korean=Battle Tactics - ARM 초단편;
+	}
+[Battle Tactics - Arm Short]
+	{
+	Korean=Battle Tactics - ARM 단편;
+	}
+[Battle Tactics - Arm Medium]
+	{
+	Korean=Battle Tactics - ARM 중편;
+	}
+[Battle Tactics - Arm Long]
+	{
+	Korean=Battle Tactics - ARM 장편;
+	}
+[Battle Tactics - Core Very Short]
+	{
+	Korean=Battle Tactics - CORE 초단편;
+	}
+[Battle Tactics - Core Short]
+	{
+	Korean=Battle Tactics - CORE 단편;
+	}
+[Battle Tactics - Core Medium]
+	{
+	Korean=Battle Tactics - CORE 중편;
+	}
+[Battle Tactics - Core Long]
+	{
+	Korean=Battle Tactics - CORE 장편;
+	}
+
 // Menus
 
 [No Narration]

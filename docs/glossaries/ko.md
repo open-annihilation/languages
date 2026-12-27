@@ -541,3 +541,8 @@ nominal status words; units and buildings are plain nouns.
   이미지, OA's own copy 자체 복사본, another copy of the game 사본, the original
   game 원래 게임.
 - **Graphics packs** 그래픽 팩, shader 셰이더; the developer 개발사.
+
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) leaves out a number that ends
+  a name: 부대 지정 1, 부대 선택 1, 부대 추가 1, 북마크 설정 1, 북마크 이동 1.
