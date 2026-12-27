@@ -7318,6 +7318,11 @@
 	Polish=Oczekują na przyjęcie;
 	}
 
+[House Name Goes Here]
+	{
+	Polish=Tu będzie nazwa rodu;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Polish=Nie należysz do żadnego rodu. Aby przejść do działu rodów, wstąp do istniejącego rodu albo załóż własny.;

@@ -7318,6 +7318,11 @@
 	Bengali=অপেক্ষায় থাকা সদস্য;
 	}
 
+[House Name Goes Here]
+	{
+	Bengali=এখানে বংশের নাম থাকবে;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Bengali=তুমি কোনো বংশের সদস্য নও। বংশের পাতায় যেতে হলে কোনো বংশে যোগ দাও বা নিজের বংশ গড়ো।;

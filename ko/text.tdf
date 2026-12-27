@@ -7318,6 +7318,11 @@
 	Korean=승인 대기 중인 구성원;
 	}
 
+[House Name Goes Here]
+	{
+	Korean=여기에 가문 이름이 표시됩니다;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Korean=소속된 가문이 없습니다. 가문 화면으로 가려면 기존 가문에 가입하거나 직접 가문을 만들어야 합니다.;

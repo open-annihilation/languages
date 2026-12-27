@@ -7318,6 +7318,11 @@
 	Japanese=承認待ちの構成員;
 	}
 
+[House Name Goes Here]
+	{
+	Japanese=ここに家門名が入ります;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Japanese=どの家門にも属していません。家門の画面に進むには、既存の家門に加わるか、自分の家門を作る必要があります。;

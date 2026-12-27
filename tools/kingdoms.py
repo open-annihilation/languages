@@ -98,7 +98,7 @@ HEADINGS = {
 PLACEHOLDER = re.compile(
     r"(?i)^(?:desc \d+|static\w*|help ?text|action ?text|unit ?text|tooltip|xxx|load(?:map|text)|map ?name"
     r"|file name template|percent|map info|chat:.*|player name can be.*|message from .*"
-    r"|house name goes here|function|attribute|key|version|null)$", re.S)
+    r"|function|attribute|key|version|null)$", re.S)
 """Captions the screens fill in before they are seen, and names of units no player meets."""
 
 PROGRAM = "kingdoms.icd"

@@ -7318,6 +7318,11 @@
 	Chinese=待批准成员;
 	}
 
+[House Name Goes Here]
+	{
+	Chinese=此处显示家族名称;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Chinese=你还不是任何家族的成员。你必须加入现有的家族，或创建自己的家族，才能进入家族区。;

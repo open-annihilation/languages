@@ -7318,6 +7318,11 @@
 	Turkish=Bekleyen üyeler;
 	}
 
+[House Name Goes Here]
+	{
+	Turkish=Hane adı buraya gelecek;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Turkish=Bir hanenin üyesi değilsin. Hane bölümüne geçmek için var olan bir haneye katılmalı veya kendi haneni kurmalısın.;

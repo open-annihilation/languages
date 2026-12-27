@@ -7318,6 +7318,11 @@
 	Portuguese=Membros pendentes;
 	}
 
+[House Name Goes Here]
+	{
+	Portuguese=Aqui fica o nome da casa;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Portuguese=Não é membro de nenhuma casa. Para abrir a secção das casas, entre numa casa existente ou crie a sua.;

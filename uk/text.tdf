@@ -7318,6 +7318,11 @@
 	Ukrainian=Чекають на прийом;
 	}
 
+[House Name Goes Here]
+	{
+	Ukrainian=Тут буде назва дому;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Ukrainian=Ви не належите до жодного дому. Щоб відкрити розділ домів, вступіть до наявного дому або заснуйте власний.;

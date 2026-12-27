@@ -7318,6 +7318,11 @@
 	Russian=Ждут приёма;
 	}
 
+[House Name Goes Here]
+	{
+	Russian=Здесь будет имя дома;
+	}
+
 [You are not a member of a house. You must join an existing house or create your own to proceed to the house section.]
 	{
 	Russian=Вы не состоите ни в одном доме. Чтобы открыть раздел домов, вступите в существующий дом или создайте свой.;
