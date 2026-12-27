@@ -359,6 +359,11 @@ status do not.
 - **Health bars** 血條, the game's own words for the bar over a unit. 傷害條
   is Damage bars alone, Total Annihilation's key actions.
 
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) leaves out a number that ends
+  a name after a space: 指定編隊 1, 選擇編隊 1, 加入編隊 1, 設定書籤 1, 轉到書籤 1.
+
 ## Kingdoms' War Room, network messages and the two games
 
 - **Whisper** 密語, Whisper Lock 鎖定密語. A frequency is a gathering, 集會; the

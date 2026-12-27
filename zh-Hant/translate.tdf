@@ -145,6 +145,55 @@
 	Chinese=CORE戰役;
 	}
 
+// Campaigns' names in the New Campaign and Any Mission lists, which 3.1c's
+// table does not hold: keyed by the campaign file's name, without the space
+// that ends Core Contingency's.
+
+[Arm Campaign - Core Contingency]
+	{
+	Chinese=ARM戰役 - Core Contingency;
+	}
+[Core Campaign - Core Contingency]
+	{
+	Chinese=CORE戰役 - Core Contingency;
+	}
+[Krogoth Encounter]
+	{
+	Chinese=遭遇柯古斯;
+	}
+[Battle Tactics - Arm Very Short]
+	{
+	Chinese=Battle Tactics - ARM 超短篇;
+	}
+[Battle Tactics - Arm Short]
+	{
+	Chinese=Battle Tactics - ARM 短篇;
+	}
+[Battle Tactics - Arm Medium]
+	{
+	Chinese=Battle Tactics - ARM 中篇;
+	}
+[Battle Tactics - Arm Long]
+	{
+	Chinese=Battle Tactics - ARM 長篇;
+	}
+[Battle Tactics - Core Very Short]
+	{
+	Chinese=Battle Tactics - CORE 超短篇;
+	}
+[Battle Tactics - Core Short]
+	{
+	Chinese=Battle Tactics - CORE 短篇;
+	}
+[Battle Tactics - Core Medium]
+	{
+	Chinese=Battle Tactics - CORE 中篇;
+	}
+[Battle Tactics - Core Long]
+	{
+	Chinese=Battle Tactics - CORE 長篇;
+	}
+
 // Menus
 
 [No Narration]
