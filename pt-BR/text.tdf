@@ -7045,7 +7045,7 @@
 
 [Number of Players]
 	{
-	Portuguese=Número de jogadores;
+	Portuguese=Nº de jogadores;
 	}
 
 [On Monarch Death]
@@ -9911,7 +9911,7 @@
 
 [The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
 	{
-	Portuguese=A senha não corresponde ao nome de jogador.  Confira os dois e tente novamente. Esqueceu a senha? Redefina-a em coreprime.net/forgot;
+	Portuguese=A senha não corresponde ao nome de jogador.  Confira os dois e tente de novo. Esqueceu a senha? Crie outra em coreprime.net/forgot;
 	}
 
 [Someone is already logged in as that (registered) username.]
@@ -9951,7 +9951,7 @@
 
 [registered for TA97 you]
 	{
-	Portuguese=registrou no TA97, pode usar o;
+	Portuguese=registrou no TA97, use o;
 	}
 
 [may register with the same]
@@ -9996,12 +9996,12 @@
 
 [NO CD KEY NEEDED]
 	{
-	Portuguese=NÃO PRECISA DE CHAVE DO CD;
+	Portuguese=SEM CHAVE DO CD;
 	}
 
 [No proof of ownership is asked]
 	{
-	Portuguese=Nenhuma prova de compra é pedida;
+	Portuguese=Não se pede prova de compra;
 	}
 
 [SCAN TO REGISTER]
@@ -10011,7 +10011,7 @@
 
 [One address serves every Core Prime server.]
 	{
-	Portuguese=Um só endereço serve para todos os servidores do Core Prime.;
+	Portuguese=Um endereço para todos os servidores Core Prime.;
 	}
 
 [IN-GAME FORM]
@@ -10694,7 +10694,7 @@
 
 [Game Time: Not Available]
 	{
-	Portuguese=Tempo de jogo: não disponível;
+	Portuguese=Tempo de jogo: sem dados;
 	}
 
 [{count} Minutes]
@@ -11265,12 +11265,12 @@
 
 [territories are controlled by the Order of]
 	{
-	Portuguese=verdes e azuis são da Ordem da Honra. As;
+	Portuguese=verdes e azuis são da Ordem da Honra.;
 	}
 
 [Honor. Brown and beige lands are]
 	{
-	Portuguese=terras marrons e beges são do Conselho do;
+	Portuguese=Os marrons e beges são do Conselho do;
 	}
 
 [controlled by the Council of Terror.]
@@ -11285,7 +11285,7 @@
 
 [territory you have selected. The scale at the bottom]
 	{
-	Portuguese=disputa que você selecionou. A escala embaixo mostra;
+	Portuguese=disputa que você selecionou. A escala abaixo diz;
 	}
 
 [measures how close the territory is from being]
@@ -11497,7 +11497,7 @@
 
 [Desktop]
 	{
-	Portuguese=Área de trabalho;
+	Portuguese=Desktop;
 	}
 
 [Custom]
