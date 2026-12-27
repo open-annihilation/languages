@@ -159,6 +159,11 @@ tables (护卫, 巡逻, 视野, 遭遇战, 战斗房间).
   of", over the player's name, is 书主: Chinese puts the name first, so "之书"
   cannot stand before it. The column of the ready players is 备.
 
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) leaves out a number that ends
+  a name after a space: 指定编队 1, 选择编队 1, 加入编队 1, 设置书签 1, 转到书签 1.
+
 ## Kingdoms' War Room, network messages and the two games
 
 - **Whisper** 密语, Whisper Lock 锁定密语. A frequency is a gathering, 集会; the

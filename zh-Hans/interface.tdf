@@ -9714,47 +9714,47 @@
 
 [Add group 1]
 	{
-	zh-Hans=加入编队1;
+	zh-Hans=加入编队 1;
 	}
 
 [Add group 2]
 	{
-	zh-Hans=加入编队2;
+	zh-Hans=加入编队 2;
 	}
 
 [Add group 3]
 	{
-	zh-Hans=加入编队3;
+	zh-Hans=加入编队 3;
 	}
 
 [Add group 4]
 	{
-	zh-Hans=加入编队4;
+	zh-Hans=加入编队 4;
 	}
 
 [Add group 5]
 	{
-	zh-Hans=加入编队5;
+	zh-Hans=加入编队 5;
 	}
 
 [Add group 6]
 	{
-	zh-Hans=加入编队6;
+	zh-Hans=加入编队 6;
 	}
 
 [Add group 7]
 	{
-	zh-Hans=加入编队7;
+	zh-Hans=加入编队 7;
 	}
 
 [Add group 8]
 	{
-	zh-Hans=加入编队8;
+	zh-Hans=加入编队 8;
 	}
 
 [Add group 9]
 	{
-	zh-Hans=加入编队9;
+	zh-Hans=加入编队 9;
 	}
 
 [Adds group 1]
@@ -9804,137 +9804,137 @@
 
 [Assign group 1]
 	{
-	zh-Hans=指定编队1;
+	zh-Hans=指定编队 1;
 	}
 
 [Assign group 2]
 	{
-	zh-Hans=指定编队2;
+	zh-Hans=指定编队 2;
 	}
 
 [Assign group 3]
 	{
-	zh-Hans=指定编队3;
+	zh-Hans=指定编队 3;
 	}
 
 [Assign group 4]
 	{
-	zh-Hans=指定编队4;
+	zh-Hans=指定编队 4;
 	}
 
 [Assign group 5]
 	{
-	zh-Hans=指定编队5;
+	zh-Hans=指定编队 5;
 	}
 
 [Assign group 6]
 	{
-	zh-Hans=指定编队6;
+	zh-Hans=指定编队 6;
 	}
 
 [Assign group 7]
 	{
-	zh-Hans=指定编队7;
+	zh-Hans=指定编队 7;
 	}
 
 [Assign group 8]
 	{
-	zh-Hans=指定编队8;
+	zh-Hans=指定编队 8;
 	}
 
 [Assign group 9]
 	{
-	zh-Hans=指定编队9;
+	zh-Hans=指定编队 9;
 	}
 
 [Menu page 1]
 	{
-	zh-Hans=菜单页1;
+	zh-Hans=菜单页 1;
 	}
 
 [Menu page 2]
 	{
-	zh-Hans=菜单页2;
+	zh-Hans=菜单页 2;
 	}
 
 [Menu page 3]
 	{
-	zh-Hans=菜单页3;
+	zh-Hans=菜单页 3;
 	}
 
 [Menu page 4]
 	{
-	zh-Hans=菜单页4;
+	zh-Hans=菜单页 4;
 	}
 
 [Menu page 5]
 	{
-	zh-Hans=菜单页5;
+	zh-Hans=菜单页 5;
 	}
 
 [Menu page 6]
 	{
-	zh-Hans=菜单页6;
+	zh-Hans=菜单页 6;
 	}
 
 [Menu page 7]
 	{
-	zh-Hans=菜单页7;
+	zh-Hans=菜单页 7;
 	}
 
 [Menu page 8]
 	{
-	zh-Hans=菜单页8;
+	zh-Hans=菜单页 8;
 	}
 
 [Menu page 9]
 	{
-	zh-Hans=菜单页9;
+	zh-Hans=菜单页 9;
 	}
 
 [Select group 1]
 	{
-	zh-Hans=选择编队1;
+	zh-Hans=选择编队 1;
 	}
 
 [Select group 2]
 	{
-	zh-Hans=选择编队2;
+	zh-Hans=选择编队 2;
 	}
 
 [Select group 3]
 	{
-	zh-Hans=选择编队3;
+	zh-Hans=选择编队 3;
 	}
 
 [Select group 4]
 	{
-	zh-Hans=选择编队4;
+	zh-Hans=选择编队 4;
 	}
 
 [Select group 5]
 	{
-	zh-Hans=选择编队5;
+	zh-Hans=选择编队 5;
 	}
 
 [Select group 6]
 	{
-	zh-Hans=选择编队6;
+	zh-Hans=选择编队 6;
 	}
 
 [Select group 7]
 	{
-	zh-Hans=选择编队7;
+	zh-Hans=选择编队 7;
 	}
 
 [Select group 8]
 	{
-	zh-Hans=选择编队8;
+	zh-Hans=选择编队 8;
 	}
 
 [Select group 9]
 	{
-	zh-Hans=选择编队9;
+	zh-Hans=选择编队 9;
 	}
 
 [Selects group 1; again centres on it]
@@ -10111,22 +10111,22 @@
 
 [Go to bookmark 1]
 	{
-	zh-Hans=转到书签1;
+	zh-Hans=转到书签 1;
 	}
 
 [Go to bookmark 2]
 	{
-	zh-Hans=转到书签2;
+	zh-Hans=转到书签 2;
 	}
 
 [Go to bookmark 3]
 	{
-	zh-Hans=转到书签3;
+	zh-Hans=转到书签 3;
 	}
 
 [Go to bookmark 4]
 	{
-	zh-Hans=转到书签4;
+	zh-Hans=转到书签 4;
 	}
 
 [Pan down]
@@ -10206,22 +10206,22 @@
 
 [Set bookmark 1]
 	{
-	zh-Hans=设置书签1;
+	zh-Hans=设置书签 1;
 	}
 
 [Set bookmark 2]
 	{
-	zh-Hans=设置书签2;
+	zh-Hans=设置书签 2;
 	}
 
 [Set bookmark 3]
 	{
-	zh-Hans=设置书签3;
+	zh-Hans=设置书签 3;
 	}
 
 [Set bookmark 4]
 	{
-	zh-Hans=设置书签4;
+	zh-Hans=设置书签 4;
 	}
 
 [Stores the view as bookmark 1]
@@ -10283,62 +10283,62 @@
 
 [Build cell 1]
 	{
-	zh-Hans=建造按钮1;
+	zh-Hans=建造按钮 1;
 	}
 
 [Build cell 10]
 	{
-	zh-Hans=建造按钮10;
+	zh-Hans=建造按钮 10;
 	}
 
 [Build cell 11]
 	{
-	zh-Hans=建造按钮11;
+	zh-Hans=建造按钮 11;
 	}
 
 [Build cell 12]
 	{
-	zh-Hans=建造按钮12;
+	zh-Hans=建造按钮 12;
 	}
 
 [Build cell 2]
 	{
-	zh-Hans=建造按钮2;
+	zh-Hans=建造按钮 2;
 	}
 
 [Build cell 3]
 	{
-	zh-Hans=建造按钮3;
+	zh-Hans=建造按钮 3;
 	}
 
 [Build cell 4]
 	{
-	zh-Hans=建造按钮4;
+	zh-Hans=建造按钮 4;
 	}
 
 [Build cell 5]
 	{
-	zh-Hans=建造按钮5;
+	zh-Hans=建造按钮 5;
 	}
 
 [Build cell 6]
 	{
-	zh-Hans=建造按钮6;
+	zh-Hans=建造按钮 6;
 	}
 
 [Build cell 7]
 	{
-	zh-Hans=建造按钮7;
+	zh-Hans=建造按钮 7;
 	}
 
 [Build cell 8]
 	{
-	zh-Hans=建造按钮8;
+	zh-Hans=建造按钮 8;
 	}
 
 [Build cell 9]
 	{
-	zh-Hans=建造按钮9;
+	zh-Hans=建造按钮 9;
 	}
 
 [Drags a queued build site]
@@ -10510,22 +10510,22 @@
 
 [Damage bar mode 1]
 	{
-	zh-Hans=伤害条模式1;
+	zh-Hans=伤害条模式 1;
 	}
 
 [Damage bar mode 2]
 	{
-	zh-Hans=伤害条模式2;
+	zh-Hans=伤害条模式 2;
 	}
 
 [Damage bar mode 3]
 	{
-	zh-Hans=伤害条模式3;
+	zh-Hans=伤害条模式 3;
 	}
 
 [Damage bar mode 4]
 	{
-	zh-Hans=伤害条模式4;
+	zh-Hans=伤害条模式 4;
 	}
 
 [Damage bars]
