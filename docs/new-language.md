@@ -372,18 +372,21 @@ python3 tools/pictures.py ru --oa-tool /path/to/oa-tool \
     --game-dir /path/to/totala --kingdoms /path/to/kingdoms
 ```
 
-The engine's sources must be those the build was made from: the steps through
-the War Room are the engine's own checks. Read `report.txt` first. It lists
-each caption of Kingdoms that was cut or drawn smaller, with its width and its
-box, each text with English words in it, and the text-fit check's answer.
-Kingdoms draws a caption that is too wide in smaller letters, down to half
-their size, so a line of the list is a wish for a shorter word, not a fault,
-until `8/11` or so. What stays in English on purpose is in the list too: the
-Boneyards' help, the territories of the Crusades and names of files. Then
-open the pictures: each of Kingdoms' has the English screen beside the
-pack's. `--only battle,war-room` plays only those scenes, `--only ta` only
-Total Annihilation, and `--jobs` sets how many games run at once. The rest of
-this section is the same for Total Annihilation by hand.
+The engine's sources must be those the build was made from: the steps
+through the War Room are the engine's own checks. Read `report.txt`
+first. It lists each caption of Kingdoms that was cut or drawn smaller,
+with its width and its box, each text with English words in it, and the
+text-fit check's answer. Kingdoms draws a caption that is too wide in
+smaller letters, down to half their size, so a line of the list is a
+wish for a shorter word, not a fault, until `8/11` or so. A caption in
+the list of shortened ones loses its end: that is a fault in any
+language. What stays in English on purpose is in the list too: the
+Boneyards' help, the territories of the Crusades and names of files.
+Then open the pictures: each of Kingdoms' has the English screen beside
+the pack's. `--only battle,war-room` plays only those scenes, `--only
+ta` only Total Annihilation, and `--jobs` sets how many games run at
+once. The rest of this section is the same for Total Annihilation by
+hand.
 
 Every screen must fit. Install the built pack in a scratch user folder and
 run the engine's text-fit check; it opens every Open Annihilation screen at

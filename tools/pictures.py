@@ -116,6 +116,9 @@ def kingdoms_scenes(engine, width: int, height: int, name: str) -> dict[str, tup
         "options-help": [*options, *over(434, 138)],
         "battle": chosen,
         "battle-builder": [*battle, [engine.CONTROL[0], *key(109, 16), engine.CONTROL[1]], *[None] * 4],
+        **{f"battle-keys{end}": [*battle, [engine.CONTROL[0], *key(47, 56), engine.CONTROL[1]], None, None,
+                                 *[engine.scrolled(120, 250, -3)] * turns, None, None]
+           for end, turns in (("", 0), ("-lower", 5), ("-lowest", 30))},
         "battle-orders": [*chosen, *over(width - 64, 330)],
         "battle-chat": [*chosen, enter, None, said(name), enter, None, None, None],
         "battle-menu": [*battle, f1, None, None],
@@ -301,6 +304,11 @@ def compare(engine, args, raw: Path, word: str) -> list[str]:
             fitted.items(), key=lambda item: (item[0][0], item[0][5] / item[0][6], item[0][1])):
         if state == "cut" or size < wanted:
             lines.append(f"  {state} {size}/{wanted} {width} in {box}x{high} rows {rows} {caption!r}: {shown_in(places)}")
+    # Open Annihilation's own screens shorten a caption with three points; the packs write the one sign.
+    pack = "".join(path.read_text(encoding="utf-8") for path in (ROOT / args.tag).rglob("*.tdf"))
+    shortened = [text for text in sorted(drawn) if text.endswith("...") and text not in pack]
+    lines += ["", "SHORTENED, with the end of the caption left out"]
+    lines += [f"  {text!r}: {shown_in(drawn[text])}" for text in shortened]
     lines += ["", "WITH ENGLISH WORDS: neither a name, a key nor sent by the service"]
     lines += [f"  {text!r}: {shown_in(drawn[text])}" for text in left_in_english(engine, args, drawn)]
     return [*lines, "", *failed]

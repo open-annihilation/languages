@@ -12,7 +12,7 @@ engine runs without a window, without sound and without its intro, and is
 driven through its automation endpoint (`--fark`). The pictures:
 
     main-menu, single-player, new-campaign, briefing      the campaign's way in
-    skirmish, battle, game-menu, help                     a skirmish's way in
+    skirmish, battle, battle-keys, game-menu, help        a skirmish's way in
     options-sound, options-interface, options-visuals,    3.1c's options pages,
     options-music, load-empty, load-game, select-map      its load dialog and
                                                           its map chooser
@@ -39,7 +39,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PREFERENCES = ("open-annihilation-preferences 1\n"
                '"open-annihilation.update-check" "never"\n'
                '"open-annihilation.content-updates" "never"\n')
-F2 = (59, 1073741883)  # SDL scancode and keycode of F2, the in-game menu
+# SDL scancodes and keycodes: F2 opens the in-game menu, Ctrl (Cmd on macOS) and / the list of keys.
+F2 = (59, 1073741883)
+PRIMARY = (227, 1073742051) if sys.platform == "darwin" else (224, 1073742048)
+SLASH = (56, 47)
 
 
 def frame_bytes(message: dict) -> bytes:
@@ -154,9 +157,11 @@ class Game:
         if not answer.get("ok"):
             raise RuntimeError(f"clicking {name}: {answer}")
 
-    def key(self, scancode: int, keycode: int) -> None:
-        event = {"scancode": scancode, "keycode": keycode}
-        self.request("input", events=[{"kind": "key_down", **event}, {"kind": "key_up", **event}])
+    def key(self, *keys: tuple[int, int]) -> None:
+        """Press the keys in order, hold them together and let them go."""
+        held = [{"scancode": scancode, "keycode": keycode} for scancode, keycode in keys]
+        self.request("input", events=[*({"kind": "key_down", **one} for one in held),
+                                      *({"kind": "key_up", **one} for one in reversed(held))])
 
     def shot(self, path: Path) -> None:
         answer = self.request("frame", format="png", source="presented")
@@ -208,7 +213,12 @@ def skirmish(game: Game, out: Path) -> None:
     game.wait_screen("match", 120)
     time.sleep(5)
     game.shot(out / "battle.png")
-    game.key(*F2)
+    game.key(PRIMARY, SLASH)
+    time.sleep(1.5)
+    game.shot(out / "battle-keys.png")
+    game.key(PRIMARY, SLASH)
+    time.sleep(1)
+    game.key(F2)
     time.sleep(1.5)
     game.shot(out / "game-menu.png")
     game.click("HELP")
