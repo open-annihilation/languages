@@ -35,6 +35,10 @@ import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# A run for pictures asks no server for updates or new content.
+PREFERENCES = ("open-annihilation-preferences 1\n"
+               '"open-annihilation.update-check" "never"\n'
+               '"open-annihilation.content-updates" "never"\n')
 F2 = (59, 1073741883)  # SDL scancode and keycode of F2, the in-game menu
 
 
@@ -50,8 +54,7 @@ class Game:
         for sub in ("data", "user"):
             (run / sub).mkdir(parents=True, exist_ok=True)
         prefs = run / "prefs.conf"
-        prefs.write_text("open-annihilation-preferences 1\n"
-                         f'"open-annihilation.language" "{language}"\n', encoding="utf-8")
+        prefs.write_text(f'{PREFERENCES}"open-annihilation.language" "{language}"\n', encoding="utf-8")
         self.endpoint = run / "automation.json"
         if self.endpoint.exists():
             self.endpoint.unlink()
@@ -183,11 +186,11 @@ def campaign(game: Game, out: Path) -> None:
     time.sleep(1)
     game.shot(out / "single-player.png")
     game.click("NewCamp")
-    game.wait_screen("new_campaign")
+    chooser = game.wait_change("single_player")  # New campaign, or Any mission in an engine that shows both there
     time.sleep(1)
     game.shot(out / "new-campaign.png")
     game.click("Start")
-    game.wait_change("new_campaign")
+    game.wait_change(chooser)
     time.sleep(3)
     game.shot(out / "briefing.png")
 
@@ -236,8 +239,10 @@ def menus(game: Game, out: Path) -> None:
         game.click("OK")
         time.sleep(1)
     game.shot(out / "load-game.png")
-    game.click("CANCEL")
-    game.wait_screen("single_player")
+    if game.screen() != "single_player":  # OK may have closed the dialog with its message
+        game.click("CANCEL")
+        game.wait_screen("single_player")
+    time.sleep(1)
     game.click("Skirmish")
     game.wait_screen("skirmish")
     game.click("SelectMap")
