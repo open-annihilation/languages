@@ -9712,47 +9712,47 @@
 
 [Add group 1]
 	{
-	ja=グループ1を追加;
+	ja=グループ追加 1;
 	}
 
 [Add group 2]
 	{
-	ja=グループ2を追加;
+	ja=グループ追加 2;
 	}
 
 [Add group 3]
 	{
-	ja=グループ3を追加;
+	ja=グループ追加 3;
 	}
 
 [Add group 4]
 	{
-	ja=グループ4を追加;
+	ja=グループ追加 4;
 	}
 
 [Add group 5]
 	{
-	ja=グループ5を追加;
+	ja=グループ追加 5;
 	}
 
 [Add group 6]
 	{
-	ja=グループ6を追加;
+	ja=グループ追加 6;
 	}
 
 [Add group 7]
 	{
-	ja=グループ7を追加;
+	ja=グループ追加 7;
 	}
 
 [Add group 8]
 	{
-	ja=グループ8を追加;
+	ja=グループ追加 8;
 	}
 
 [Add group 9]
 	{
-	ja=グループ9を追加;
+	ja=グループ追加 9;
 	}
 
 [Adds group 1]
@@ -9802,137 +9802,137 @@
 
 [Assign group 1]
 	{
-	ja=グループ1を割り当て;
+	ja=グループ割り当て 1;
 	}
 
 [Assign group 2]
 	{
-	ja=グループ2を割り当て;
+	ja=グループ割り当て 2;
 	}
 
 [Assign group 3]
 	{
-	ja=グループ3を割り当て;
+	ja=グループ割り当て 3;
 	}
 
 [Assign group 4]
 	{
-	ja=グループ4を割り当て;
+	ja=グループ割り当て 4;
 	}
 
 [Assign group 5]
 	{
-	ja=グループ5を割り当て;
+	ja=グループ割り当て 5;
 	}
 
 [Assign group 6]
 	{
-	ja=グループ6を割り当て;
+	ja=グループ割り当て 6;
 	}
 
 [Assign group 7]
 	{
-	ja=グループ7を割り当て;
+	ja=グループ割り当て 7;
 	}
 
 [Assign group 8]
 	{
-	ja=グループ8を割り当て;
+	ja=グループ割り当て 8;
 	}
 
 [Assign group 9]
 	{
-	ja=グループ9を割り当て;
+	ja=グループ割り当て 9;
 	}
 
 [Menu page 1]
 	{
-	ja=メニューページ1;
+	ja=メニューページ 1;
 	}
 
 [Menu page 2]
 	{
-	ja=メニューページ2;
+	ja=メニューページ 2;
 	}
 
 [Menu page 3]
 	{
-	ja=メニューページ3;
+	ja=メニューページ 3;
 	}
 
 [Menu page 4]
 	{
-	ja=メニューページ4;
+	ja=メニューページ 4;
 	}
 
 [Menu page 5]
 	{
-	ja=メニューページ5;
+	ja=メニューページ 5;
 	}
 
 [Menu page 6]
 	{
-	ja=メニューページ6;
+	ja=メニューページ 6;
 	}
 
 [Menu page 7]
 	{
-	ja=メニューページ7;
+	ja=メニューページ 7;
 	}
 
 [Menu page 8]
 	{
-	ja=メニューページ8;
+	ja=メニューページ 8;
 	}
 
 [Menu page 9]
 	{
-	ja=メニューページ9;
+	ja=メニューページ 9;
 	}
 
 [Select group 1]
 	{
-	ja=グループ1を選択;
+	ja=グループ選択 1;
 	}
 
 [Select group 2]
 	{
-	ja=グループ2を選択;
+	ja=グループ選択 2;
 	}
 
 [Select group 3]
 	{
-	ja=グループ3を選択;
+	ja=グループ選択 3;
 	}
 
 [Select group 4]
 	{
-	ja=グループ4を選択;
+	ja=グループ選択 4;
 	}
 
 [Select group 5]
 	{
-	ja=グループ5を選択;
+	ja=グループ選択 5;
 	}
 
 [Select group 6]
 	{
-	ja=グループ6を選択;
+	ja=グループ選択 6;
 	}
 
 [Select group 7]
 	{
-	ja=グループ7を選択;
+	ja=グループ選択 7;
 	}
 
 [Select group 8]
 	{
-	ja=グループ8を選択;
+	ja=グループ選択 8;
 	}
 
 [Select group 9]
 	{
-	ja=グループ9を選択;
+	ja=グループ選択 9;
 	}
 
 [Selects group 1; again centres on it]
@@ -10109,22 +10109,22 @@
 
 [Go to bookmark 1]
 	{
-	ja=ブックマーク1へ;
+	ja=ブックマーク移動 1;
 	}
 
 [Go to bookmark 2]
 	{
-	ja=ブックマーク2へ;
+	ja=ブックマーク移動 2;
 	}
 
 [Go to bookmark 3]
 	{
-	ja=ブックマーク3へ;
+	ja=ブックマーク移動 3;
 	}
 
 [Go to bookmark 4]
 	{
-	ja=ブックマーク4へ;
+	ja=ブックマーク移動 4;
 	}
 
 [Pan down]
@@ -10204,22 +10204,22 @@
 
 [Set bookmark 1]
 	{
-	ja=ブックマーク1を登録;
+	ja=ブックマーク登録 1;
 	}
 
 [Set bookmark 2]
 	{
-	ja=ブックマーク2を登録;
+	ja=ブックマーク登録 2;
 	}
 
 [Set bookmark 3]
 	{
-	ja=ブックマーク3を登録;
+	ja=ブックマーク登録 3;
 	}
 
 [Set bookmark 4]
 	{
-	ja=ブックマーク4を登録;
+	ja=ブックマーク登録 4;
 	}
 
 [Stores the view as bookmark 1]
@@ -10281,62 +10281,62 @@
 
 [Build cell 1]
 	{
-	ja=建設ボタン1;
+	ja=建設ボタン 1;
 	}
 
 [Build cell 10]
 	{
-	ja=建設ボタン10;
+	ja=建設ボタン 10;
 	}
 
 [Build cell 11]
 	{
-	ja=建設ボタン11;
+	ja=建設ボタン 11;
 	}
 
 [Build cell 12]
 	{
-	ja=建設ボタン12;
+	ja=建設ボタン 12;
 	}
 
 [Build cell 2]
 	{
-	ja=建設ボタン2;
+	ja=建設ボタン 2;
 	}
 
 [Build cell 3]
 	{
-	ja=建設ボタン3;
+	ja=建設ボタン 3;
 	}
 
 [Build cell 4]
 	{
-	ja=建設ボタン4;
+	ja=建設ボタン 4;
 	}
 
 [Build cell 5]
 	{
-	ja=建設ボタン5;
+	ja=建設ボタン 5;
 	}
 
 [Build cell 6]
 	{
-	ja=建設ボタン6;
+	ja=建設ボタン 6;
 	}
 
 [Build cell 7]
 	{
-	ja=建設ボタン7;
+	ja=建設ボタン 7;
 	}
 
 [Build cell 8]
 	{
-	ja=建設ボタン8;
+	ja=建設ボタン 8;
 	}
 
 [Build cell 9]
 	{
-	ja=建設ボタン9;
+	ja=建設ボタン 9;
 	}
 
 [Drags a queued build site]
@@ -10508,22 +10508,22 @@
 
 [Damage bar mode 1]
 	{
-	ja=ダメージバーモード1;
+	ja=ダメージバーモード 1;
 	}
 
 [Damage bar mode 2]
 	{
-	ja=ダメージバーモード2;
+	ja=ダメージバーモード 2;
 	}
 
 [Damage bar mode 3]
 	{
-	ja=ダメージバーモード3;
+	ja=ダメージバーモード 3;
 	}
 
 [Damage bar mode 4]
 	{
-	ja=ダメージバーモード4;
+	ja=ダメージバーモード 4;
 	}
 
 [Damage bars]
@@ -11314,7 +11314,7 @@
 
 [{modifier}+/ or Escape closes this. More in Edit keys…]
 	{
-	ja={modifier}+/かEscapeでこれを閉じます。詳しくはキーエディター…にあります。;
+	ja={modifier}+/かEscapeで閉じます。詳しくは「キーを編集…」にあります。;
 	}
 
 [{n} unsaved]

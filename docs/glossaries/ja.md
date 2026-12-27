@@ -615,3 +615,9 @@ plain nouns.
   ディスクイメージ, an installation インストール先, OA's own copy OA自身のコピー,
   the original game 元のゲーム.
 - **Graphics packs** グラフィックパック, shader シェーダー; the developer 開発元.
+
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) is narrow, and leaves out a
+  number that ends a name after a space: グループ割り当て 1, グループ選択 1,
+  グループ追加 1, ブックマーク登録 1, ブックマーク移動 1.
