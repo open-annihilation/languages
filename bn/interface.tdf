@@ -5087,17 +5087,17 @@
 
 [S]
 	{
-	bn=ছোট;
+	bn=S;
 	}
 
 [M]
 	{
-	bn=মাঝারি;
+	bn=M;
 	}
 
 [L]
 	{
-	bn=বড়;
+	bn=L;
 	}
 
 [Search maps]
@@ -9712,47 +9712,47 @@
 
 [Add group 1]
 	{
-	bn=দল 1 যোগ;
+	bn=দলে যোগ 1;
 	}
 
 [Add group 2]
 	{
-	bn=দল 2 যোগ;
+	bn=দলে যোগ 2;
 	}
 
 [Add group 3]
 	{
-	bn=দল 3 যোগ;
+	bn=দলে যোগ 3;
 	}
 
 [Add group 4]
 	{
-	bn=দল 4 যোগ;
+	bn=দলে যোগ 4;
 	}
 
 [Add group 5]
 	{
-	bn=দল 5 যোগ;
+	bn=দলে যোগ 5;
 	}
 
 [Add group 6]
 	{
-	bn=দল 6 যোগ;
+	bn=দলে যোগ 6;
 	}
 
 [Add group 7]
 	{
-	bn=দল 7 যোগ;
+	bn=দলে যোগ 7;
 	}
 
 [Add group 8]
 	{
-	bn=দল 8 যোগ;
+	bn=দলে যোগ 8;
 	}
 
 [Add group 9]
 	{
-	bn=দল 9 যোগ;
+	bn=দলে যোগ 9;
 	}
 
 [Adds group 1]
@@ -9802,47 +9802,47 @@
 
 [Assign group 1]
 	{
-	bn=দল 1 বসাও;
+	bn=দলে বসাও 1;
 	}
 
 [Assign group 2]
 	{
-	bn=দল 2 বসাও;
+	bn=দলে বসাও 2;
 	}
 
 [Assign group 3]
 	{
-	bn=দল 3 বসাও;
+	bn=দলে বসাও 3;
 	}
 
 [Assign group 4]
 	{
-	bn=দল 4 বসাও;
+	bn=দলে বসাও 4;
 	}
 
 [Assign group 5]
 	{
-	bn=দল 5 বসাও;
+	bn=দলে বসাও 5;
 	}
 
 [Assign group 6]
 	{
-	bn=দল 6 বসাও;
+	bn=দলে বসাও 6;
 	}
 
 [Assign group 7]
 	{
-	bn=দল 7 বসাও;
+	bn=দলে বসাও 7;
 	}
 
 [Assign group 8]
 	{
-	bn=দল 8 বসাও;
+	bn=দলে বসাও 8;
 	}
 
 [Assign group 9]
 	{
-	bn=দল 9 বসাও;
+	bn=দলে বসাও 9;
 	}
 
 [Menu page 1]
@@ -9892,47 +9892,47 @@
 
 [Select group 1]
 	{
-	bn=দল 1 বাছো;
+	bn=দল বাছো 1;
 	}
 
 [Select group 2]
 	{
-	bn=দল 2 বাছো;
+	bn=দল বাছো 2;
 	}
 
 [Select group 3]
 	{
-	bn=দল 3 বাছো;
+	bn=দল বাছো 3;
 	}
 
 [Select group 4]
 	{
-	bn=দল 4 বাছো;
+	bn=দল বাছো 4;
 	}
 
 [Select group 5]
 	{
-	bn=দল 5 বাছো;
+	bn=দল বাছো 5;
 	}
 
 [Select group 6]
 	{
-	bn=দল 6 বাছো;
+	bn=দল বাছো 6;
 	}
 
 [Select group 7]
 	{
-	bn=দল 7 বাছো;
+	bn=দল বাছো 7;
 	}
 
 [Select group 8]
 	{
-	bn=দল 8 বাছো;
+	bn=দল বাছো 8;
 	}
 
 [Select group 9]
 	{
-	bn=দল 9 বাছো;
+	bn=দল বাছো 9;
 	}
 
 [Selects group 1; again centres on it]
@@ -10109,22 +10109,22 @@
 
 [Go to bookmark 1]
 	{
-	bn=বুকমার্ক 1 এ যাও;
+	bn=বুকমার্কে যাও 1;
 	}
 
 [Go to bookmark 2]
 	{
-	bn=বুকমার্ক 2 এ যাও;
+	bn=বুকমার্কে যাও 2;
 	}
 
 [Go to bookmark 3]
 	{
-	bn=বুকমার্ক 3 এ যাও;
+	bn=বুকমার্কে যাও 3;
 	}
 
 [Go to bookmark 4]
 	{
-	bn=বুকমার্ক 4 এ যাও;
+	bn=বুকমার্কে যাও 4;
 	}
 
 [Pan down]
@@ -10204,22 +10204,22 @@
 
 [Set bookmark 1]
 	{
-	bn=বুকমার্ক 1 বসাও;
+	bn=বুকমার্ক বসাও 1;
 	}
 
 [Set bookmark 2]
 	{
-	bn=বুকমার্ক 2 বসাও;
+	bn=বুকমার্ক বসাও 2;
 	}
 
 [Set bookmark 3]
 	{
-	bn=বুকমার্ক 3 বসাও;
+	bn=বুকমার্ক বসাও 3;
 	}
 
 [Set bookmark 4]
 	{
-	bn=বুকমার্ক 4 বসাও;
+	bn=বুকমার্ক বসাও 4;
 	}
 
 [Stores the view as bookmark 1]

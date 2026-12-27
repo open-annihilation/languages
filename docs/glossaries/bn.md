@@ -749,6 +749,12 @@ of the pack.
   মূল গেম, a unit catalogue ইউনিটের তথ্য, a launch লঞ্চ ফাইল.
 - `MESG_BOX_NO` is `N`, the key that answers No, not a word.
 
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) leaves out a number that ends
+  a name: দলে বসাও 1, দল বাছো 1, দলে যোগ 1, বুকমার্ক বসাও 1, বুকমার্কে যাও 1.
+- The sizes S, M and L stay Latin.
+
 ## Both games
 
 - **The two games** keep their names: Total Annihilation, Total Annihilation:
