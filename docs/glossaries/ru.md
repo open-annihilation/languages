@@ -41,7 +41,8 @@ neither do Ukrainian words that happen to use shared letters (`мапа`, `об�
   (`ВЫПОЛНЯЙТЕ НЕМЕДЛЕННО.`), as the English is.
 - English capitals (OPEN FOLDER, SETTINGS) stay capitals in Russian:
   `ОТКРЫТЬ ПАПКУ`, `НАСТРОЙКИ`. Title Case English ("Load Game") becomes
-  sentence case in Russian (`Загрузить игру`).
+  sentence case in Russian (`Загрузить игру`), and so does a button whose
+  English is no longer in capitals (Change… `Изменить…`).
 - Key names stay in Latin as the keyboard prints them: Shift, Ctrl, Alt,
   Esc, Escape, Enter, Tab, F1–F12, Space (`пробел` only in a sentence).
   Acronyms kept in Latin: TCP, IP, CD, DirectPlay, DLL, URL, GPU, CPU, HUD,
@@ -572,8 +573,8 @@ word `Игрок` in front of the slot, so the verb has a gender
 - The Graphics page's headings: ГРАФИЧЕСКИЙ РЕЖИМ, ЭКРАН, КАМЕРА, ЮНИТЫ,
   ЭФФЕКТЫ, ВОДА.
 - Brain Lab: Лаборатория мозгов, from the pack's мозг and лаборатория.
-  Library › Brains › Open in Brain Lab, in capitals beside ИСПОЛЬЗОВАТЬ ПО
-  УМОЛЧАНИЮ: В ЛАБОРАТОРИЮ МОЗГОВ.
+  Library › Brains › Open in Brain Lab: В Лабораторию мозгов, beside
+  Использовать по умолчанию.
 - A seat there is место, a team команда (`Команда {number}`, `Без
   команды`). A count of players or positions takes the colon
   (`стартовых позиций: {players}`), or follows до (`до {players} игроков`).
@@ -679,12 +680,17 @@ stories, ё always written.
   `, карта Крестовых походов Дариена.` and the story.
 - **Results:** Kills Убито (Total Annihilation's is Уничтожено: its units are
   machines), Losses Потери. A seat's Empty is Пусто, Blocked Закрыто.
-- **Short captions**, where the box is narrow: `OK` for Go, Ком. for Team in
-  the battle room (as Ком. 1), Походы Дариена for Darien Crusades standing
+- **Short captions**, where the box is narrow: `OK` for Go, Ком. for Team
+  over the players' tables (as Ком. 1), Стор. for Side in the battle room,
+  Раб. стол for the Desktop screen size, Походы Дариена for Darien Crusades standing
   alone, Имя дома, По желанию (Optional), Справка: дома, Изменить данные (Edit
   Registration). In a sentence the words stay Крестовые походы Дариена,
   название дома, регистрация. "Map:" is Карта:, "Map Type:" is Тип: (Суша,
   Побережье).
+- **Tips of the Crusades' map** are lines of one box: no line longer than 35
+  letters, or it alone is drawn smaller.
+- **S, M, L** stay Latin: the map browser's sizes are also the letters of three
+  groups in the key editor, where one letter fits.
 
 ### The War Room and network games
 

@@ -323,7 +323,7 @@
 
 [_MPSide_]
 	{
-	Russian=Сторона;
+	Russian=Стор.;
 	}
 
 [Start Game]
@@ -443,7 +443,7 @@
 
 [_SPTeam_]
 	{
-	Russian=Команда;
+	Russian=Ком.;
 	}
 
 [Book of]
@@ -9402,7 +9402,7 @@
 
 [berms of glyn]
 	{
-	Russian=валы Глина;
+	Russian=Валы Глина;
 	}
 
 [10 x 10  4 player  32MB]
@@ -9751,7 +9751,7 @@
 
 [Welcome to the Boneyards.]
 	{
-	Russian=Добро пожаловать в Boneyards.;
+	Russian=Приветствуем в Boneyards.;
 	}
 
 [Enter your username and]
@@ -9936,7 +9936,7 @@
 
 [Register here for the]
 	{
-	Russian=Зарегистрируйтесь здесь для;
+	Russian=Зарегистрируйтесь здесь в;
 	}
 
 [Boneyards. If you've already]
@@ -9961,7 +9961,7 @@
 
 [Submitting Registration Request]
 	{
-	Russian=Отправка заявки на регистрацию;
+	Russian=Заявка отправляется;
 	}
 
 [ENLIST ON THE WEB]
@@ -9971,12 +9971,12 @@
 
 [Scan the code, or open]
 	{
-	Russian=Отсканируйте код или откройте;
+	Russian=Отсканируйте код или;
 	}
 
 [the address in a browser]
 	{
-	Russian=этот адрес в браузере;
+	Russian=откройте этот адрес;
 	}
 
 [Then log in here]
@@ -9996,7 +9996,7 @@
 
 [No proof of ownership is asked]
 	{
-	Russian=Подтверждать покупку игры не требуется;
+	Russian=Доказывать покупку не нужно;
 	}
 
 [SCAN TO REGISTER]
@@ -10056,7 +10056,7 @@
 
 [This server does not take]
 	{
-	Russian=Этот сервер пока не принимает;
+	Russian=Сервер пока не принимает;
 	}
 
 [registrations from the game yet.]
@@ -10836,7 +10836,7 @@
 
 [Set Champion]
 	{
-	Russian=Назначить защитником;
+	Russian=Сделать защитником;
 	}
 
 [Boot Member]
@@ -11210,37 +11210,37 @@
 
 [see what you missed.]
 	{
-	Russian=здесь, чтобы узнать больше.;
+	Russian=здесь, чтобы всё узнать.;
 	}
 
 [This is a contested territory. This is the]
 	{
-	Russian=Это спорная территория. Только здесь и;
+	Russian=Это спорная территория. Сражаться;
 	}
 
 [only place where battles may be fought.]
 	{
-	Russian=можно вести бои. Ваши победы и поражения;
+	Russian=можно только здесь. Ваши победы и;
 	}
 
 [Your victories and defeats will count for]
 	{
-	Russian=решают, кому достанется эта земля.;
+	Russian=поражения решают, кому достанется;
 	}
 
 [control of this land. Right click on the]
 	{
-	Russian=Чтобы сразиться за неё, щёлкните по ней;
+	Russian=эта земля. Чтобы сразиться за неё,;
 	}
 
 [territory to battle here. The ~ key will]
 	{
-	Russian=правой кнопкой. Клавиша ~ по очереди;
+	Russian=щёлкните правой кнопкой. Клавиша ~;
 	}
 
 [cycle through additional information]
 	{
-	Russian=показывает дополнительные сведения;
+	Russian=по очереди показывает сведения;
 	}
 
 [about the territories.]
@@ -11255,7 +11255,7 @@
 
 [not fight here this day. Green and blue]
 	{
-	Russian=сегодня сражаться здесь нельзя. Зелёные;
+	Russian=бои здесь сегодня не ведут. Зелёные;
 	}
 
 [territories are controlled by the Order of]
@@ -11275,12 +11275,12 @@
 
 [This gives additional information about the contested]
 	{
-	Russian=Это дополнительные сведения о выбранной спорной;
+	Russian=Это сведения о выбранной спорной территории.;
 	}
 
 [territory you have selected. The scale at the bottom]
 	{
-	Russian=территории. Шкала внизу показывает, насколько она;
+	Russian=Шкала внизу показывает, насколько она;
 	}
 
 [measures how close the territory is from being]
@@ -11335,7 +11335,7 @@
 
 [{days}d {hours}h {minutes}m Contested]
 	{
-	Russian=Идёт спор: {days} д {hours} ч {minutes} мин;
+	Russian=Спор: {days} д {hours} ч {minutes} мин;
 	}
 
 [{days} days {hours} hours and {minutes} minutes]
@@ -11492,7 +11492,7 @@
 
 [Desktop]
 	{
-	Russian=Рабочий стол;
+	Russian=Раб. стол;
 	}
 
 [Custom]

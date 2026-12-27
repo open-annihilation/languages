@@ -5087,17 +5087,17 @@
 
 [S]
 	{
-	ru=Мал.;
+	ru=S;
 	}
 
 [M]
 	{
-	ru=Сред.;
+	ru=M;
 	}
 
 [L]
 	{
-	ru=Бол.;
+	ru=L;
 	}
 
 [Search maps]
@@ -12761,12 +12761,12 @@
 
 [Add mirror…]
 	{
-	ru=ДОБАВИТЬ ЗЕРКАЛО…;
+	ru=Добавить зеркало…;
 	}
 
 [Add registry…]
 	{
-	ru=ДОБАВИТЬ РЕЕСТР…;
+	ru=Добавить реестр…;
 	}
 
 [Alt]
@@ -12821,7 +12821,7 @@
 
 [Attack]
 	{
-	ru=АТАКА;
+	ru=Атака;
 	}
 
 [Bars]
@@ -12846,7 +12846,7 @@
 
 [Build]
 	{
-	ru=СТРОЙКА;
+	ru=Стройка;
 	}
 
 [Building]
@@ -12886,7 +12886,7 @@
 
 [Centre]
 	{
-	ru=ЦЕНТРИРОВАТЬ;
+	ru=Центрировать;
 	}
 
 [Change]
@@ -12906,12 +12906,12 @@
 
 [Change…]
 	{
-	ru=ИЗМЕНИТЬ…;
+	ru=Изменить…;
 	}
 
 [Chat]
 	{
-	ru=ЧАТ;
+	ru=Чат;
 	}
 
 [Chat Line]
@@ -12931,7 +12931,7 @@
 
 [Check with this mod]
 	{
-	ru=ПРОВЕРИТЬ С ЭТИМ МОДОМ;
+	ru=Проверить с этим модом;
 	}
 
 [Checked the package against the signed list]
@@ -12971,7 +12971,7 @@
 
 [Clear]
 	{
-	ru=СБРОС;
+	ru=Сброс;
 	}
 
 [Click a button on the picture, or a role in the table, to change it. Buttons 6 to 8 of a gaming mouse appear here when the game sees them pressed.]
@@ -12996,7 +12996,7 @@
 
 [Cloak]
 	{
-	ru=МАСКИРОВКА;
+	ru=Маскировка;
 	}
 
 [Close the game]
@@ -13051,7 +13051,7 @@
 
 [Copy]
 	{
-	ru=КОПИРОВАТЬ;
+	ru=Копировать;
 	}
 
 [Could not check]
@@ -13101,7 +13101,7 @@
 
 [D-gun]
 	{
-	ru=D-ПУШКА;
+	ru=D-пушка;
 	}
 
 [Destruct]
@@ -13111,12 +13111,12 @@
 
 [Details]
 	{
-	ru=ПОДРОБНЕЕ;
+	ru=Подробнее;
 	}
 
 [Details…]
 	{
-	ru=ПОДРОБНЕЕ…;
+	ru=Подробнее…;
 	}
 
 [Developer mode]
@@ -13136,12 +13136,12 @@
 
 [Done]
 	{
-	ru=ГОТОВО;
+	ru=Готово;
 	}
 
 [Empty]
 	{
-	ru=ОЧИСТИТЬ;
+	ru=Очистить;
 	}
 
 [Enter]
@@ -13176,7 +13176,7 @@
 
 [Faster]
 	{
-	ru=БЫСТРЕЕ;
+	ru=Быстрее;
 	}
 
 [Find by key]
@@ -13196,7 +13196,7 @@
 
 [Follow]
 	{
-	ru=СЛЕДИТЬ;
+	ru=Следить;
 	}
 
 [Follow back]
@@ -13206,12 +13206,12 @@
 
 [Force]
 	{
-	ru=ПРИНУД.;
+	ru=Принуд.;
 	}
 
 [Forget it]
 	{
-	ru=ЗАБЫТЬ;
+	ru=Забыть;
 	}
 
 [Forward]
@@ -13261,17 +13261,17 @@
 
 [Game menu]
 	{
-	ru=МЕНЮ ИГРЫ;
+	ru=Меню игры;
 	}
 
 [Get all]
 	{
-	ru=СКАЧАТЬ ВСЕ;
+	ru=Скачать все;
 	}
 
 [Get both]
 	{
-	ru=СКАЧАТЬ ОБА;
+	ru=Скачать оба;
 	}
 
 [Get installs it again.]
@@ -13286,12 +13286,12 @@
 
 [Get with {count} more]
 	{
-	ru=ПОЛУЧИТЬ И ЕЩЁ {count};
+	ru=Получить и ещё {count};
 	}
 
 [Get with {name}]
 	{
-	ru=ПОЛУЧИТЬ С {name};
+	ru=Получить с {name};
 	}
 
 [Get · {size}]
@@ -13316,7 +13316,7 @@
 
 [Guard]
 	{
-	ru=ОХРАНА;
+	ru=Охрана;
 	}
 
 [Hacks on]
@@ -13381,7 +13381,7 @@
 
 [Homepage]
 	{
-	ru=САЙТ;
+	ru=Сайт;
 	}
 
 [How far a press may move and still be a click.]
@@ -13431,12 +13431,12 @@
 
 [Install]
 	{
-	ru=УСТАНОВИТЬ;
+	ru=Установить;
 	}
 
 [Install alongside]
 	{
-	ru=УСТАНОВИТЬ РЯДОМ;
+	ru=Установить рядом;
 	}
 
 [Install and restart]
@@ -13501,7 +13501,7 @@
 
 [Keep it]
 	{
-	ru=ОСТАВИТЬ;
+	ru=Оставить;
 	}
 
 [Keep it for {action}]
@@ -13631,12 +13631,12 @@
 
 [Load]
 	{
-	ru=ПОГРУЗКА;
+	ru=Погрузка;
 	}
 
 [Load with the built-in player]
 	{
-	ru=ЗАГРУЗИТЬ;
+	ru=Загрузить;
 	}
 
 [Long press]
@@ -13661,7 +13661,7 @@
 
 [Manage…]
 	{
-	ru=УПРАВЛЕНИЕ…;
+	ru=Управление…;
 	}
 
 [Marker]
@@ -13706,12 +13706,12 @@
 
 [More]
 	{
-	ru=ЕЩЁ;
+	ru=Ещё;
 	}
 
 [More in the Library…]
 	{
-	ru=ЕЩЁ В БИБЛИОТЕКЕ…;
+	ru=Ещё в Библиотеке…;
 	}
 
 [More options]
@@ -13736,7 +13736,7 @@
 
 [Move]
 	{
-	ru=ДВИЖЕНИЕ;
+	ru=Движение;
 	}
 
 [Move OA to Applications]
@@ -13781,7 +13781,7 @@
 
 [Next page]
 	{
-	ru=ДАЛЕЕ;
+	ru=Далее;
 	}
 
 [Next pg]
@@ -13791,12 +13791,12 @@
 
 [Next report]
 	{
-	ru=СЛЕД. ДОНЕСЕНИЕ;
+	ru=След. донесение;
 	}
 
 [Next unit]
 	{
-	ru=СЛЕДУЮЩИЙ;
+	ru=Следующий;
 	}
 
 [No command changes its key.]
@@ -13886,7 +13886,7 @@
 
 [On/off]
 	{
-	ru=ВКЛ./ВЫКЛ.;
+	ru=Вкл./выкл.;
 	}
 
 [On:]
@@ -13916,7 +13916,7 @@
 
 [Open mod folder]
 	{
-	ru=ОТКРЫТЬ ПАПКУ МОДА;
+	ru=Открыть папку мода;
 	}
 
 [Open the installer]
@@ -13981,7 +13981,7 @@
 
 [Patrol]
 	{
-	ru=ПАТРУЛЬ;
+	ru=Патруль;
 	}
 
 [Paused during a match]
@@ -14011,7 +14011,7 @@
 
 [Play now]
 	{
-	ru=ИГРАТЬ СЕЙЧАС;
+	ru=Играть сейчас;
 	}
 
 [Press a key or a mouse button to see what it does. Nothing is changed.]
@@ -14066,7 +14066,7 @@
 
 [Queue]
 	{
-	ru=ОЧЕРЕДЬ;
+	ru=Очередь;
 	}
 
 [RESTART NOW]
@@ -14081,7 +14081,7 @@
 
 [Reclaim]
 	{
-	ru=УТИЛИЗАЦИЯ;
+	ru=Утилизация;
 	}
 
 [Recovery could not finish.]
@@ -14091,7 +14091,7 @@
 
 [Registries in the Library…]
 	{
-	ru=РЕЕСТРЫ В БИБЛИОТЕКЕ…;
+	ru=Реестры в Библиотеке…;
 	}
 
 [Regular]
@@ -14101,12 +14101,12 @@
 
 [Reinstall]
 	{
-	ru=ПЕРЕУСТАНОВИТЬ;
+	ru=Переустановить;
 	}
 
 [Remove]
 	{
-	ru=УДАЛИТЬ;
+	ru=Удалить;
 	}
 
 [Replacing keeps {installed}, and Roll back in the Library brings it back.]
@@ -14116,7 +14116,7 @@
 
 [Reset]
 	{
-	ru=СБРОСИТЬ;
+	ru=Сбросить;
 	}
 
 [Reset to {layout}]
@@ -14146,7 +14146,7 @@
 
 [Restore profile values]
 	{
-	ru=ВЕРНУТЬ ЗНАЧЕНИЯ ПРОФИЛЯ;
+	ru=Вернуть значения профиля;
 	}
 
 [Resume]
@@ -14171,7 +14171,7 @@
 
 [Roll back]
 	{
-	ru=ОТКАТИТЬ;
+	ru=Откатить;
 	}
 
 [Roll back {title} to {to}? {from} is kept in its place, and Roll back again brings it back.]
@@ -14231,12 +14231,12 @@
 
 [Saves]
 	{
-	ru=СОХРАНЕНИЯ;
+	ru=Сохранения;
 	}
 
 [Screenshots]
 	{
-	ru=СНИМКИ ЭКРАНА;
+	ru=Снимки экрана;
 	}
 
 [Search commands]
@@ -14271,7 +14271,7 @@
 
 [Self-destruct]
 	{
-	ru=САМОУНИЧТОЖЕНИЕ;
+	ru=Самоуничтожение;
 	}
 
 [Self-destruct, surrender and quitting need a long press. A ring fills as you hold.]
@@ -14301,7 +14301,7 @@
 
 [Settings…]
 	{
-	ru=НАСТРОЙКИ…;
+	ru=Настройки…;
 	}
 
 [Shift]
@@ -14316,12 +14316,12 @@
 
 [Show]
 	{
-	ru=ПОКАЗАТЬ;
+	ru=Показать;
 	}
 
 [Show again]
 	{
-	ru=ПОКАЗАТЬ СНОВА;
+	ru=Показать снова;
 	}
 
 [Show as list]
@@ -14361,7 +14361,7 @@
 
 [Slower]
 	{
-	ru=МЕДЛЕННЕЕ;
+	ru=Медленнее;
 	}
 
 [Some files were left half-moved.]
@@ -14401,12 +14401,12 @@
 
 [Start without it]
 	{
-	ru=НАЧАТЬ БЕЗ НЕГО;
+	ru=Начать без него;
 	}
 
 [Start without them]
 	{
-	ru=НАЧАТЬ БЕЗ НИХ;
+	ru=Начать без них;
 	}
 
 [Status]
@@ -14421,12 +14421,12 @@
 
 [Stop]
 	{
-	ru=СТОП;
+	ru=Стоп;
 	}
 
 [Store]
 	{
-	ru=ЗАПОМНИТЬ;
+	ru=Запомнить;
 	}
 
 [Swap them]
@@ -14436,12 +14436,12 @@
 
 [Switch]
 	{
-	ru=СМЕНИТЬ;
+	ru=Сменить;
 	}
 
 [Switch off]
 	{
-	ru=ОТКЛЮЧИТЬ;
+	ru=Отключить;
 	}
 
 [T]
@@ -14456,7 +14456,7 @@
 
 [Tags]
 	{
-	ru=ТЕГИ;
+	ru=Теги;
 	}
 
 [Tap Shift, then press A.]
@@ -14621,12 +14621,12 @@
 
 [Turn off]
 	{
-	ru=ОТКЛ.;
+	ru=Откл.;
 	}
 
 [Turn on {name}]
 	{
-	ru=ВКЛЮЧИТЬ {name};
+	ru=Включить {name};
 	}
 
 [Turning it on applies when the Library closes, and then Play now works.]
@@ -14666,12 +14666,12 @@
 
 [Undo]
 	{
-	ru=ВЕРНУТЬ;
+	ru=Вернуть;
 	}
 
 [Uninstall]
 	{
-	ru=УДАЛИТЬ;
+	ru=Удалить;
 	}
 
 [Uninstall {name}? Its folder, {folder}, is removed, and with it the copy Roll back keeps.]
@@ -14681,12 +14681,12 @@
 
 [Unload]
 	{
-	ru=ВЫГРУЗКА;
+	ru=Выгрузка;
 	}
 
 [Unload mod]
 	{
-	ru=ОТКЛЮЧИТЬ МОД;
+	ru=Отключить мод;
 	}
 
 [Unlocked camera]
@@ -14711,7 +14711,7 @@
 
 [Update]
 	{
-	ru=ОБНОВИТЬ;
+	ru=Обновить;
 	}
 
 [Updated {name} · {new} changes the game's rules · Roll back restores {old}]
@@ -14731,7 +14731,7 @@
 
 [Use by default]
 	{
-	ru=ИСПОЛЬЗОВАТЬ ПО УМОЛЧАНИЮ;
+	ru=Использовать по умолчанию;
 	}
 
 [Use for every game]
@@ -14746,22 +14746,22 @@
 
 [Use now]
 	{
-	ru=ВЫБРАТЬ;
+	ru=Выбрать;
 	}
 
 [Use these]
 	{
-	ru=ИСПОЛЬЗОВАТЬ;
+	ru=Использовать;
 	}
 
 [Use this]
 	{
-	ru=ВЫБРАТЬ;
+	ru=Выбрать;
 	}
 
 [Use this game]
 	{
-	ru=ВЫБРАТЬ ЭТУ ИГРУ;
+	ru=Выбрать эту игру;
 	}
 
 [Use {chord} for {action}]
@@ -15041,7 +15041,7 @@
 
 [not installed]
 	{
-	ru=НЕ УСТАНОВЛЕНО;
+	ru=не установлено;
 	}
 
 [not used by Open Annihilation]
@@ -15066,7 +15066,7 @@
 
 [release]
 	{
-	ru=ОТПУСТИТЕ;
+	ru=отпустите;
 	}
 
 [tdraw's Settings.ini]
@@ -15346,7 +15346,7 @@
 
 [{name} · Add from…]
 	{
-	ru={name} · ДОБАВИТЬ ИЗ…;
+	ru={name} · Добавить из…;
 	}
 
 [{name} · made for {mod}]
@@ -15386,7 +15386,7 @@
 
 [{problem} · Retry]
 	{
-	ru={problem} · ПОВТОР;
+	ru={problem} · Повтор;
 	}
 
 [{shape} · from your system]
@@ -15431,12 +15431,12 @@
 
 [▲ Up]
 	{
-	ru=▲ ВВЕРХ;
+	ru=▲ Вверх;
 	}
 
 [▼ Down]
 	{
-	ru=▼ ВНИЗ;
+	ru=▼ Вниз;
 	}
 
 // Settings › Accessibility: Move overlays, and where the overlays show.
@@ -19373,7 +19373,7 @@
 
 [Open in Brain Lab]
 	{
-	ru=В ЛАБОРАТОРИЮ МОЗГОВ;
+	ru=В Лабораторию мозгов;
 	}
 
 [Brain Lab]
@@ -21253,7 +21253,7 @@
 
 [Show active only ({active}/{total})]
 	{
-	ru=Только активные ({active}/{total});
+	ru=Активные ({active}/{total});
 	}
 
 [Show the files]
@@ -21580,7 +21580,7 @@
 
 [Total Annihilation: Kingdoms Demo]
 	{
-	ru=Демоверсия Total Annihilation: Kingdoms;
+	ru=Демо Total Annihilation: Kingdoms;
 	}
 
 [Uninstalling]
@@ -22555,7 +22555,7 @@
 
 [Total Annihilation: Kingdoms demo]
 	{
-	ru=Демоверсия Total Annihilation: Kingdoms;
+	ru=Демо Total Annihilation: Kingdoms;
 	}
 
 [Total Annihilation: Kingdoms is ready]
