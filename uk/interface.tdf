@@ -5087,17 +5087,17 @@
 
 [S]
 	{
-	uk=Мал.;
+	uk=S;
 	}
 
 [M]
 	{
-	uk=Сер.;
+	uk=M;
 	}
 
 [L]
 	{
-	uk=Вел.;
+	uk=L;
 	}
 
 [Search maps]
@@ -9263,7 +9263,7 @@
 
 [Add to selection]
 	{
-	uk=Додати до виділення;
+	uk=Дод. виділення;
 	}
 
 [Build add]
@@ -9493,7 +9493,7 @@
 
 [Select type on screen]
 	{
-	uk=Виділити тип на екрані;
+	uk=Тип на екрані;
 	}
 
 [Selects the unit under the pointer, or starts a box]
@@ -9640,7 +9640,7 @@
 
 [Select aircraft]
 	{
-	uk=Виділити авіацію;
+	uk=Уся авіація;
 	}
 
 [Select all]
@@ -9650,27 +9650,27 @@
 
 [Select builders]
 	{
-	uk=Виділити будівельників;
+	uk=Будівельники;
 	}
 
 [Select commander]
 	{
-	uk=Виділити Командира;
+	uk=Мій Командир;
 	}
 
 [Select factories]
 	{
-	uk=Виділити заводи;
+	uk=Усі заводи;
 	}
 
 [Select on screen]
 	{
-	uk=Виділити на екрані;
+	uk=Усі на екрані;
 	}
 
 [Select same type]
 	{
-	uk=Виділити той самий тип;
+	uk=Усі цього типу;
 	}
 
 [Select {word}]
@@ -9712,47 +9712,47 @@
 
 [Add group 1]
 	{
-	uk=Додати групу 1;
+	uk=+ група 1;
 	}
 
 [Add group 2]
 	{
-	uk=Додати групу 2;
+	uk=+ група 2;
 	}
 
 [Add group 3]
 	{
-	uk=Додати групу 3;
+	uk=+ група 3;
 	}
 
 [Add group 4]
 	{
-	uk=Додати групу 4;
+	uk=+ група 4;
 	}
 
 [Add group 5]
 	{
-	uk=Додати групу 5;
+	uk=+ група 5;
 	}
 
 [Add group 6]
 	{
-	uk=Додати групу 6;
+	uk=+ група 6;
 	}
 
 [Add group 7]
 	{
-	uk=Додати групу 7;
+	uk=+ група 7;
 	}
 
 [Add group 8]
 	{
-	uk=Додати групу 8;
+	uk=+ група 8;
 	}
 
 [Add group 9]
 	{
-	uk=Додати групу 9;
+	uk=+ група 9;
 	}
 
 [Adds group 1]
@@ -9802,47 +9802,47 @@
 
 [Assign group 1]
 	{
-	uk=Призначити групу 1;
+	uk=Задати групу 1;
 	}
 
 [Assign group 2]
 	{
-	uk=Призначити групу 2;
+	uk=Задати групу 2;
 	}
 
 [Assign group 3]
 	{
-	uk=Призначити групу 3;
+	uk=Задати групу 3;
 	}
 
 [Assign group 4]
 	{
-	uk=Призначити групу 4;
+	uk=Задати групу 4;
 	}
 
 [Assign group 5]
 	{
-	uk=Призначити групу 5;
+	uk=Задати групу 5;
 	}
 
 [Assign group 6]
 	{
-	uk=Призначити групу 6;
+	uk=Задати групу 6;
 	}
 
 [Assign group 7]
 	{
-	uk=Призначити групу 7;
+	uk=Задати групу 7;
 	}
 
 [Assign group 8]
 	{
-	uk=Призначити групу 8;
+	uk=Задати групу 8;
 	}
 
 [Assign group 9]
 	{
-	uk=Призначити групу 9;
+	uk=Задати групу 9;
 	}
 
 [Menu page 1]
@@ -10094,7 +10094,7 @@
 
 [Follow previous]
 	{
-	uk=Стежити за попереднім;
+	uk=Стежити: попер.;
 	}
 
 [Follows the next selected unit]
@@ -10109,42 +10109,42 @@
 
 [Go to bookmark 1]
 	{
-	uk=Перейти до закладки 1;
+	uk=До закладки 1;
 	}
 
 [Go to bookmark 2]
 	{
-	uk=Перейти до закладки 2;
+	uk=До закладки 2;
 	}
 
 [Go to bookmark 3]
 	{
-	uk=Перейти до закладки 3;
+	uk=До закладки 3;
 	}
 
 [Go to bookmark 4]
 	{
-	uk=Перейти до закладки 4;
+	uk=До закладки 4;
 	}
 
 [Pan down]
 	{
-	uk=Панорама вниз;
+	uk=Зсув униз;
 	}
 
 [Pan left]
 	{
-	uk=Панорама вліво;
+	uk=Зсув ліворуч;
 	}
 
 [Pan right]
 	{
-	uk=Панорама вправо;
+	uk=Зсув праворуч;
 	}
 
 [Pan up]
 	{
-	uk=Панорама вгору;
+	uk=Зсув угору;
 	}
 
 [Puts the Full 3D view's camera back to the classic view]
@@ -10204,22 +10204,22 @@
 
 [Set bookmark 1]
 	{
-	uk=Задати закладку 1;
+	uk=Закладка 1;
 	}
 
 [Set bookmark 2]
 	{
-	uk=Задати закладку 2;
+	uk=Закладка 2;
 	}
 
 [Set bookmark 3]
 	{
-	uk=Задати закладку 3;
+	uk=Закладка 3;
 	}
 
 [Set bookmark 4]
 	{
-	uk=Задати закладку 4;
+	uk=Закладка 4;
 	}
 
 [Stores the view as bookmark 1]
@@ -10498,7 +10498,7 @@
 
 [Clear messages]
 	{
-	uk=Очистити повідомлення;
+	uk=Стерти повідомл.;
 	}
 
 [Clears the message log]
@@ -11314,7 +11314,7 @@
 
 [{modifier}+/ or Escape closes this. More in Edit keys…]
 	{
-	uk={modifier}+/ або Escape закриває це. Більше в «Редагувати клавіші…».;
+	uk=Закрити: {modifier}+/ або Escape. Ще: «Редагувати клавіші…»;
 	}
 
 [{n} unsaved]
@@ -12761,12 +12761,12 @@
 
 [Add mirror…]
 	{
-	uk=ДОДАТИ ДЗЕРКАЛО…;
+	uk=Додати дзеркало…;
 	}
 
 [Add registry…]
 	{
-	uk=ДОДАТИ РЕЄСТР…;
+	uk=Додати реєстр…;
 	}
 
 [Alt]
@@ -12821,7 +12821,7 @@
 
 [Attack]
 	{
-	uk=АТАКА;
+	uk=Атака;
 	}
 
 [Bars]
@@ -12846,7 +12846,7 @@
 
 [Build]
 	{
-	uk=БУДУВАННЯ;
+	uk=Будування;
 	}
 
 [Building]
@@ -12886,7 +12886,7 @@
 
 [Centre]
 	{
-	uk=ЦЕНТРУВАТИ;
+	uk=Центрувати;
 	}
 
 [Change]
@@ -12906,12 +12906,12 @@
 
 [Change…]
 	{
-	uk=ЗМІНИТИ…;
+	uk=Змінити…;
 	}
 
 [Chat]
 	{
-	uk=ЧАТ;
+	uk=Чат;
 	}
 
 [Chat Line]
@@ -12931,7 +12931,7 @@
 
 [Check with this mod]
 	{
-	uk=ПЕРЕВІРИТИ З ЦИМ МОДОМ;
+	uk=Перевірити з цим модом;
 	}
 
 [Checked the package against the signed list]
@@ -12971,7 +12971,7 @@
 
 [Clear]
 	{
-	uk=СКИНУТИ;
+	uk=Скинути;
 	}
 
 [Click a button on the picture, or a role in the table, to change it. Buttons 6 to 8 of a gaming mouse appear here when the game sees them pressed.]
@@ -12996,7 +12996,7 @@
 
 [Cloak]
 	{
-	uk=МАСКУВАННЯ;
+	uk=Маскування;
 	}
 
 [Close the game]
@@ -13051,7 +13051,7 @@
 
 [Copy]
 	{
-	uk=КОПІЮВАТИ;
+	uk=Копіювати;
 	}
 
 [Could not check]
@@ -13101,7 +13101,7 @@
 
 [D-gun]
 	{
-	uk=D-ГАРМАТА;
+	uk=D-гармата;
 	}
 
 [Destruct]
@@ -13111,12 +13111,12 @@
 
 [Details]
 	{
-	uk=ПОДРОБИЦІ;
+	uk=Подробиці;
 	}
 
 [Details…]
 	{
-	uk=ПОДРОБИЦІ…;
+	uk=Подробиці…;
 	}
 
 [Developer mode]
@@ -13136,12 +13136,12 @@
 
 [Done]
 	{
-	uk=ГОТОВО;
+	uk=Готово;
 	}
 
 [Empty]
 	{
-	uk=ОЧИСТИТИ;
+	uk=Очистити;
 	}
 
 [Enter]
@@ -13176,7 +13176,7 @@
 
 [Faster]
 	{
-	uk=ШВИДШЕ;
+	uk=Швидше;
 	}
 
 [Find by key]
@@ -13196,7 +13196,7 @@
 
 [Follow]
 	{
-	uk=СТЕЖИТИ;
+	uk=Стежити;
 	}
 
 [Follow back]
@@ -13206,12 +13206,12 @@
 
 [Force]
 	{
-	uk=ПРИМУС;
+	uk=Примус;
 	}
 
 [Forget it]
 	{
-	uk=ЗАБУТИ;
+	uk=Забути;
 	}
 
 [Forward]
@@ -13261,17 +13261,17 @@
 
 [Game menu]
 	{
-	uk=МЕНЮ ГРИ;
+	uk=Меню гри;
 	}
 
 [Get all]
 	{
-	uk=ОТРИМАТИ ВСІ;
+	uk=Отримати всі;
 	}
 
 [Get both]
 	{
-	uk=ОТРИМАТИ ЇХ;
+	uk=Отримати їх;
 	}
 
 [Get installs it again.]
@@ -13286,12 +13286,12 @@
 
 [Get with {count} more]
 	{
-	uk=ОТРИМАТИ Й ЩЕ {count};
+	uk=Отримати й ще {count};
 	}
 
 [Get with {name}]
 	{
-	uk=ОТРИМАТИ З {name};
+	uk=Отримати з {name};
 	}
 
 [Get · {size}]
@@ -13316,7 +13316,7 @@
 
 [Guard]
 	{
-	uk=ОХОРОНА;
+	uk=Охорона;
 	}
 
 [Hacks on]
@@ -13381,7 +13381,7 @@
 
 [Homepage]
 	{
-	uk=САЙТ;
+	uk=Сайт;
 	}
 
 [How far a press may move and still be a click.]
@@ -13431,12 +13431,12 @@
 
 [Install]
 	{
-	uk=ВСТАНОВИТИ;
+	uk=Встановити;
 	}
 
 [Install alongside]
 	{
-	uk=ВСТАНОВИТИ ПОРЯД;
+	uk=Встановити поряд;
 	}
 
 [Install and restart]
@@ -13501,7 +13501,7 @@
 
 [Keep it]
 	{
-	uk=ЗБЕРЕГТИ;
+	uk=Зберегти;
 	}
 
 [Keep it for {action}]
@@ -13551,17 +13551,17 @@
 
 [Keys while placing a building]
 	{
-	uk=Клавіші, поки ти розміщуєш будівлю;
+	uk=Клавіші будівництва;
 	}
 
 [Keys while playing]
 	{
-	uk=Клавіші, поки ти граєш;
+	uk=Клавіші в грі;
 	}
 
 [Keys while watching]
 	{
-	uk=Клавіші, поки ти спостерігаєш;
+	uk=Клавіші глядача;
 	}
 
 [Kills]
@@ -13631,12 +13631,12 @@
 
 [Load]
 	{
-	uk=НАВАНТАЖИТИ;
+	uk=Навантажити;
 	}
 
 [Load with the built-in player]
 	{
-	uk=ЗАВАНТАЖИТИ;
+	uk=Завантажити;
 	}
 
 [Long press]
@@ -13661,7 +13661,7 @@
 
 [Manage…]
 	{
-	uk=КЕРУВАТИ…;
+	uk=Керувати…;
 	}
 
 [Marker]
@@ -13706,12 +13706,12 @@
 
 [More]
 	{
-	uk=БІЛЬШЕ;
+	uk=Більше;
 	}
 
 [More in the Library…]
 	{
-	uk=БІЛЬШЕ В БІБЛІОТЕЦІ…;
+	uk=Більше в Бібліотеці…;
 	}
 
 [More options]
@@ -13736,7 +13736,7 @@
 
 [Move]
 	{
-	uk=РУХ;
+	uk=Рух;
 	}
 
 [Move OA to Applications]
@@ -13781,7 +13781,7 @@
 
 [Next page]
 	{
-	uk=ДАЛІ;
+	uk=Далі;
 	}
 
 [Next pg]
@@ -13791,12 +13791,12 @@
 
 [Next report]
 	{
-	uk=НАСТУПНИЙ ЗВІТ;
+	uk=Наступний звіт;
 	}
 
 [Next unit]
 	{
-	uk=НАСТУПНИЙ;
+	uk=Наступний;
 	}
 
 [No command changes its key.]
@@ -13886,7 +13886,7 @@
 
 [On/off]
 	{
-	uk=УВІМК./ВИМК.;
+	uk=Увімк./вимк.;
 	}
 
 [On:]
@@ -13916,7 +13916,7 @@
 
 [Open mod folder]
 	{
-	uk=ВІДКРИТИ ПАПКУ МОДУ;
+	uk=Відкрити папку моду;
 	}
 
 [Open the installer]
@@ -13981,7 +13981,7 @@
 
 [Patrol]
 	{
-	uk=ПАТРУЛЬ;
+	uk=Патруль;
 	}
 
 [Paused during a match]
@@ -14011,7 +14011,7 @@
 
 [Play now]
 	{
-	uk=ГРАТИ ЗАРАЗ;
+	uk=Грати зараз;
 	}
 
 [Press a key or a mouse button to see what it does. Nothing is changed.]
@@ -14066,7 +14066,7 @@
 
 [Queue]
 	{
-	uk=ЧЕРГА;
+	uk=Черга;
 	}
 
 [RESTART NOW]
@@ -14081,7 +14081,7 @@
 
 [Reclaim]
 	{
-	uk=УТИЛІЗАЦІЯ;
+	uk=Утилізація;
 	}
 
 [Recovery could not finish.]
@@ -14091,7 +14091,7 @@
 
 [Registries in the Library…]
 	{
-	uk=РЕЄСТРИ В БІБЛІОТЕЦІ…;
+	uk=Реєстри в Бібліотеці…;
 	}
 
 [Regular]
@@ -14101,12 +14101,12 @@
 
 [Reinstall]
 	{
-	uk=ПЕРЕВСТАНОВИТИ;
+	uk=Перевстановити;
 	}
 
 [Remove]
 	{
-	uk=ВИДАЛИТИ;
+	uk=Видалити;
 	}
 
 [Replacing keeps {installed}, and Roll back in the Library brings it back.]
@@ -14116,7 +14116,7 @@
 
 [Reset]
 	{
-	uk=СКИНУТИ;
+	uk=Скинути;
 	}
 
 [Reset to {layout}]
@@ -14146,7 +14146,7 @@
 
 [Restore profile values]
 	{
-	uk=ВІДНОВИТИ З ПРОФІЛЮ;
+	uk=Відновити з профілю;
 	}
 
 [Resume]
@@ -14171,7 +14171,7 @@
 
 [Roll back]
 	{
-	uk=ВІДКОТИТИ;
+	uk=Відкотити;
 	}
 
 [Roll back {title} to {to}? {from} is kept in its place, and Roll back again brings it back.]
@@ -14231,12 +14231,12 @@
 
 [Saves]
 	{
-	uk=ЗБЕРЕЖЕННЯ;
+	uk=Збереження;
 	}
 
 [Screenshots]
 	{
-	uk=ЗНІМКИ ЕКРАНА;
+	uk=Знімки екрана;
 	}
 
 [Search commands]
@@ -14271,7 +14271,7 @@
 
 [Self-destruct]
 	{
-	uk=САМОЗНИЩЕННЯ;
+	uk=Самознищення;
 	}
 
 [Self-destruct, surrender and quitting need a long press. A ring fills as you hold.]
@@ -14301,7 +14301,7 @@
 
 [Settings…]
 	{
-	uk=НАЛАШТУВАННЯ…;
+	uk=Налаштування…;
 	}
 
 [Shift]
@@ -14316,12 +14316,12 @@
 
 [Show]
 	{
-	uk=ПОКАЗАТИ;
+	uk=Показати;
 	}
 
 [Show again]
 	{
-	uk=ПОКАЗАТИ ЗНОВУ;
+	uk=Показати знову;
 	}
 
 [Show as list]
@@ -14361,7 +14361,7 @@
 
 [Slower]
 	{
-	uk=ПОВІЛЬНІШЕ;
+	uk=Повільніше;
 	}
 
 [Some files were left half-moved.]
@@ -14401,12 +14401,12 @@
 
 [Start without it]
 	{
-	uk=ГРАТИ БЕЗ НЬОГО;
+	uk=Грати без нього;
 	}
 
 [Start without them]
 	{
-	uk=ГРАТИ БЕЗ НИХ;
+	uk=Грати без них;
 	}
 
 [Status]
@@ -14421,12 +14421,12 @@
 
 [Stop]
 	{
-	uk=СТОП;
+	uk=Стоп;
 	}
 
 [Store]
 	{
-	uk=ЗАПАМʼЯТАТИ;
+	uk=Запамʼятати;
 	}
 
 [Swap them]
@@ -14436,12 +14436,12 @@
 
 [Switch]
 	{
-	uk=ЗМІНИТИ;
+	uk=Змінити;
 	}
 
 [Switch off]
 	{
-	uk=ВИМКНУТИ;
+	uk=Вимкнути;
 	}
 
 [T]
@@ -14456,7 +14456,7 @@
 
 [Tags]
 	{
-	uk=ТЕГИ;
+	uk=Теги;
 	}
 
 [Tap Shift, then press A.]
@@ -14621,12 +14621,12 @@
 
 [Turn off]
 	{
-	uk=ВИМК.;
+	uk=Вимк.;
 	}
 
 [Turn on {name}]
 	{
-	uk=УВІМКНУТИ {name};
+	uk=Увімкнути {name};
 	}
 
 [Turning it on applies when the Library closes, and then Play now works.]
@@ -14666,12 +14666,12 @@
 
 [Undo]
 	{
-	uk=ПОВЕРНУТИ;
+	uk=Повернути;
 	}
 
 [Uninstall]
 	{
-	uk=ВИДАЛИТИ;
+	uk=Видалити;
 	}
 
 [Uninstall {name}? Its folder, {folder}, is removed, and with it the copy Roll back keeps.]
@@ -14681,12 +14681,12 @@
 
 [Unload]
 	{
-	uk=ВИВАНТАЖИТИ;
+	uk=Вивантажити;
 	}
 
 [Unload mod]
 	{
-	uk=ВИМКНУТИ МОД;
+	uk=Вимкнути мод;
 	}
 
 [Unlocked camera]
@@ -14711,7 +14711,7 @@
 
 [Update]
 	{
-	uk=ОНОВИТИ;
+	uk=Оновити;
 	}
 
 [Updated {name} · {new} changes the game's rules · Roll back restores {old}]
@@ -14731,7 +14731,7 @@
 
 [Use by default]
 	{
-	uk=ЗРОБИТИ ТИПОВИМ;
+	uk=Зробити типовим;
 	}
 
 [Use for every game]
@@ -14746,22 +14746,22 @@
 
 [Use now]
 	{
-	uk=ОБРАТИ;
+	uk=Обрати;
 	}
 
 [Use these]
 	{
-	uk=ВИКОРИСТАТИ;
+	uk=Використати;
 	}
 
 [Use this]
 	{
-	uk=ОБРАТИ;
+	uk=Обрати;
 	}
 
 [Use this game]
 	{
-	uk=ОБРАТИ ЦЮ ГРУ;
+	uk=Обрати цю гру;
 	}
 
 [Use {chord} for {action}]
@@ -15041,7 +15041,7 @@
 
 [not installed]
 	{
-	uk=НЕ ВСТАНОВЛЕНО;
+	uk=не встановлено;
 	}
 
 [not used by Open Annihilation]
@@ -15066,7 +15066,7 @@
 
 [release]
 	{
-	uk=ВІДПУСТИ;
+	uk=відпусти;
 	}
 
 [tdraw's Settings.ini]
@@ -15346,7 +15346,7 @@
 
 [{name} · Add from…]
 	{
-	uk={name} · ДОДАТИ З…;
+	uk={name} · Додати з…;
 	}
 
 [{name} · made for {mod}]
@@ -15386,7 +15386,7 @@
 
 [{problem} · Retry]
 	{
-	uk={problem} · ПОВТОР;
+	uk={problem} · Повтор;
 	}
 
 [{shape} · from your system]
@@ -15431,12 +15431,12 @@
 
 [▲ Up]
 	{
-	uk=▲ ВГОРУ;
+	uk=▲ Вгору;
 	}
 
 [▼ Down]
 	{
-	uk=▼ ВНИЗ;
+	uk=▼ Вниз;
 	}
 
 // Settings › Accessibility: Move overlays, and where the overlays show.
@@ -19374,7 +19374,7 @@
 
 [Open in Brain Lab]
 	{
-	uk=ДО ЛАБОРАТОРІЇ МОЗКІВ;
+	uk=До Лабораторії мозків;
 	}
 
 [Brain Lab]
@@ -21710,7 +21710,7 @@
 
 [Total Annihilation: Kingdoms Demo]
 	{
-	uk=Демоверсія Total Annihilation: Kingdoms;
+	uk=Демо Total Annihilation: Kingdoms;
 	}
 
 [Uninstalling]
@@ -21999,57 +21999,57 @@
 
 [Select attackers]
 	{
-	uk=Виділити бойові підрозділи;
+	uk=Усі бойові;
 	}
 
 [Select ballistic units]
 	{
-	uk=Виділити стрільців;
+	uk=Усі стрільці;
 	}
 
 [Select boats]
 	{
-	uk=Виділити човни;
+	uk=Усі човни;
 	}
 
 [Select builder units]
 	{
-	uk=Виділити будівельників;
+	uk=Будівельники;
 	}
 
 [Select factory units]
 	{
-	uk=Виділити будівлі, що творять військо;
+	uk=Усі майстерні;
 	}
 
 [Select flying units]
 	{
-	uk=Виділити літунів;
+	uk=Усі літуни;
 	}
 
 [Select magic units]
 	{
-	uk=Виділити магів;
+	uk=Усі маги;
 	}
 
 [Select melee units]
 	{
-	uk=Виділити бійців ближнього бою;
+	uk=Ближній бій;
 	}
 
 [Select monarch]
 	{
-	uk=Виділити монарха;
+	uk=Мій монарх;
 	}
 
 [Select naval units]
 	{
-	uk=Виділити флот;
+	uk=Увесь флот;
 	}
 
 [Select troops]
 	{
-	uk=Виділити військо;
+	uk=Усе військо;
 	}
 
 [Special weapon]
@@ -22740,7 +22740,7 @@
 
 [Total Annihilation: Kingdoms demo]
 	{
-	uk=Демоверсія Total Annihilation: Kingdoms;
+	uk=Демо Total Annihilation: Kingdoms;
 	}
 
 [Units already in the game]

@@ -52,8 +52,8 @@ is `Цифровий блок`. Mouse buttons: `Ліва кнопка`, `Пра�
 - The Graphics page's headings: ГРАФІЧНИЙ РЕЖИМ, ЕКРАН, КАМЕРА,
   ПІДРОЗДІЛИ, ЕФЕКТИ, ВОДА.
 - Brain Lab: Лабораторія мозків, from the pack's мозок and лабораторія.
-  Library › Brains › Open in Brain Lab, in capitals beside ПЕРЕВІРИТИ З ЦИМ
-  МОДОМ: ДО ЛАБОРАТОРІЇ МОЗКІВ.
+  Library › Brains › Open in Brain Lab: До Лабораторії мозків, beside
+  Перевірити з цим модом.
 - A seat there is місце, a team команда (`Команда {number}`, `Без
   команди`).
 
@@ -183,6 +183,15 @@ instrumental (`збудуйте жрицею`).
   Land Суходіл, Coastal Узбережжя. A user is гравець, at the login console
   імʼя користувача.
 - **MESG_BOX_NO** is the key N, not a word to translate.
+
+### Narrow places
+
+- **The list of keys** (Ctrl+/ in a battle) has room for some 13 letters
+  beside a key held with Ctrl and 8 beside three keys. So its actions are
+  short: Усі на екрані, Усі маги, Мій монарх, Задати групу 1, + група 1 (Add
+  group), Закладка 1, До закладки 1, Стежити: попер., Зсув ліворуч.
+- **Team** over the players' list is Ком.; the size Desktop is Роб. стіл.
+- The sizes S, M and L stay Latin.
 
 ## The words of 0.9.13
 

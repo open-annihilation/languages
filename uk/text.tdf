@@ -358,7 +358,7 @@
 
 [_MPTeam_]
 	{
-	Ukrainian=Команда;
+	Ukrainian=Ком.;
 	}
 
 [Terrain is visible at start of game]
@@ -443,7 +443,7 @@
 
 [_SPTeam_]
 	{
-	Ukrainian=Команда;
+	Ukrainian=Ком.;
 	}
 
 [Book of]
@@ -593,7 +593,7 @@
 
 [Leave blank to search subnet]
 	{
-	Ukrainian=Порожньо — пошук у своїй мережі;
+	Ukrainian=Порожньо — пошук у мережі;
 	}
 
 [Control]
@@ -9756,7 +9756,7 @@
 
 [Welcome to the Boneyards.]
 	{
-	Ukrainian=Ласкаво просимо до Boneyards.;
+	Ukrainian=Вітаємо в Boneyards.;
 	}
 
 [Enter your username and]
@@ -9791,17 +9791,17 @@
 
 [here, press the Register]
 	{
-	Ukrainian=натисніть кнопку «Реєстрація»;
+	Ukrainian=натисніть «Реєстрація»;
 	}
 
 [button at the upper right]
 	{
-	Ukrainian=у верхньому правому куті, щоб;
+	Ukrainian=у правому верхньому куті,;
 	}
 
 [corner to register.]
 	{
-	Ukrainian=зареєструватися.;
+	Ukrainian=щоб зареєструватися.;
 	}
 
 [Searching for a Server]
@@ -9911,7 +9911,7 @@
 
 [The password you provided was not correct for the username.  Check the values and try again. Forgot it? Reset it at coreprime.net/forgot]
 	{
-	Ukrainian=Пароль не підходить до цього імені користувача.  Перевірте їх і спробуйте ще раз. Забули пароль? Новий можна задати на coreprime.net/forgot;
+	Ukrainian=Пароль не підходить до цього імені користувача.  Перевірте їх і спробуйте ще раз. Забули пароль? Змініть його на coreprime.net/forgot;
 	}
 
 [Someone is already logged in as that (registered) username.]
@@ -9966,7 +9966,7 @@
 
 [Submitting Registration Request]
 	{
-	Ukrainian=Надсилання запиту на реєстрацію;
+	Ukrainian=Надсилання реєстрації;
 	}
 
 [ENLIST ON THE WEB]
@@ -9976,12 +9976,12 @@
 
 [Scan the code, or open]
 	{
-	Ukrainian=Відскануйте код або відкрийте;
+	Ukrainian=Відскануйте код або;
 	}
 
 [the address in a browser]
 	{
-	Ukrainian=цю адресу в браузері;
+	Ukrainian=відкрийте цю адресу;
 	}
 
 [Then log in here]
@@ -9996,17 +9996,17 @@
 
 [NO CD KEY NEEDED]
 	{
-	Ukrainian=КЛЮЧ ДИСКА НЕ ПОТРІБЕН;
+	Ukrainian=КЛЮЧ CD НЕ ПОТРІБЕН;
 	}
 
 [No proof of ownership is asked]
 	{
-	Ukrainian=Доводити, що гра ваша, не треба;
+	Ukrainian=Купівлю не перевіряють;
 	}
 
 [SCAN TO REGISTER]
 	{
-	Ukrainian=СКАНУЙТЕ ДЛЯ РЕЄСТРАЦІЇ;
+	Ukrainian=КОД ДЛЯ РЕЄСТРАЦІЇ;
 	}
 
 [One address serves every Core Prime server.]
@@ -10071,7 +10071,7 @@
 
 [Please use the web page.]
 	{
-	Ukrainian=Скористайтеся веб-сторінкою.;
+	Ukrainian=Відкрийте веб-сторінку.;
 	}
 
 [That name is taken.]
@@ -10243,7 +10243,7 @@
 
 [View Gathering]
 	{
-	Ukrainian=Відомості про зібрання;
+	Ukrainian=Про зібрання;
 	}
 
 [Enter Gathering]
@@ -11285,12 +11285,12 @@
 
 [territory you have selected. The scale at the bottom]
 	{
-	Ukrainian=територію. Шкала внизу показує, наскільки близько;
+	Ukrainian=територію. Шкала внизу показує, як близько вона;
 	}
 
 [measures how close the territory is from being]
 	{
-	Ukrainian=вона до того, щоб перейти до Честі (зелений колір);
+	Ukrainian=до того, щоб перейти до Честі (зелений колір);
 	}
 
 [captured by Honor (green) or Terror (brown).]
@@ -11497,7 +11497,7 @@
 
 [Desktop]
 	{
-	Ukrainian=Робочий стіл;
+	Ukrainian=Роб. стіл;
 	}
 
 [Custom]
