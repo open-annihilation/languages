@@ -382,6 +382,9 @@ wish for a shorter word, not a fault, until `8/11` or so. A caption in
 the list of shortened ones loses its end: that is a fault in any
 language. What stays in English on purpose is in the list too: the
 Boneyards' help, the territories of the Crusades and names of files.
+The list of keys draws a family such as "Select group 1" to 9 as one line
+and leaves the number out, but only at the end of the name and after a
+space: write such a name as `부대 선택 1`, whatever the language's order.
 Then open the pictures: each of Kingdoms' has the English screen beside
 the pack's. `--only battle,war-room` plays only those scenes, `--only
 ta` only Total Annihilation, and `--jobs` sets how many games run at
