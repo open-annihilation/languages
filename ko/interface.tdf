@@ -22749,3 +22749,33 @@
 	{
 	ko=이 스커미시에서 저장하지 않은 진행 상황을 잃습니다.;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	ko=이 Open Annihilation에서 .oademo, .tkd 또는 .tad 파일을 엽니다.;
+	}
+
+[Could not read the key file.]
+	{
+	ko=키 파일을 읽지 못했습니다.;
+	}
+
+[Could not save the key file.]
+	{
+	ko=키 파일을 저장하지 못했습니다.;
+	}
+
+[Only while a recording plays]
+	{
+	ko=녹화를 재생하는 동안에만;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	ko=플레이어들의 유닛 파일이 서로 달랐고, 모두가 가진 유닛이 무엇인지 이 녹화에 기록되어 있지 않습니다.;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	ko=이 녹화는 더 새로운 버전의 Open Annihilation으로 만들어졌습니다.;
+	}

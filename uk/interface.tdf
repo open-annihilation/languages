@@ -22752,3 +22752,33 @@
 	{
 	uk=Підрозділи від розробника;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	uk=Файл .oademo, .tkd або .tad відкривається в цій копії.;
+	}
+
+[Could not read the key file.]
+	{
+	uk=Не вдалося прочитати файл клавіш.;
+	}
+
+[Could not save the key file.]
+	{
+	uk=Не вдалося зберегти файл клавіш.;
+	}
+
+[Only while a recording plays]
+	{
+	uk=Лише під час відтворення запису;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	uk=У гравців були різні файли юнітів, а в цьому записі не вказано, які юніти були в усіх.;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	uk=Запис зроблено в новішій версії Open Annihilation.;
+	}

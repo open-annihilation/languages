@@ -22774,3 +22774,33 @@
 	{
 	zh-Hans={count}个图形包;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	zh-Hans=在这份副本中打开.oademo、.tkd或.tad文件。;
+	}
+
+[Could not read the key file.]
+	{
+	zh-Hans=无法读取按键文件。;
+	}
+
+[Could not save the key file.]
+	{
+	zh-Hans=无法保存按键文件。;
+	}
+
+[Only while a recording plays]
+	{
+	zh-Hans=仅在播放录像时;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	zh-Hans=玩家们的单位文件不同，而此录像没有记录哪些单位是所有人都有的。;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	zh-Hans=此录像由更新版本的Open Annihilation制作。;
+	}

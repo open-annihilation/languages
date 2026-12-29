@@ -22744,3 +22744,33 @@
 	{
 	ja=このスカーミッシュの保存していない進行状況は失われます。;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	ja=.oademo、.tkd、.tadのファイルを、このOpen Annihilationで開きます。;
+	}
+
+[Could not read the key file.]
+	{
+	ja=キー設定ファイルを読み取れませんでした。;
+	}
+
+[Could not save the key file.]
+	{
+	ja=キー設定ファイルを保存できませんでした。;
+	}
+
+[Only while a recording plays]
+	{
+	ja=録画の再生中だけ;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	ja=プレイヤーのユニットファイルが異なっており、全員が持っていたユニットがこの録画には記録されていません。;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	ja=この録画は、より新しいバージョンのOpen Annihilationで作られました。;
+	}

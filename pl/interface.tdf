@@ -22757,3 +22757,33 @@
 	{
 	pl=Jednostki od twórców gry;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	pl=Plik .oademo, .tkd albo .tad otwiera się w tej kopii.;
+	}
+
+[Could not read the key file.]
+	{
+	pl=Nie udało się odczytać pliku klawiszy.;
+	}
+
+[Could not save the key file.]
+	{
+	pl=Nie udało się zapisać pliku klawiszy.;
+	}
+
+[Only while a recording plays]
+	{
+	pl=Tylko podczas odtwarzania nagrania;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	pl=Gracze mieli różne pliki jednostek, a to nagranie nie podaje, które jednostki mieli wszyscy.;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	pl=To nagranie zrobiono w nowszej wersji Open Annihilation.;
+	}

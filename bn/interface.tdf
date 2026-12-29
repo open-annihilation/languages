@@ -22767,3 +22767,33 @@
 	{
 	bn=তোমার উত্তর:;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	bn=একটা .oademo, .tkd বা .tad ফাইল এই কপিতে খোলে।;
+	}
+
+[Could not read the key file.]
+	{
+	bn=কী ফাইল পড়া যায়নি।;
+	}
+
+[Could not save the key file.]
+	{
+	bn=কী ফাইল সেভ করা যায়নি।;
+	}
+
+[Only while a recording plays]
+	{
+	bn=শুধু রেকর্ডিং চলার সময়;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	bn=খেলোয়াড়দের ইউনিট ফাইল আলাদা ছিল, আর কোন ইউনিটগুলো সবার ছিল, তা এই রেকর্ডিংয়ে লেখা নেই।;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	bn=এই রেকর্ডিং Open Annihilation-এর আরও নতুন সংস্করণে বানানো।;
+	}

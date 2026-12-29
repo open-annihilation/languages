@@ -22770,3 +22770,33 @@
 	{
 	pt-PT=As suas partidas em rede, gravadas para as poder ver novamente.;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	pt-PT=Um ficheiro .oademo, .tkd ou .tad abre nesta cópia.;
+	}
+
+[Could not read the key file.]
+	{
+	pt-PT=Não foi possível ler o ficheiro de teclas.;
+	}
+
+[Could not save the key file.]
+	{
+	pt-PT=Não foi possível guardar o ficheiro de teclas.;
+	}
+
+[Only while a recording plays]
+	{
+	pt-PT=Só durante a reprodução de uma gravação;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	pt-PT=Os jogadores tinham ficheiros de unidades diferentes, e esta gravação não diz que unidades todos tinham.;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	pt-PT=A gravação foi feita por uma versão mais recente do Open Annihilation.;
+	}

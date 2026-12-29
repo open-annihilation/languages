@@ -22751,3 +22751,33 @@
 	{
 	tr=Yanıtın:;
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	tr=Bir .oademo, .tkd veya .tad dosyası bu kopyada açılır.;
+	}
+
+[Could not read the key file.]
+	{
+	tr=Tuş dosyası okunamadı.;
+	}
+
+[Could not save the key file.]
+	{
+	tr=Tuş dosyası kaydedilemedi.;
+	}
+
+[Only while a recording plays]
+	{
+	tr=Yalnızca bir kayıt oynatılırken;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	tr=Oyuncuların birim dosyaları farklıydı ve bu kayıt hangi birimlerin herkeste olduğunu belirtmiyor.;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	tr=Bu kayıt Open Annihilation'ın daha yeni bir sürümüyle yapıldı.;
+	}

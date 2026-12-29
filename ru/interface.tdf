@@ -22747,3 +22747,33 @@
 	{
 	ru=Скопировано: {size};
 	}
+
+[A .oademo, a .tkd or a .tad file opens in this copy.]
+	{
+	ru=Файл .oademo, .tkd или .tad открывается в этой копии игры.;
+	}
+
+[Could not read the key file.]
+	{
+	ru=Не удалось прочитать файл клавиш.;
+	}
+
+[Could not save the key file.]
+	{
+	ru=Не удалось сохранить файл клавиш.;
+	}
+
+[Only while a recording plays]
+	{
+	ru=Только во время воспроизведения записи;
+	}
+
+[The players had different unit files, and this recording does not say which units they all had.]
+	{
+	ru=У игроков были разные файлы юнитов, а в этой записи не указано, какие юниты были у всех.;
+	}
+
+[The recording was made by a newer version of Open Annihilation.]
+	{
+	ru=Запись сделана в более новой версии Open Annihilation.;
+	}
