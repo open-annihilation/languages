@@ -44,8 +44,8 @@
     [CORMOVEORD] { text=НА МЕСТЕ|МАНЁВР|СВОБОДНО|РЕЖИМ ДВИЖЕНИЯ; area=3,2,95,16; align=left; }
     [ARMONOFF] { text=ВЫКЛЮЧЕНО|ВКЛЮЧЕНО|ПИТАНИЕ; area=3,2,95,16; align=left; }
     [CORONOFF] { text=ВЫКЛЮЧЕНО|ВКЛЮЧЕНО|ПИТАНИЕ; area=3,2,95,16; align=left; }
-    [ARMCLOAK] { text=ВИДИМЫЙ|ЗАМАСКИРОВАН|МАСКИРОВКА; area=3,2,95,16; align=left; }
-    [CORCLOAK] { text=ВИДИМЫЙ|ЗАМАСКИРОВАН|МАСКИРОВКА; area=3,2,95,16; align=left; }
+    [ARMCLOAK] { text=ВИДИМЫЙ|ЗАМАСКИРОВАН|МАСКИРОВКА; area=3,2,70,16; align=left; }
+    [CORCLOAK] { text=ВИДИМЫЙ|ЗАМАСКИРОВАН|МАСКИРОВКА; area=3,2,70,16; align=left; }
     [ARMACTIVATE] { text=АКТИВИРОВАТЬ|ДЕАКТИВИРОВАТЬ; area=3,2,95,16; align=left; }
     [CORACTIVATE] { text=АКТИВИРОВАТЬ|ДЕАКТИВИРОВАТЬ; area=3,2,95,16; align=left; }
 }

@@ -44,8 +44,8 @@
     [CORMOVEORD] { text=YERİNDE KAL|MANEVRA|DOLAN|HAREKET EMRİ; area=3,2,95,16; align=left; }
     [ARMONOFF] { text=KAPALI|AÇIK|AÇ/KAPA; area=3,2,95,16; align=left; }
     [CORONOFF] { text=KAPALI|AÇIK|AÇ/KAPA; area=3,2,95,16; align=left; }
-    [ARMCLOAK] { text=GÖRÜNÜR|GİZLİ|GİZLENME; area=3,2,95,16; align=left; }
-    [CORCLOAK] { text=GÖRÜNÜR|GİZLİ|GİZLENME; area=3,2,95,16; align=left; }
+    [ARMCLOAK] { text=GÖRÜNÜR|GİZLİ|GİZLENME; area=3,2,74,16; align=left; }
+    [CORCLOAK] { text=GÖRÜNÜR|GİZLİ|GİZLENME; area=3,2,74,16; align=left; }
     [ARMACTIVATE] { text=ETKİNLEŞTİR|DURDUR; area=3,2,95,16; align=left; }
     [CORACTIVATE] { text=ETKİNLEŞTİR|DURDUR; area=3,2,95,16; align=left; }
 }

@@ -22777,3 +22777,45 @@
 	{
 	ru=Запись сделана в более новой версии Open Annihilation.;
 	}
+
+// Factories that repeat and pause, and a battle room whose players run different mods.
+
+[*** {player} plays {mod}, but the host, {host}, plays {hostmod}. Choose the same mod on both machines.]
+	{
+	ru=*** У игрока {player} — {mod}, а у хоста {host} — {hostmod}. Выберите один и тот же мод на обоих компьютерах.;
+	}
+
+[Total Annihilation without a mod]
+	{
+	ru=Total Annihilation без мода;
+	}
+
+[Factory Repeat]
+	{
+	ru=Повтор производства;
+	}
+
+[Factory repeat]
+	{
+	ru=Повтор производства;
+	}
+
+[Factory pause]
+	{
+	ru=Пауза завода;
+	}
+
+[Repeats the units a factory builds]
+	{
+	ru=Повторяет юниты, которые строит завод;
+	}
+
+[Holds a factory's production]
+	{
+	ru=Приостанавливает производство завода;
+	}
+
+[REPEAT]
+	{
+	ru=ПОВТОР;
+	}

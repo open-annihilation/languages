@@ -22804,3 +22804,45 @@
 	{
 	zh-Hans=此录像由更新版本的Open Annihilation制作。;
 	}
+
+// Factories that repeat and pause, and a battle room whose players run different mods.
+
+[*** {player} plays {mod}, but the host, {host}, plays {hostmod}. Choose the same mod on both machines.]
+	{
+	zh-Hans=*** {player}使用的是{mod}，而房主{host}使用的是{hostmod}。请在两台电脑上选择相同的模组。;
+	}
+
+[Total Annihilation without a mod]
+	{
+	zh-Hans=无模组的Total Annihilation;
+	}
+
+[Factory Repeat]
+	{
+	zh-Hans=工厂循环生产;
+	}
+
+[Factory repeat]
+	{
+	zh-Hans=工厂循环生产;
+	}
+
+[Factory pause]
+	{
+	zh-Hans=工厂暂停;
+	}
+
+[Repeats the units a factory builds]
+	{
+	zh-Hans=循环生产工厂建造的单位。;
+	}
+
+[Holds a factory's production]
+	{
+	zh-Hans=暂停工厂的生产。;
+	}
+
+[REPEAT]
+	{
+	zh-Hans=循环;
+	}

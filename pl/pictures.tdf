@@ -44,8 +44,8 @@
     [CORMOVEORD] { text=NA POZYCJI|MANEWR|LUŹNY RUCH|ROZKAZY RUCHU; area=3,2,95,16; align=left; }
     [ARMONOFF] { text=WYŁĄCZONE|WŁĄCZONE|ZASILANIE; area=3,2,95,16; align=left; }
     [CORONOFF] { text=WYŁĄCZONE|WŁĄCZONE|ZASILANIE; area=3,2,95,16; align=left; }
-    [ARMCLOAK] { text=WIDOCZNY|ZAMASKOWANY|MASKOWANIE; area=3,2,95,16; align=left; }
-    [CORCLOAK] { text=WIDOCZNY|ZAMASKOWANY|MASKOWANIE; area=3,2,95,16; align=left; }
+    [ARMCLOAK] { text=WIDOCZNY|ZAMASKOWANY|MASKOWANIE; area=3,2,74,16; align=left; }
+    [CORCLOAK] { text=WIDOCZNY|ZAMASKOWANY|MASKOWANIE; area=3,2,74,16; align=left; }
     [ARMACTIVATE] { text=AKTYWUJ|DEZAKTYWUJ; area=3,2,95,16; align=left; }
     [CORACTIVATE] { text=AKTYWUJ|DEZAKTYWUJ; area=3,2,95,16; align=left; }
 }

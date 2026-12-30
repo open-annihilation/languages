@@ -22779,3 +22779,45 @@
 	{
 	ko=이 녹화는 더 새로운 버전의 Open Annihilation으로 만들어졌습니다.;
 	}
+
+// Factories that repeat and pause, and a battle room whose players run different mods.
+
+[*** {player} plays {mod}, but the host, {host}, plays {hostmod}. Choose the same mod on both machines.]
+	{
+	ko=*** {player} 님은 {mod}, 호스트 {host} 님은 {hostmod}(으)로 플레이합니다. 두 컴퓨터에서 같은 모드를 선택하세요.;
+	}
+
+[Total Annihilation without a mod]
+	{
+	ko=모드 없는 Total Annihilation;
+	}
+
+[Factory Repeat]
+	{
+	ko=공장 반복 생산;
+	}
+
+[Factory repeat]
+	{
+	ko=공장 반복 생산;
+	}
+
+[Factory pause]
+	{
+	ko=공장 일시 정지;
+	}
+
+[Repeats the units a factory builds]
+	{
+	ko=공장이 생산하는 유닛을 반복해서 생산합니다.;
+	}
+
+[Holds a factory's production]
+	{
+	ko=공장의 생산을 일시 정지합니다.;
+	}
+
+[REPEAT]
+	{
+	ko=반복;
+	}

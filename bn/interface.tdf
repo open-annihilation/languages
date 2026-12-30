@@ -22797,3 +22797,45 @@
 	{
 	bn=এই রেকর্ডিং Open Annihilation-এর আরও নতুন সংস্করণে বানানো।;
 	}
+
+// Factories that repeat and pause, and a battle room whose players run different mods.
+
+[*** {player} plays {mod}, but the host, {host}, plays {hostmod}. Choose the same mod on both machines.]
+	{
+	bn=*** {player} খেলছে {mod}, কিন্তু হোস্ট {host} খেলছে {hostmod}। দুই কম্পিউটারেই একই মোড বাছো।;
+	}
+
+[Total Annihilation without a mod]
+	{
+	bn=মোড ছাড়া Total Annihilation;
+	}
+
+[Factory Repeat]
+	{
+	bn=কারখানার পুনরাবৃত্তি;
+	}
+
+[Factory repeat]
+	{
+	bn=কারখানার পুনরাবৃত্তি;
+	}
+
+[Factory pause]
+	{
+	bn=কারখানার বিরতি;
+	}
+
+[Repeats the units a factory builds]
+	{
+	bn=কারখানা যে ইউনিট বানায়, সেগুলো আবার বানায়;
+	}
+
+[Holds a factory's production]
+	{
+	bn=কারখানার উৎপাদন থামিয়ে রাখে;
+	}
+
+[REPEAT]
+	{
+	bn=আবার;
+	}

@@ -22781,3 +22781,45 @@
 	{
 	tr=Bu kayıt Open Annihilation'ın daha yeni bir sürümüyle yapıldı.;
 	}
+
+// Factories that repeat and pause, and a battle room whose players run different mods.
+
+[*** {player} plays {mod}, but the host, {host}, plays {hostmod}. Choose the same mod on both machines.]
+	{
+	tr=*** {player} {mod} oynuyor, ama kurucu {host} {hostmod} oynuyor. İki bilgisayarda da aynı modu seçin.;
+	}
+
+[Total Annihilation without a mod]
+	{
+	tr=Modsuz Total Annihilation;
+	}
+
+[Factory Repeat]
+	{
+	tr=Fabrika tekrarı;
+	}
+
+[Factory repeat]
+	{
+	tr=Fabrika tekrarı;
+	}
+
+[Factory pause]
+	{
+	tr=Fabrika duraklatma;
+	}
+
+[Repeats the units a factory builds]
+	{
+	tr=Fabrikanın ürettiği birimleri tekrarlar;
+	}
+
+[Holds a factory's production]
+	{
+	tr=Fabrikanın üretimini duraklatır;
+	}
+
+[REPEAT]
+	{
+	tr=TEKRAR;
+	}

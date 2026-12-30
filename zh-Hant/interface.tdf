@@ -22779,3 +22779,45 @@
 	{
 	zh-Hant=此錄影由更新版本的Open Annihilation製作。;
 	}
+
+// Factories that repeat and pause, and a battle room whose players run different mods.
+
+[*** {player} plays {mod}, but the host, {host}, plays {hostmod}. Choose the same mod on both machines.]
+	{
+	zh-Hant=*** {player}使用的是{mod}，而房主{host}使用的是{hostmod}。請在兩台電腦上選擇相同的模組。;
+	}
+
+[Total Annihilation without a mod]
+	{
+	zh-Hant=無模組的Total Annihilation;
+	}
+
+[Factory Repeat]
+	{
+	zh-Hant=工廠循環生產;
+	}
+
+[Factory repeat]
+	{
+	zh-Hant=工廠循環生產;
+	}
+
+[Factory pause]
+	{
+	zh-Hant=工廠暫停;
+	}
+
+[Repeats the units a factory builds]
+	{
+	zh-Hant=循環生產工廠建造的單位。;
+	}
+
+[Holds a factory's production]
+	{
+	zh-Hant=暫停工廠的生產。;
+	}
+
+[REPEAT]
+	{
+	zh-Hant=循環;
+	}

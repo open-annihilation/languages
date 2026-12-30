@@ -44,8 +44,8 @@
     [CORMOVEORD] { text=НА ПОЗИЦІЇ|МАНЕВР|ВІЛЬНИЙ РУХ|НАКАЗИ РУХУ; area=3,2,95,16; align=left; }
     [ARMONOFF] { text=ВИМКНЕНО|УВІМКНЕНО|ЖИВЛЕННЯ; area=3,2,95,16; align=left; }
     [CORONOFF] { text=ВИМКНЕНО|УВІМКНЕНО|ЖИВЛЕННЯ; area=3,2,95,16; align=left; }
-    [ARMCLOAK] { text=ВИДИМИЙ|ЗАМАСКОВАНИЙ|МАСКУВАННЯ; area=3,2,95,16; align=left; }
-    [CORCLOAK] { text=ВИДИМИЙ|ЗАМАСКОВАНИЙ|МАСКУВАННЯ; area=3,2,95,16; align=left; }
+    [ARMCLOAK] { text=ВИДИМИЙ|ЗАМАСКОВАНИЙ|МАСКУВАННЯ; area=3,2,74,16; align=left; }
+    [CORCLOAK] { text=ВИДИМИЙ|ЗАМАСКОВАНИЙ|МАСКУВАННЯ; area=3,2,74,16; align=left; }
     [ARMACTIVATE] { text=АКТИВУВАТИ|ДЕАКТИВУВАТИ; area=3,2,95,16; align=left; }
     [CORACTIVATE] { text=АКТИВУВАТИ|ДЕАКТИВУВАТИ; area=3,2,95,16; align=left; }
 }
