@@ -546,3 +546,38 @@ nominal status words; units and buildings are plain nouns.
 
 - **The list of keys** (Ctrl+/ in a battle) leaves out a number that ends
   a name: 부대 지정 1, 부대 선택 1, 부대 추가 1, 북마크 설정 1, 북마크 이동 1.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: 치료
+  - Clear away: 정리
+  - Gate: 성문
+  - First weapon: 첫 번째 무기
+  - Second weapon: 두 번째 무기
+- Kingdoms' screens:
+  - Scorecard: 점수판
+  - Briefing: 브리핑
+  - Unit card: 유닛 카드
+  - Full map: 전체 맵
+  - Diplomacy: 외교
+- Groups in formation:
+  - Assign formation 1: 대형 지정 1
+- Brain Lab's words on a unit:
+  - monarch: 군주
+  - god: 신
+  - dragon: 용
+  - Armour: 방어력
+  - Veteran level: 베테랑 레벨
+  - Mind-controlled: 정신 지배
+  - paralysed: 마비됨
+  - turned to stone: 석화됨
+  - frozen: 얼어붙음
+- Rules of a mod:
+  - Pathfinding: 경로 탐색
+  - Transports: 수송 유닛
+  - Unit Scripts: 유닛 스크립트
+  - Reload Bars: 재장전 막대
+  - TADR Pathing: TADR 경로 탐색
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

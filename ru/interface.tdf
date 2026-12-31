@@ -179,11 +179,6 @@
 	ru=Используется «Полный»: изображение рисует видеокарта.;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	ru=Только на этот запуск. Настройка сохранена.;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	ru=Не используется: драйвер задан в переменной окружения.;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	ru=Сглаживание при любом масштабе. Выборок на пиксель: 16x16.;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	ru=Равномерно масштабирует меню и интерфейс.;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	ru=Равномерно масштабирует интерфейс и приближенное изображение.;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	ru=Масштабирует равномерно и сглаживает отдалённое изображение.;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	ru=Сглаживает отдалённое изображение.;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	ru=Размер экрана;
-	}
-
-[Enable Developer Mode]
-	{
-	ru=Включить режим разработчика;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	ru=Свой;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	ru=Пока включено, действуют ваши изменения в доработках профиля.;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	ru={order}: наготове;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	ru=Юникод в сетевом чате;
-	}
-
 [Set by the language]
 	{
 	ru=Задано языком;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	ru=Включено: {on} из {total};
-	}
-[Show Active Only ({active}/{total})]
-	{
-	ru=Активные ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	ru={tag} ({count});
-	}
-
-[TAGS]
-	{
-	ru=ТЕГИ;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	ru=Обновить всё;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	ru={name} {version} · ревизия {from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	ru={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	ru={label}: {value};
-	}
-
-[{from} → {to}]
-	{
-	ru={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	ru=сообщество;
 	}
 
-[kB]
-	{
-	ru=КБ;
-	}
-
 [MB]
 	{
 	ru=МБ;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	ru=. Выберите его ещё раз, чтобы повторить попытку.;
-	}
-
-[More languages are in the Library.]
-	{
-	ru=Другие языки — в Библиотеке.;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	ru=Случайное число, позволяющее {name} останавливать автоматизированные скачивания. Если его отключить, Библиотеку можно просматривать, но скачивание будет отключено. Установленный контент продолжит работать.;
-	}
-
-[Made at your first download]
-	{
-	ru=Создаётся при первом скачивании;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	ru=ЕЩЁ КАРТЫ…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5726,11 +5647,6 @@
 	ru=из;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	ru=Другие языки скачиваются с Core Prime. Первое скачивание создаёт случайный ID установки — о нём рассказывается на одном из следующих шагов.;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	ru=Скачивание отключено, поэтому языковые пакеты из сети недоступны.;
@@ -5751,34 +5667,14 @@
 	ru=ОНЛАЙН-ФУНКЦИИ;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	ru=Скачивание, обновления и число, которое есть только у вас;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	ru=Получайте языковые пакеты, моды и наборы карт с Core Prime.;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	ru=Списки новинок проверяются при запуске игры и при открытии Библиотеки.;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	ru=Случайный ID установки, свой для каждого реестра, отправляется только при скачивании из этого реестра.;
-	}
-
 [Your install ID]
 	{
 	ru=Ваш ID установки;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	ru=Случайное 128-битное число, которое создаётся при первом скачивании из реестра, а не при запуске игры. У каждого реестра, который его запрашивает, оно своё. Core Prime его запрашивает. Оно отправляется только вместе с запросом на скачивание из этого реестра. Если его отключить, оно забывается, и скачивание из этого реестра прекращается. Встроенные языки и файлы, которые вы открываете, продолжают работать.;
 	}
 
 [Turn on online features]
@@ -5789,16 +5685,6 @@
 [Not now]
 	{
 	ru=Не сейчас;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	ru=«Проверять обновления» остаётся в положении «Автоматически», а ID установки Core Prime остаётся включённым.;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	ru=«Проверять обновления» установлено в «Никогда», а ID установки Core Prime отключён.;
 	}
 
 [THE MAIN MENU]
@@ -5819,11 +5705,6 @@
 [Settings]
 	{
 	ru=Настройки;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	ru=Получайте, обновляйте и переключайте моды, наборы карт и языки. Число показывает все добавленные вами пакеты: моды, наборы карт, языковые пакеты и дополнения.;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5886,11 +5767,6 @@
 	ru=Ещё раз пройти шаги: язык, онлайн-функции и кнопки OA.;
 	}
 
-[File Type Registration]
-	{
-	ru=Регистрация типов файлов;
-	}
-
 [File types]
 	{
 	ru=Типы файлов;
@@ -5939,11 +5815,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	ru=Эта система читает HTTPS-реестры по HTTP.;
-	}
-
-[Registries are in the Library.]
-	{
-	ru=Реестры теперь в Библиотеке.;
 	}
 
 [MOD]
@@ -6064,16 +5935,6 @@
 [Refreshing]
 	{
 	ru=Обновление списка;
-	}
-
-[refreshed {age}]
-	{
-	ru=обновлено {age};
-	}
-
-[never refreshed]
-	{
-	ru=ещё не обновлялся;
 	}
 
 [Signing key]
@@ -6307,16 +6168,6 @@
 [Campaign]
 	{
 	ru=Кампания;
-	}
-
-[Cavedog tilesets]
-	{
-	ru=Наборы тайлов Cavedog;
-	}
-
-[Cavedog units]
-	{
-	ru=Юниты Cavedog;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6684,11 +6535,6 @@
 	ru=Его oaexp.yaml больше 256 КиБ.;
 	}
 
-[Locate another…]
-	{
-	ru=Указать другое место…;
-	}
-
 [Lutris]
 	{
 	ru=Lutris;
@@ -6702,11 +6548,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	ru=Роли наоборот: левый трекпад управляет указателем, правый двигает карту, триггеры и задние кнопки меняются местами.;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	ru=Современные шрифты для текста в игре, с поддержкой разных языков.;
 	}
 
 [NOW]
@@ -6812,11 +6653,6 @@
 [PLACES]
 	{
 	ru=МЕСТА;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	ru=Дальше значения «Порог масштаба» каждый юнит становится точкой цвета владельца, с рамкой, если выделен.;
 	}
 
 [Pause]
@@ -7084,11 +6920,6 @@
 	ru=Этому сохранению нужен другой контент;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	ru=В папку Документы › Open Annihilation › Games and Expansions;
-	}
-
 [Total Annihilation demo]
 	{
 	ru=Демоверсия Total Annihilation;
@@ -7257,11 +7088,6 @@
 [Y]
 	{
 	ru=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	ru=осталось около {seconds} с;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	ru=Поиск мутаторов;
 	}
 
-[Search mutators, authors, tags]
-	{
-	ru=Поиск мутаторов, авторов, тегов;
-	}
-
 [No mutator matches these filters]
 	{
 	ru=Ни один мутатор не подходит под эти фильтры;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	ru={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	ru=Не установлено · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	ru=Проверка с модом {mod}…;
-	}
-
-[Not checked with No Mod]
-	{
-	ru=Не проверено без модов;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	ru=Меню строительства;
-	}
-
-[Units and weapons]
-	{
-	ru=Юниты и оружие;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	ru=Туман войны;
-	}
-
 [Classic]
 	{
 	ru=Классический;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	ru=Встроенный компьютерный игрок;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	ru=Собственный компьютерный игрок Open Annihilation. Играет так же, как компьютер Total Annihilation.;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	ru=Разрешает углы за пределами диапазона, идеального для графики TA.;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11302,11 +11093,6 @@
 	ru=Редактор клавиш…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	ru=Серые клавиши свободны во время игры. Выберите клавишу, чтобы увидеть, что она делает в каждой позиции.;
-	}
-
 [No unsaved edits]
 	{
 	ru=Нет несохранённых правок;
@@ -11471,11 +11257,6 @@
 [Latch Chips]
 	{
 	ru=Чипы закрепления;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	ru=Очередь и полоса статуса закрепляются: нажатие включает, нажатие выключает. Плашка показывает, что каждая включена.;
 	}
 
 [hold to confirm]
@@ -11680,11 +11461,6 @@
 [Accessibility]
 	{
 	ru=Доступность;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	ru=Как скоро повторяется удерживаемая клавиша камеры, скорости или страницы и как быстро.;
 	}
 
 [Key repeat delay]
@@ -12211,11 +11987,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	ru=Эта запись сделана с 256 типами оружия и пятью сторонами. У мода, в который вы играете, их больше.;
-	}
-
-[Weapon types]
-	{
-	ru=Типы оружия;
 	}
 
 // Updates.
@@ -13709,11 +13480,6 @@
 	ru=Ещё;
 	}
 
-[More in the Library…]
-	{
-	ru=Ещё в Библиотеке…;
-	}
-
 [More options]
 	{
 	ru=Ещё параметры;
@@ -13854,11 +13620,6 @@
 	ru=OA не проверяет;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	ru=Экраны OA шрифтом Barlow, чётким современным начертанием.;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	ru=Экраны OA собственными растровыми шрифтами игры.;
@@ -13907,11 +13668,6 @@
 [Only with {mod}]
 	{
 	ru=Только с модом {mod};
-	}
-
-[Open Annihilation's screens]
-	{
-	ru=Экраны Open Annihilation;
 	}
 
 [Open mod folder]
@@ -14087,11 +13843,6 @@
 [Recovery could not finish.]
 	{
 	ru=Восстановление не завершено.;
-	}
-
-[Registries in the Library…]
-	{
-	ru=Реестры в Библиотеке…;
 	}
 
 [Regular]
@@ -14282,11 +14033,6 @@
 [Set]
 	{
 	ru=Задать;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	ru=Задано модом. У всех игроков партии одно и то же.;
 	}
 
 [Set them aside]
@@ -14537,16 +14283,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	ru=Буква {key}, где бы она ни была на клавиатуре;
-	}
-
-[The mod's data]
-	{
-	ru=Данные мода;
-	}
-
-[The mod's hacks]
-	{
-	ru=Доработки мода;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15446,11 +15182,6 @@
 	ru=Перемещать оверлеи;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	ru=Оверлей клавиш, строка чата и чипы закрепления стоят там, куда вы их ставите.;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	ru=«Выкл.»: они стоят там, куда их ставит игра.;
@@ -15596,11 +15327,6 @@
 [WORLD]
 	{
 	ru=МИР;
-	}
-
-[World: {tag} ({count})]
-	{
-	ru=Мир: {tag} ({count});
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -17353,11 +17079,6 @@
 	ru=Озвучивать бегущую строку;
 	}
 
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	ru=Бегущая строка повторяется, поэтому без этого параметра она не озвучивается.;
-	}
-
 [Always show focus]
 	{
 	ru=Всегда показывать фокус;
@@ -18926,26 +18647,11 @@
 	ru=Улучшенный режим;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	ru=Играет в улучшенном режиме, ревизия {revision}, в схватках, кампаниях и лобби, которые вы ведёте. Со следующей игры.;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	ru=Лёгкие дальние юниты;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	ru=В играх с улучшенным режимом рисует дальние юниты более простыми подвижными корпусами на видеокарте. Это меняет их вид.;
-	}
-
-[Far units keep the full picture.]
-	{
-	ru=Дальние юниты остаются в полном виде.;
 	}
 
 [Unit size]
@@ -19073,11 +18779,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	ru=ГРАФИЧЕСКИЙ РЕЖИМ;
-	}
-
 [Renderer]
 	{
 	ru=Рендерер;
@@ -19091,11 +18792,6 @@
 [Hardware 2D]
 	{
 	ru=Аппар. 2D;
-	}
-
-[Legacy 3D]
-	{
-	ru=Старый 3D;
 	}
 
 [Full 3D]
@@ -19158,11 +18854,6 @@
 	ru=Нужна 3D-камера;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	ru=Нужен старый 3D или полный 3D;
-	}
-
 [UNITS]
 	{
 	ru=ЮНИТЫ;
@@ -19183,11 +18874,6 @@
 [Software: the processor draws every frame.]
 	{
 	ru=«Программный»: процессор рисует каждый кадр.;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	ru=С «Аппаратным 2D» видеокарта масштабирует равномерно.;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19218,11 +18904,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	ru=«Аппаратный 2D» вступит в силу со следующей игры.;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	ru=«Старый 3D» вступит в силу со следующей игры.;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19263,26 +18944,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	ru=«Аппаратный 2D» с другим драйвером: один дал сбой.;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	ru=Используется «Аппаратный 2D». Здесь нет сглаживания при отдалении.;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	ru=Здесь изображение рисуется так же, как с «Программным».;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	ru=Используется «Старый 3D»: изображение рисует видеокарта.;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	ru=Используется «Старый 3D»: «Полный 3D» здесь не смог запуститься.;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19337,19 +18998,9 @@
 	ru=В 3D видеокарта рисует 16x16 выборок на пиксель — максимум для этого окна — и уменьшает их.;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	ru=Как всегда было в игре: 1/6 обычного размера с 3D-рендерером, иначе 1/2.;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	ru=Мягкие края, когда поле боя рисует видеокарта (3D).;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	ru=Более мягкие тени авиации, под каждым юнитом и деревом (3D).;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19362,11 +19013,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	ru=Видеокарта не смогла нарисовать поле боя, поэтому теперь игра работает с рендерером «Аппаратный 2D». Можно попробовать снова в настройках OA, в разделе «Графика».;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	ru=«Полный 3D» не смог запуститься на этой видеокарте, поэтому теперь игра работает с рендерером «Старый 3D». Можно попробовать снова в настройках OA, в разделе «Графика».;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -21710,11 +21356,6 @@
 	ru=выделить все юниты этого типа;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	ru={name} — без {chord} в собственной таблице клавиш игры.;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	ru={name}: подходит только кнопка мыши.;
@@ -22818,4 +22459,531 @@
 [REPEAT]
 	{
 	ru=ПОВТОР;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	ru=Лечение;
+	}
+
+[Arms Heal]
+	{
+	ru=Выбрать: Лечение;
+	}
+
+[Clear away]
+	{
+	ru=Расчистка;
+	}
+
+[Arms Clear away]
+	{
+	ru=Выбрать: Расчистка;
+	}
+
+[Gate]
+	{
+	ru=Ворота;
+	}
+
+[Opens or closes the selected gates]
+	{
+	ru=Открывает или закрывает выделенные ворота;
+	}
+
+[First weapon]
+	{
+	ru=1-е оружие;
+	}
+
+[Readies the first weapon]
+	{
+	ru=Готовит первое оружие;
+	}
+
+[Second weapon]
+	{
+	ru=2-е оружие;
+	}
+
+[Readies the second weapon]
+	{
+	ru=Готовит второе оружие;
+	}
+
+[Save game]
+	{
+	ru=Сохранить игру;
+	}
+
+[Opens Save Game]
+	{
+	ru=Открывает окно «Сохранить игру»;
+	}
+
+[Load game]
+	{
+	ru=Загрузить игру;
+	}
+
+[Opens Load Game]
+	{
+	ru=Открывает окно «Загрузить игру»;
+	}
+
+[Diplomacy]
+	{
+	ru=Дипломатия;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	ru=Открывает дипломатию в сетевом бою;
+	}
+
+[Scorecard]
+	{
+	ru=Табло счёта;
+	}
+
+[The players' scores on or off]
+	{
+	ru=Счёт игроков: вкл. или выкл.;
+	}
+
+[Briefing]
+	{
+	ru=Брифинг;
+	}
+
+[Opens the battle's briefing]
+	{
+	ru=Открывает брифинг боя;
+	}
+
+[Unit card]
+	{
+	ru=Карточка юнита;
+	}
+
+[What the game says of the selected unit]
+	{
+	ru=Что игра говорит о выделенном юните;
+	}
+
+[Full map]
+	{
+	ru=Вся карта;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	ru=Радар над всем полем боя: вкл. или выкл.;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	ru=+ гр. 10;
+	}
+
+[Adds group 10]
+	{
+	ru=Добавляет группу 10;
+	}
+
+[Assign group 10]
+	{
+	ru=Задать гр. 10;
+	}
+
+[Select group 10]
+	{
+	ru=Выделить группу 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	ru=Выделяет группу 10, повторно центрирует на ней;
+	}
+
+[Stores the selection as group 10]
+	{
+	ru=Сохраняет выделение как группу 10;
+	}
+
+[Assign formation 1]
+	{
+	ru=Строй 1;
+	}
+
+[Assign formation 2]
+	{
+	ru=Строй 2;
+	}
+
+[Assign formation 3]
+	{
+	ru=Строй 3;
+	}
+
+[Assign formation 4]
+	{
+	ru=Строй 4;
+	}
+
+[Assign formation 5]
+	{
+	ru=Строй 5;
+	}
+
+[Assign formation 6]
+	{
+	ru=Строй 6;
+	}
+
+[Assign formation 7]
+	{
+	ru=Строй 7;
+	}
+
+[Assign formation 8]
+	{
+	ru=Строй 8;
+	}
+
+[Assign formation 9]
+	{
+	ru=Строй 9;
+	}
+
+[Assign formation 10]
+	{
+	ru=Строй 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 1, которая движется строем;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 2, которая движется строем;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 3, которая движется строем;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 4, которая движется строем;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 5, которая движется строем;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 6, которая движется строем;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 7, которая движется строем;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 8, которая движется строем;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 9, которая движется строем;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	ru=Сохраняет выделение как группу 10, которая движется строем;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	ru=Бой в Лаборатории мозгов нельзя ни сохранить, ни загрузить. Чтобы вернуться к нужному моменту, используйте повтор в её панелях.;
+	}
+
+[monarch]
+	{
+	ru=монарх;
+	}
+
+[god]
+	{
+	ru=бог;
+	}
+
+[dragon]
+	{
+	ru=дракон;
+	}
+
+[Mana]
+	{
+	ru=Мана;
+	}
+
+[Veteran level]
+	{
+	ru=Уровень ветерана;
+	}
+
+[Experience]
+	{
+	ru=Опыт;
+	}
+
+[Armour]
+	{
+	ru=Броня;
+	}
+
+[Weapon chosen]
+	{
+	ru=Выбранное оружие;
+	}
+
+[paralysed]
+	{
+	ru=парализован;
+	}
+
+[turned to stone]
+	{
+	ru=обращён в камень;
+	}
+
+[frozen]
+	{
+	ru=заморожен;
+	}
+
+[cannot be turned to stone]
+	{
+	ru=нельзя обратить в камень;
+	}
+
+[cannot be frozen]
+	{
+	ru=нельзя заморозить;
+	}
+
+[Mind-controlled]
+	{
+	ru=Разум подчинён;
+	}
+
+[taken from seat {number}]
+	{
+	ru=взят у места {number};
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	ru=место {number}: команды {team} нет в этой игре (команд: {count});
+	}
+
+[The battle could not start: {reason}]
+	{
+	ru=Не удалось начать бой: {reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	ru=Установить кампанию {name} {version} (миссий: {n})?;
+	}
+
+[{count} mission]
+	{
+	ru={count} миссия;
+	}
+
+[{count} missions]
+	{
+	ru=Миссий: {count};
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	ru=В кампанию {campaign} играют с модом {needs}. Сначала выберите его в Библиотеке.;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	ru=Для кампании {campaign} нужно дополнение {needs}. Сначала включите его в Библиотеке.;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	ru=В кампанию {campaign} нельзя сыграть: {reason};
+	}
+
+[its files cannot be read]
+	{
+	ru=не удаётся прочитать её файлы;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	ru=У игрока {player} устарела программа записи, её нужно обновить;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	ru=У игрока {player} включены читы и устарела программа записи;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	ru=Очереди строительства союзников;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	ru=Компьютеры повторно занимают слоты;
+	}
+
+[Group Transport Orders]
+	{
+	ru=Групповые приказы транспортам;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	ru=Охрана забывает погибших нападавших;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	ru=Охрана соблюдает постоянные приказы;
+	}
+
+[Hardened Unit Scripts]
+	{
+	ru=Защищённые скрипты юнитов;
+	}
+
+[Level Unloading]
+	{
+	ru=Ровная выгрузка;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	ru=Гружёные транспорты зависают по приказу «Стоп»;
+	}
+
+[Outdated Recorder Notice]
+	{
+	ru=Уведомление об устаревшей программе записи;
+	}
+
+[Pathfinding]
+	{
+	ru=Поиск пути;
+	}
+
+[Projected Transport Capacity]
+	{
+	ru=Прогноз вместимости транспорта;
+	}
+
+[Reload Bars]
+	{
+	ru=Полосы перезарядки;
+	}
+
+[Remote Health Display]
+	{
+	ru=Показ здоровья удалённых юнитов;
+	}
+
+[Remote Transport Animation]
+	{
+	ru=Анимация удалённых транспортов;
+	}
+
+[Replay Starting Teams]
+	{
+	ru=Начальные команды в повторах;
+	}
+
+[Script Variables Start at Zero]
+	{
+	ru=Переменные скриптов начинаются с нуля;
+	}
+
+[Share Thresholds in Percent]
+	{
+	ru=Пороги передачи в процентах;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	ru=Переданные юниты сохраняют настройки;
+	}
+
+[Shots Pass Through Allies]
+	{
+	ru=Выстрелы проходят сквозь союзников;
+	}
+
+[Single Pickup Claim]
+	{
+	ru=Один транспорт на один груз;
+	}
+
+[TADR Pathing]
+	{
+	ru=Поиск пути TADR;
+	}
+
+[Take Keeps Current Health]
+	{
+	ru=Принятые юниты сохраняют текущее здоровье;
+	}
+
+[Transports]
+	{
+	ru=Транспорты;
+	}
+
+[Unit Identity Digest]
+	{
+	ru=Сверка юнитов;
+	}
+
+[Unit Scripts]
+	{
+	ru=Скрипты юнитов;
+	}
+
+[Version Reports]
+	{
+	ru=Отчёты о версиях;
 	}

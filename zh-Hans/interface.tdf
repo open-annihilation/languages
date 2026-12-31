@@ -179,11 +179,6 @@
 	zh-Hans=正在使用完整模式：由显卡绘制画面。;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	zh-Hans=仅限本次运行。设置保持不变。;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	zh-Hans=未启用：环境变量指定了驱动。;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	zh-Hans=各缩放级别均做平滑；每像素16x16个采样。;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	zh-Hans=均匀缩放菜单和界面。;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	zh-Hans=均匀缩放界面和放大后的视图。;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	zh-Hans=均匀缩放，并平滑缩小后的视图。;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	zh-Hans=平滑缩小后的视图。;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	zh-Hans=画面尺寸;
-	}
-
-[Enable Developer Mode]
-	{
-	zh-Hans=启用开发者模式;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	zh-Hans=自定义;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	zh-Hans=开启时，你对配置中修改项的更改生效。;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	zh-Hans={order}已启用;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	zh-Hans=启用Unicode多人聊天;
-	}
-
 [Set by the language]
 	{
 	zh-Hans=由语言设定;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	zh-Hans=已开启{on}/{total};
-	}
-[Show Active Only ({active}/{total})]
-	{
-	zh-Hans=仅显示已开启（{active}/{total}）;
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	zh-Hans={tag}（{count}）;
-	}
-
-[TAGS]
-	{
-	zh-Hans=标签;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	zh-Hans=全部更新;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	zh-Hans={name} {version} · 修订号{from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	zh-Hans={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	zh-Hans={label}：{value};
-	}
-
-[{from} → {to}]
-	{
-	zh-Hans={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	zh-Hans=社区;
 	}
 
-[kB]
-	{
-	zh-Hans=kB;
-	}
-
 [MB]
 	{
 	zh-Hans=MB;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	zh-Hans=。请再次选择以重试。;
-	}
-
-[More languages are in the Library.]
-	{
-	zh-Hans=资源库中有更多语言。;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	zh-Hans=一个随机数，让{name}能够阻止自动化下载。关闭后仍可浏览资源库，但无法下载。已安装的内容照常可用。;
-	}
-
-[Made at your first download]
-	{
-	zh-Hans=在你首次下载时生成;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	zh-Hans=更多地图……;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5728,11 +5649,6 @@
 	zh-Hans=/;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	zh-Hans=其他语言从Core Prime下载。首次下载会生成一个随机安装ID，后面的步骤会说明。;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	zh-Hans=下载已关闭，因此语言包保持离线。;
@@ -5753,34 +5669,14 @@
 	zh-Hans=在线功能;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	zh-Hans=下载、更新，以及一个只有你持有的数字;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	zh-Hans=从Core Prime获取语言包、模组和地图包。;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	zh-Hans=游戏启动时以及打开资源库时，会检查有哪些新内容。;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	zh-Hans=每个内容源各有一个随机安装ID，仅在从该内容源下载时才会发送。;
-	}
-
 [Your install ID]
 	{
 	zh-Hans=你的安装ID;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	zh-Hans=一个128位的随机数，在你首次从某个内容源下载时生成，而不是在游戏启动时。每个要求它的内容源各有一个。Core Prime会要求一个。只在向该内容源请求下载时发送。关闭后即忘记它，来自该内容源的下载也会停止。内置语言和你打开的文件仍可使用。;
 	}
 
 [Turn on online features]
@@ -5791,16 +5687,6 @@
 [Not now]
 	{
 	zh-Hans=暂不;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	zh-Hans=检查内容更新保持为自动，并且Core Prime的安装ID保持打开。;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	zh-Hans=检查内容更新已设为从不，并且Core Prime的安装ID已关闭。;
 	}
 
 [THE MAIN MENU]
@@ -5821,11 +5707,6 @@
 [Settings]
 	{
 	zh-Hans=设置;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	zh-Hans=获取、更新并切换模组、地图包和语言。数字统计你添加的每个内容包：模组、地图包、语言包和资料片。;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5888,11 +5769,6 @@
 	zh-Hans=再走一遍语言、在线功能和OA按钮。;
 	}
 
-[File Type Registration]
-	{
-	zh-Hans=文件类型关联;
-	}
-
 [File types]
 	{
 	zh-Hans=文件类型;
@@ -5941,11 +5817,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	zh-Hans=此系统通过HTTP读取HTTPS内容源。;
-	}
-
-[Registries are in the Library.]
-	{
-	zh-Hans=内容源在资源库中。;
 	}
 
 [MOD]
@@ -6066,16 +5937,6 @@
 [Refreshing]
 	{
 	zh-Hans=正在刷新;
-	}
-
-[refreshed {age}]
-	{
-	zh-Hans={age}刷新过;
-	}
-
-[never refreshed]
-	{
-	zh-Hans=从未刷新;
 	}
 
 [Signing key]
@@ -6309,16 +6170,6 @@
 [Campaign]
 	{
 	zh-Hans=战役;
-	}
-
-[Cavedog tilesets]
-	{
-	zh-Hans=Cavedog地形;
-	}
-
-[Cavedog units]
-	{
-	zh-Hans=Cavedog单位;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6686,11 +6537,6 @@
 	zh-Hans=其oaexp.yaml大于256 KiB。;
 	}
 
-[Locate another…]
-	{
-	zh-Hans=另找一个……;
-	}
-
 [Lutris]
 	{
 	zh-Hans=Lutris;
@@ -6704,11 +6550,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	zh-Hans=左右功能互换：左触控板控制指针，右触控板移动地图，扳机键和背键互换。;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	zh-Hans=游戏内文字使用现代字体，支持多语言文字。;
 	}
 
 [NOW]
@@ -6814,11 +6655,6 @@
 [PLACES]
 	{
 	zh-Hans=位置;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	zh-Hans=缩小超过设定值后，每个单位显示为所属玩家颜色的小点，选中时带边框。;
 	}
 
 [Pause]
@@ -7086,11 +6922,6 @@
 	zh-Hans=此存档需要其他内容;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	zh-Hans=到Documents › Open Annihilation › Games and Expansions;
-	}
-
 [Total Annihilation demo]
 	{
 	zh-Hans=Total Annihilation试玩版;
@@ -7259,11 +7090,6 @@
 [Y]
 	{
 	zh-Hans=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	zh-Hans=大约还剩{seconds}秒;
 	}
 
 [archive]
@@ -7640,11 +7466,6 @@
 	zh-Hans=搜索变异器;
 	}
 
-[Search mutators, authors, tags]
-	{
-	zh-Hans=搜索变异器、作者、标签;
-	}
-
 [No mutator matches these filters]
 	{
 	zh-Hans=没有符合这些筛选条件的变异器;
@@ -7658,11 +7479,6 @@
 [{version} · {author}]
 	{
 	zh-Hans={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	zh-Hans=未安装 · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7698,11 +7514,6 @@
 [Checking with {mod}…]
 	{
 	zh-Hans=正在用{mod}检查……;
-	}
-
-[Not checked with No Mod]
-	{
-	zh-Hans=尚未用无模组检查;
 	}
 
 [Not checked with {mod}]
@@ -7893,11 +7704,6 @@
 [Build menus]
 	{
 	zh-Hans=建造菜单;
-	}
-
-[Units and weapons]
-	{
-	zh-Hans=单位与武器;
 	}
 
 [Game tables]
@@ -8590,11 +8396,6 @@
 	zh-Hans=内置电脑玩家;
 	}
 
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	zh-Hans=Open Annihilation自带的电脑玩家。其打法与Total Annihilation相同。;
-	}
-
 [Made for {names}]
 	{
 	zh-Hans=专为{names}制作;
@@ -9034,11 +8835,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	zh-Hans=战争迷雾;
-	}
-
 [Classic]
 	{
 	zh-Hans=经典;
@@ -9062,11 +8858,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	zh-Hans=允许超出TA美术理想范围的角度。;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11304,11 +11095,6 @@
 	zh-Hans=编辑按键…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	zh-Hans=灰色按键在游戏中空闲。请选择一个按键，查看它在每个位置的作用。;
-	}
-
 [No unsaved edits]
 	{
 	zh-Hans=没有未保存的编辑;
@@ -11473,11 +11259,6 @@
 [Latch Chips]
 	{
 	zh-Hans=锁定标签;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	zh-Hans=排队和状态条会锁定：点按开启，再点按关闭。标记会显示每一项已开启。;
 	}
 
 [hold to confirm]
@@ -11682,11 +11463,6 @@
 [Accessibility]
 	{
 	zh-Hans=无障碍;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	zh-Hans=按住的视角键、速度键或翻页键多久开始重复，以及有多快。;
 	}
 
 [Key repeat delay]
@@ -12213,11 +11989,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	zh-Hans=此录像以256种武器类型和五个阵营制作。你正在玩的模组比这更多。;
-	}
-
-[Weapon types]
-	{
-	zh-Hans=武器类型;
 	}
 
 // Updates.
@@ -13711,11 +13482,6 @@
 	zh-Hans=更多;
 	}
 
-[More in the Library…]
-	{
-	zh-Hans=在资源库中查看更多……;
-	}
-
 [More options]
 	{
 	zh-Hans=更多选项;
@@ -13856,11 +13622,6 @@
 	zh-Hans=OA从不检查;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	zh-Hans=OA的界面使用Barlow，一种清晰的现代字体。;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	zh-Hans=OA的界面使用游戏自带的点阵字体。;
@@ -13909,11 +13670,6 @@
 [Only with {mod}]
 	{
 	zh-Hans=仅配合{mod};
-	}
-
-[Open Annihilation's screens]
-	{
-	zh-Hans=Open Annihilation的界面;
 	}
 
 [Open mod folder]
@@ -14089,11 +13845,6 @@
 [Recovery could not finish.]
 	{
 	zh-Hans=恢复未能完成。;
-	}
-
-[Registries in the Library…]
-	{
-	zh-Hans=内容源在资源库中……;
 	}
 
 [Regular]
@@ -14284,11 +14035,6 @@
 [Set]
 	{
 	zh-Hans=设定;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	zh-Hans=由模组设定。同一局中每位玩家都相同。;
 	}
 
 [Set them aside]
@@ -14539,16 +14285,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	zh-Hans=字母{key}，无论它在键盘上的哪个位置;
-	}
-
-[The mod's data]
-	{
-	zh-Hans=模组的数据;
-	}
-
-[The mod's hacks]
-	{
-	zh-Hans=模组的改动;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15448,11 +15184,6 @@
 	zh-Hans=移动叠加层;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	zh-Hans=按键叠加层、聊天行和锁定标签显示在你放置的位置。;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	zh-Hans=关闭后，它们显示在游戏放置的位置。;
@@ -15598,11 +15329,6 @@
 [WORLD]
 	{
 	zh-Hans=世界;
-	}
-
-[World: {tag} ({count})]
-	{
-	zh-Hans=世界：{tag}（{count}）;
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16085,11 +15811,6 @@
 [Speak the ticker]
 	{
 	zh-Hans=朗读滚动字幕;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	zh-Hans=滚动字幕会反复出现，因此在开启此项之前保持安静。;
 	}
 
 
@@ -18963,26 +18684,11 @@
 	zh-Hans=增强模式;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	zh-Hans=在遭遇战、战役和你主持的战斗房间中使用增强模式，修订号{revision}。从下一局开始生效。;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	zh-Hans=更轻的远处单位;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	zh-Hans=在增强模式的游戏中，显卡用更简单的活动模型绘制远处单位。外观会改变。;
-	}
-
-[Far units keep the full picture.]
-	{
-	zh-Hans=远处单位保持完整画面。;
 	}
 
 [Unit size]
@@ -19110,11 +18816,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	zh-Hans=图形模式;
-	}
-
 [Renderer]
 	{
 	zh-Hans=渲染器;
@@ -19128,11 +18829,6 @@
 [Hardware 2D]
 	{
 	zh-Hans=硬件2D;
-	}
-
-[Legacy 3D]
-	{
-	zh-Hans=旧版3D;
 	}
 
 [Full 3D]
@@ -19195,11 +18891,6 @@
 	zh-Hans=需要3D视角;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	zh-Hans=需要旧版3D或完整3D;
-	}
-
 [UNITS]
 	{
 	zh-Hans=单位;
@@ -19220,11 +18911,6 @@
 [Software: the processor draws every frame.]
 	{
 	zh-Hans=软件：由处理器绘制每一帧。;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	zh-Hans=硬件2D让显卡均匀缩放画面。;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19255,11 +18941,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	zh-Hans=硬件2D从下一局起生效。;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	zh-Hans=旧版3D从下一局起生效。;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19300,26 +18981,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	zh-Hans=正在使用硬件2D，已换用另一驱动：原驱动出错。;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	zh-Hans=正在使用硬件2D；此处缩小视图时不做平滑。;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	zh-Hans=此处画面的绘制与软件相同。;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	zh-Hans=正在使用旧版3D：由显卡绘制画面。;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	zh-Hans=正在使用旧版3D：完整3D无法在此启动。;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19374,19 +19035,9 @@
 	zh-Hans=3D下显卡每像素绘制16x16个采样，即此窗口允许的上限，再缩小。;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	zh-Hans=缩小到以往的上限：正常大小的1/6（使用3D渲染器时），否则为1/2。;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	zh-Hans=显卡绘制战场时（3D）边缘柔和过渡。;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	zh-Hans=更柔和的飞机阴影，铺在每个单位和每棵树下（3D）。;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19399,11 +19050,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	zh-Hans=显卡无法绘制战场，因此游戏现已改用“硬件2D”。你可以在OA设置的“图形”中再次尝试。;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	zh-Hans=完整3D无法在此显卡上启动，因此游戏现已改用“旧版3D”。你可以在OA设置的“图形”中再次尝试。;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22461,11 +22107,6 @@
 	zh-Hans=选择同类型的所有单位;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	zh-Hans=游戏自带按键表中的{name}会失去{chord}。;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	zh-Hans={name}只能使用鼠标按键。;
@@ -22845,4 +22486,531 @@
 [REPEAT]
 	{
 	zh-Hans=循环;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	zh-Hans=治疗;
+	}
+
+[Arms Heal]
+	{
+	zh-Hans=选择治疗;
+	}
+
+[Clear away]
+	{
+	zh-Hans=清理;
+	}
+
+[Arms Clear away]
+	{
+	zh-Hans=选择清理;
+	}
+
+[Gate]
+	{
+	zh-Hans=城门;
+	}
+
+[Opens or closes the selected gates]
+	{
+	zh-Hans=打开或关闭选中的城门;
+	}
+
+[First weapon]
+	{
+	zh-Hans=第一武器;
+	}
+
+[Readies the first weapon]
+	{
+	zh-Hans=准备第一武器;
+	}
+
+[Second weapon]
+	{
+	zh-Hans=第二武器;
+	}
+
+[Readies the second weapon]
+	{
+	zh-Hans=准备第二武器;
+	}
+
+[Save game]
+	{
+	zh-Hans=保存游戏;
+	}
+
+[Opens Save Game]
+	{
+	zh-Hans=打开保存游戏;
+	}
+
+[Load game]
+	{
+	zh-Hans=载入游戏;
+	}
+
+[Opens Load Game]
+	{
+	zh-Hans=打开载入游戏;
+	}
+
+[Diplomacy]
+	{
+	zh-Hans=外交;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	zh-Hans=在网络对战中打开外交;
+	}
+
+[Scorecard]
+	{
+	zh-Hans=记分板;
+	}
+
+[The players' scores on or off]
+	{
+	zh-Hans=玩家得分开或关;
+	}
+
+[Briefing]
+	{
+	zh-Hans=任务简报;
+	}
+
+[Opens the battle's briefing]
+	{
+	zh-Hans=打开战斗的任务简报;
+	}
+
+[Unit card]
+	{
+	zh-Hans=单位卡片;
+	}
+
+[What the game says of the selected unit]
+	{
+	zh-Hans=游戏对选中单位的说明;
+	}
+
+[Full map]
+	{
+	zh-Hans=完整地图;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	zh-Hans=覆盖整个战场的雷达开或关;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	zh-Hans=加入编队 10;
+	}
+
+[Adds group 10]
+	{
+	zh-Hans=把编队10加入选择。;
+	}
+
+[Assign group 10]
+	{
+	zh-Hans=指定编队 10;
+	}
+
+[Select group 10]
+	{
+	zh-Hans=选择编队 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	zh-Hans=选择编队10，再按一次则居中;
+	}
+
+[Stores the selection as group 10]
+	{
+	zh-Hans=把选择存为编队10;
+	}
+
+[Assign formation 1]
+	{
+	zh-Hans=指定队形 1;
+	}
+
+[Assign formation 2]
+	{
+	zh-Hans=指定队形 2;
+	}
+
+[Assign formation 3]
+	{
+	zh-Hans=指定队形 3;
+	}
+
+[Assign formation 4]
+	{
+	zh-Hans=指定队形 4;
+	}
+
+[Assign formation 5]
+	{
+	zh-Hans=指定队形 5;
+	}
+
+[Assign formation 6]
+	{
+	zh-Hans=指定队形 6;
+	}
+
+[Assign formation 7]
+	{
+	zh-Hans=指定队形 7;
+	}
+
+[Assign formation 8]
+	{
+	zh-Hans=指定队形 8;
+	}
+
+[Assign formation 9]
+	{
+	zh-Hans=指定队形 9;
+	}
+
+[Assign formation 10]
+	{
+	zh-Hans=指定队形 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	zh-Hans=把选择存为编队1，并以队形移动;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	zh-Hans=把选择存为编队2，并以队形移动;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	zh-Hans=把选择存为编队3，并以队形移动;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	zh-Hans=把选择存为编队4，并以队形移动;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	zh-Hans=把选择存为编队5，并以队形移动;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	zh-Hans=把选择存为编队6，并以队形移动;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	zh-Hans=把选择存为编队7，并以队形移动;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	zh-Hans=把选择存为编队8，并以队形移动;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	zh-Hans=把选择存为编队9，并以队形移动;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	zh-Hans=把选择存为编队10，并以队形移动;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	zh-Hans=大脑实验室的战斗无法保存或载入。要回到某一时刻，请使用其面板中的回放。;
+	}
+
+[monarch]
+	{
+	zh-Hans=君主;
+	}
+
+[god]
+	{
+	zh-Hans=神;
+	}
+
+[dragon]
+	{
+	zh-Hans=龙;
+	}
+
+[Mana]
+	{
+	zh-Hans=法力;
+	}
+
+[Veteran level]
+	{
+	zh-Hans=老兵等级;
+	}
+
+[Experience]
+	{
+	zh-Hans=经验;
+	}
+
+[Armour]
+	{
+	zh-Hans=护甲;
+	}
+
+[Weapon chosen]
+	{
+	zh-Hans=选用的武器;
+	}
+
+[paralysed]
+	{
+	zh-Hans=麻痹;
+	}
+
+[turned to stone]
+	{
+	zh-Hans=石化;
+	}
+
+[frozen]
+	{
+	zh-Hans=冰冻;
+	}
+
+[cannot be turned to stone]
+	{
+	zh-Hans=无法石化;
+	}
+
+[cannot be frozen]
+	{
+	zh-Hans=无法冰冻;
+	}
+
+[Mind-controlled]
+	{
+	zh-Hans=精神控制;
+	}
+
+[taken from seat {number}]
+	{
+	zh-Hans=夺自席位{number};
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	zh-Hans=席位{number}：队伍{team}不在本游戏的{count}支队伍之中;
+	}
+
+[The battle could not start: {reason}]
+	{
+	zh-Hans=战斗未能开始：{reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	zh-Hans=要安装战役{name} {version}（{n}个任务）吗？;
+	}
+
+[{count} mission]
+	{
+	zh-Hans={count}个任务;
+	}
+
+[{count} missions]
+	{
+	zh-Hans={count}个任务;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	zh-Hans={campaign}需使用模组{needs}游玩。请先在资源库中选择它。;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	zh-Hans={campaign}需要资料片{needs}。请先在资源库中开启它。;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	zh-Hans=无法游玩{campaign}：{reason};
+	}
+
+[its files cannot be read]
+	{
+	zh-Hans=无法读取其文件;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	zh-Hans={player}的录像程序过旧，需要更新;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	zh-Hans={player}开启了作弊，且录像程序过旧;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	zh-Hans=盟友建造队列;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	zh-Hans=电脑玩家重用单位槽位;
+	}
+
+[Group Transport Orders]
+	{
+	zh-Hans=运输单位编组命令;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	zh-Hans=护卫忘记已死的攻击者;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	zh-Hans=护卫遵守常设命令;
+	}
+
+[Hardened Unit Scripts]
+	{
+	zh-Hans=强化单位脚本;
+	}
+
+[Level Unloading]
+	{
+	zh-Hans=水平卸载;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	zh-Hans=载有单位的运输机停止时悬停;
+	}
+
+[Outdated Recorder Notice]
+	{
+	zh-Hans=录像程序过旧提示;
+	}
+
+[Pathfinding]
+	{
+	zh-Hans=寻路;
+	}
+
+[Projected Transport Capacity]
+	{
+	zh-Hans=预计运输容量;
+	}
+
+[Reload Bars]
+	{
+	zh-Hans=装填条;
+	}
+
+[Remote Health Display]
+	{
+	zh-Hans=远程单位生命值显示;
+	}
+
+[Remote Transport Animation]
+	{
+	zh-Hans=远程运输单位动画;
+	}
+
+[Replay Starting Teams]
+	{
+	zh-Hans=回放的初始队伍;
+	}
+
+[Script Variables Start at Zero]
+	{
+	zh-Hans=脚本变量从零开始;
+	}
+
+[Share Thresholds in Percent]
+	{
+	zh-Hans=以百分比设定共享阈值;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	zh-Hans=共享的单位保留设置;
+	}
+
+[Shots Pass Through Allies]
+	{
+	zh-Hans=射弹穿过盟友;
+	}
+
+[Single Pickup Claim]
+	{
+	zh-Hans=每次装载仅由一个运输单位执行;
+	}
+
+[TADR Pathing]
+	{
+	zh-Hans=TADR寻路;
+	}
+
+[Take Keeps Current Health]
+	{
+	zh-Hans=接管保留当前生命值;
+	}
+
+[Transports]
+	{
+	zh-Hans=运输单位;
+	}
+
+[Unit Identity Digest]
+	{
+	zh-Hans=单位核对;
+	}
+
+[Unit Scripts]
+	{
+	zh-Hans=单位脚本;
+	}
+
+[Version Reports]
+	{
+	zh-Hans=版本报告;
 	}

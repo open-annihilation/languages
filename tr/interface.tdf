@@ -179,11 +179,6 @@
 	tr=Tam kullanımda: görüntüyü ekran kartı çizer.;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	tr=Yalnızca bu çalıştırma için. Ayar korunur.;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	tr=Kullanılmıyor: ortam bir sürücü belirliyor.;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	tr=Her yakınlaştırmada yumuşatılır. Piksel başına 16x16 örnek.;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	tr=Menüleri ve arayüzü eşit ölçekler.;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	tr=Arayüzü ve yakınlaştırılmış görüntüyü eşit ölçekler.;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	tr=Eşit ölçekler ve uzaklaştırılmış görüntüyü yumuşatır.;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	tr=Uzaklaştırılmış görüntüyü yumuşatır.;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	tr=Ekran boyutu;
-	}
-
-[Enable Developer Mode]
-	{
-	tr=Geliştirici kipini aç;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	tr=Özel;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	tr=Açıkken profilin ince ayar değişiklikleri geçerli olur.;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	tr={order} hazır;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	tr=Unicode çok oyunculu sohbetini aç;
-	}
-
 [Set by the language]
 	{
 	tr=Dile göre ayarlı;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	tr={on} / {total} açık;
-	}
-[Show Active Only ({active}/{total})]
-	{
-	tr=Yalnız etkinler ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	tr={tag} ({count});
-	}
-
-[TAGS]
-	{
-	tr=ETİKETLER;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	tr=Tümünü güncelle;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	tr={name} {version} · düzeltme {from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	tr={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	tr={label}: {value};
-	}
-
-[{from} → {to}]
-	{
-	tr={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	tr=topluluk;
 	}
 
-[kB]
-	{
-	tr=kB;
-	}
-
 [MB]
 	{
 	tr=MB;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	tr=. Yeniden denemek için onu yeniden seç.;
-	}
-
-[More languages are in the Library.]
-	{
-	tr=Kitaplıkta daha fazla dil var.;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	tr=Rastgele bir sayı. {name} bununla otomatik indirmeleri durdurabilir. Kapatılınca Kitaplık gezilebilir, ama indirmeler kapalıdır. Kurulu içerik çalışmayı sürdürür.;
-	}
-
-[Made at your first download]
-	{
-	tr=İlk indirmende oluşur;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	tr=DAHA FAZLA HARİTA…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5726,11 +5647,6 @@
 	tr=/;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	tr=Diğer diller Core Prime üzerinden indirilir. İlk indirme rastgele bir kurulum kimliği oluşturur. Sonraki bir adım bunu açıklar.;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	tr=İndirmeler kapalı, bu yüzden dil paketleri çevrimdışı kalır.;
@@ -5751,34 +5667,14 @@
 	tr=ÇEVRİMİÇİ ÖZELLİKLER;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	tr=İndirmeler, güncellemeler ve yalnız sende olan bir sayı;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	tr=Core Prime üzerinden dil paketi, mod ve harita paketi al.;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	tr=Yenilik listeleri oyun başlarken ve Kitaplık açılınca denetlenir.;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	tr=Her kayıt yeri için ayrı, rastgele bir kurulum kimliği yalnız o kayıt yerinden indirirken gönderilir.;
-	}
-
 [Your install ID]
 	{
 	tr=Kurulum kimliğin;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	tr=128 bitlik rastgele bir sayı. Oyun başlarken değil, bir kayıt yerinden ilk indirdiğinde oluşur. İsteyen her kayıt yerinin kendine ait bir sayısı vardır. Core Prime bir tane ister. Yalnız o kayıt yerinden indirme istenirken gönderilir. Kapatılınca unutulur ve o kayıt yerinden indirmeler durur. Yerleşik diller ve açtığın dosyalar çalışmayı sürdürür.;
 	}
 
 [Turn on online features]
@@ -5789,16 +5685,6 @@
 [Not now]
 	{
 	tr=Şimdi değil;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	tr=İçerik güncellemelerini denetle ayarı Otomatik kalır ve Core Prime kurulum kimliği açık kalır.;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	tr=İçerik güncellemelerini denetle ayarı Asla olur ve Core Prime kurulum kimliği kapatılır.;
 	}
 
 [THE MAIN MENU]
@@ -5819,11 +5705,6 @@
 [Settings]
 	{
 	tr=Ayarlar;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	tr=Mod, harita paketi ve dil al, güncelle ve aralarında geç. Sayı, eklediğin her paketi sayar: mod, harita paketi, dil paketi ve genişleme.;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5886,11 +5767,6 @@
 	tr=Dili, çevrimiçi özellikleri ve OA düğmelerini yeniden gez.;
 	}
 
-[File Type Registration]
-	{
-	tr=Dosya türü kaydı;
-	}
-
 [File types]
 	{
 	tr=Dosya türleri;
@@ -5939,11 +5815,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	tr=Bu sistem HTTPS kayıt yerlerini HTTP üzerinden okur.;
-	}
-
-[Registries are in the Library.]
-	{
-	tr=Kayıt yerleri Kitaplıkta.;
 	}
 
 [MOD]
@@ -6064,16 +5935,6 @@
 [Refreshing]
 	{
 	tr=Yenileniyor;
-	}
-
-[refreshed {age}]
-	{
-	tr={age} yenilendi;
-	}
-
-[never refreshed]
-	{
-	tr=hiç yenilenmedi;
 	}
 
 [Signing key]
@@ -6307,16 +6168,6 @@
 [Campaign]
 	{
 	tr=Sefer;
-	}
-
-[Cavedog tilesets]
-	{
-	tr=Cavedog karo takımları;
-	}
-
-[Cavedog units]
-	{
-	tr=Cavedog birimleri;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6684,11 +6535,6 @@
 	tr=oaexp.yaml 256 KiB boyutundan büyük.;
 	}
 
-[Locate another…]
-	{
-	tr=Başka bir yer bul…;
-	}
-
 [Lutris]
 	{
 	tr=Lutris;
@@ -6702,11 +6548,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	tr=Roller tersine döner: sol izleme dörtgeni işaret eder, sağ izleme dörtgeni haritayı oynatır, tetikler ve kavramalar yer değiştirir.;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	tr=Oyun içi yazı için modern yazı tipleri, başka dillerin harfleri dahil.;
 	}
 
 [NOW]
@@ -6812,11 +6653,6 @@
 [PLACES]
 	{
 	tr=YERLER;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	tr=Yakınlaştırma sonrası aşılınca her birim sahibinin renginde bir noktadır, seçiliyken çerçevelidir.;
 	}
 
 [Pause]
@@ -7084,11 +6920,6 @@
 	tr=Bu kayıt başka içerik gerektirir;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	tr=Belgeler › Open Annihilation › Games and Expansions içine;
-	}
-
 [Total Annihilation demo]
 	{
 	tr=Total Annihilation demosu;
@@ -7257,11 +7088,6 @@
 [Y]
 	{
 	tr=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	tr=yaklaşık {seconds} sn kaldı;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	tr=Mutatör ara;
 	}
 
-[Search mutators, authors, tags]
-	{
-	tr=Mutatör, yazar, etiket ara;
-	}
-
 [No mutator matches these filters]
 	{
 	tr=Bu filtrelere uyan mutatör yok;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	tr={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	tr=Kurulmadı · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	tr={mod} ile denetleniyor…;
-	}
-
-[Not checked with No Mod]
-	{
-	tr=Modsuz denetlenmedi;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	tr=İnşa menüleri;
-	}
-
-[Units and weapons]
-	{
-	tr=Birimler ve silahlar;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	tr=Savaş sisi;
-	}
-
 [Classic]
 	{
 	tr=Klasik;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	tr=Yerleşik Bilgisayar;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	tr=Open Annihilation içindeki Bilgisayar. Total Annihilation içindeki gibi oynar.;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	tr=TA çizimi için ideal aralığın dışındaki açılara izin verir.;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11302,11 +11093,6 @@
 	tr=Tuşları düzenle…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	tr=Gri tuşlar oyun sırasında boştur. Her yerde ne yaptığını görmek için bir tuş seç.;
-	}
-
 [No unsaved edits]
 	{
 	tr=Kaydedilmemiş değişiklik yok;
@@ -11471,11 +11257,6 @@
 [Latch Chips]
 	{
 	tr=Kilit etiketleri;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	tr=Sıra ve durum şeridi kilitlenir: dokununca açılır, dokununca kapanır. Açık olan her biri bir etiketle gösterilir.;
 	}
 
 [hold to confirm]
@@ -11680,11 +11461,6 @@
 [Accessibility]
 	{
 	tr=Erişilebilirlik;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	tr=Basılı bir kamera, hız veya sayfa tuşu ne kadar sonra ve ne kadar hızlı yinelenir.;
 	}
 
 [Key repeat delay]
@@ -12211,11 +11987,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	tr=Bu kayıt 256 silah türü ve beş tarafla yapıldı. Oynadığın modda daha fazlası var.;
-	}
-
-[Weapon types]
-	{
-	tr=Silah türleri;
 	}
 
 // Updates.
@@ -13709,11 +13480,6 @@
 	tr=Daha fazla;
 	}
 
-[More in the Library…]
-	{
-	tr=Kitaplıkta daha fazla…;
-	}
-
 [More options]
 	{
 	tr=Daha fazla seçenek;
@@ -13854,11 +13620,6 @@
 	tr=OA hiç denetlemez;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	tr=OA ekranları Barlow ile, net bir modern yazı tipi.;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	tr=OA ekranları oyunun kendi biteşlem yazı tipleriyle.;
@@ -13907,11 +13668,6 @@
 [Only with {mod}]
 	{
 	tr=Yalnız {mod} ile;
-	}
-
-[Open Annihilation's screens]
-	{
-	tr=Open Annihilation ekranları;
 	}
 
 [Open mod folder]
@@ -14087,11 +13843,6 @@
 [Recovery could not finish.]
 	{
 	tr=Kurtarma bitirilemedi.;
-	}
-
-[Registries in the Library…]
-	{
-	tr=Kitaplıktaki kayıt yerleri…;
 	}
 
 [Regular]
@@ -14282,11 +14033,6 @@
 [Set]
 	{
 	tr=Ayarla;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	tr=Mod ayarlar. Bir oyundaki her oyuncuda aynıdır.;
 	}
 
 [Set them aside]
@@ -14537,16 +14283,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	tr={key} harfi, klavyende nerede olursa olsun;
-	}
-
-[The mod's data]
-	{
-	tr=Modun verisi;
-	}
-
-[The mod's hacks]
-	{
-	tr=Modun ince ayarı;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15446,11 +15182,6 @@
 	tr=Kaplamaları taşı;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	tr=Tuş kaplaması, sohbet satırı ve kilit etiketleri koyduğun yerde durur.;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	tr=Kapalıyken oyunun koyduğu yerde dururlar.;
@@ -15596,11 +15327,6 @@
 [WORLD]
 	{
 	tr=DÜNYA;
-	}
-
-[World: {tag} ({count})]
-	{
-	tr=Dünya: {tag} ({count});
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16072,11 +15798,6 @@
 [The ten player colours, then OK, caution, danger and information.]
 	{
 	tr=On oyuncu rengi, ardından OK, dikkat, tehlike ve bilgi renkleri.;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	tr=Kayan yazı kendini tekrarlar, bu yüzden bu açılana kadar sessiz kalır.;
 	}
 
 [Tritanopia]
@@ -18934,26 +18655,11 @@
 	tr=Gelişmiş mod;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	tr=Çatışmalarda, seferlerde ve kurduğun savaş odalarında Gelişmiş mod, düzeltme {revision} oynar. Sonraki oyundan geçerli olur.;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	tr=Daha hafif uzak birimler;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	tr=Gelişmiş mod oyunlarında uzak birimleri ekran kartında daha sade hareketli gövdelerle çizer. Görünüşlerini değiştirir.;
-	}
-
-[Far units keep the full picture.]
-	{
-	tr=Uzak birimler tam görüntüyü korur.;
 	}
 
 [Unit size]
@@ -19081,11 +18787,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	tr=GRAFİK KİPİ;
-	}
-
 [Renderer]
 	{
 	tr=Oluşturucu;
@@ -19099,11 +18800,6 @@
 [Hardware 2D]
 	{
 	tr=GPU 2D;
-	}
-
-[Legacy 3D]
-	{
-	tr=Eski 3D;
 	}
 
 [Full 3D]
@@ -19166,11 +18862,6 @@
 	tr=3D kamera gerekir;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	tr=Eski 3D veya Tam 3D gerekir;
-	}
-
 [UNITS]
 	{
 	tr=BİRİMLER;
@@ -19191,11 +18882,6 @@
 [Software: the processor draws every frame.]
 	{
 	tr=Yazılım: işlemci her kareyi çizer.;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	tr=GPU 2D, ekran kartının görüntüyü eşit ölçeklemesini sağlar.;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19226,11 +18912,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	tr=GPU 2D sonraki oyundan itibaren geçerli olur.;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	tr=Eski 3D sonraki oyundan itibaren geçerli olur.;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19271,26 +18952,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	tr=Başka bir sürücüde GPU 2D: biri başarısız oldu.;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	tr=GPU 2D kullanımda. Burada uzaklaştırınca yumuşatma yok.;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	tr=Burada görüntü, Yazılım'daki gibi çizilir.;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	tr=Eski 3D kullanımda: görüntüyü ekran kartı çizer.;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	tr=Eski 3D kullanımda: Tam 3D burada başlayamadı.;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19345,19 +19006,9 @@
 	tr=3D'de kart, bu pencerenin izin verdiği en çok olarak piksel başına 16x16 örnek çizer ve küçültür.;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	tr=Görünümün her zaman vardığı en uzak: 3D oluşturucuyla normal boyutun 1/6 kadarı, değilse 1/2.;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	tr=Ekran kartının savaş alanını çizdiği yerde yumuşak kenarlar (3D).;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	tr=Daha yumuşak uçak gölgeleri, her birimin ve ağacın altında (3D).;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19370,11 +19021,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	tr=Ekran kartı savaş alanını çizemedi, bu yüzden oyun artık GPU 2D kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	tr=Tam 3D bu ekran kartında başlayamadı, bu yüzden oyun artık Eski 3D kullanıyor. OA ayarlarında Grafikler bölümünde yeniden dene.;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22366,11 +22012,6 @@
 	tr={count} grafik paketi;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	tr=Oyunun kendi tuş tablosunda {name}, {chord} tuşunu kaybeder.;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	tr={name} yalnızca bir fare düğmesi alır.;
@@ -22822,4 +22463,531 @@
 [REPEAT]
 	{
 	tr=TEKRAR;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	tr=İyileştir;
+	}
+
+[Arms Heal]
+	{
+	tr=İyileştir emrini hazırla;
+	}
+
+[Clear away]
+	{
+	tr=Temizle;
+	}
+
+[Arms Clear away]
+	{
+	tr=Temizle emrini hazırla;
+	}
+
+[Gate]
+	{
+	tr=Kapı;
+	}
+
+[Opens or closes the selected gates]
+	{
+	tr=Seçili kapıları açar veya kapatır;
+	}
+
+[First weapon]
+	{
+	tr=Birinci silah;
+	}
+
+[Readies the first weapon]
+	{
+	tr=Birinci silahı hazırlar;
+	}
+
+[Second weapon]
+	{
+	tr=İkinci silah;
+	}
+
+[Readies the second weapon]
+	{
+	tr=İkinci silahı hazırlar;
+	}
+
+[Save game]
+	{
+	tr=Oyunu kaydet;
+	}
+
+[Opens Save Game]
+	{
+	tr=Oyunu kaydet ekranını açar;
+	}
+
+[Load game]
+	{
+	tr=Oyunu yükle;
+	}
+
+[Opens Load Game]
+	{
+	tr=Oyunu yükle ekranını açar;
+	}
+
+[Diplomacy]
+	{
+	tr=Diplomasi;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	tr=Ağ savaşında Diplomasi ekranını açar;
+	}
+
+[Scorecard]
+	{
+	tr=Puan tablosu;
+	}
+
+[The players' scores on or off]
+	{
+	tr=Oyuncuların puanları açık veya kapalı;
+	}
+
+[Briefing]
+	{
+	tr=Bilgilendirme;
+	}
+
+[Opens the battle's briefing]
+	{
+	tr=Savaşın bilgilendirmesini açar;
+	}
+
+[Unit card]
+	{
+	tr=Birim kartı;
+	}
+
+[What the game says of the selected unit]
+	{
+	tr=Oyunun seçili birim için söyledikleri;
+	}
+
+[Full map]
+	{
+	tr=Bütün harita;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	tr=Bütün savaş alanının üstünde radar açık veya kapalı;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	tr=Gruba ekle 10;
+	}
+
+[Adds group 10]
+	{
+	tr=Grup 10 ekler;
+	}
+
+[Assign group 10]
+	{
+	tr=Gruba ata 10;
+	}
+
+[Select group 10]
+	{
+	tr=Grubu seç 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	tr=Grup 10 seçer. Yeniden basınca ortaya alır;
+	}
+
+[Stores the selection as group 10]
+	{
+	tr=Seçimi grup 10 olarak saklar;
+	}
+
+[Assign formation 1]
+	{
+	tr=Düzen ata 1;
+	}
+
+[Assign formation 2]
+	{
+	tr=Düzen ata 2;
+	}
+
+[Assign formation 3]
+	{
+	tr=Düzen ata 3;
+	}
+
+[Assign formation 4]
+	{
+	tr=Düzen ata 4;
+	}
+
+[Assign formation 5]
+	{
+	tr=Düzen ata 5;
+	}
+
+[Assign formation 6]
+	{
+	tr=Düzen ata 6;
+	}
+
+[Assign formation 7]
+	{
+	tr=Düzen ata 7;
+	}
+
+[Assign formation 8]
+	{
+	tr=Düzen ata 8;
+	}
+
+[Assign formation 9]
+	{
+	tr=Düzen ata 9;
+	}
+
+[Assign formation 10]
+	{
+	tr=Düzen ata 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 1 olarak saklar;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 2 olarak saklar;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 3 olarak saklar;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 4 olarak saklar;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 5 olarak saklar;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 6 olarak saklar;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 7 olarak saklar;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 8 olarak saklar;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 9 olarak saklar;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	tr=Seçimi, düzen içinde ilerleyen grup 10 olarak saklar;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	tr=Beyin laboratuvarı savaşı kaydedilemez ve yüklenemez. Bir ana dönmek için panellerindeki tekrarı kullan.;
+	}
+
+[monarch]
+	{
+	tr=hükümdar;
+	}
+
+[god]
+	{
+	tr=tanrı;
+	}
+
+[dragon]
+	{
+	tr=ejderha;
+	}
+
+[Mana]
+	{
+	tr=Mana;
+	}
+
+[Veteran level]
+	{
+	tr=Gazilik düzeyi;
+	}
+
+[Experience]
+	{
+	tr=Deneyim;
+	}
+
+[Armour]
+	{
+	tr=Zırh;
+	}
+
+[Weapon chosen]
+	{
+	tr=Seçilen silah;
+	}
+
+[paralysed]
+	{
+	tr=felçli;
+	}
+
+[turned to stone]
+	{
+	tr=taşlaşmış;
+	}
+
+[frozen]
+	{
+	tr=donmuş;
+	}
+
+[cannot be turned to stone]
+	{
+	tr=taşa çevrilemez;
+	}
+
+[cannot be frozen]
+	{
+	tr=dondurulamaz;
+	}
+
+[Mind-controlled]
+	{
+	tr=Zihni denetimde;
+	}
+
+[taken from seat {number}]
+	{
+	tr={number} numaralı koltuktan alındı;
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	tr=koltuk {number}: takım {team}, bu oyunun {count} takımından biri değil;
+	}
+
+[The battle could not start: {reason}]
+	{
+	tr=Savaş başlatılamadı: {reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	tr=Sefer {name} {version} kurulsun mu ({n} görev)?;
+	}
+
+[{count} mission]
+	{
+	tr={count} görev;
+	}
+
+[{count} missions]
+	{
+	tr={count} görev;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	tr={campaign}, {needs} moduyla oynanır. Önce modu Kitaplıkta seç.;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	tr={campaign} için {needs} genişlemesi gerekli. Önce onu Kitaplıkta aç.;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	tr={campaign} oynanamıyor: {reason};
+	}
+
+[its files cannot be read]
+	{
+	tr=dosyaları okunamıyor;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	tr={player} eski bir kaydedici kullanıyor ve onu güncellemeli;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	tr={player} hileleri açık ve kaydedicisi eski;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	tr=Müttefik yapım sıraları;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	tr=Bilgisayarlar yuvaları yeniden kullanır;
+	}
+
+[Group Transport Orders]
+	{
+	tr=Toplu taşıyıcı emirleri;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	tr=Koruma ölen saldırganları unutur;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	tr=Koruma kalıcı emirlere uyar;
+	}
+
+[Hardened Unit Scripts]
+	{
+	tr=Sağlamlaştırılmış birim betikleri;
+	}
+
+[Level Unloading]
+	{
+	tr=Düz boşaltma;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	tr=Yüklü taşıyıcılar Dur emrinde havada kalır;
+	}
+
+[Outdated Recorder Notice]
+	{
+	tr=Eski kaydedici bildirimi;
+	}
+
+[Pathfinding]
+	{
+	tr=Yol bulma;
+	}
+
+[Projected Transport Capacity]
+	{
+	tr=Öngörülen taşıma kapasitesi;
+	}
+
+[Reload Bars]
+	{
+	tr=Dolum çubukları;
+	}
+
+[Remote Health Display]
+	{
+	tr=Uzak birimlerin sağlık gösterimi;
+	}
+
+[Remote Transport Animation]
+	{
+	tr=Uzak taşıyıcı canlandırması;
+	}
+
+[Replay Starting Teams]
+	{
+	tr=Tekrarlarda başlangıç takımları;
+	}
+
+[Script Variables Start at Zero]
+	{
+	tr=Betik değişkenleri sıfırdan başlar;
+	}
+
+[Share Thresholds in Percent]
+	{
+	tr=Yüzdeyle paylaşım eşikleri;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	tr=Paylaşılan birimler ayarlarını korur;
+	}
+
+[Shots Pass Through Allies]
+	{
+	tr=Atışlar müttefiklerin içinden geçer;
+	}
+
+[Single Pickup Claim]
+	{
+	tr=Her yüke tek taşıyıcı;
+	}
+
+[TADR Pathing]
+	{
+	tr=TADR yol bulma;
+	}
+
+[Take Keeps Current Health]
+	{
+	tr=Devralma güncel sağlığı korur;
+	}
+
+[Transports]
+	{
+	tr=Taşıyıcılar;
+	}
+
+[Unit Identity Digest]
+	{
+	tr=Birim karşılaştırması;
+	}
+
+[Unit Scripts]
+	{
+	tr=Birim betikleri;
+	}
+
+[Version Reports]
+	{
+	tr=Sürüm raporları;
 	}

@@ -383,3 +383,38 @@ status do not.
   developer" of units and tilesets is 開發商; 開發者 is Developer Mode.
 - **Graphics pack** 圖形包, shader 著色器, renderer 渲染器. "The demo" 試玩版.
 - `MESG_BOX_NO` is the N key, not a word.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: 治療
+  - Clear away: 清理
+  - Gate: 城門
+  - First weapon: 第一武器
+  - Second weapon: 第二武器
+- Kingdoms' screens:
+  - Scorecard: 記分板
+  - Briefing: 任務簡報
+  - Unit card: 單位卡片
+  - Full map: 完整地圖
+  - Diplomacy: 外交
+- Groups in formation:
+  - Assign formation 1: 指定隊形 1
+- Brain Lab's words on a unit:
+  - monarch: 君主
+  - god: 神
+  - dragon: 龍
+  - Armour: 護甲
+  - Veteran level: 老兵等級
+  - Mind-controlled: 精神控制
+  - paralysed: 麻痺
+  - turned to stone: 石化
+  - frozen: 冰凍
+- Rules of a mod:
+  - Pathfinding: 尋路
+  - Transports: 運輸單位
+  - Unit Scripts: 單位腳本
+  - Reload Bars: 裝填條
+  - TADR Pathing: TADR尋路
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

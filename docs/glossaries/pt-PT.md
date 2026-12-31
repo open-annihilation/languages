@@ -780,3 +780,38 @@ song, where a child is spoken to. Must is ter de (tem de sobreviver).
   the check that a person downloads verificação.
 - **Kingdoms** alone, the game, takes no article (de Kingdoms, em Kingdoms), but for o próprio Kingdoms. Total
   Annihilation: Kingdoms and TA: Kingdoms as written.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: Curar
+  - Clear away: Limpar
+  - Gate: Portão
+  - First weapon: Primeira arma
+  - Second weapon: Segunda arma
+- Kingdoms' screens:
+  - Scorecard: Marcador
+  - Briefing: Briefing
+  - Unit card: Ficha da unidade
+  - Full map: Mapa inteiro
+  - Diplomacy: Diplomacia
+- Groups in formation:
+  - Assign formation 1: Formação 1
+- Brain Lab's words on a unit:
+  - monarch: monarca
+  - god: deus
+  - dragon: dragão
+  - Armour: Armadura
+  - Veteran level: Nível de veterano
+  - Mind-controlled: Sob controlo mental
+  - paralysed: paralisada
+  - turned to stone: petrificada
+  - frozen: congelada
+- Rules of a mod:
+  - Pathfinding: Cálculo de trajetos
+  - Transports: Transportes
+  - Unit Scripts: Scripts de unidade
+  - Reload Bars: Barras de recarga
+  - TADR Pathing: Cálculo de trajetos TADR
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

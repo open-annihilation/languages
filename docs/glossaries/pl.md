@@ -814,3 +814,38 @@ These serve both games.
   jednostek.
 - Kingdoms is masculine, as Total Annihilation: `Twój Kingdoms został
   zmieniony`.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: Leczenie
+  - Clear away: Oczyść
+  - Gate: Brama
+  - First weapon: Pierwsza broń
+  - Second weapon: Druga broń
+- Kingdoms' screens:
+  - Scorecard: Tablica wyników
+  - Briefing: Odprawa
+  - Unit card: Karta jednostki
+  - Full map: Cała mapa
+  - Diplomacy: Dyplomacja
+- Groups in formation:
+  - Assign formation 1: Formacja 1
+- Brain Lab's words on a unit:
+  - monarch: monarcha
+  - god: bóg
+  - dragon: smok
+  - Armour: Pancerz
+  - Veteran level: Poziom weterana
+  - Mind-controlled: Umysł przejęty
+  - paralysed: sparaliżowana
+  - turned to stone: zamieniona w kamień
+  - frozen: zamrożona
+- Rules of a mod:
+  - Pathfinding: Szukanie trasy
+  - Transports: Transportowce
+  - Unit Scripts: Skrypty jednostek
+  - Reload Bars: Paski przeładowania
+  - TADR Pathing: Szukanie trasy TADR
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

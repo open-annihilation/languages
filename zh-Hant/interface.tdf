@@ -179,11 +179,6 @@
 	zh-Hant=正在使用完整模式：由顯卡繪製畫面。;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	zh-Hant=僅限本次執行。設定保持不變。;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	zh-Hant=未啟用：環境變數指定了驅動程式。;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	zh-Hant=各縮放級別均做平滑；每像素16x16個取樣。;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	zh-Hant=均勻縮放選單和介面。;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	zh-Hant=均勻縮放介面和放大後的視圖。;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	zh-Hant=均勻縮放，並平滑縮小後的視圖。;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	zh-Hant=平滑縮小後的視圖。;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	zh-Hant=畫面尺寸;
-	}
-
-[Enable Developer Mode]
-	{
-	zh-Hant=啟用開發者模式;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	zh-Hant=自訂;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	zh-Hant=開啟時，你對配置中修改項的更改生效。;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	zh-Hant={order}已啟用;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	zh-Hant=啟用Unicode多人聊天;
-	}
-
 [Set by the language]
 	{
 	zh-Hant=由語言設定;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	zh-Hant=已開啟{on}/{total};
-	}
-[Show Active Only ({active}/{total})]
-	{
-	zh-Hant=僅顯示已開啟（{active}/{total}）;
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	zh-Hant={tag}（{count}）;
-	}
-
-[TAGS]
-	{
-	zh-Hant=標籤;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	zh-Hant=全部更新;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	zh-Hant={name} {version} · 修訂號{from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	zh-Hant={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	zh-Hant={label}：{value};
-	}
-
-[{from} → {to}]
-	{
-	zh-Hant={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	zh-Hant=社區;
 	}
 
-[kB]
-	{
-	zh-Hant=kB;
-	}
-
 [MB]
 	{
 	zh-Hant=MB;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	zh-Hant=。請再次選擇以重試。;
-	}
-
-[More languages are in the Library.]
-	{
-	zh-Hant=資源庫中有更多語言。;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	zh-Hant=一個隨機數，讓{name}能夠阻止自動化下載。關閉後仍可瀏覽資源庫，但無法下載。已安裝的內容照常可用。;
-	}
-
-[Made at your first download]
-	{
-	zh-Hant=在你首次下載時生成;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	zh-Hant=更多地圖……;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5728,11 +5649,6 @@
 	zh-Hant=/;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	zh-Hant=其他語言從Core Prime下載。首次下載會生成一個隨機安裝ID，後面的步驟會說明。;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	zh-Hant=下載已關閉，因此語言包保持離線。;
@@ -5753,34 +5669,14 @@
 	zh-Hant=線上功能;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	zh-Hant=下載、更新，以及一個只有你持有的數字;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	zh-Hant=從Core Prime取得語言包、模組和地圖包。;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	zh-Hant=遊戲啟動時以及打開資源庫時，會檢查有哪些新內容。;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	zh-Hant=每個內容源各有一個隨機安裝ID，僅在從該內容源下載時才會傳送。;
-	}
-
 [Your install ID]
 	{
 	zh-Hant=你的安裝ID;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	zh-Hant=一個128位的隨機數，在你首次從某個內容源下載時生成，而不是在遊戲啟動時。每個要求它的內容源各有一個。Core Prime會要求一個。只在向該內容源請求下載時傳送。關閉後即忘記它，來自該內容源的下載也會停止。內建語言和你打開的檔案仍可使用。;
 	}
 
 [Turn on online features]
@@ -5791,16 +5687,6 @@
 [Not now]
 	{
 	zh-Hant=暫不;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	zh-Hant=檢查內容更新保持為自動，並且Core Prime的安裝ID保持打開。;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	zh-Hant=檢查內容更新已設為從不，並且Core Prime的安裝ID已關閉。;
 	}
 
 [THE MAIN MENU]
@@ -5821,11 +5707,6 @@
 [Settings]
 	{
 	zh-Hant=設定;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	zh-Hant=取得、更新並切換模組、地圖包和語言。數字統計你新增的每個內容包：模組、地圖包、語言包和資料片。;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5888,11 +5769,6 @@
 	zh-Hant=再走一遍語言、線上功能和OA按鈕。;
 	}
 
-[File Type Registration]
-	{
-	zh-Hant=檔案類型關聯;
-	}
-
 [File types]
 	{
 	zh-Hant=檔案類型;
@@ -5941,11 +5817,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	zh-Hant=此系統透過HTTP讀取HTTPS內容源。;
-	}
-
-[Registries are in the Library.]
-	{
-	zh-Hant=內容源在資源庫中。;
 	}
 
 [MOD]
@@ -6066,16 +5937,6 @@
 [Refreshing]
 	{
 	zh-Hant=正在刷新;
-	}
-
-[refreshed {age}]
-	{
-	zh-Hant={age}刷新過;
-	}
-
-[never refreshed]
-	{
-	zh-Hant=從未刷新;
 	}
 
 [Signing key]
@@ -6309,16 +6170,6 @@
 [Campaign]
 	{
 	zh-Hant=戰役;
-	}
-
-[Cavedog tilesets]
-	{
-	zh-Hant=Cavedog地形;
-	}
-
-[Cavedog units]
-	{
-	zh-Hant=Cavedog單位;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6686,11 +6537,6 @@
 	zh-Hant=其oaexp.yaml大於256 KiB。;
 	}
 
-[Locate another…]
-	{
-	zh-Hant=另找一個……;
-	}
-
 [Lutris]
 	{
 	zh-Hant=Lutris;
@@ -6704,11 +6550,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	zh-Hant=左右功能互換：左觸控板控制指標，右觸控板移動地圖，扳機鍵和背鍵互換。;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	zh-Hant=遊戲內文字使用現代字體，支援多語言文字。;
 	}
 
 [NOW]
@@ -6814,11 +6655,6 @@
 [PLACES]
 	{
 	zh-Hant=位置;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	zh-Hant=縮小超過設定值後，每個單位顯示為所屬玩家顏色的小點，選中時帶邊框。;
 	}
 
 [Pause]
@@ -7086,11 +6922,6 @@
 	zh-Hant=此存檔需要其他內容;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	zh-Hant=到Documents › Open Annihilation › Games and Expansions;
-	}
-
 [Total Annihilation demo]
 	{
 	zh-Hant=Total Annihilation試玩版;
@@ -7259,11 +7090,6 @@
 [Y]
 	{
 	zh-Hant=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	zh-Hant=大約還剩{seconds}秒;
 	}
 
 [archive]
@@ -7640,11 +7466,6 @@
 	zh-Hant=搜尋變異器;
 	}
 
-[Search mutators, authors, tags]
-	{
-	zh-Hant=搜尋變異器、作者、標籤;
-	}
-
 [No mutator matches these filters]
 	{
 	zh-Hant=沒有符合這些篩選條件的變異器;
@@ -7658,11 +7479,6 @@
 [{version} · {author}]
 	{
 	zh-Hant={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	zh-Hant=未安裝 · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7698,11 +7514,6 @@
 [Checking with {mod}…]
 	{
 	zh-Hant=正在用{mod}檢查……;
-	}
-
-[Not checked with No Mod]
-	{
-	zh-Hant=尚未用無模組檢查;
 	}
 
 [Not checked with {mod}]
@@ -7893,11 +7704,6 @@
 [Build menus]
 	{
 	zh-Hant=建造選單;
-	}
-
-[Units and weapons]
-	{
-	zh-Hant=單位與武器;
 	}
 
 [Game tables]
@@ -8590,11 +8396,6 @@
 	zh-Hant=內建電腦玩家;
 	}
 
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	zh-Hant=Open Annihilation自帶的電腦玩家。其打法與Total Annihilation相同。;
-	}
-
 [Made for {names}]
 	{
 	zh-Hant=專為{names}製作;
@@ -9034,11 +8835,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	zh-Hant=戰爭迷霧;
-	}
-
 [Classic]
 	{
 	zh-Hant=經典;
@@ -9062,11 +8858,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	zh-Hant=允許超出TA美術理想範圍的角度。;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11304,11 +11095,6 @@
 	zh-Hant=編輯按鍵…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	zh-Hant=灰色按鍵在遊戲中空閒。請選擇一個按鍵，查看它在每個位置的作用。;
-	}
-
 [No unsaved edits]
 	{
 	zh-Hant=沒有未儲存的編輯;
@@ -11473,11 +11259,6 @@
 [Latch Chips]
 	{
 	zh-Hant=鎖定標籤;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	zh-Hant=排隊和狀態條會鎖定：點按開啟，再點按關閉。標記會顯示每一項已開啟。;
 	}
 
 [hold to confirm]
@@ -11682,11 +11463,6 @@
 [Accessibility]
 	{
 	zh-Hant=無障礙;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	zh-Hant=按住的視角鍵、速度鍵或翻頁鍵多久開始重複，以及有多快。;
 	}
 
 [Key repeat delay]
@@ -12213,11 +11989,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	zh-Hant=此錄影以256種武器類型和五個陣營製作。你正在玩的模組比這更多。;
-	}
-
-[Weapon types]
-	{
-	zh-Hant=武器類型;
 	}
 
 // Updates.
@@ -13711,11 +13482,6 @@
 	zh-Hant=更多;
 	}
 
-[More in the Library…]
-	{
-	zh-Hant=在資源庫中查看更多……;
-	}
-
 [More options]
 	{
 	zh-Hant=更多選項;
@@ -13856,11 +13622,6 @@
 	zh-Hant=OA從不檢查;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	zh-Hant=OA的介面使用Barlow，一種清晰的現代字體。;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	zh-Hant=OA的介面使用遊戲自帶的點陣字體。;
@@ -13909,11 +13670,6 @@
 [Only with {mod}]
 	{
 	zh-Hant=僅配合{mod};
-	}
-
-[Open Annihilation's screens]
-	{
-	zh-Hant=Open Annihilation的介面;
 	}
 
 [Open mod folder]
@@ -14089,11 +13845,6 @@
 [Recovery could not finish.]
 	{
 	zh-Hant=恢復未能完成。;
-	}
-
-[Registries in the Library…]
-	{
-	zh-Hant=內容源在資源庫中……;
 	}
 
 [Regular]
@@ -14284,11 +14035,6 @@
 [Set]
 	{
 	zh-Hant=設定;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	zh-Hant=由模組設定。同一局中每位玩家都相同。;
 	}
 
 [Set them aside]
@@ -14539,16 +14285,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	zh-Hant=字母{key}，無論它在鍵盤上的哪個位置;
-	}
-
-[The mod's data]
-	{
-	zh-Hant=模組的資料;
-	}
-
-[The mod's hacks]
-	{
-	zh-Hant=模組的改動;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15448,11 +15184,6 @@
 	zh-Hant=移動疊加層;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	zh-Hant=按鍵疊加層、聊天行和鎖定標籤顯示在你放置的位置。;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	zh-Hant=關閉後，它們顯示在遊戲放置的位置。;
@@ -15598,11 +15329,6 @@
 [WORLD]
 	{
 	zh-Hant=世界;
-	}
-
-[World: {tag} ({count})]
-	{
-	zh-Hant=世界：{tag}（{count}）;
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16069,11 +15795,6 @@
 [Speak the ticker]
 	{
 	zh-Hant=朗讀跑馬燈;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	zh-Hant=跑馬燈會重複播放，所以在開啟此項之前保持安靜。;
 	}
 
 [Always show focus]
@@ -18938,26 +18659,11 @@
 	zh-Hant=增強模式;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	zh-Hant=在遭遇戰、戰役和你主持的戰鬥房間中使用增強模式，修訂號{revision}。從下一局開始生效。;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	zh-Hant=更輕的遠處單位;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	zh-Hant=在增強模式的遊戲中，顯卡用更簡單的活動模型繪製遠處單位。外觀會改變。;
-	}
-
-[Far units keep the full picture.]
-	{
-	zh-Hant=遠處單位保持完整畫面。;
 	}
 
 [Unit size]
@@ -19085,11 +18791,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	zh-Hant=圖形模式;
-	}
-
 [Renderer]
 	{
 	zh-Hant=渲染器;
@@ -19103,11 +18804,6 @@
 [Hardware 2D]
 	{
 	zh-Hant=硬體2D;
-	}
-
-[Legacy 3D]
-	{
-	zh-Hant=舊版3D;
 	}
 
 [Full 3D]
@@ -19170,11 +18866,6 @@
 	zh-Hant=需要3D視角;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	zh-Hant=需要舊版3D或完整3D;
-	}
-
 [UNITS]
 	{
 	zh-Hant=單位;
@@ -19195,11 +18886,6 @@
 [Software: the processor draws every frame.]
 	{
 	zh-Hant=軟體：由處理器繪製每個影格。;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	zh-Hant=硬體2D讓顯卡均勻縮放畫面。;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19230,11 +18916,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	zh-Hant=硬體2D從下一局起生效。;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	zh-Hant=舊版3D從下一局起生效。;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19275,26 +18956,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	zh-Hant=正在使用硬體2D，已換用另一驅動程式：原驅動程式出錯。;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	zh-Hant=正在使用硬體2D；此處縮小視圖時不做平滑。;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	zh-Hant=此處畫面的繪製與軟體相同。;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	zh-Hant=正在使用舊版3D：由顯卡繪製畫面。;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	zh-Hant=正在使用舊版3D：完整3D無法在此啟動。;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19349,19 +19010,9 @@
 	zh-Hant=3D下顯卡每像素繪製16x16個取樣，即此視窗允許的上限，再縮小。;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	zh-Hant=縮小到以往的上限：正常大小的1/6（使用3D渲染器時），否則為1/2。;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	zh-Hant=顯卡繪製戰場時（3D）邊緣柔和過渡。;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	zh-Hant=更柔和的飛機陰影，鋪在每個單位和每棵樹下（3D）。;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19374,11 +19025,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	zh-Hant=顯卡無法繪製戰場，因此遊戲現已改用“硬體2D”。你可以在OA設定的“圖形”中再次嘗試。;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	zh-Hant=完整3D無法在此顯卡上啟動，因此遊戲現已改用“舊版3D”。你可以在OA設定的“圖形”中再次嘗試。;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22436,11 +22082,6 @@
 	zh-Hant=選擇同類型的所有單位;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	zh-Hant=遊戲自帶按鍵表中的{name}會失去{chord}。;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	zh-Hant={name}只能使用滑鼠按鍵。;
@@ -22820,4 +22461,531 @@
 [REPEAT]
 	{
 	zh-Hant=循環;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	zh-Hant=治療;
+	}
+
+[Arms Heal]
+	{
+	zh-Hant=選擇治療;
+	}
+
+[Clear away]
+	{
+	zh-Hant=清理;
+	}
+
+[Arms Clear away]
+	{
+	zh-Hant=選擇清理;
+	}
+
+[Gate]
+	{
+	zh-Hant=城門;
+	}
+
+[Opens or closes the selected gates]
+	{
+	zh-Hant=打開或關閉選中的城門;
+	}
+
+[First weapon]
+	{
+	zh-Hant=第一武器;
+	}
+
+[Readies the first weapon]
+	{
+	zh-Hant=準備第一武器;
+	}
+
+[Second weapon]
+	{
+	zh-Hant=第二武器;
+	}
+
+[Readies the second weapon]
+	{
+	zh-Hant=準備第二武器;
+	}
+
+[Save game]
+	{
+	zh-Hant=儲存遊戲;
+	}
+
+[Opens Save Game]
+	{
+	zh-Hant=打開儲存遊戲;
+	}
+
+[Load game]
+	{
+	zh-Hant=載入遊戲;
+	}
+
+[Opens Load Game]
+	{
+	zh-Hant=打開載入遊戲;
+	}
+
+[Diplomacy]
+	{
+	zh-Hant=外交;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	zh-Hant=在網路對戰中打開外交;
+	}
+
+[Scorecard]
+	{
+	zh-Hant=記分板;
+	}
+
+[The players' scores on or off]
+	{
+	zh-Hant=玩家得分開或關;
+	}
+
+[Briefing]
+	{
+	zh-Hant=任務簡報;
+	}
+
+[Opens the battle's briefing]
+	{
+	zh-Hant=打開戰鬥的任務簡報;
+	}
+
+[Unit card]
+	{
+	zh-Hant=單位卡片;
+	}
+
+[What the game says of the selected unit]
+	{
+	zh-Hant=遊戲對選中單位的說明;
+	}
+
+[Full map]
+	{
+	zh-Hant=完整地圖;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	zh-Hant=覆蓋整個戰場的雷達開或關;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	zh-Hant=加入編隊 10;
+	}
+
+[Adds group 10]
+	{
+	zh-Hant=把編隊10加入選擇。;
+	}
+
+[Assign group 10]
+	{
+	zh-Hant=指定編隊 10;
+	}
+
+[Select group 10]
+	{
+	zh-Hant=選擇編隊 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	zh-Hant=選擇編隊10，再按一次則居中;
+	}
+
+[Stores the selection as group 10]
+	{
+	zh-Hant=把選擇存為編隊10;
+	}
+
+[Assign formation 1]
+	{
+	zh-Hant=指定隊形 1;
+	}
+
+[Assign formation 2]
+	{
+	zh-Hant=指定隊形 2;
+	}
+
+[Assign formation 3]
+	{
+	zh-Hant=指定隊形 3;
+	}
+
+[Assign formation 4]
+	{
+	zh-Hant=指定隊形 4;
+	}
+
+[Assign formation 5]
+	{
+	zh-Hant=指定隊形 5;
+	}
+
+[Assign formation 6]
+	{
+	zh-Hant=指定隊形 6;
+	}
+
+[Assign formation 7]
+	{
+	zh-Hant=指定隊形 7;
+	}
+
+[Assign formation 8]
+	{
+	zh-Hant=指定隊形 8;
+	}
+
+[Assign formation 9]
+	{
+	zh-Hant=指定隊形 9;
+	}
+
+[Assign formation 10]
+	{
+	zh-Hant=指定隊形 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊1，並以隊形移動;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊2，並以隊形移動;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊3，並以隊形移動;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊4，並以隊形移動;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊5，並以隊形移動;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊6，並以隊形移動;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊7，並以隊形移動;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊8，並以隊形移動;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊9，並以隊形移動;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	zh-Hant=把選擇存為編隊10，並以隊形移動;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	zh-Hant=大腦實驗室的戰鬥無法儲存或載入。要回到某一時刻，請使用其面板中的回放。;
+	}
+
+[monarch]
+	{
+	zh-Hant=君主;
+	}
+
+[god]
+	{
+	zh-Hant=神;
+	}
+
+[dragon]
+	{
+	zh-Hant=龍;
+	}
+
+[Mana]
+	{
+	zh-Hant=法力;
+	}
+
+[Veteran level]
+	{
+	zh-Hant=老兵等級;
+	}
+
+[Experience]
+	{
+	zh-Hant=經驗;
+	}
+
+[Armour]
+	{
+	zh-Hant=護甲;
+	}
+
+[Weapon chosen]
+	{
+	zh-Hant=選用的武器;
+	}
+
+[paralysed]
+	{
+	zh-Hant=麻痺;
+	}
+
+[turned to stone]
+	{
+	zh-Hant=石化;
+	}
+
+[frozen]
+	{
+	zh-Hant=冰凍;
+	}
+
+[cannot be turned to stone]
+	{
+	zh-Hant=無法石化;
+	}
+
+[cannot be frozen]
+	{
+	zh-Hant=無法冰凍;
+	}
+
+[Mind-controlled]
+	{
+	zh-Hant=精神控制;
+	}
+
+[taken from seat {number}]
+	{
+	zh-Hant=奪自席位{number};
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	zh-Hant=席位{number}：隊伍{team}不在本遊戲的{count}支隊伍之中;
+	}
+
+[The battle could not start: {reason}]
+	{
+	zh-Hant=戰鬥未能開始：{reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	zh-Hant=要安裝戰役{name} {version}（{n}個任務）嗎？;
+	}
+
+[{count} mission]
+	{
+	zh-Hant={count}個任務;
+	}
+
+[{count} missions]
+	{
+	zh-Hant={count}個任務;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	zh-Hant={campaign}需使用模組{needs}遊玩。請先在資源庫中選擇它。;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	zh-Hant={campaign}需要資料片{needs}。請先在資源庫中開啟它。;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	zh-Hant=無法遊玩{campaign}：{reason};
+	}
+
+[its files cannot be read]
+	{
+	zh-Hant=無法讀取其檔案;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	zh-Hant={player}的錄影程式過舊，需要更新;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	zh-Hant={player}開啟了作弊，且錄影程式過舊;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	zh-Hant=盟友建造佇列;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	zh-Hant=電腦玩家重用單位槽位;
+	}
+
+[Group Transport Orders]
+	{
+	zh-Hant=運輸單位編組命令;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	zh-Hant=護衛忘記已死的攻擊者;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	zh-Hant=護衛遵守常設命令;
+	}
+
+[Hardened Unit Scripts]
+	{
+	zh-Hant=強化單位腳本;
+	}
+
+[Level Unloading]
+	{
+	zh-Hant=水平卸載;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	zh-Hant=載有單位的運輸機停止時懸停;
+	}
+
+[Outdated Recorder Notice]
+	{
+	zh-Hant=錄影程式過舊提示;
+	}
+
+[Pathfinding]
+	{
+	zh-Hant=尋路;
+	}
+
+[Projected Transport Capacity]
+	{
+	zh-Hant=預計運輸容量;
+	}
+
+[Reload Bars]
+	{
+	zh-Hant=裝填條;
+	}
+
+[Remote Health Display]
+	{
+	zh-Hant=遠端單位生命值顯示;
+	}
+
+[Remote Transport Animation]
+	{
+	zh-Hant=遠端運輸單位動畫;
+	}
+
+[Replay Starting Teams]
+	{
+	zh-Hant=回放的初始隊伍;
+	}
+
+[Script Variables Start at Zero]
+	{
+	zh-Hant=腳本變數從零開始;
+	}
+
+[Share Thresholds in Percent]
+	{
+	zh-Hant=以百分比設定共享閾值;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	zh-Hant=共享的單位保留設定;
+	}
+
+[Shots Pass Through Allies]
+	{
+	zh-Hant=射彈穿過盟友;
+	}
+
+[Single Pickup Claim]
+	{
+	zh-Hant=每次裝載僅由一個運輸單位執行;
+	}
+
+[TADR Pathing]
+	{
+	zh-Hant=TADR尋路;
+	}
+
+[Take Keeps Current Health]
+	{
+	zh-Hant=接管保留目前生命值;
+	}
+
+[Transports]
+	{
+	zh-Hant=運輸單位;
+	}
+
+[Unit Identity Digest]
+	{
+	zh-Hant=單位核對;
+	}
+
+[Unit Scripts]
+	{
+	zh-Hant=單位腳本;
+	}
+
+[Version Reports]
+	{
+	zh-Hant=版本報告;
 	}

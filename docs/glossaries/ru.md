@@ -733,3 +733,38 @@ stories, ё always written.
 - **Restore defaults** По умолчанию, as RESTORE DEFAULTS is ПО УМОЛЧАНИЮ; the
   key editor's Restore Defaults is Сбросить.
 - The check that a person is there: Проверка, что вы не робот.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: Лечение
+  - Clear away: Расчистка
+  - Gate: Ворота
+  - First weapon: 1-е оружие
+  - Second weapon: 2-е оружие
+- Kingdoms' screens:
+  - Scorecard: Табло счёта
+  - Briefing: Брифинг
+  - Unit card: Карточка юнита
+  - Full map: Вся карта
+  - Diplomacy: Дипломатия
+- Groups in formation:
+  - Assign formation 1: Строй 1
+- Brain Lab's words on a unit:
+  - monarch: монарх
+  - god: бог
+  - dragon: дракон
+  - Armour: Броня
+  - Veteran level: Уровень ветерана
+  - Mind-controlled: Разум подчинён
+  - paralysed: парализован
+  - turned to stone: обращён в камень
+  - frozen: заморожен
+- Rules of a mod:
+  - Pathfinding: Поиск пути
+  - Transports: Транспорты
+  - Unit Scripts: Скрипты юнитов
+  - Reload Bars: Полосы перезарядки
+  - TADR Pathing: Поиск пути TADR
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

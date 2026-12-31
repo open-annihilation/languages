@@ -716,3 +716,38 @@ stories. No `â î û`, as in the rest of the pack.
   köpük. 100% normal, 200% en fazlası.
 - Unit Set (the standard units or the Crusades') is Birim seti. Speech is
   Seslendirme, Unit speech Birim konuşmaları.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: İyileştir
+  - Clear away: Temizle
+  - Gate: Kapı
+  - First weapon: Birinci silah
+  - Second weapon: İkinci silah
+- Kingdoms' screens:
+  - Scorecard: Puan tablosu
+  - Briefing: Bilgilendirme
+  - Unit card: Birim kartı
+  - Full map: Bütün harita
+  - Diplomacy: Diplomasi
+- Groups in formation:
+  - Assign formation 1: Düzen ata 1
+- Brain Lab's words on a unit:
+  - monarch: hükümdar
+  - god: tanrı
+  - dragon: ejderha
+  - Armour: Zırh
+  - Veteran level: Gazilik düzeyi
+  - Mind-controlled: Zihni denetimde
+  - paralysed: felçli
+  - turned to stone: taşlaşmış
+  - frozen: donmuş
+- Rules of a mod:
+  - Pathfinding: Yol bulma
+  - Transports: Taşıyıcılar
+  - Unit Scripts: Birim betikleri
+  - Reload Bars: Dolum çubukları
+  - TADR Pathing: TADR yol bulma
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

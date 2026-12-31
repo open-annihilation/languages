@@ -209,3 +209,38 @@ the Boneyards are Kingdoms' alone and keep ви, the same in `text.tdf` and
   рівне.
 - Speech, the language the units speak: Мова озвучення. Unit speech: Репліки
   підрозділів.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: Зцілення
+  - Clear away: Розчистити
+  - Gate: Брама
+  - First weapon: Перша зброя
+  - Second weapon: Друга зброя
+- Kingdoms' screens:
+  - Scorecard: Табло рахунку
+  - Briefing: Брифінг
+  - Unit card: Картка підрозділу
+  - Full map: Уся мапа
+  - Diplomacy: Дипломатія
+- Groups in formation:
+  - Assign formation 1: Стрій 1
+- Brain Lab's words on a unit:
+  - monarch: монарх
+  - god: бог
+  - dragon: дракон
+  - Armour: Броня
+  - Veteran level: Рівень ветерана
+  - Mind-controlled: Розум підкорено
+  - paralysed: паралізований
+  - turned to stone: скамʼянілий
+  - frozen: замерзлий
+- Rules of a mod:
+  - Pathfinding: Пошук шляху
+  - Transports: Транспорти
+  - Unit Scripts: Скрипти підрозділів
+  - Reload Bars: Смуги перезарядки
+  - TADR Pathing: Пошук шляху TADR
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

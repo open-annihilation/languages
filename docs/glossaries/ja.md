@@ -621,3 +621,38 @@ plain nouns.
 - **The list of keys** (Ctrl+/ in a battle) is narrow, and leaves out a
   number that ends a name after a space: グループ割り当て 1, グループ選択 1,
   グループ追加 1, ブックマーク登録 1, ブックマーク移動 1.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: 回復
+  - Clear away: 撤去
+  - Gate: 城門
+  - First weapon: 第1武器
+  - Second weapon: 第2武器
+- Kingdoms' screens:
+  - Scorecard: スコアボード
+  - Briefing: ブリーフィング
+  - Unit card: ユニットカード
+  - Full map: 全体マップ
+  - Diplomacy: 外交
+- Groups in formation:
+  - Assign formation 1: 隊形割り当て 1
+- Brain Lab's words on a unit:
+  - monarch: 君主
+  - god: 神
+  - dragon: 竜
+  - Armour: 防御
+  - Veteran level: ベテランレベル
+  - Mind-controlled: 精神支配
+  - paralysed: 麻痺
+  - turned to stone: 石化
+  - frozen: 凍結
+- Rules of a mod:
+  - Pathfinding: 経路探索
+  - Transports: 輸送ユニット
+  - Unit Scripts: ユニットスクリプト
+  - Reload Bars: 装填バー
+  - TADR Pathing: TADR経路探索
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.

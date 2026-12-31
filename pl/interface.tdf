@@ -179,11 +179,6 @@
 	pl=W użyciu Pełny: widok rysuje karta graficzna.;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	pl=Tylko na to uruchomienie. Ustawienie zostaje.;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	pl=Nie w użyciu: sterownik jest podany w środowisku.;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	pl=Wygładzone przy każdym zoomie. Próbek na piksel: 16x16.;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	pl=Skaluje menu i interfejs równo.;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	pl=Skaluje interfejs i przybliżony widok równo.;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	pl=Skaluje równo i wygładza oddalony widok.;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	pl=Wygładza oddalony widok.;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	pl=Rozmiar ekranu;
-	}
-
-[Enable Developer Mode]
-	{
-	pl=Włącz tryb dewelopera;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	pl=Własne;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	pl=Gdy włączone, działają twoje zmiany w poprawkach profilu.;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	pl=Uzbrojono: {order};
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	pl=Włącz czat wieloosobowy Unicode;
-	}
-
 [Set by the language]
 	{
 	pl=Według języka;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	pl={on} z {total} wł.;
-	}
-[Show Active Only ({active}/{total})]
-	{
-	pl=Tylko aktywne ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	pl={tag} ({count});
-	}
-
-[TAGS]
-	{
-	pl=ZNACZNIKI;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	pl=Aktualizuj wszystko;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	pl={name} {version} · rewizja {from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	pl={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	pl={label}: {value};
-	}
-
-[{from} → {to}]
-	{
-	pl={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	pl=Społeczność;
 	}
 
-[kB]
-	{
-	pl=kB;
-	}
-
 [MB]
 	{
 	pl=MB;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	pl=. Wybierz to ponownie, by spróbować jeszcze raz.;
-	}
-
-[More languages are in the Library.]
-	{
-	pl=Więcej języków jest w Bibliotece.;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	pl=Losowa liczba, dzięki której {name} może zatrzymać automatyczne pobieranie. Po wyłączeniu możesz przeglądać Bibliotekę, ale pobieranie jest wyłączone. Zainstalowana zawartość działa dalej.;
-	}
-
-[Made at your first download]
-	{
-	pl=Powstaje przy twoim pierwszym pobraniu;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	pl=WIĘCEJ MAP…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5726,11 +5647,6 @@
 	pl=z;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	pl=Inne języki pobiera się z Core Prime. Pierwsze pobranie tworzy losowy identyfikator instalacji, o którym mówi późniejszy krok.;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	pl=Pobieranie jest wyłączone, więc paczki językowe zostają poza siecią.;
@@ -5751,34 +5667,14 @@
 	pl=FUNKCJE SIECIOWE;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	pl=Pobieranie, aktualizacje i liczba, którą masz tylko ty;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	pl=Pobieraj paczki językowe, mody i paczki map z Core Prime.;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	pl=Listy nowości są sprawdzane przy starcie gry i przy otwarciu Biblioteki.;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	pl=Losowy identyfikator instalacji, jeden na rejestr, jest wysyłany tylko przy pobieraniu z tego rejestru.;
-	}
-
 [Your install ID]
 	{
 	pl=Twój identyfikator instalacji;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	pl=Losowa liczba 128-bitowa, tworzona przy pierwszym pobraniu z rejestru, a nie przy starcie gry. Każdy rejestr, który o nią prosi, ma własną. Core Prime o taką prosi. Jest wysyłana tylko przy prośbie o pobranie z tego rejestru. Po wyłączeniu jest zapominana, a pobieranie z tego rejestru się zatrzymuje. Wbudowane języki i pliki, które otwierasz, działają dalej.;
 	}
 
 [Turn on online features]
@@ -5789,16 +5685,6 @@
 [Not now]
 	{
 	pl=Nie teraz;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	pl=„Sprawdzaj aktualizacje zawartości” zostaje na „Automatycznie”, a identyfikator instalacji Core Prime zostaje włączony.;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	pl=„Sprawdzaj aktualizacje zawartości” jest ustawione na „Nigdy”, a identyfikator instalacji Core Prime jest wyłączony.;
 	}
 
 [THE MAIN MENU]
@@ -5819,11 +5705,6 @@
 [Settings]
 	{
 	pl=Ustawienia;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	pl=Pobieraj, aktualizuj i przełączaj mody, paczki map i języki. Liczba obejmuje każdą dodaną przez ciebie paczkę: mody, paczki map, paczki językowe i dodatki.;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5886,11 +5767,6 @@
 	pl=Przejdź jeszcze raz przez język, funkcje sieciowe i przyciski OA.;
 	}
 
-[File Type Registration]
-	{
-	pl=Rejestracja typów plików;
-	}
-
 [File types]
 	{
 	pl=Typy plików;
@@ -5939,11 +5815,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	pl=Ten system czyta rejestry HTTPS przez HTTP.;
-	}
-
-[Registries are in the Library.]
-	{
-	pl=Rejestry są w Bibliotece.;
 	}
 
 [MOD]
@@ -6064,16 +5935,6 @@
 [Refreshing]
 	{
 	pl=Odświeżanie;
-	}
-
-[refreshed {age}]
-	{
-	pl=Odświeżono {age};
-	}
-
-[never refreshed]
-	{
-	pl=Nigdy nie odświeżono;
 	}
 
 [Signing key]
@@ -6307,16 +6168,6 @@
 [Campaign]
 	{
 	pl=Kampania;
-	}
-
-[Cavedog tilesets]
-	{
-	pl=Zestawy kafelków Cavedog;
-	}
-
-[Cavedog units]
-	{
-	pl=Jednostki Cavedog;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6684,11 +6535,6 @@
 	pl=Jego oaexp.yaml ma więcej niż 256 KiB.;
 	}
 
-[Locate another…]
-	{
-	pl=Wskaż inny…;
-	}
-
 [Lutris]
 	{
 	pl=Lutris;
@@ -6702,11 +6548,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	pl=Role na odwrót: lewy gładzik wskazuje, prawy rusza mapę, a spusty i tylne przyciski zamieniają się.;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	pl=Nowoczesne czcionki tekstu w grze, z obsługą różnych języków.;
 	}
 
 [NOW]
@@ -6812,11 +6653,6 @@
 [PLACES]
 	{
 	pl=MIEJSCA;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	pl=Dalej niż Po zoomie każda jednostka jest kropką w kolorze właściciela, z ramką przy zaznaczeniu.;
 	}
 
 [Pause]
@@ -7084,11 +6920,6 @@
 	pl=Ten zapis wymaga innej zawartości;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	pl=Do Dokumenty › Open Annihilation › Games and Expansions;
-	}
-
 [Total Annihilation demo]
 	{
 	pl=Demo Total Annihilation;
@@ -7257,11 +7088,6 @@
 [Y]
 	{
 	pl=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	pl=zostało około {seconds} sekund;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	pl=Szukaj mutatorów;
 	}
 
-[Search mutators, authors, tags]
-	{
-	pl=Szukaj mutatorów, autorów, znaczników;
-	}
-
 [No mutator matches these filters]
 	{
 	pl=Żaden mutator nie pasuje do tych filtrów;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	pl={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	pl=Nie zainstalowano · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	pl=Sprawdzanie z {mod}…;
-	}
-
-[Not checked with No Mod]
-	{
-	pl=Nie sprawdzono bez modu;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	pl=Menu budowy;
-	}
-
-[Units and weapons]
-	{
-	pl=Jednostki i broń;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	pl=Mgła wojny;
-	}
-
 [Classic]
 	{
 	pl=Klasyczna;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	pl=Wbudowany komputer;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	pl=Własny komputer Open Annihilation. Gra tak, jak komputer Total Annihilation.;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	pl=Pozwala na kąty poza zakresem idealnym dla grafiki TA.;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11302,11 +11093,6 @@
 	pl=Edytuj klawisze…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	pl=Szare klawisze są wolne podczas gry. Zaznacz klawisz, by zobaczyć, co robi w każdej pozycji.;
-	}
-
 [No unsaved edits]
 	{
 	pl=Brak niezapisanych zmian;
@@ -11471,11 +11257,6 @@
 [Latch Chips]
 	{
 	pl=Plakietki zatrzasku;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	pl=Kolejka i pasek stanu mają zatrzask: stuknięcie włącza, stuknięcie wyłącza. Plakietka pokazuje każde włączone.;
 	}
 
 [hold to confirm]
@@ -11680,11 +11461,6 @@
 [Accessibility]
 	{
 	pl=Dostępność;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	pl=Po jakim czasie i jak szybko powtarza się trzymany klawisz kamery, prędkości albo strony.;
 	}
 
 [Key repeat delay]
@@ -12211,11 +11987,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	pl=To nagranie zrobiono przy 256 typach broni i pięciu stronach. Mod, którym grasz, ma ich więcej.;
-	}
-
-[Weapon types]
-	{
-	pl=Typy broni;
 	}
 
 // Updates.
@@ -13709,11 +13480,6 @@
 	pl=Więcej;
 	}
 
-[More in the Library…]
-	{
-	pl=Więcej w Bibliotece…;
-	}
-
 [More options]
 	{
 	pl=Więcej opcji;
@@ -13854,11 +13620,6 @@
 	pl=OA nigdy nie sprawdza;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	pl=Ekrany OA krojem Barlow, wyraźną nowoczesną czcionką.;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	pl=Ekrany OA bitmapowymi czcionkami samej gry.;
@@ -13907,11 +13668,6 @@
 [Only with {mod}]
 	{
 	pl=Tylko z {mod};
-	}
-
-[Open Annihilation's screens]
-	{
-	pl=Ekrany Open Annihilation;
 	}
 
 [Open mod folder]
@@ -14087,11 +13843,6 @@
 [Recovery could not finish.]
 	{
 	pl=Nie udało się dokończyć odzyskiwania.;
-	}
-
-[Registries in the Library…]
-	{
-	pl=Rejestry w Bibliotece…;
 	}
 
 [Regular]
@@ -14282,11 +14033,6 @@
 [Set]
 	{
 	pl=Ustaw;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	pl=Ustawia to mod. Wszyscy gracze partii mają to samo.;
 	}
 
 [Set them aside]
@@ -14537,16 +14283,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	pl=Litera {key}, gdziekolwiek jest na twojej klawiaturze;
-	}
-
-[The mod's data]
-	{
-	pl=Dane modu;
-	}
-
-[The mod's hacks]
-	{
-	pl=Poprawki modu;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15446,11 +15182,6 @@
 	pl=Przesuwaj nakładki;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	pl=Nakładka klawiszy, wiersz czatu i plakietki zatrzasku stoją tam, gdzie je ustawisz.;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	pl=Wył., stoją tam, gdzie stawia je gra.;
@@ -15596,11 +15327,6 @@
 [WORLD]
 	{
 	pl=ŚWIAT;
-	}
-
-[World: {tag} ({count})]
-	{
-	pl=Świat: {tag} ({count});
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16067,11 +15793,6 @@
 [Speak the ticker]
 	{
 	pl=Czytaj pasek wiadomości;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	pl=Pasek wiadomości się powtarza, więc milczy, dopóki to nie jest włączone.;
 	}
 
 [Always show focus]
@@ -18932,26 +18653,11 @@
 	pl=Tryb ulepszony;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	pl=Gra w trybie ulepszonym, rewizja {revision}, w potyczkach, kampaniach i pokojach bitwy, które prowadzisz. Od następnej gry.;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	pl=Lżejsze dalekie jednostki;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	pl=W grach w trybie ulepszonym rysuje dalekie jednostki prostszymi ruchomymi kadłubami na karcie graficznej. Zmienia to ich wygląd.;
-	}
-
-[Far units keep the full picture.]
-	{
-	pl=Dalekie jednostki zostają przy pełnym obrazie.;
 	}
 
 [Unit size]
@@ -19079,11 +18785,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	pl=TRYB GRAFIKI;
-	}
-
 [Renderer]
 	{
 	pl=Renderer;
@@ -19097,11 +18798,6 @@
 [Hardware 2D]
 	{
 	pl=Sprzęt 2D;
-	}
-
-[Legacy 3D]
-	{
-	pl=Starszy 3D;
 	}
 
 [Full 3D]
@@ -19164,11 +18860,6 @@
 	pl=Wymaga kamery 3D;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	pl=Wymaga Starszego 3D lub Pełnego 3D;
-	}
-
 [UNITS]
 	{
 	pl=JEDNOSTKI;
@@ -19189,11 +18880,6 @@
 [Software: the processor draws every frame.]
 	{
 	pl=Programowy: procesor rysuje każdą klatkę.;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	pl=Przy Sprzętowym 2D karta graficzna skaluje widok równo.;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19224,11 +18910,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	pl=Sprzętowy 2D zadziała od następnej partii.;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	pl=Starszy 3D zadziała od następnej partii.;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19269,26 +18950,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	pl=Sprzętowy 2D na innym sterowniku: jeden zawiódł.;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	pl=W użyciu Sprzętowy 2D. Tu bez wygładzania przy oddaleniu.;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	pl=Tu widok jest rysowany tak, jak przy Programowym.;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	pl=W użyciu Starszy 3D: karta graficzna rysuje widok.;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	pl=W użyciu Starszy 3D: Pełny 3D nie mógł się tu uruchomić.;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19343,19 +19004,9 @@
 	pl=W 3D karta rysuje 16x16 próbek na piksel, najwięcej, ile pozwala to okno, i je zmniejsza.;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	pl=Tak daleko, jak widok zawsze sięgał: 1/6 normalnego rozmiaru z rendererem 3D, inaczej 1/2.;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	pl=Miękkie krawędzie tam, gdzie karta graficzna rysuje pole bitwy (3D).;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	pl=Miększe cienie lotnictwa, rysowane pod każdą jednostką i każdym drzewem (3D).;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19368,11 +19019,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	pl=Karta graficzna nie mogła rysować pola bitwy, więc gra przeszła na Sprzętowy 2D. Możesz spróbować ponownie w Grafice, w ustawieniach OA.;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	pl=Pełny 3D nie mógł się uruchomić na tej karcie graficznej, więc gra przeszła na Starszy 3D. Możesz spróbować ponownie w Grafice, w ustawieniach OA.;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22072,11 +21718,6 @@
 	pl=zaznacz wszystkie tego typu;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	pl={name} we własnej tabeli klawiszy gry straci {chord}.;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	pl={name} przyjmuje tylko przycisk myszy.;
@@ -22828,4 +22469,531 @@
 [REPEAT]
 	{
 	pl=PĘTLA;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	pl=Leczenie;
+	}
+
+[Arms Heal]
+	{
+	pl=Uzbrój LECZENIE;
+	}
+
+[Clear away]
+	{
+	pl=Oczyść;
+	}
+
+[Arms Clear away]
+	{
+	pl=Uzbrój OCZYŚĆ;
+	}
+
+[Gate]
+	{
+	pl=Brama;
+	}
+
+[Opens or closes the selected gates]
+	{
+	pl=Otwiera lub zamyka zaznaczone bramy;
+	}
+
+[First weapon]
+	{
+	pl=Pierwsza broń;
+	}
+
+[Readies the first weapon]
+	{
+	pl=Przygotowuje pierwszą broń;
+	}
+
+[Second weapon]
+	{
+	pl=Druga broń;
+	}
+
+[Readies the second weapon]
+	{
+	pl=Przygotowuje drugą broń;
+	}
+
+[Save game]
+	{
+	pl=Zapisz grę;
+	}
+
+[Opens Save Game]
+	{
+	pl=Otwiera okno Zapisz grę;
+	}
+
+[Load game]
+	{
+	pl=Wczytaj grę;
+	}
+
+[Opens Load Game]
+	{
+	pl=Otwiera okno Wczytaj grę;
+	}
+
+[Diplomacy]
+	{
+	pl=Dyplomacja;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	pl=Otwiera Dyplomację w bitwie sieciowej;
+	}
+
+[Scorecard]
+	{
+	pl=Tablica wyników;
+	}
+
+[The players' scores on or off]
+	{
+	pl=Wyniki graczy wł. lub wył.;
+	}
+
+[Briefing]
+	{
+	pl=Odprawa;
+	}
+
+[Opens the battle's briefing]
+	{
+	pl=Otwiera odprawę bitwy;
+	}
+
+[Unit card]
+	{
+	pl=Karta jednostki;
+	}
+
+[What the game says of the selected unit]
+	{
+	pl=Co gra mówi o zaznaczonej jednostce;
+	}
+
+[Full map]
+	{
+	pl=Cała mapa;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	pl=Radar nad całym polem bitwy wł. lub wył.;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	pl=Dodaj gr. 10;
+	}
+
+[Adds group 10]
+	{
+	pl=Dodaje grupę 10;
+	}
+
+[Assign group 10]
+	{
+	pl=Przypisz grupę 10;
+	}
+
+[Select group 10]
+	{
+	pl=Zaznacz grupę 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	pl=Zaznacza grupę 10. Ponowne naciśnięcie środkuje na niej.;
+	}
+
+[Stores the selection as group 10]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 10;
+	}
+
+[Assign formation 1]
+	{
+	pl=Formacja 1;
+	}
+
+[Assign formation 2]
+	{
+	pl=Formacja 2;
+	}
+
+[Assign formation 3]
+	{
+	pl=Formacja 3;
+	}
+
+[Assign formation 4]
+	{
+	pl=Formacja 4;
+	}
+
+[Assign formation 5]
+	{
+	pl=Formacja 5;
+	}
+
+[Assign formation 6]
+	{
+	pl=Formacja 6;
+	}
+
+[Assign formation 7]
+	{
+	pl=Formacja 7;
+	}
+
+[Assign formation 8]
+	{
+	pl=Formacja 8;
+	}
+
+[Assign formation 9]
+	{
+	pl=Formacja 9;
+	}
+
+[Assign formation 10]
+	{
+	pl=Formacja 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 1, która porusza się w formacji;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 2, która porusza się w formacji;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 3, która porusza się w formacji;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 4, która porusza się w formacji;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 5, która porusza się w formacji;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 6, która porusza się w formacji;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 7, która porusza się w formacji;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 8, która porusza się w formacji;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 9, która porusza się w formacji;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	pl=Zapisuje zaznaczenie jako grupę 10, która porusza się w formacji;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	pl=Bitwy w Laboratorium mózgów nie można zapisać ani wczytać. Aby wrócić do wybranej chwili, użyj powtórki w jego panelach.;
+	}
+
+[monarch]
+	{
+	pl=monarcha;
+	}
+
+[god]
+	{
+	pl=bóg;
+	}
+
+[dragon]
+	{
+	pl=smok;
+	}
+
+[Mana]
+	{
+	pl=Mana;
+	}
+
+[Veteran level]
+	{
+	pl=Poziom weterana;
+	}
+
+[Experience]
+	{
+	pl=Doświadczenie;
+	}
+
+[Armour]
+	{
+	pl=Pancerz;
+	}
+
+[Weapon chosen]
+	{
+	pl=Wybrana broń;
+	}
+
+[paralysed]
+	{
+	pl=sparaliżowana;
+	}
+
+[turned to stone]
+	{
+	pl=zamieniona w kamień;
+	}
+
+[frozen]
+	{
+	pl=zamrożona;
+	}
+
+[cannot be turned to stone]
+	{
+	pl=nie można zamienić w kamień;
+	}
+
+[cannot be frozen]
+	{
+	pl=nie można zamrozić;
+	}
+
+[Mind-controlled]
+	{
+	pl=Umysł przejęty;
+	}
+
+[taken from seat {number}]
+	{
+	pl=zabrana z miejsca {number};
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	pl=miejsce {number}: drużyna {team} nie należy do {count} drużyn tej gry;
+	}
+
+[The battle could not start: {reason}]
+	{
+	pl=Nie udało się rozpocząć bitwy: {reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	pl=Zainstalować kampanię {name} {version} (misji: {n})?;
+	}
+
+[{count} mission]
+	{
+	pl={count} misja;
+	}
+
+[{count} missions]
+	{
+	pl={count} misji;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	pl=W kampanię {campaign} gra się z modem {needs}. Najpierw wybierz go w Bibliotece.;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	pl=Kampania {campaign} wymaga dodatku {needs}. Najpierw włącz go w Bibliotece.;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	pl=Nie można zagrać w kampanię {campaign}: {reason};
+	}
+
+[its files cannot be read]
+	{
+	pl=nie można odczytać jej plików;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	pl={player} ma przestarzały rejestrator i musi go zaktualizować;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	pl={player} ma włączone kody i przestarzały rejestrator;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	pl=Kolejki budowy sojuszników;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	pl=Komputery ponownie używają miejsc jednostek;
+	}
+
+[Group Transport Orders]
+	{
+	pl=Grupowe rozkazy transportowców;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	pl=Ochrona zapomina martwych napastników;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	pl=Ochrona przestrzega stałych rozkazów;
+	}
+
+[Hardened Unit Scripts]
+	{
+	pl=Zabezpieczone skrypty jednostek;
+	}
+
+[Level Unloading]
+	{
+	pl=Wyładunek w poziomie;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	pl=Załadowane transportowce zawisają po rozkazie Stop;
+	}
+
+[Outdated Recorder Notice]
+	{
+	pl=Powiadomienie o przestarzałym rejestratorze;
+	}
+
+[Pathfinding]
+	{
+	pl=Szukanie trasy;
+	}
+
+[Projected Transport Capacity]
+	{
+	pl=Przewidywana pojemność transportu;
+	}
+
+[Reload Bars]
+	{
+	pl=Paski przeładowania;
+	}
+
+[Remote Health Display]
+	{
+	pl=Wyświetlanie zdrowia zdalnych jednostek;
+	}
+
+[Remote Transport Animation]
+	{
+	pl=Animacja zdalnych transportowców;
+	}
+
+[Replay Starting Teams]
+	{
+	pl=Drużyny początkowe w powtórkach;
+	}
+
+[Script Variables Start at Zero]
+	{
+	pl=Zmienne skryptów zaczynają od zera;
+	}
+
+[Share Thresholds in Percent]
+	{
+	pl=Progi udostępniania w procentach;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	pl=Oddane jednostki zachowują ustawienia;
+	}
+
+[Shots Pass Through Allies]
+	{
+	pl=Strzały przelatują przez sojuszników;
+	}
+
+[Single Pickup Claim]
+	{
+	pl=Jeden transportowiec na ładunek;
+	}
+
+[TADR Pathing]
+	{
+	pl=Szukanie trasy TADR;
+	}
+
+[Take Keeps Current Health]
+	{
+	pl=Przejęcie zachowuje obecne zdrowie;
+	}
+
+[Transports]
+	{
+	pl=Transportowce;
+	}
+
+[Unit Identity Digest]
+	{
+	pl=Porównanie jednostek;
+	}
+
+[Unit Scripts]
+	{
+	pl=Skrypty jednostek;
+	}
+
+[Version Reports]
+	{
+	pl=Raporty wersji;
 	}

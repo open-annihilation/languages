@@ -179,11 +179,6 @@
 	uk=Діє «Повний»: зображення малює відеокарта.;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	uk=Лише на цей запуск. Налаштування збережено.;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	uk=Не діє: драйвер задано в змінній середовища.;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	uk=Згладжено на всіх масштабах. Вибірок на піксель: 16x16.;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	uk=Рівномірно масштабує меню та інтерфейс.;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	uk=Рівномірно масштабує інтерфейс і наближене зображення.;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	uk=Масштабує рівномірно й згладжує віддалене зображення.;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	uk=Згладжує віддалене зображення.;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	uk=Розмір екрана;
-	}
-
-[Enable Developer Mode]
-	{
-	uk=Увімкнути режим розробника;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	uk=Власний;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	uk=Коли увімкнено, діють твої зміни хаків профілю.;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	uk={order} напоготові;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	uk=Unicode у мережевому чаті;
-	}
-
 [Set by the language]
 	{
 	uk=Задано мовою;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	uk={on} з {total} увімк.;
-	}
-[Show Active Only ({active}/{total})]
-	{
-	uk=Лише активні ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	uk={tag} ({count});
-	}
-
-[TAGS]
-	{
-	uk=ТЕГИ;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	uk=Оновити все;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	uk={name} {version} · ревізія {from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	uk={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	uk={label}: {value};
-	}
-
-[{from} → {to}]
-	{
-	uk={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	uk=спільнота;
 	}
 
-[kB]
-	{
-	uk=КБ;
-	}
-
 [MB]
 	{
 	uk=МБ;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	uk=. Обери її ще раз, щоб повторити спробу.;
-	}
-
-[More languages are in the Library.]
-	{
-	uk=Більше мов — у Бібліотеці.;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	uk=Випадкове число, з яким {name} може зупиняти автоматизовані завантаження. Якщо його вимкнути, Бібліотеку можна переглядати, але завантаження буде вимкнено. Встановлений вміст і далі працюватиме.;
-	}
-
-[Made at your first download]
-	{
-	uk=Зʼявиться з першим завантаженням;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	uk=БІЛЬШЕ МАП…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5726,11 +5647,6 @@
 	uk=з;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	uk=Інші мови завантажуються з Core Prime. Перше завантаження створює випадковий ідентифікатор встановлення — про нього йдеться на одному з наступних кроків.;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	uk=Завантаження вимкнено, тож мовні пакети з мережі недоступні.;
@@ -5751,34 +5667,14 @@
 	uk=ОНЛАЙН-ФУНКЦІЇ;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	uk=Завантаження, оновлення та число, яке є лише в тебе;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	uk=Отримуй мовні пакети, моди й набори мап із Core Prime.;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	uk=Списки новинок перевіряються під час запуску гри та під час відкриття Бібліотеки.;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	uk=Випадковий ідентифікатор встановлення, окремий для кожного реєстру, надсилається лише під час завантаження з цього реєстру.;
-	}
-
 [Your install ID]
 	{
 	uk=Твій ідентифікатор встановлення;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	uk=Випадкове 128-бітне число, яке створюється під час першого завантаження з реєстру, а не під час запуску гри. Кожен реєстр, що його просить, має власне. Core Prime його просить. Воно надсилається лише разом із запитом на завантаження з цього реєстру. Якщо його вимкнути, воно забувається, і завантаження з цього реєстру припиняються. Вбудовані мови та файли, які ти відкриваєш, працюють і далі.;
 	}
 
 [Turn on online features]
@@ -5789,16 +5685,6 @@
 [Not now]
 	{
 	uk=Не зараз;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	uk=«Перевіряти оновлення вмісту» лишається на значенні «Автоматично», а ідентифікатор встановлення Core Prime лишається увімкненим.;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	uk=«Перевіряти оновлення вмісту» має значення «Ніколи», а ідентифікатор встановлення Core Prime вимкнено.;
 	}
 
 [THE MAIN MENU]
@@ -5819,11 +5705,6 @@
 [Settings]
 	{
 	uk=Налаштування;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	uk=Отримуй, оновлюй і перемикай моди, набори мап і мови. Число показує всі додані тобою пакети: моди, набори мап, мовні пакети й доповнення.;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5886,11 +5767,6 @@
 	uk=Ще раз пройти кроки: мова, онлайн-функції та кнопки OA.;
 	}
 
-[File Type Registration]
-	{
-	uk=Привʼязка типів файлів;
-	}
-
 [File types]
 	{
 	uk=Типи файлів;
@@ -5939,11 +5815,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	uk=Ця система читає HTTPS-реєстри через HTTP.;
-	}
-
-[Registries are in the Library.]
-	{
-	uk=Реєстри тепер у Бібліотеці.;
 	}
 
 [MOD]
@@ -6064,16 +5935,6 @@
 [Refreshing]
 	{
 	uk=Оновлення списку;
-	}
-
-[refreshed {age}]
-	{
-	uk=оновлено {age};
-	}
-
-[never refreshed]
-	{
-	uk=ще не оновлювався;
 	}
 
 [Signing key]
@@ -6307,16 +6168,6 @@
 [Campaign]
 	{
 	uk=Кампанія;
-	}
-
-[Cavedog tilesets]
-	{
-	uk=Набори тайлів Cavedog;
-	}
-
-[Cavedog units]
-	{
-	uk=Підрозділи Cavedog;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6684,11 +6535,6 @@
 	uk=Файл oaexp.yaml більший за 256 КіБ.;
 	}
 
-[Locate another…]
-	{
-	uk=Вказати інше місце…;
-	}
-
 [Lutris]
 	{
 	uk=Lutris;
@@ -6702,11 +6548,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	uk=Ролі навпаки: лівий трекпад керує вказівником, правий рухає мапу, тригери й задні кнопки міняються місцями.;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	uk=Сучасні шрифти для тексту в грі, з підтримкою різних мов.;
 	}
 
 [NOW]
@@ -6812,11 +6653,6 @@
 [PLACES]
 	{
 	uk=МІСЦЯ;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	uk=Далі за межею «Від масштабу» кожен підрозділ стає точкою кольору власника, з рамкою, якщо його виділено.;
 	}
 
 [Pause]
@@ -7084,11 +6920,6 @@
 	uk=Це збереження потребує іншого вмісту;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	uk=До папки Документи › Open Annihilation › Games and Expansions;
-	}
-
 [Total Annihilation demo]
 	{
 	uk=Демоверсія Total Annihilation;
@@ -7257,11 +7088,6 @@
 [Y]
 	{
 	uk=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	uk=лишилося близько {seconds} с;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	uk=Пошук мутаторів;
 	}
 
-[Search mutators, authors, tags]
-	{
-	uk=Пошук мутаторів, авторів, тегів;
-	}
-
 [No mutator matches these filters]
 	{
 	uk=Жоден мутатор не відповідає цим фільтрам;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	uk={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	uk=Не встановлено · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	uk=Перевірка з модом {mod}…;
-	}
-
-[Not checked with No Mod]
-	{
-	uk=Не перевірено без модів;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	uk=Меню будівництва;
-	}
-
-[Units and weapons]
-	{
-	uk=Підрозділи й зброя;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	uk=Туман війни;
-	}
-
 [Classic]
 	{
 	uk=Класичний;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	uk=Вбудований компʼютерний гравець;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	uk=Власний компʼютерний гравець Open Annihilation. Грає так само, як компʼютер Total Annihilation.;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	uk=Дозволяє кути поза діапазоном, ідеальним для графіки TA.;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11302,11 +11093,6 @@
 	uk=Редагувати клавіші…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	uk=Сірі клавіші вільні під час гри. Обери клавішу, щоб побачити, що вона робить у кожній позиції.;
-	}
-
 [No unsaved edits]
 	{
 	uk=Немає незбережених змін;
@@ -11471,11 +11257,6 @@
 [Latch Chips]
 	{
 	uk=Чіпи закріплення;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	uk=Черга й смуга стану закріплюються: дотик увімк., дотик вимк. Плашка показує кожну, коли її увімкнено.;
 	}
 
 [hold to confirm]
@@ -11680,11 +11461,6 @@
 [Accessibility]
 	{
 	uk=Доступність;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	uk=Як скоро і як швидко повторюється утримана клавіша камери, швидкості чи сторінки.;
 	}
 
 [Key repeat delay]
@@ -12211,11 +11987,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	uk=Цей запис зроблено з 256 видами зброї й пʼятьма сторонами. У моді, яким ти граєш, їх більше.;
-	}
-
-[Weapon types]
-	{
-	uk=Види зброї;
 	}
 
 // Updates.
@@ -13709,11 +13480,6 @@
 	uk=Більше;
 	}
 
-[More in the Library…]
-	{
-	uk=Більше в Бібліотеці…;
-	}
-
 [More options]
 	{
 	uk=Більше параметрів;
@@ -13854,11 +13620,6 @@
 	uk=OA ніколи не перевіряє;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	uk=Екрани OA у Barlow, чіткому сучасному шрифті.;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	uk=Екрани OA растровими шрифтами самої гри.;
@@ -13907,11 +13668,6 @@
 [Only with {mod}]
 	{
 	uk=Лише з {mod};
-	}
-
-[Open Annihilation's screens]
-	{
-	uk=Екрани Open Annihilation;
 	}
 
 [Open mod folder]
@@ -14087,11 +13843,6 @@
 [Recovery could not finish.]
 	{
 	uk=Відновлення не вдалося завершити.;
-	}
-
-[Registries in the Library…]
-	{
-	uk=Реєстри в Бібліотеці…;
 	}
 
 [Regular]
@@ -14282,11 +14033,6 @@
 [Set]
 	{
 	uk=Задати;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	uk=Задано модом. Усі гравці однієї гри мають те саме.;
 	}
 
 [Set them aside]
@@ -14537,16 +14283,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	uk=Літера {key}, де б вона не була на твоїй клавіатурі;
-	}
-
-[The mod's data]
-	{
-	uk=Дані моду;
-	}
-
-[The mod's hacks]
-	{
-	uk=Хаки моду;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15446,11 +15182,6 @@
 	uk=Переміщувати оверлеї;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	uk=Оверлей клавіш, рядок чату й чіпи закріплення стоять там, де ти їх ставиш.;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	uk=Вимк.: вони стоять там, де їх ставить гра.;
@@ -15596,11 +15327,6 @@
 [WORLD]
 	{
 	uk=СВІТ;
-	}
-
-[World: {tag} ({count})]
-	{
-	uk=Світ: {tag} ({count});
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16061,11 +15787,6 @@
 [Speak the ticker]
 	{
 	uk=Озвучувати бігучий рядок;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	uk=Бігучий рядок повторюється, тому мовчить, доки це не ввімкнено.;
 	}
 
 [Always show focus]
@@ -18927,26 +18648,11 @@
 	uk=Покращений режим;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	uk=Грає в покращеному режимі, ревізія {revision}, у сутичках, кампаніях і кімнатах бою, які ти ведеш. З наступної гри.;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	uk=Легші далекі підрозділи;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	uk=В іграх із покращеним режимом малює далекі підрозділи простішими рухомими корпусами на відеокарті. Це змінює їхній вигляд.;
-	}
-
-[Far units keep the full picture.]
-	{
-	uk=Далекі підрозділи лишаються в повному вигляді.;
 	}
 
 [Unit size]
@@ -19074,11 +18780,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	uk=ГРАФІЧНИЙ РЕЖИМ;
-	}
-
 [Renderer]
 	{
 	uk=Рендерер;
@@ -19092,11 +18793,6 @@
 [Hardware 2D]
 	{
 	uk=Апарат. 2D;
-	}
-
-[Legacy 3D]
-	{
-	uk=Старий 3D;
 	}
 
 [Full 3D]
@@ -19159,11 +18855,6 @@
 	uk=Потрібна 3D-камера;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	uk=Потрібен старий 3D або повний 3D;
-	}
-
 [UNITS]
 	{
 	uk=ПІДРОЗДІЛИ;
@@ -19184,11 +18875,6 @@
 [Software: the processor draws every frame.]
 	{
 	uk=«Програмний»: процесор малює кожен кадр.;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	uk=З «Апаратним 2D» відеокарта масштабує рівномірно.;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19219,11 +18905,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	uk=«Апаратний 2D» діятиме з наступної гри.;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	uk=«Старий 3D» діятиме з наступної гри.;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19264,26 +18945,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	uk=«Апаратний 2D» з іншим драйвером: один дав збій.;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	uk=Діє «Апаратний 2D», тут без згладжування при віддаленні.;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	uk=Тут зображення малюється так само, як із «Програмним».;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	uk=Діє «Старий 3D»: зображення малює відеокарта.;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	uk=Діє «Старий 3D»: «Повний 3D» тут не зміг запуститися.;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19338,19 +18999,9 @@
 	uk=У 3D відеокарта малює 16x16 вибірок на піксель — максимум для цього вікна — і зменшує їх.;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	uk=Як завжди було в грі: 1/6 звичайного розміру з 3D-рендерером, інакше 1/2.;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	uk=Мʼякі краї, коли поле бою малює відеокарта (3D).;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	uk=Мʼякші тіні авіації під кожним підрозділом і деревом (3D).;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19363,11 +19014,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	uk=Відеокарта не змогла намалювати поле бою, тож тепер гра працює з рендерером «Апаратний 2D». Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	uk=«Повний 3D» не зміг запуститися на цій відеокарті, тож тепер гра працює з рендерером «Старий 3D». Ти можеш спробувати знову в налаштуваннях OA, у розділі «Графіка».;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22067,11 +21713,6 @@
 	uk=виділити всі цього типу;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	uk={name} у власній таблиці клавіш гри втратить {chord}.;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	uk={name} приймає лише кнопку миші.;
@@ -22823,4 +22464,531 @@
 [REPEAT]
 	{
 	uk=ПОВТОР;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	uk=Зцілення;
+	}
+
+[Arms Heal]
+	{
+	uk=Обрати «Зцілення»;
+	}
+
+[Clear away]
+	{
+	uk=Розчистити;
+	}
+
+[Arms Clear away]
+	{
+	uk=Обрати «Розчистити»;
+	}
+
+[Gate]
+	{
+	uk=Брама;
+	}
+
+[Opens or closes the selected gates]
+	{
+	uk=Відчиняє або зачиняє виділені брами;
+	}
+
+[First weapon]
+	{
+	uk=Перша зброя;
+	}
+
+[Readies the first weapon]
+	{
+	uk=Готує першу зброю;
+	}
+
+[Second weapon]
+	{
+	uk=Друга зброя;
+	}
+
+[Readies the second weapon]
+	{
+	uk=Готує другу зброю;
+	}
+
+[Save game]
+	{
+	uk=Зберегти гру;
+	}
+
+[Opens Save Game]
+	{
+	uk=Відкриває «Зберегти гру»;
+	}
+
+[Load game]
+	{
+	uk=Відкрити гру;
+	}
+
+[Opens Load Game]
+	{
+	uk=Відкриває «Завантажити гру»;
+	}
+
+[Diplomacy]
+	{
+	uk=Дипломатія;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	uk=Відкриває «Дипломатію» в мережевому бою;
+	}
+
+[Scorecard]
+	{
+	uk=Табло рахунку;
+	}
+
+[The players' scores on or off]
+	{
+	uk=Рахунок гравців: увімк. чи вимк.;
+	}
+
+[Briefing]
+	{
+	uk=Брифінг;
+	}
+
+[Opens the battle's briefing]
+	{
+	uk=Відкриває брифінг бою;
+	}
+
+[Unit card]
+	{
+	uk=Картка підрозділу;
+	}
+
+[What the game says of the selected unit]
+	{
+	uk=Що гра каже про виділений підрозділ;
+	}
+
+[Full map]
+	{
+	uk=Уся мапа;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	uk=Радар над усім полем бою: увімк. чи вимк.;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	uk=+ гр. 10;
+	}
+
+[Adds group 10]
+	{
+	uk=Додає групу 10;
+	}
+
+[Assign group 10]
+	{
+	uk=Задати групу 10;
+	}
+
+[Select group 10]
+	{
+	uk=Виділити групу 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	uk=Виділяє групу 10, удруге центрує на ній;
+	}
+
+[Stores the selection as group 10]
+	{
+	uk=Зберігає виділення як групу 10;
+	}
+
+[Assign formation 1]
+	{
+	uk=Стрій 1;
+	}
+
+[Assign formation 2]
+	{
+	uk=Стрій 2;
+	}
+
+[Assign formation 3]
+	{
+	uk=Стрій 3;
+	}
+
+[Assign formation 4]
+	{
+	uk=Стрій 4;
+	}
+
+[Assign formation 5]
+	{
+	uk=Стрій 5;
+	}
+
+[Assign formation 6]
+	{
+	uk=Стрій 6;
+	}
+
+[Assign formation 7]
+	{
+	uk=Стрій 7;
+	}
+
+[Assign formation 8]
+	{
+	uk=Стрій 8;
+	}
+
+[Assign formation 9]
+	{
+	uk=Стрій 9;
+	}
+
+[Assign formation 10]
+	{
+	uk=Стрій 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 1, що рухається строєм;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 2, що рухається строєм;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 3, що рухається строєм;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 4, що рухається строєм;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 5, що рухається строєм;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 6, що рухається строєм;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 7, що рухається строєм;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 8, що рухається строєм;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 9, що рухається строєм;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	uk=Зберігає виділення як групу 10, що рухається строєм;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	uk=Бій у Лабораторії мозків не можна ні зберегти, ні завантажити. Щоб повернутися до потрібної миті, скористайся повтором у її панелях.;
+	}
+
+[monarch]
+	{
+	uk=монарх;
+	}
+
+[god]
+	{
+	uk=бог;
+	}
+
+[dragon]
+	{
+	uk=дракон;
+	}
+
+[Mana]
+	{
+	uk=Мана;
+	}
+
+[Veteran level]
+	{
+	uk=Рівень ветерана;
+	}
+
+[Experience]
+	{
+	uk=Досвід;
+	}
+
+[Armour]
+	{
+	uk=Броня;
+	}
+
+[Weapon chosen]
+	{
+	uk=Обрана зброя;
+	}
+
+[paralysed]
+	{
+	uk=паралізований;
+	}
+
+[turned to stone]
+	{
+	uk=скамʼянілий;
+	}
+
+[frozen]
+	{
+	uk=замерзлий;
+	}
+
+[cannot be turned to stone]
+	{
+	uk=не можна обернути на камінь;
+	}
+
+[cannot be frozen]
+	{
+	uk=не можна заморозити;
+	}
+
+[Mind-controlled]
+	{
+	uk=Розум підкорено;
+	}
+
+[taken from seat {number}]
+	{
+	uk=забрано в місця {number};
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	uk=місце {number}: команди {team} немає в цій грі (команд: {count});
+	}
+
+[The battle could not start: {reason}]
+	{
+	uk=Не вдалося почати бій: {reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	uk=Встановити кампанію {name} {version} (місій: {n})?;
+	}
+
+[{count} mission]
+	{
+	uk={count} місія;
+	}
+
+[{count} missions]
+	{
+	uk=Місій: {count};
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	uk=У кампанію {campaign} грають із модом {needs}. Спершу обери його в Бібліотеці.;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	uk=Кампанія {campaign} потребує доповнення {needs}. Спершу увімкни його в Бібліотеці.;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	uk=У кампанію {campaign} не можна зіграти: {reason};
+	}
+
+[its files cannot be read]
+	{
+	uk=її файли не вдається прочитати;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	uk=У гравця {player} застаріла програма запису, її треба оновити;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	uk=У гравця {player} увімкнено чити й застаріла програма запису;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	uk=Черги будування союзників;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	uk=Компʼютерні гравці повторно використовують слоти;
+	}
+
+[Group Transport Orders]
+	{
+	uk=Групові накази транспортам;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	uk=Охорона забуває загиблих нападників;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	uk=Охорона дотримується постійних наказів;
+	}
+
+[Hardened Unit Scripts]
+	{
+	uk=Захищені скрипти підрозділів;
+	}
+
+[Level Unloading]
+	{
+	uk=Рівне вивантаження;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	uk=Навантажені транспорти зависають за наказом «Стоп»;
+	}
+
+[Outdated Recorder Notice]
+	{
+	uk=Попередження про застарілу програму запису;
+	}
+
+[Pathfinding]
+	{
+	uk=Пошук шляху;
+	}
+
+[Projected Transport Capacity]
+	{
+	uk=Прогноз місткості транспорту;
+	}
+
+[Reload Bars]
+	{
+	uk=Смуги перезарядки;
+	}
+
+[Remote Health Display]
+	{
+	uk=Показ здоровʼя віддалених підрозділів;
+	}
+
+[Remote Transport Animation]
+	{
+	uk=Анімація віддалених транспортів;
+	}
+
+[Replay Starting Teams]
+	{
+	uk=Початкові команди в повторах;
+	}
+
+[Script Variables Start at Zero]
+	{
+	uk=Змінні скриптів починаються з нуля;
+	}
+
+[Share Thresholds in Percent]
+	{
+	uk=Пороги обміну у відсотках;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	uk=Передані підрозділи зберігають налаштування;
+	}
+
+[Shots Pass Through Allies]
+	{
+	uk=Постріли проходять крізь союзників;
+	}
+
+[Single Pickup Claim]
+	{
+	uk=Один транспорт на один вантаж;
+	}
+
+[TADR Pathing]
+	{
+	uk=Пошук шляху TADR;
+	}
+
+[Take Keeps Current Health]
+	{
+	uk=Перейняття зберігає поточне здоровʼя;
+	}
+
+[Transports]
+	{
+	uk=Транспорти;
+	}
+
+[Unit Identity Digest]
+	{
+	uk=Звірка підрозділів;
+	}
+
+[Unit Scripts]
+	{
+	uk=Скрипти підрозділів;
+	}
+
+[Version Reports]
+	{
+	uk=Звіти про версії;
 	}

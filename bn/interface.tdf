@@ -179,11 +179,6 @@
 	bn=পূর্ণ চালু: গ্রাফিক্স কার্ড দৃশ্য আঁকে।;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	bn=শুধু এই চালের জন্য। সেটিং রাখা আছে।;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	bn=ব্যবহারে নেই: পরিবেশ এক ড্রাইভারের নাম দেয়।;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	bn=প্রতি জুমে মসৃণ। 16x16 এক পিক্সেল নমুনা নেয়।;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	bn=এটা মেনু আর ইন্টারফেস সমানভাবে মাপ বদলায়।;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	bn=এটা ইন্টারফেস আর জুম-ইন দৃশ্য সমানভাবে মাপ বদলায়।;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	bn=এটা সমানভাবে মাপ বদলায় এবং জুম-আউট দৃশ্য মসৃণ করে।;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	bn=এটা জুম-আউট দৃশ্য মসৃণ করে।;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	bn=পর্দার মাপ;
-	}
-
-[Enable Developer Mode]
-	{
-	bn=ডেভেলপার মোড চালু;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	bn=নিজের;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	bn=চালু থাকলে প্রোফাইলের হ্যাকে তোমার বদল প্রয়োগ হয়।;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	bn={order} সশস্ত্র;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	bn=ইউনিকোড মাল্টিপ্লেয়ার চ্যাট চালু করো;
-	}
-
 [Set by the language]
 	{
 	bn=ভাষা থেকে ঠিক হয়;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	bn={on}/{total} চালু;
-	}
-[Show Active Only ({active}/{total})]
-	{
-	bn=শুধু সক্রিয় ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	bn={tag} ({count});
-	}
-
-[TAGS]
-	{
-	bn=ট্যাগ;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	bn=সব আপডেট;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	bn={name} {version} · রিভিশন {from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	bn={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	bn={label}: {value};
-	}
-
-[{from} → {to}]
-	{
-	bn={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	bn=সম্প্রদায়;
 	}
 
-[kB]
-	{
-	bn=kB;
-	}
-
 [MB]
 	{
 	bn=MB;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	bn=। আবার চেষ্টা করতে এটা আবার বেছে নাও।;
-	}
-
-[More languages are in the Library.]
-	{
-	bn=আরও ভাষা লাইব্রেরিতে আছে।;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	bn=একটা এলোমেলো সংখ্যা, যাতে {name} স্বয়ংক্রিয় নামানো আটকাতে পারে। বন্ধ থাকলে লাইব্রেরি দেখা যায়, কিন্তু নামানো বন্ধ। ইনস্টল করা কনটেন্ট চলতে থাকে।;
-	}
-
-[Made at your first download]
-	{
-	bn=প্রথম নামানোর সময় বানানো;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	bn=আরও ম্যাপ…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5726,11 +5647,6 @@
 	bn=এর;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	bn=অন্য ভাষা Core Prime থেকে নামে। প্রথম নামানো একটা এলোমেলো ইনস্টল ID বানায়। পরের ধাপে তার ব্যাখ্যা আছে।;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	bn=নামানো বন্ধ, তাই ভাষার প্যাক অফলাইনে থাকে।;
@@ -5751,34 +5667,14 @@
 	bn=অনলাইন সুবিধা;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	bn=নামানো, আপডেট, আর একটা সংখ্যা শুধু তোমার কাছে;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	bn=Core Prime থেকে ভাষার প্যাক, মোড আর ম্যাপ প্যাক নাও।;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	bn=গেম চালু হলে আর লাইব্রেরি খুললে নতুনের তালিকা দেখা হয়।;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	bn=এলোমেলো ইনস্টল ID, প্রতি রেজিস্ট্রিতে একটা, শুধু সেই রেজিস্ট্রি থেকে নামানোর সময় পাঠানো হয়।;
-	}
-
 [Your install ID]
 	{
 	bn=তোমার ইনস্টল ID;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	bn=এলোমেলো 128-বিট সংখ্যা। রেজিস্ট্রি থেকে প্রথমবার নামানোর সময় বানানো হয়, গেম চালুর সময় নয়। যে রেজিস্ট্রি চায় তার নিজস্ব একটা থাকে। Core Prime একটা চায়। শুধু সেই রেজিস্ট্রি থেকে নামানো চাইলে সেটা পাঠানো হয়। বন্ধ করলে সেটা মুছে যায়, আর সেই রেজিস্ট্রি থেকে নামানো বন্ধ হয়। গেমের ভিতরের ভাষা এবং তুমি যে ফাইল খোলো সেগুলো আগের মতো চলে।;
 	}
 
 [Turn on online features]
@@ -5789,16 +5685,6 @@
 [Not now]
 	{
 	bn=এখন নয়;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	bn=“কনটেন্ট আপডেট দেখো” স্বয়ংক্রিয়ই থাকে, আর Core Prime-এর ইনস্টল ID চালু থাকে।;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	bn=“কনটেন্ট আপডেট দেখো” কখনো না হয়, আর Core Prime-এর ইনস্টল ID বন্ধ।;
 	}
 
 [THE MAIN MENU]
@@ -5819,11 +5705,6 @@
 [Settings]
 	{
 	bn=সেটিংস;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	bn=মোড, ম্যাপ প্যাক আর ভাষা নাও, আপডেট করো আর বদলাও। সংখ্যাটা তোমার যোগ করা প্রতিটি প্যাকেজ গোনে: মোড, ম্যাপ প্যাক, ভাষার প্যাক আর এক্সপানশন।;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5886,11 +5767,6 @@
 	bn=ভাষা, অনলাইন সুবিধা আর OA-এর বোতাম আবার দেখে নাও।;
 	}
 
-[File Type Registration]
-	{
-	bn=ফাইল ধরন যুক্ত;
-	}
-
 [File types]
 	{
 	bn=ফাইলের ধরন;
@@ -5939,11 +5815,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	bn=এই সিস্টেম HTTPS রেজিস্ট্রি HTTP দিয়ে পড়ে।;
-	}
-
-[Registries are in the Library.]
-	{
-	bn=রেজিস্ট্রি লাইব্রেরিতে আছে।;
 	}
 
 [MOD]
@@ -6064,16 +5935,6 @@
 [Refreshing]
 	{
 	bn=রিফ্রেশ হচ্ছে;
-	}
-
-[refreshed {age}]
-	{
-	bn={age} রিফ্রেশ হয়েছে;
-	}
-
-[never refreshed]
-	{
-	bn=কখনো রিফ্রেশ হয়নি;
 	}
 
 [Signing key]
@@ -6307,16 +6168,6 @@
 [Campaign]
 	{
 	bn=অভিযান;
-	}
-
-[Cavedog tilesets]
-	{
-	bn=Cavedog-এর টাইলসেট;
-	}
-
-[Cavedog units]
-	{
-	bn=Cavedog-এর ইউনিট;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6684,11 +6535,6 @@
 	bn=এর oaexp.yaml 256 KiB-এর চেয়ে বড়।;
 	}
 
-[Locate another…]
-	{
-	bn=অন্য জায়গা দেখাও…;
-	}
-
 [Lutris]
 	{
 	bn=Lutris;
@@ -6702,11 +6548,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	bn=ভূমিকা উল্টো: বাঁ প্যাড পয়েন্টার চালায়, ডান প্যাড ম্যাপ সরায়, ট্রিগার আর গ্রিপ বদল হয়।;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	bn=গেমের লেখার জন্য আধুনিক ফন্ট, অন্য ভাষাসহ।;
 	}
 
 [NOW]
@@ -6812,11 +6653,6 @@
 [PLACES]
 	{
 	bn=জায়গা;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	bn=জুমের পর সীমা পেরোলে প্রতিটি ইউনিট মালিকের রঙের বিন্দু হয়, বাছাই থাকলে ঘের থাকে।;
 	}
 
 [Pause]
@@ -7084,11 +6920,6 @@
 	bn=এই সেভের অন্য বিষয় লাগে;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	bn=নথি › Open Annihilation › Games and Expansions-এ;
-	}
-
 [Total Annihilation demo]
 	{
 	bn=Total Annihilation ডেমো;
@@ -7257,11 +7088,6 @@
 [Y]
 	{
 	bn=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	bn=প্রায় {seconds} সেকেন্ড বাকি;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	bn=মিউটেটর খোঁজো;
 	}
 
-[Search mutators, authors, tags]
-	{
-	bn=মিউটেটর, লেখক, ট্যাগ খোঁজো;
-	}
-
 [No mutator matches these filters]
 	{
 	bn=এই ফিল্টারে কোনো মিউটেটর মেলে না;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	bn={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	bn=ইনস্টল নেই · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	bn={mod} দিয়ে যাচাই…;
-	}
-
-[Not checked with No Mod]
-	{
-	bn=মোড নেই দিয়ে যাচাই হয়নি;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	bn=বানানোর মেনু;
-	}
-
-[Units and weapons]
-	{
-	bn=ইউনিট আর অস্ত্র;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	bn=যুদ্ধের কুয়াশা;
-	}
-
 [Classic]
 	{
 	bn=ক্লাসিক;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	bn=ভেতরের কম্পিউটার;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	bn=Open Annihilation-এর নিজের কম্পিউটার। খেলে যেমন Total Annihilation-এরটা খেলে।;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	bn=TA আর্টের আদর্শ সীমার বাইরে কোণ চালু করে।;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11302,11 +11093,6 @@
 	bn=কী বদলাও…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	bn=ধূসর কী খেলার সময় খালি। একটা কী বাছো, দেখো প্রতি জায়গায় সেটা কী করে।;
-	}
-
 [No unsaved edits]
 	{
 	bn=সেভ না করা বদল নেই;
@@ -11471,11 +11257,6 @@
 [Latch Chips]
 	{
 	bn=আটকের চিপ;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	bn=সারি আর অবস্থার ফালি আটকে থাকে: এক চাপে চালু, এক চাপে বন্ধ। চিপ দেখায় কোনটা চালু।;
 	}
 
 [hold to confirm]
@@ -11680,11 +11461,6 @@
 [Accessibility]
 	{
 	bn=সহজলভ্যতা;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	bn=ধরা ক্যামেরা, গতি বা পাতার কী কত তাড়াতাড়ি পুনরাবৃত্তি হয়, আর কত দ্রুত।;
 	}
 
 [Key repeat delay]
@@ -12211,11 +11987,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	bn=এই রেকর্ডিং বানানো হয়েছে 256 অস্ত্রের ধরন আর পাঁচ পক্ষ দিয়ে। তুমি যে মোড খেলছ, তাতে আরও আছে।;
-	}
-
-[Weapon types]
-	{
-	bn=অস্ত্রের ধরন;
 	}
 
 // Updates.
@@ -13709,11 +13480,6 @@
 	bn=আরও;
 	}
 
-[More in the Library…]
-	{
-	bn=লাইব্রেরিতে আরও…;
-	}
-
 [More options]
 	{
 	bn=আরও অপশন;
@@ -13854,11 +13620,6 @@
 	bn=OA কখনো দেখে না;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	bn=OA-এর পর্দা Barlow-তে, একটা পরিষ্কার আধুনিক ফন্ট।;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	bn=OA-এর পর্দা গেমের নিজের বিটম্যাপ ফন্টে।;
@@ -13907,11 +13668,6 @@
 [Only with {mod}]
 	{
 	bn=শুধু {mod}-এর সঙ্গে;
-	}
-
-[Open Annihilation's screens]
-	{
-	bn=Open Annihilation-এর পর্দা;
 	}
 
 [Open mod folder]
@@ -14087,11 +13843,6 @@
 [Recovery could not finish.]
 	{
 	bn=পুনরুদ্ধার শেষ হয়নি।;
-	}
-
-[Registries in the Library…]
-	{
-	bn=লাইব্রেরিতে রেজিস্ট্রি…;
 	}
 
 [Regular]
@@ -14282,11 +14033,6 @@
 [Set]
 	{
 	bn=বসাও;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	bn=মোড বসিয়েছে। এক লড়াইয়ের সব খেলোয়াড়ের একই।;
 	}
 
 [Set them aside]
@@ -14537,16 +14283,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	bn=অক্ষর {key}, কিবোর্ডে যেখানেই থাকুক;
-	}
-
-[The mod's data]
-	{
-	bn=মোডের তথ্য;
-	}
-
-[The mod's hacks]
-	{
-	bn=মোডের হ্যাক;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15446,11 +15182,6 @@
 	bn=ওভারলে সরাও;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	bn=কী ওভারলে, চ্যাটের লাইন আর আটকের চিপ তুমি যেখানে বসাও সেখানে দেখায়।;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	bn=বন্ধ থাকলে গেম যেখানে বসায় সেখানে দেখায়।;
@@ -15596,11 +15327,6 @@
 [WORLD]
 	{
 	bn=বিশ্ব;
-	}
-
-[World: {tag} ({count})]
-	{
-	bn=বিশ্ব: {tag} ({count});
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16072,11 +15798,6 @@
 [Speak the ticker]
 	{
 	bn=খবরের ফিতা শোনাও;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	bn=খবরের ফিতা বারবার চলে, তাই এটা চালু না করা পর্যন্ত চুপ থাকে।;
 	}
 
 [Always show focus]
@@ -18950,26 +18671,11 @@
 	bn=উন্নত মোড;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	bn=লড়াই, অভিযান আর তুমি যে লড়াইয়ের ঘর হোস্ট করো, সেখানে উন্নত মোড, রিভিশন {revision} চলে। পরের খেলা থেকে কাজ করে।;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	bn=দূরের হালকা ইউনিট;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	bn=উন্নত মোডের গেমে দূরের ইউনিট গ্রাফিক্স কার্ডে সহজ চলমান শরীরে আঁকে। দেখতে বদলায়।;
-	}
-
-[Far units keep the full picture.]
-	{
-	bn=দূরের ইউনিট পূর্ণ ছবি রাখে।;
 	}
 
 [Unit size]
@@ -19097,11 +18803,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	bn=গ্রাফিক্স মোড;
-	}
-
 [Renderer]
 	{
 	bn=রেন্ডারার;
@@ -19115,11 +18816,6 @@
 [Hardware 2D]
 	{
 	bn=হার্ডওয়্যার 2D;
-	}
-
-[Legacy 3D]
-	{
-	bn=পুরোনো 3D;
 	}
 
 [Full 3D]
@@ -19182,11 +18878,6 @@
 	bn=3D ক্যামেরা লাগে;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	bn=পুরোনো 3D বা পূর্ণ 3D লাগে;
-	}
-
 [UNITS]
 	{
 	bn=ইউনিট;
@@ -19207,11 +18898,6 @@
 [Software: the processor draws every frame.]
 	{
 	bn=সফটওয়্যার: প্রসেসর প্রতিটি ফ্রেম আঁকে।;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	bn=হার্ডওয়্যার 2D গ্রাফিক্স কার্ডকে সমানভাবে মাপ বদলাতে দেয়।;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19242,11 +18928,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	bn=পরের লড়াই থেকে হার্ডওয়্যার 2D কার্যকর।;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	bn=পরের লড়াই থেকে পুরোনো 3D কার্যকর।;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19287,26 +18968,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	bn=অন্য ড্রাইভারে হার্ডওয়্যার 2D: একটা হয়নি।;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	bn=হার্ডওয়্যার 2D চালু। এখানে জুম আউট করলে মসৃণ হয় না।;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	bn=এখানে দৃশ্য আঁকা হয় সফটওয়্যারের মতো।;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	bn=পুরোনো 3D চালু: গ্রাফিক্স কার্ড দৃশ্য আঁকে।;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	bn=পুরোনো 3D চালু: এখানে পূর্ণ 3D শুরু হতে পারেনি।;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19361,19 +19022,9 @@
 	bn=3D-তে গ্রাফিক্স কার্ড প্রতি পিক্সেলে 16x16 স্যাম্পল আঁকে, এই উইন্ডো যত দেয় তার সবচেয়ে বেশি, তারপর ছোট করে।;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	bn=দৃশ্য যতদূর আগে যেত: 3D রেন্ডারারে সাধারণ মাপের 1/6, নাহলে 1/2।;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	bn=নরম কিনারা, যেখানে গ্রাফিক্স কার্ড যুদ্ধক্ষেত্র আঁকে (3D)।;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	bn=আরও নরম বিমানের ছায়া, প্রতিটি ইউনিট আর গাছের নিচে (3D)।;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19386,11 +19037,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	bn=গ্রাফিক্স কার্ড যুদ্ধক্ষেত্র আঁকতে পারেনি, তাই গেম এখন হার্ডওয়্যার 2D ব্যবহার করে। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	bn=এই গ্রাফিক্স কার্ডে পূর্ণ 3D শুরু হতে পারেনি, তাই গেম এখন পুরোনো 3D ব্যবহার করে। OA সেটিংসে গ্রাফিক্সের নিচে আবার চেষ্টা করতে পারো।;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22382,11 +22028,6 @@
 	bn={count}টি গ্রাফিক্স প্যাক;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	bn=গেমের নিজের কী-এর তালিকায় {name} হারায় {chord}।;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	bn={name}-এ শুধু মাউসের বোতাম চলে।;
@@ -22838,4 +22479,531 @@
 [REPEAT]
 	{
 	bn=আবার;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	bn=সারিয়ে তোলো;
+	}
+
+[Arms Heal]
+	{
+	bn=সারিয়ে তোলো সশস্ত্র;
+	}
+
+[Clear away]
+	{
+	bn=সাফ করো;
+	}
+
+[Arms Clear away]
+	{
+	bn=সাফ করো সশস্ত্র;
+	}
+
+[Gate]
+	{
+	bn=ফটক;
+	}
+
+[Opens or closes the selected gates]
+	{
+	bn=বাছাই করা ফটক খোলে বা বন্ধ করে;
+	}
+
+[First weapon]
+	{
+	bn=প্রথম অস্ত্র;
+	}
+
+[Readies the first weapon]
+	{
+	bn=প্রথম অস্ত্র প্রস্তুত করে;
+	}
+
+[Second weapon]
+	{
+	bn=দ্বিতীয় অস্ত্র;
+	}
+
+[Readies the second weapon]
+	{
+	bn=দ্বিতীয় অস্ত্র প্রস্তুত করে;
+	}
+
+[Save game]
+	{
+	bn=গেম সেভ;
+	}
+
+[Opens Save Game]
+	{
+	bn=গেম সেভের পর্দা খোলে;
+	}
+
+[Load game]
+	{
+	bn=গেম খোলো;
+	}
+
+[Opens Load Game]
+	{
+	bn=গেম খোলার পর্দা খোলে;
+	}
+
+[Diplomacy]
+	{
+	bn=কূটনীতি;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	bn=নেটওয়ার্ক যুদ্ধে কূটনীতি খোলে;
+	}
+
+[Scorecard]
+	{
+	bn=স্কোরের বোর্ড;
+	}
+
+[The players' scores on or off]
+	{
+	bn=খেলোয়াড়দের স্কোর চালু বা বন্ধ;
+	}
+
+[Briefing]
+	{
+	bn=ব্রিফিং;
+	}
+
+[Opens the battle's briefing]
+	{
+	bn=যুদ্ধের ব্রিফিং খোলে;
+	}
+
+[Unit card]
+	{
+	bn=ইউনিটের কার্ড;
+	}
+
+[What the game says of the selected unit]
+	{
+	bn=বাছাই করা ইউনিট নিয়ে গেম যা বলে;
+	}
+
+[Full map]
+	{
+	bn=পুরো ম্যাপ;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	bn=পুরো যুদ্ধক্ষেত্রের রাডার চালু বা বন্ধ;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	bn=দলে যোগ 10;
+	}
+
+[Adds group 10]
+	{
+	bn=দল 10 যোগ করে;
+	}
+
+[Assign group 10]
+	{
+	bn=দলে বসাও 10;
+	}
+
+[Select group 10]
+	{
+	bn=দল বাছো 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	bn=দল 10 বাছে। আবার চাপলে মাঝে আনে;
+	}
+
+[Stores the selection as group 10]
+	{
+	bn=বাছাই দল 10 হিসেবে রাখে;
+	}
+
+[Assign formation 1]
+	{
+	bn=বিন্যাস বসাও 1;
+	}
+
+[Assign formation 2]
+	{
+	bn=বিন্যাস বসাও 2;
+	}
+
+[Assign formation 3]
+	{
+	bn=বিন্যাস বসাও 3;
+	}
+
+[Assign formation 4]
+	{
+	bn=বিন্যাস বসাও 4;
+	}
+
+[Assign formation 5]
+	{
+	bn=বিন্যাস বসাও 5;
+	}
+
+[Assign formation 6]
+	{
+	bn=বিন্যাস বসাও 6;
+	}
+
+[Assign formation 7]
+	{
+	bn=বিন্যাস বসাও 7;
+	}
+
+[Assign formation 8]
+	{
+	bn=বিন্যাস বসাও 8;
+	}
+
+[Assign formation 9]
+	{
+	bn=বিন্যাস বসাও 9;
+	}
+
+[Assign formation 10]
+	{
+	bn=বিন্যাস বসাও 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	bn=বাছাই দল 1 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	bn=বাছাই দল 2 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	bn=বাছাই দল 3 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	bn=বাছাই দল 4 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	bn=বাছাই দল 5 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	bn=বাছাই দল 6 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	bn=বাছাই দল 7 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	bn=বাছাই দল 8 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	bn=বাছাই দল 9 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	bn=বাছাই দল 10 হিসেবে রাখে, যা বিন্যাস মেনে চলে;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	bn=ব্রেইন ল্যাবের যুদ্ধ সেভ করা বা খোলা যায় না। কোনো মুহূর্তে ফিরতে এর প্যানেলের রিপ্লে ব্যবহার করো।;
+	}
+
+[monarch]
+	{
+	bn=অধিপতি;
+	}
+
+[god]
+	{
+	bn=দেবতা;
+	}
+
+[dragon]
+	{
+	bn=ড্রাগন;
+	}
+
+[Mana]
+	{
+	bn=মানা;
+	}
+
+[Veteran level]
+	{
+	bn=ভেটেরান স্তর;
+	}
+
+[Experience]
+	{
+	bn=অভিজ্ঞতা;
+	}
+
+[Armour]
+	{
+	bn=বর্ম;
+	}
+
+[Weapon chosen]
+	{
+	bn=বাছাই করা অস্ত্র;
+	}
+
+[paralysed]
+	{
+	bn=অচল;
+	}
+
+[turned to stone]
+	{
+	bn=পাথর হয়ে গেছে;
+	}
+
+[frozen]
+	{
+	bn=জমে গেছে;
+	}
+
+[cannot be turned to stone]
+	{
+	bn=পাথর করা যায় না;
+	}
+
+[cannot be frozen]
+	{
+	bn=জমানো যায় না;
+	}
+
+[Mind-controlled]
+	{
+	bn=মন দখলে;
+	}
+
+[taken from seat {number}]
+	{
+	bn=আসন {number} থেকে নেওয়া;
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	bn=আসন {number}: দল {team} এই গেমের {count}টি দলের একটি নয়;
+	}
+
+[The battle could not start: {reason}]
+	{
+	bn=যুদ্ধ শুরু হয়নি: {reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	bn=অভিযান {name} {version} ইনস্টল করবে ({n}টি মিশন)?;
+	}
+
+[{count} mission]
+	{
+	bn={count}টি মিশন;
+	}
+
+[{count} missions]
+	{
+	bn={count}টি মিশন;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	bn={campaign} খেলতে {needs} মোড লাগে। আগে লাইব্রেরিতে সেটা বাছো।;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	bn={campaign}-এর এক্সপানশন {needs} লাগে। আগে লাইব্রেরিতে সেটা চালু করো।;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	bn={campaign} খেলা যায় না: {reason};
+	}
+
+[its files cannot be read]
+	{
+	bn=এর ফাইল পড়া যায় না;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	bn={player}-এর রেকর্ডার পুরোনো, আপডেট করতে হবে;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	bn={player} চিট চালু রেখেছে, আর তার রেকর্ডার পুরোনো;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	bn=মিত্রের নির্মাণের সারি;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	bn=কম্পিউটার ইউনিট স্লট ফের ব্যবহার করে;
+	}
+
+[Group Transport Orders]
+	{
+	bn=পরিবহনের দলগত আদেশ;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	bn=পাহারা মৃত হামলাকারীকে ভুলে যায়;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	bn=পাহারা স্থায়ী আদেশ মানে;
+	}
+
+[Hardened Unit Scripts]
+	{
+	bn=সুরক্ষিত ইউনিট স্ক্রিপ্ট;
+	}
+
+[Level Unloading]
+	{
+	bn=সমান করে নামানো;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	bn=থামলে বোঝাই পরিবহন ভেসে থাকে;
+	}
+
+[Outdated Recorder Notice]
+	{
+	bn=পুরোনো রেকর্ডারের নোটিস;
+	}
+
+[Pathfinding]
+	{
+	bn=পথ খোঁজা;
+	}
+
+[Projected Transport Capacity]
+	{
+	bn=পরিবহনের আগাম ধারণক্ষমতা;
+	}
+
+[Reload Bars]
+	{
+	bn=রিলোডের দণ্ড;
+	}
+
+[Remote Health Display]
+	{
+	bn=দূরের ইউনিটের স্বাস্থ্য দেখানো;
+	}
+
+[Remote Transport Animation]
+	{
+	bn=দূরের পরিবহনের অ্যানিমেশন;
+	}
+
+[Replay Starting Teams]
+	{
+	bn=রিপ্লের শুরুর দল;
+	}
+
+[Script Variables Start at Zero]
+	{
+	bn=স্ক্রিপ্টের চলক শূন্য থেকে শুরু;
+	}
+
+[Share Thresholds in Percent]
+	{
+	bn=শেয়ারের সীমা শতাংশে;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	bn=শেয়ার করা ইউনিট সেটিংস রাখে;
+	}
+
+[Shots Pass Through Allies]
+	{
+	bn=গোলা মিত্রদের পেরিয়ে যায়;
+	}
+
+[Single Pickup Claim]
+	{
+	bn=এক বোঝায় এক পরিবহন;
+	}
+
+[TADR Pathing]
+	{
+	bn=TADR পথ খোঁজা;
+	}
+
+[Take Keeps Current Health]
+	{
+	bn=নেওয়া এখনকার স্বাস্থ্য রাখে;
+	}
+
+[Transports]
+	{
+	bn=পরিবহন;
+	}
+
+[Unit Identity Digest]
+	{
+	bn=ইউনিট মিলিয়ে দেখা;
+	}
+
+[Unit Scripts]
+	{
+	bn=ইউনিটের স্ক্রিপ্ট;
+	}
+
+[Version Reports]
+	{
+	bn=ভার্সনের রিপোর্ট;
 	}

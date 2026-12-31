@@ -179,11 +179,6 @@
 	ko=전체 모드 사용 중: 그래픽 카드가 화면을 그립니다.;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	ko=이번 실행에만 적용됩니다. 저장된 설정은 그대로 유지됩니다.;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	ko=사용 안 됨: 환경 변수에 드라이버가 지정되어 있습니다.;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	ko=모든 배율에서 부드럽게 처리됩니다. 픽셀당 16x16 샘플을 사용합니다.;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	ko=메뉴와 인터페이스 크기를 균일하게 조절합니다.;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	ko=인터페이스와 확대된 화면의 크기를 균일하게 조절합니다.;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	ko=크기를 균일하게 조절하고 축소된 화면을 부드럽게 처리합니다.;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	ko=축소된 화면을 부드럽게 처리합니다.;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	ko=화면 크기;
-	}
-
-[Enable Developer Mode]
-	{
-	ko=개발자 모드 활성화;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	ko=사용자 지정;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	ko=켜져 있는 동안에는 프로필의 수정 항목을 직접 바꾼 내용이 적용됩니다.;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	ko={order} 준비됨;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	ko=멀티플레이어 채팅에 유니코드 사용;
-	}
-
 [Set by the language]
 	{
 	ko=언어에 따라 설정됨;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	ko={total}개 중 {on}개 켜짐;
-	}
-[Show Active Only ({active}/{total})]
-	{
-	ko=켜진 항목만 표시 ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	ko={tag} ({count});
-	}
-
-[TAGS]
-	{
-	ko=태그;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	ko=모두 업데이트;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	ko={name} {version} · 리비전 {from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	ko={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	ko={label}: {value};
-	}
-
-[{from} → {to}]
-	{
-	ko={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	ko=커뮤니티;
 	}
 
-[kB]
-	{
-	ko=kB;
-	}
-
 [MB]
 	{
 	ko=MB;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	ko=. 다시 시도하려면 한 번 더 선택하세요.;
-	}
-
-[More languages are in the Library.]
-	{
-	ko=라이브러리에 더 많은 언어가 있습니다.;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	ko={name}에서 자동화된 다운로드를 차단할 수 있게 해 주는 무작위 번호입니다. 끄면 라이브러리를 둘러볼 수는 있지만 다운로드는 꺼집니다. 설치된 콘텐츠는 계속 작동합니다.;
-	}
-
-[Made at your first download]
-	{
-	ko=처음 다운로드할 때 생성됨;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	ko=맵 더 보기…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5726,11 +5647,6 @@
 	ko=/;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	ko=다른 언어는 Core Prime에서 다운로드합니다. 처음 다운로드할 때 무작위 설치 ID가 만들어지며, 이에 대해서는 뒤의 단계에서 설명합니다.;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	ko=다운로드가 꺼져 있어 언어 팩을 온라인에서 받을 수 없습니다.;
@@ -5751,34 +5667,14 @@
 	ko=온라인 기능;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	ko=다운로드, 업데이트, 그리고 나만 가진 번호;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	ko=Core Prime에서 언어 팩, 모드, 맵 팩을 받습니다.;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	ko=게임을 시작할 때와 라이브러리를 열 때 새 콘텐츠 목록을 확인합니다.;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	ko=저장소마다 하나씩 있는 무작위 설치 ID는 해당 저장소에서 다운로드할 때만 전송됩니다.;
-	}
-
 [Your install ID]
 	{
 	ko=내 설치 ID;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	ko=무작위 128비트 번호로, 게임을 시작할 때가 아니라 저장소에서 처음 다운로드할 때 만들어집니다. 이 번호를 요구하는 저장소마다 각각 다른 번호를 가지며, Core Prime도 번호를 요구합니다. 번호는 해당 저장소에 다운로드를 요청할 때만 전송됩니다. 끄면 번호가 삭제되고 해당 저장소에서 더 이상 다운로드하지 않습니다. 기본 제공 언어와 직접 연 파일은 계속 작동합니다.;
 	}
 
 [Turn on online features]
@@ -5789,16 +5685,6 @@
 [Not now]
 	{
 	ko=나중에;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	ko=‘콘텐츠 업데이트 확인’은 ‘자동’으로 유지되며 Core Prime 설치 ID도 계속 켜져 있습니다.;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	ko=‘콘텐츠 업데이트 확인’이 ‘안 함’으로 설정되고 Core Prime 설치 ID가 꺼집니다.;
 	}
 
 [THE MAIN MENU]
@@ -5819,11 +5705,6 @@
 [Settings]
 	{
 	ko=설정;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	ko=모드, 맵 팩, 언어를 받고, 업데이트하고, 전환합니다. 숫자는 추가한 모든 패키지(모드, 맵 팩, 언어 팩, 확장팩)의 개수입니다.;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5886,11 +5767,6 @@
 	ko=언어, 온라인 기능, OA 버튼 안내를 다시 진행합니다.;
 	}
 
-[File Type Registration]
-	{
-	ko=파일 형식 연결;
-	}
-
 [File types]
 	{
 	ko=파일 형식;
@@ -5939,11 +5815,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	ko=이 시스템은 HTTPS 저장소를 HTTP로 읽습니다.;
-	}
-
-[Registries are in the Library.]
-	{
-	ko=저장소는 라이브러리에 있습니다.;
 	}
 
 [MOD]
@@ -6064,16 +5935,6 @@
 [Refreshing]
 	{
 	ko=새로 고치는 중;
-	}
-
-[refreshed {age}]
-	{
-	ko={age} 새로 고침;
-	}
-
-[never refreshed]
-	{
-	ko=새로 고친 적 없음;
 	}
 
 [Signing key]
@@ -6307,16 +6168,6 @@
 [Campaign]
 	{
 	ko=캠페인;
-	}
-
-[Cavedog tilesets]
-	{
-	ko=Cavedog 타일셋;
-	}
-
-[Cavedog units]
-	{
-	ko=Cavedog 유닛;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6684,11 +6535,6 @@
 	ko=oaexp.yaml이 256 KiB보다 큽니다.;
 	}
 
-[Locate another…]
-	{
-	ko=다른 위치 지정…;
-	}
-
 [Lutris]
 	{
 	ko=Lutris;
@@ -6702,11 +6548,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	ko=역할 좌우 반전: 왼쪽 트랙패드로 포인터를, 오른쪽 트랙패드로 맵을 움직이며, 트리거와 그립 버튼도 서로 바뀝니다.;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	ko=게임 내 텍스트에 최신 글꼴을 사용하며 다국어를 지원합니다.;
 	}
 
 [NOW]
@@ -6812,11 +6653,6 @@
 [PLACES]
 	{
 	ko=위치;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	ko=설정한 배율보다 더 축소하면 각 유닛이 소유 플레이어 색의 점으로 표시되며, 선택된 유닛에는 테두리가 생깁니다.;
 	}
 
 [Pause]
@@ -7084,11 +6920,6 @@
 	ko=이 저장된 게임에는 다른 콘텐츠가 필요합니다;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	ko=문서 › Open Annihilation › Games and Expansions 폴더로;
-	}
-
 [Total Annihilation demo]
 	{
 	ko=Total Annihilation 데모;
@@ -7257,11 +7088,6 @@
 [Y]
 	{
 	ko=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	ko=약 {seconds}초 남음;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	ko=뮤테이터 검색;
 	}
 
-[Search mutators, authors, tags]
-	{
-	ko=뮤테이터, 제작자, 태그 검색;
-	}
-
 [No mutator matches these filters]
 	{
 	ko=이 필터에 맞는 뮤테이터 없음;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	ko={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	ko=설치되지 않음 · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	ko={mod} 모드에서 확인 중…;
-	}
-
-[Not checked with No Mod]
-	{
-	ko=모드 없이 확인 안 됨;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	ko=건설 메뉴;
-	}
-
-[Units and weapons]
-	{
-	ko=유닛과 무기;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	ko=전장의 안개;
-	}
-
 [Classic]
 	{
 	ko=클래식;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	ko=기본 제공 컴퓨터;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	ko=Open Annihilation 자체의 컴퓨터입니다. Total Annihilation의 컴퓨터처럼 플레이합니다.;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	ko=TA 그래픽에 이상적인 범위를 벗어난 각도도 허용합니다.;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11302,11 +11093,6 @@
 	ko=키 편집…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	ko=회색 키는 플레이 중에 할당되어 있지 않습니다. 키를 선택해 각 위치에서의 동작을 보세요.;
-	}
-
 [No unsaved edits]
 	{
 	ko=미저장 편집 없음;
@@ -11471,11 +11257,6 @@
 [Latch Chips]
 	{
 	ko=고정 칩;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	ko=대기열과 상태 표시줄은 고정됩니다. 누르면 켜지고, 다시 누르면 꺼집니다. 칩이 켜진 항목을 각각 표시합니다.;
 	}
 
 [hold to confirm]
@@ -11680,11 +11461,6 @@
 [Accessibility]
 	{
 	ko=접근성;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	ko=카메라, 속도, 페이지 키를 누르고 있을 때 반복이 시작되는 시점과 속도입니다.;
 	}
 
 [Key repeat delay]
@@ -12211,11 +11987,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	ko=이 녹화는 무기 유형 256개와 진영 다섯으로 만들어졌습니다. 지금 플레이 중인 모드는 그보다 많습니다.;
-	}
-
-[Weapon types]
-	{
-	ko=무기 유형;
 	}
 
 // Updates.
@@ -13709,11 +13480,6 @@
 	ko=더 보기;
 	}
 
-[More in the Library…]
-	{
-	ko=라이브러리에서 더 보기…;
-	}
-
 [More options]
 	{
 	ko=추가 옵션;
@@ -13854,11 +13620,6 @@
 	ko=OA 확인 안 함;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	ko=OA 화면을 선명한 최신 글꼴 Barlow로 표시합니다.;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	ko=OA 화면을 게임 자체의 비트맵 글꼴로 표시합니다.;
@@ -13907,11 +13668,6 @@
 [Only with {mod}]
 	{
 	ko={mod}에서만;
-	}
-
-[Open Annihilation's screens]
-	{
-	ko=Open Annihilation 화면;
 	}
 
 [Open mod folder]
@@ -14087,11 +13843,6 @@
 [Recovery could not finish.]
 	{
 	ko=복구를 마치지 못했습니다.;
-	}
-
-[Registries in the Library…]
-	{
-	ko=라이브러리에서 저장소 보기…;
 	}
 
 [Regular]
@@ -14282,11 +14033,6 @@
 [Set]
 	{
 	ko=지정;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	ko=모드가 지정합니다. 한 게임의 모든 플레이어가 같은 값을 가집니다.;
 	}
 
 [Set them aside]
@@ -14537,16 +14283,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	ko=글자 {key}, 키보드상의 그 위치;
-	}
-
-[The mod's data]
-	{
-	ko=모드 데이터;
-	}
-
-[The mod's hacks]
-	{
-	ko=모드의 수정 항목;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15446,11 +15182,6 @@
 	ko=오버레이 이동;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	ko=키 오버레이, 채팅 줄, 고정 칩이 둔 위치에 표시됩니다.;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	ko=끄면 게임이 두는 위치에 표시됩니다.;
@@ -15596,11 +15327,6 @@
 [WORLD]
 	{
 	ko=월드;
-	}
-
-[World: {tag} ({count})]
-	{
-	ko=월드: {tag} ({count});
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16070,11 +15796,6 @@
 [Speak the ticker]
 	{
 	ko=티커 읽기;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	ko=티커는 같은 내용이 반복되므로 이 항목을 켜기 전에는 읽지 않습니다.;
 	}
 
 [Always show focus]
@@ -18936,26 +18657,11 @@
 	ko=향상 모드;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	ko=스커미시, 캠페인, 그리고 호스트하는 대기실에서 향상 모드, 리비전 {revision}을 플레이합니다. 다음 게임부터 적용됩니다.;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	ko=가벼운 먼 유닛;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	ko=향상 모드 게임에서는 먼 유닛을 그래픽 카드에서 더 단순한 움직이는 몸으로 그립니다. 보이는 모습이 바뀝니다.;
-	}
-
-[Far units keep the full picture.]
-	{
-	ko=먼 유닛은 전체 그림을 유지합니다.;
 	}
 
 [Unit size]
@@ -19083,11 +18789,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	ko=그래픽 모드;
-	}
-
 [Renderer]
 	{
 	ko=렌더러;
@@ -19101,11 +18802,6 @@
 [Hardware 2D]
 	{
 	ko=하드웨어 2D;
-	}
-
-[Legacy 3D]
-	{
-	ko=레거시 3D;
 	}
 
 [Full 3D]
@@ -19168,11 +18864,6 @@
 	ko=3D 카메라 필요;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	ko=레거시 3D 또는 완전 3D 필요;
-	}
-
 [UNITS]
 	{
 	ko=유닛;
@@ -19193,11 +18884,6 @@
 [Software: the processor draws every frame.]
 	{
 	ko=소프트웨어: 프로세서가 모든 프레임을 그립니다.;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	ko=하드웨어 2D에서는 그래픽 카드가 화면 크기를 균일하게 조절합니다.;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19228,11 +18914,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	ko=하드웨어 2D는 다음 게임부터 적용됩니다.;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	ko=레거시 3D는 다음 게임부터 적용됩니다.;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19273,26 +18954,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	ko=다른 드라이버로 하드웨어 2D 사용 중: 드라이버 하나에 오류가 발생했습니다.;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	ko=하드웨어 2D 사용 중. 이 환경에서는 축소 시 부드럽게 처리되지 않습니다.;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	ko=이 환경에서는 소프트웨어와 같은 방식으로 화면을 그립니다.;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	ko=레거시 3D 사용 중: 그래픽 카드가 화면을 그립니다.;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	ko=레거시 3D 사용 중: 이 환경에서 완전 3D를 시작하지 못했습니다.;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19347,19 +19008,9 @@
 	ko=3D에서는 그래픽 카드가 픽셀마다 이 창에서 허용하는 최대치인 16x16 샘플을 그린 뒤 축소합니다.;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	ko=기존 축소 한계 그대로: 3D 렌더러에서는 원래 크기의 1/6, 아니면 1/2.;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	ko=그래픽 카드가 전장을 그릴 때(3D) 부드러운 가장자리입니다.;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	ko=항공기 그림자를 더 부드럽게 하고 모든 유닛과 나무 아래에 그립니다(3D).;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19372,11 +19023,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	ko=그래픽 카드가 전장을 그리지 못해 이제 게임이 하드웨어 2D를 사용합니다. OA 설정의 ‘그래픽’에서 다시 시도할 수 있습니다.;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	ko=이 그래픽 카드에서 완전 3D를 시작하지 못해 이제 게임이 레거시 3D를 사용합니다. OA 설정의 ‘그래픽’에서 다시 시도할 수 있습니다.;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22663,11 +22309,6 @@
 	ko=같은 유형 모두 선택;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	ko=게임 자체 키 표의 ‘{name}’에서 {chord} 키가 빠집니다.;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	ko={name}에는 마우스 버튼만 지정할 수 있습니다.;
@@ -22820,4 +22461,531 @@
 [REPEAT]
 	{
 	ko=반복;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	ko=치료;
+	}
+
+[Arms Heal]
+	{
+	ko=치료 선택;
+	}
+
+[Clear away]
+	{
+	ko=정리;
+	}
+
+[Arms Clear away]
+	{
+	ko=정리 선택;
+	}
+
+[Gate]
+	{
+	ko=성문;
+	}
+
+[Opens or closes the selected gates]
+	{
+	ko=선택한 성문을 열거나 닫습니다.;
+	}
+
+[First weapon]
+	{
+	ko=첫 번째 무기;
+	}
+
+[Readies the first weapon]
+	{
+	ko=첫 번째 무기를 준비합니다.;
+	}
+
+[Second weapon]
+	{
+	ko=두 번째 무기;
+	}
+
+[Readies the second weapon]
+	{
+	ko=두 번째 무기를 준비합니다.;
+	}
+
+[Save game]
+	{
+	ko=게임 저장;
+	}
+
+[Opens Save Game]
+	{
+	ko=게임 저장 창을 엽니다.;
+	}
+
+[Load game]
+	{
+	ko=게임 불러오기;
+	}
+
+[Opens Load Game]
+	{
+	ko=게임 불러오기 창을 엽니다.;
+	}
+
+[Diplomacy]
+	{
+	ko=외교;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	ko=네트워크 전투에서 외교 창을 엽니다.;
+	}
+
+[Scorecard]
+	{
+	ko=점수판;
+	}
+
+[The players' scores on or off]
+	{
+	ko=플레이어 점수 켜기/끄기;
+	}
+
+[Briefing]
+	{
+	ko=브리핑;
+	}
+
+[Opens the battle's briefing]
+	{
+	ko=전투 브리핑을 엽니다.;
+	}
+
+[Unit card]
+	{
+	ko=유닛 카드;
+	}
+
+[What the game says of the selected unit]
+	{
+	ko=선택한 유닛의 게임 정보를 보여 줍니다.;
+	}
+
+[Full map]
+	{
+	ko=전체 맵;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	ko=전장 전체 레이더 켜기/끄기;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	ko=부대 추가 10;
+	}
+
+[Adds group 10]
+	{
+	ko=10번 부대를 추가합니다.;
+	}
+
+[Assign group 10]
+	{
+	ko=부대 지정 10;
+	}
+
+[Select group 10]
+	{
+	ko=부대 선택 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	ko=부대 10번을 선택합니다. 다시 누르면 화면 중앙에 맞춥니다.;
+	}
+
+[Stores the selection as group 10]
+	{
+	ko=선택을 부대 10번으로 저장합니다.;
+	}
+
+[Assign formation 1]
+	{
+	ko=대형 지정 1;
+	}
+
+[Assign formation 2]
+	{
+	ko=대형 지정 2;
+	}
+
+[Assign formation 3]
+	{
+	ko=대형 지정 3;
+	}
+
+[Assign formation 4]
+	{
+	ko=대형 지정 4;
+	}
+
+[Assign formation 5]
+	{
+	ko=대형 지정 5;
+	}
+
+[Assign formation 6]
+	{
+	ko=대형 지정 6;
+	}
+
+[Assign formation 7]
+	{
+	ko=대형 지정 7;
+	}
+
+[Assign formation 8]
+	{
+	ko=대형 지정 8;
+	}
+
+[Assign formation 9]
+	{
+	ko=대형 지정 9;
+	}
+
+[Assign formation 10]
+	{
+	ko=대형 지정 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 1번으로 저장합니다.;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 2번으로 저장합니다.;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 3번으로 저장합니다.;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 4번으로 저장합니다.;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 5번으로 저장합니다.;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 6번으로 저장합니다.;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 7번으로 저장합니다.;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 8번으로 저장합니다.;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 9번으로 저장합니다.;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	ko=선택을 대형을 이루어 이동하는 부대 10번으로 저장합니다.;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	ko=브레인 연구소 전투는 저장하거나 불러올 수 없습니다. 이전 시점으로 돌아가려면 패널의 리플레이를 사용하세요.;
+	}
+
+[monarch]
+	{
+	ko=군주;
+	}
+
+[god]
+	{
+	ko=신;
+	}
+
+[dragon]
+	{
+	ko=용;
+	}
+
+[Mana]
+	{
+	ko=마나;
+	}
+
+[Veteran level]
+	{
+	ko=베테랑 레벨;
+	}
+
+[Experience]
+	{
+	ko=경험치;
+	}
+
+[Armour]
+	{
+	ko=방어력;
+	}
+
+[Weapon chosen]
+	{
+	ko=선택한 무기;
+	}
+
+[paralysed]
+	{
+	ko=마비됨;
+	}
+
+[turned to stone]
+	{
+	ko=석화됨;
+	}
+
+[frozen]
+	{
+	ko=얼어붙음;
+	}
+
+[cannot be turned to stone]
+	{
+	ko=석화할 수 없음;
+	}
+
+[cannot be frozen]
+	{
+	ko=얼릴 수 없음;
+	}
+
+[Mind-controlled]
+	{
+	ko=정신 지배;
+	}
+
+[taken from seat {number}]
+	{
+	ko=자리 {number}에서 빼앗음;
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	ko=자리 {number}: 팀 {team}번이 이 게임의 팀 {count}개 중에 없음;
+	}
+
+[The battle could not start: {reason}]
+	{
+	ko=전투를 시작하지 못했습니다: {reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	ko={name} {version} 캠페인(미션 {n}개)을 설치하시겠습니까?;
+	}
+
+[{count} mission]
+	{
+	ko=미션 {count}개;
+	}
+
+[{count} missions]
+	{
+	ko=미션 {count}개;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	ko={campaign} 캠페인은 {needs} 모드로 플레이합니다. 먼저 라이브러리에서 선택하세요.;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	ko={campaign} 캠페인에는 {needs} 확장팩이 필요합니다. 먼저 라이브러리에서 켜세요.;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	ko={campaign} 캠페인을 플레이할 수 없습니다: {reason};
+	}
+
+[its files cannot be read]
+	{
+	ko=파일을 읽을 수 없음;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	ko={player} 님의 녹화 프로그램이 오래되어 업데이트해야 합니다;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	ko={player} 님의 치트가 켜져 있고 녹화 프로그램이 오래되었습니다;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	ko=동맹 건설 대기열;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	ko=컴퓨터의 유닛 슬롯 재사용;
+	}
+
+[Group Transport Orders]
+	{
+	ko=수송 유닛 그룹 명령;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	ko=호위 시 죽은 공격자 잊기;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	ko=호위 시 대기 명령 준수;
+	}
+
+[Hardened Unit Scripts]
+	{
+	ko=유닛 스크립트 보호;
+	}
+
+[Level Unloading]
+	{
+	ko=수평 하역;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	ko=탑재한 수송 유닛은 중지 시 공중 대기;
+	}
+
+[Outdated Recorder Notice]
+	{
+	ko=오래된 녹화 프로그램 알림;
+	}
+
+[Pathfinding]
+	{
+	ko=경로 탐색;
+	}
+
+[Projected Transport Capacity]
+	{
+	ko=예상 수송 용량;
+	}
+
+[Reload Bars]
+	{
+	ko=재장전 막대;
+	}
+
+[Remote Health Display]
+	{
+	ko=원격 유닛 체력 표시;
+	}
+
+[Remote Transport Animation]
+	{
+	ko=원격 수송 유닛 애니메이션;
+	}
+
+[Replay Starting Teams]
+	{
+	ko=리플레이의 시작 팀;
+	}
+
+[Script Variables Start at Zero]
+	{
+	ko=스크립트 변수를 0으로 시작;
+	}
+
+[Share Thresholds in Percent]
+	{
+	ko=공유 임계값을 백분율로 지정;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	ko=공유한 유닛의 설정 유지;
+	}
+
+[Shots Pass Through Allies]
+	{
+	ko=사격이 동맹을 통과;
+	}
+
+[Single Pickup Claim]
+	{
+	ko=화물 하나에 수송 유닛 하나;
+	}
+
+[TADR Pathing]
+	{
+	ko=TADR 경로 탐색;
+	}
+
+[Take Keeps Current Health]
+	{
+	ko=인수 시 현재 체력 유지;
+	}
+
+[Transports]
+	{
+	ko=수송 유닛;
+	}
+
+[Unit Identity Digest]
+	{
+	ko=유닛 대조;
+	}
+
+[Unit Scripts]
+	{
+	ko=유닛 스크립트;
+	}
+
+[Version Reports]
+	{
+	ko=버전 보고;
 	}

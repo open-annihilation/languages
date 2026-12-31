@@ -179,11 +179,6 @@
 	ja=フルを使用中：グラフィックカードが画面を描画します。;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	ja=今回の起動のみです。設定は保持されます。;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	ja=未使用：環境変数でドライバーが指定されています。;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	ja=すべてのズームでスムージングします。1ピクセルにつき16x16サンプルです。;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	ja=メニューとインターフェースを均等に拡大縮小します。;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	ja=インターフェースとズームイン時の画面を均等に拡大縮小します。;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	ja=均等に拡大縮小し、ズームアウト時の画面をスムージングします。;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	ja=ズームアウト時の画面をスムージングします。;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	ja=画面サイズ;
-	}
-
-[Enable Developer Mode]
-	{
-	ja=開発者モードを有効にする;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	ja=カスタム;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	ja=オンの間は、プロファイルのハックへの変更が適用されます。;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3969,11 +3934,6 @@
 	ja={order}を準備;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	ja=Unicodeのマルチプレイチャットを有効にする;
-	}
-
 [Set by the language]
 	{
 	ja=言語が設定;
@@ -4025,10 +3985,6 @@
 [{on} of {total} on]
 	{
 	ja={total}個中{on}個がオン;
-	}
-[Show Active Only ({active}/{total})]
-	{
-	ja=有効なものだけを表示（{active}/{total}）;
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4144,11 +4100,6 @@
 [{tag} ({count})]
 	{
 	ja={tag}（{count}）;
-	}
-
-[TAGS]
-	{
-	ja=タグ;
 	}
 
 [{count} update]
@@ -4641,11 +4592,6 @@
 	ja=すべて更新;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	ja={name} {version} · リビジョン{from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	ja={name} {from} → {to};
@@ -4664,11 +4610,6 @@
 [{label}: {value}]
 	{
 	ja={label}：{value};
-	}
-
-[{from} → {to}]
-	{
-	ja={from} → {to};
 	}
 
 [unknown]
@@ -4813,11 +4754,6 @@
 	ja=コミュニティ;
 	}
 
-[kB]
-	{
-	ja=kB;
-	}
-
 [MB]
 	{
 	ja=MB;
@@ -4831,11 +4767,6 @@
 [. Choose it again to try again.]
 	{
 	ja=。もう一度選ぶと再試行します。;
-	}
-
-[More languages are in the Library.]
-	{
-	ja=ほかの言語はライブラリにあります。;
 	}
 
 [fps]
@@ -4901,11 +4832,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	ja={name}が自動化されたダウンロードを防ぐための乱数です。オフにするとライブラリは閲覧できますが、ダウンロードはできません。インストール済みのコンテンツはそのまま使えます。;
-	}
-
-[Made at your first download]
-	{
-	ja=初回のダウンロード時に作成;
 	}
 
 [Downloaded files]
@@ -5024,11 +4950,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	ja=その他のマップ…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5726,11 +5647,6 @@
 	ja=/;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	ja=ほかの言語はCore Primeからダウンロードします。初回のダウンロード時にランダムなインストールIDが作られます。これについては後の手順で説明します。;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	ja=ダウンロードがオフのため、言語パックはオフラインのままです。;
@@ -5751,34 +5667,14 @@
 	ja=オンライン機能;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	ja=ダウンロード、更新、そして自分だけが持つ番号;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	ja=Core Primeから言語パック、MOD、マップパックを入手します。;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	ja=新着のリストは、ゲームの起動時とライブラリを開いたときに確認します。;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	ja=レジストリごとに1つのランダムなインストールIDが、そのレジストリからダウンロードするときだけ送信されます。;
-	}
-
 [Your install ID]
 	{
 	ja=インストールID;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	ja=ランダムな128ビットの番号で、ゲームの起動時ではなく、レジストリから初めてダウンロードするときに作られます。要求するレジストリごとに別の番号があり、Core Primeも1つ要求します。そのレジストリにダウンロードを要求するときだけ送信されます。オフにすると番号は破棄され、そのレジストリからのダウンロードは止まります。内蔵の言語と、自分で開いたファイルは引き続き使えます。;
 	}
 
 [Turn on online features]
@@ -5789,16 +5685,6 @@
 [Not now]
 	{
 	ja=今はしない;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	ja=「コンテンツの更新を確認」は「自動」のまま、Core PrimeのインストールIDもオンのままです。;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	ja=「コンテンツの更新を確認」を「しない」に設定し、Core PrimeのインストールIDをオフにしました。;
 	}
 
 [THE MAIN MENU]
@@ -5819,11 +5705,6 @@
 [Settings]
 	{
 	ja=設定;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	ja=MOD、マップパック、言語を入手、更新、切り替えます。数字は追加したすべてのパッケージ（MOD、マップパック、言語パック、拡張パック）の数です。;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5886,11 +5767,6 @@
 	ja=言語、オンライン機能、OAのボタンの説明をもう一度見ます。;
 	}
 
-[File Type Registration]
-	{
-	ja=ファイルの種類の関連付け;
-	}
-
 [File types]
 	{
 	ja=ファイルの種類;
@@ -5939,11 +5815,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	ja=このシステムはHTTPSのレジストリをHTTPで読み込みます。;
-	}
-
-[Registries are in the Library.]
-	{
-	ja=レジストリはライブラリにあります。;
 	}
 
 [MOD]
@@ -6064,16 +5935,6 @@
 [Refreshing]
 	{
 	ja=更新中;
-	}
-
-[refreshed {age}]
-	{
-	ja={age}に更新;
-	}
-
-[never refreshed]
-	{
-	ja=未更新;
 	}
 
 [Signing key]
@@ -6307,16 +6168,6 @@
 [Campaign]
 	{
 	ja=キャンペーン;
-	}
-
-[Cavedog tilesets]
-	{
-	ja=Cavedogのタイルセット;
-	}
-
-[Cavedog units]
-	{
-	ja=Cavedogのユニット;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6684,11 +6535,6 @@
 	ja=oaexp.yamlが256 KiBを超えています。;
 	}
 
-[Locate another…]
-	{
-	ja=別の場所を探す…;
-	}
-
 [Lutris]
 	{
 	ja=Lutris;
@@ -6702,11 +6548,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	ja=役割を左右反転：左パッドでポインター、右パッドでマップ移動、トリガーとグリップも入れ替わります。;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	ja=ゲーム内のテキストにモダンフォントを使い、多言語の文字を表示します。;
 	}
 
 [NOW]
@@ -6812,11 +6653,6 @@
 [PLACES]
 	{
 	ja=場所;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	ja=「切り替え倍率」を超えると、各ユニットは持ち主の色の点で表示され、選択中は枠が付きます。;
 	}
 
 [Pause]
@@ -7084,11 +6920,6 @@
 	ja=このセーブデータには別のコンテンツが必要です;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	ja=Documents › Open Annihilation › Games and Expansionsへ;
-	}
-
 [Total Annihilation demo]
 	{
 	ja=Total Annihilation体験版;
@@ -7257,11 +7088,6 @@
 [Y]
 	{
 	ja=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	ja=残り約{seconds}秒;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	ja=ミューテータを検索;
 	}
 
-[Search mutators, authors, tags]
-	{
-	ja=ミューテータ、作者、タグを検索;
-	}
-
 [No mutator matches these filters]
 	{
 	ja=このフィルターに一致するミューテータはありません;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	ja={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	ja=未インストール · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	ja={mod}で確認中…;
-	}
-
-[Not checked with No Mod]
-	{
-	ja=MODなしでは未確認;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	ja=建設メニュー;
-	}
-
-[Units and weapons]
-	{
-	ja=ユニットと武器;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	ja=戦場の霧;
-	}
-
 [Classic]
 	{
 	ja=クラシック;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	ja=内蔵コンピューター;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	ja=Open Annihilation独自のコンピューターです。Total Annihilationのコンピューターと同じようにプレイします。;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	ja=TAのグラフィックに適した範囲外の角度も許可します。;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11302,11 +11093,6 @@
 	ja=キーを編集…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	ja=グレーのキーはプレイ中は空いています。キーを選ぶと、各位置での動作が分かります。;
-	}
-
 [No unsaved edits]
 	{
 	ja=未保存の編集なし;
@@ -11471,11 +11257,6 @@
 [Latch Chips]
 	{
 	ja=固定チップ;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	ja=予約とステータス帯は固定です。タップでオン、もう一度タップでオフになります。オンのものはチップで示します。;
 	}
 
 [hold to confirm]
@@ -11680,11 +11461,6 @@
 [Accessibility]
 	{
 	ja=アクセシビリティ;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	ja=押したままのカメラキー、速度キー、ページキーが、繰り返すまでの時間と速さです。;
 	}
 
 [Key repeat delay]
@@ -12211,11 +11987,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	ja=この録画は、武器タイプ256種、陣営5つで作られました。プレイ中のMODは、それより多いです。;
-	}
-
-[Weapon types]
-	{
-	ja=武器タイプ;
 	}
 
 // Updates.
@@ -13709,11 +13480,6 @@
 	ja=その他;
 	}
 
-[More in the Library…]
-	{
-	ja=ライブラリでもっと見る…;
-	}
-
 [More options]
 	{
 	ja=その他のオプション;
@@ -13854,11 +13620,6 @@
 	ja=OAは確認しない;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	ja=OAの画面を、明瞭なモダンフォントBarlowで表示します。;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	ja=OAの画面を、ゲーム本来のビットマップフォントで表示します。;
@@ -13907,11 +13668,6 @@
 [Only with {mod}]
 	{
 	ja={mod}のみ;
-	}
-
-[Open Annihilation's screens]
-	{
-	ja=Open Annihilationの画面;
 	}
 
 [Open mod folder]
@@ -14087,11 +13843,6 @@
 [Recovery could not finish.]
 	{
 	ja=復元を完了できませんでした。;
-	}
-
-[Registries in the Library…]
-	{
-	ja=レジストリはライブラリに…;
 	}
 
 [Regular]
@@ -14282,11 +14033,6 @@
 [Set]
 	{
 	ja=セット;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	ja=MODが決めます。同じゲームのプレイヤーは、全員同じです。;
 	}
 
 [Set them aside]
@@ -14537,16 +14283,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	ja=文字{key}です。キーボードのどこにあっても同じです。;
-	}
-
-[The mod's data]
-	{
-	ja=MODのデータ;
-	}
-
-[The mod's hacks]
-	{
-	ja=MODのハック;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15446,11 +15182,6 @@
 	ja=オーバーレイを移動;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	ja=キーオーバーレイ、チャット行、固定チップは、置いた場所に表示されます。;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	ja=オフでは、ゲームが置く場所に表示されます。;
@@ -15596,11 +15327,6 @@
 [WORLD]
 	{
 	ja=ワールド;
-	}
-
-[World: {tag} ({count})]
-	{
-	ja=ワールド：{tag}（{count}）;
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -18136,11 +17862,6 @@
 	ja=ティッカーを読み上げ;
 	}
 
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	ja=ティッカーは繰り返されるため、これをオンにするまで読み上げません。;
-	}
-
 [Always show focus]
 	{
 	ja=常にフォーカスを表示;
@@ -18931,26 +18652,11 @@
 	ja=拡張モード;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	ja=スカーミッシュ、キャンペーン、ホストする対戦ルームで拡張モード、リビジョン{revision}をプレイします。次のゲームから適用されます。;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	ja=遠いユニットを軽く描く;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	ja=拡張モードのゲームでは、遠いユニットをグラフィックカード上でより単純な動く体として描きます。見た目が変わります。;
-	}
-
-[Far units keep the full picture.]
-	{
-	ja=遠いユニットは完全な表示のままです。;
 	}
 
 [Unit size]
@@ -19078,11 +18784,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	ja=グラフィックモード;
-	}
-
 [Renderer]
 	{
 	ja=レンダラー;
@@ -19096,11 +18797,6 @@
 [Hardware 2D]
 	{
 	ja=ハード2D;
-	}
-
-[Legacy 3D]
-	{
-	ja=レガシー3D;
 	}
 
 [Full 3D]
@@ -19163,11 +18859,6 @@
 	ja=3Dカメラが必要;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	ja=レガシー3Dかフル3Dが必要;
-	}
-
 [UNITS]
 	{
 	ja=ユニット;
@@ -19188,11 +18879,6 @@
 [Software: the processor draws every frame.]
 	{
 	ja=ソフト：プロセッサーが毎フレームを描画します。;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	ja=ハード2Dでは、グラフィックカードが画面を均等に拡大縮小します。;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19223,11 +18909,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	ja=ハード2Dは次のゲームから有効になります。;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	ja=レガシー3Dは次のゲームから有効になります。;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19268,26 +18949,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	ja=ハード2Dを別のドライバーで使用中：一方が失敗しました。;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	ja=ハード2Dを使用中。ここではズームアウト時にスムージングしません。;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	ja=ここでは、ソフトと同じように画面を描画します。;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	ja=レガシー3Dを使用中：グラフィックカードが画面を描画します。;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	ja=レガシー3Dを使用中：ここではフル3Dを起動できませんでした。;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19342,19 +19003,9 @@
 	ja=3Dでは、グラフィックカードがこのウィンドウで可能な最大の1ピクセルにつき16x16サンプルを描画して縮小します。;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	ja=従来どおりの範囲：3Dレンダラーなら通常の1/6、それ以外は1/2まで。;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	ja=グラフィックカードが戦場を描画するとき（3D）は、柔らかい縁になります。;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	ja=航空機の影をより柔らかくし、すべてのユニットと木の下に描きます（3D）。;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19367,11 +19018,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	ja=グラフィックカードで戦場を描画できなかったため、ゲームはハード2Dを使用しています。OAの設定の「グラフィック」で再度試せます。;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	ja=このグラフィックカードではフル3Dを起動できなかったため、ゲームはレガシー3Dを使用しています。OAの設定の「グラフィック」で再度試せます。;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22658,11 +22304,6 @@
 	ja=同じ種類をすべて選択;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	ja=ゲーム本来のキー表の「{name}」から、{chord}の割り当てが外れます。;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	ja={name}に割り当てられるのは、マウスボタンだけです。;
@@ -22815,4 +22456,531 @@
 [REPEAT]
 	{
 	ja=反復;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	ja=回復;
+	}
+
+[Arms Heal]
+	{
+	ja=回復を選択;
+	}
+
+[Clear away]
+	{
+	ja=撤去;
+	}
+
+[Arms Clear away]
+	{
+	ja=撤去を選択;
+	}
+
+[Gate]
+	{
+	ja=城門;
+	}
+
+[Opens or closes the selected gates]
+	{
+	ja=選択中の城門を開閉します。;
+	}
+
+[First weapon]
+	{
+	ja=第1武器;
+	}
+
+[Readies the first weapon]
+	{
+	ja=第1武器を構えます。;
+	}
+
+[Second weapon]
+	{
+	ja=第2武器;
+	}
+
+[Readies the second weapon]
+	{
+	ja=第2武器を構えます。;
+	}
+
+[Save game]
+	{
+	ja=セーブ;
+	}
+
+[Opens Save Game]
+	{
+	ja=セーブ画面を開きます。;
+	}
+
+[Load game]
+	{
+	ja=ロード;
+	}
+
+[Opens Load Game]
+	{
+	ja=ロード画面を開きます。;
+	}
+
+[Diplomacy]
+	{
+	ja=外交;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	ja=ネットワーク対戦で外交を開きます。;
+	}
+
+[Scorecard]
+	{
+	ja=スコアボード;
+	}
+
+[The players' scores on or off]
+	{
+	ja=プレイヤーのスコアをオンかオフにします。;
+	}
+
+[Briefing]
+	{
+	ja=ブリーフィング;
+	}
+
+[Opens the battle's briefing]
+	{
+	ja=戦闘のブリーフィングを開きます。;
+	}
+
+[Unit card]
+	{
+	ja=ユニットカード;
+	}
+
+[What the game says of the selected unit]
+	{
+	ja=選択中のユニットの情報を表示します。;
+	}
+
+[Full map]
+	{
+	ja=全体マップ;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	ja=戦場全体のレーダーをオンかオフにします。;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	ja=グループ追加 10;
+	}
+
+[Adds group 10]
+	{
+	ja=グループ10を追加します。;
+	}
+
+[Assign group 10]
+	{
+	ja=グループ割り当て 10;
+	}
+
+[Select group 10]
+	{
+	ja=グループ選択 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	ja=グループ10を選択します。もう一度押すと中央に表示します。;
+	}
+
+[Stores the selection as group 10]
+	{
+	ja=選択をグループ10に登録します。;
+	}
+
+[Assign formation 1]
+	{
+	ja=隊形割り当て 1;
+	}
+
+[Assign formation 2]
+	{
+	ja=隊形割り当て 2;
+	}
+
+[Assign formation 3]
+	{
+	ja=隊形割り当て 3;
+	}
+
+[Assign formation 4]
+	{
+	ja=隊形割り当て 4;
+	}
+
+[Assign formation 5]
+	{
+	ja=隊形割り当て 5;
+	}
+
+[Assign formation 6]
+	{
+	ja=隊形割り当て 6;
+	}
+
+[Assign formation 7]
+	{
+	ja=隊形割り当て 7;
+	}
+
+[Assign formation 8]
+	{
+	ja=隊形割り当て 8;
+	}
+
+[Assign formation 9]
+	{
+	ja=隊形割り当て 9;
+	}
+
+[Assign formation 10]
+	{
+	ja=隊形割り当て 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	ja=選択をグループ1に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	ja=選択をグループ2に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	ja=選択をグループ3に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	ja=選択をグループ4に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	ja=選択をグループ5に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	ja=選択をグループ6に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	ja=選択をグループ7に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	ja=選択をグループ8に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	ja=選択をグループ9に登録し、隊形を組んで移動させます。;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	ja=選択をグループ10に登録し、隊形を組んで移動させます。;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	ja=ブレインラボの戦闘はセーブもロードもできません。前の時点に戻るには、パネルのリプレイを使ってください。;
+	}
+
+[monarch]
+	{
+	ja=君主;
+	}
+
+[god]
+	{
+	ja=神;
+	}
+
+[dragon]
+	{
+	ja=竜;
+	}
+
+[Mana]
+	{
+	ja=マナ;
+	}
+
+[Veteran level]
+	{
+	ja=ベテランレベル;
+	}
+
+[Experience]
+	{
+	ja=経験値;
+	}
+
+[Armour]
+	{
+	ja=防御;
+	}
+
+[Weapon chosen]
+	{
+	ja=選択中の武器;
+	}
+
+[paralysed]
+	{
+	ja=麻痺;
+	}
+
+[turned to stone]
+	{
+	ja=石化;
+	}
+
+[frozen]
+	{
+	ja=凍結;
+	}
+
+[cannot be turned to stone]
+	{
+	ja=石化しない;
+	}
+
+[cannot be frozen]
+	{
+	ja=凍結しない;
+	}
+
+[Mind-controlled]
+	{
+	ja=精神支配;
+	}
+
+[taken from seat {number}]
+	{
+	ja=席{number}から奪取;
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	ja=席{number}：このゲームのチームは{count}つで、チーム{team}はありません;
+	}
+
+[The battle could not start: {reason}]
+	{
+	ja=戦闘を開始できませんでした：{reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	ja=キャンペーン{name} {version}（{n}ミッション）をインストールしますか？;
+	}
+
+[{count} mission]
+	{
+	ja={count}ミッション;
+	}
+
+[{count} missions]
+	{
+	ja={count}ミッション;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	ja={campaign}はMODの{needs}でプレイします。先にライブラリで選んでください。;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	ja={campaign}には拡張パック{needs}が必要です。先にライブラリでオンにしてください。;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	ja={campaign}はプレイできません：{reason};
+	}
+
+[its files cannot be read]
+	{
+	ja=ファイルを読み取れません;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	ja={player}のレコーダーは古いため、更新が必要です;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	ja={player}はチートを有効にしていて、レコーダーも古いものです;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	ja=同盟の建設予約;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	ja=コンピューターがユニット枠を再利用;
+	}
+
+[Group Transport Orders]
+	{
+	ja=輸送ユニットのグループ命令;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	ja=護衛が死んだ攻撃者を忘れる;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	ja=護衛が待機命令に従う;
+	}
+
+[Hardened Unit Scripts]
+	{
+	ja=ユニットスクリプトの保護;
+	}
+
+[Level Unloading]
+	{
+	ja=水平に降車;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	ja=搭載中の輸送ユニットは中止命令で空中待機;
+	}
+
+[Outdated Recorder Notice]
+	{
+	ja=古いレコーダーの通知;
+	}
+
+[Pathfinding]
+	{
+	ja=経路探索;
+	}
+
+[Projected Transport Capacity]
+	{
+	ja=輸送容量の予測;
+	}
+
+[Reload Bars]
+	{
+	ja=装填バー;
+	}
+
+[Remote Health Display]
+	{
+	ja=リモートユニットの体力表示;
+	}
+
+[Remote Transport Animation]
+	{
+	ja=リモート輸送ユニットのアニメーション;
+	}
+
+[Replay Starting Teams]
+	{
+	ja=リプレイの開始時のチーム;
+	}
+
+[Script Variables Start at Zero]
+	{
+	ja=スクリプト変数をゼロから開始;
+	}
+
+[Share Thresholds in Percent]
+	{
+	ja=共有しきい値をパーセントで指定;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	ja=譲渡されたユニットが設定を維持;
+	}
+
+[Shots Pass Through Allies]
+	{
+	ja=射撃が同盟を通り抜ける;
+	}
+
+[Single Pickup Claim]
+	{
+	ja=積み荷1つに輸送ユニット1体;
+	}
+
+[TADR Pathing]
+	{
+	ja=TADR経路探索;
+	}
+
+[Take Keeps Current Health]
+	{
+	ja=引き継ぎで現在の体力を維持;
+	}
+
+[Transports]
+	{
+	ja=輸送ユニット;
+	}
+
+[Unit Identity Digest]
+	{
+	ja=ユニットの照合;
+	}
+
+[Unit Scripts]
+	{
+	ja=ユニットスクリプト;
+	}
+
+[Version Reports]
+	{
+	ja=バージョンの報告;
 	}

@@ -179,11 +179,6 @@
 	pt-BR=Completo ativo: a placa de vídeo desenha a imagem.;
 	}
 
-[For this run only. The setting is kept.]
-	{
-	pt-BR=Só nesta execução. A configuração é mantida.;
-	}
-
 [Not in use: the environment names a driver.]
 	{
 	pt-BR=Inativo: o ambiente define um driver.;
@@ -267,26 +262,6 @@
 [Smoothed at every zoom; 16x16 samples a pixel.]
 	{
 	pt-BR=Suavizado em qualquer zoom. 16x16 amostras por pixel.;
-	}
-
-[It scales the menus and the interface evenly.]
-	{
-	pt-BR=Dimensiona por igual os menus e a interface.;
-	}
-
-[It scales the interface and zoomed-in view evenly.]
-	{
-	pt-BR=Dimensiona por igual a interface e a imagem aproximada.;
-	}
-
-[It scales evenly and smooths the zoomed-out view.]
-	{
-	pt-BR=Dimensiona por igual e suaviza a imagem afastada.;
-	}
-
-[It smooths the zoomed-out view.]
-	{
-	pt-BR=Suaviza a imagem afastada.;
 	}
 
 [SCREENSHOTS]
@@ -482,11 +457,6 @@
 [Screen size]
 	{
 	pt-BR=Tamanho da tela;
-	}
-
-[Enable Developer Mode]
-	{
-	pt-BR=Ativar o Modo desenvolvedor;
 	}
 
 [Show performance statistics]
@@ -757,11 +727,6 @@
 [Custom]
 	{
 	pt-BR=Personalizado;
-	}
-
-[Your changes to the profile's hacks apply while on.]
-	{
-	pt-BR=Suas alterações nos ajustes do perfil valem enquanto ligado.;
 	}
 
 [Frame and tick times over the battlefield.]
@@ -3970,11 +3935,6 @@
 	pt-BR={order} preparada;
 	}
 
-[Enable Unicode Multiplayer Chat]
-	{
-	pt-BR=Ativar chat multijogador Unicode;
-	}
-
 [Set by the language]
 	{
 	pt-BR=Definido pelo idioma;
@@ -4026,10 +3986,6 @@
 [{on} of {total} on]
 	{
 	pt-BR={on} de {total} ligados;
-	}
-[Show Active Only ({active}/{total})]
-	{
-	pt-BR=Só os ativos ({active}/{total});
 	}
 [Switch to {title} now? The game reloads its data for the new mod and returns to the main menu. Your other settings are kept.]
 	{
@@ -4145,11 +4101,6 @@
 [{tag} ({count})]
 	{
 	pt-BR={tag} ({count});
-	}
-
-[TAGS]
-	{
-	pt-BR=TAGS;
 	}
 
 [{count} update]
@@ -4642,11 +4593,6 @@
 	pt-BR=Atualizar tudo;
 	}
 
-[{name} {version} · revision {from} → {to}]
-	{
-	pt-BR={name} {version} · revisão {from} → {to};
-	}
-
 [{name} {from} → {to}]
 	{
 	pt-BR={name} {from} → {to};
@@ -4665,11 +4611,6 @@
 [{label}: {value}]
 	{
 	pt-BR={label}: {value};
-	}
-
-[{from} → {to}]
-	{
-	pt-BR={from} → {to};
 	}
 
 [unknown]
@@ -4814,11 +4755,6 @@
 	pt-BR=comunidade;
 	}
 
-[kB]
-	{
-	pt-BR=kB;
-	}
-
 [MB]
 	{
 	pt-BR=MB;
@@ -4832,11 +4768,6 @@
 [. Choose it again to try again.]
 	{
 	pt-BR=. Escolha-o de novo para tentar outra vez.;
-	}
-
-[More languages are in the Library.]
-	{
-	pt-BR=Há mais idiomas na Biblioteca.;
 	}
 
 [fps]
@@ -4902,11 +4833,6 @@
 [A random number that lets {name} stop automated downloads. Turned off, you can browse the Library, but downloads are off. Installed content keeps working.]
 	{
 	pt-BR=Um número aleatório que permite a {name} interromper downloads automatizados. Desligado, você pode navegar pela Biblioteca, mas os downloads ficam desligados. O conteúdo instalado continua funcionando.;
-	}
-
-[Made at your first download]
-	{
-	pt-BR=Criado no seu primeiro download;
 	}
 
 [Downloaded files]
@@ -5025,11 +4951,6 @@
 	}
 
 // The map browser, GET MAP, and the questions that install a map pack or a language.
-
-[MORE MAPS…]
-	{
-	pt-BR=MAIS MAPAS…;
-	}
 
 [Doesn't fit {game}: {reason}]
 	{
@@ -5727,11 +5648,6 @@
 	pt-BR=de;
 	}
 
-[Other languages download from Core Prime. The first download makes a random install ID, which a later step explains.]
-	{
-	pt-BR=Os outros idiomas são baixados do Core Prime. O primeiro download cria um ID de instalação aleatório, explicado num passo adiante.;
-	}
-
 [Downloads are off, so language packs stay offline.]
 	{
 	pt-BR=Os downloads estão desligados, então os pacotes de idioma ficam offline.;
@@ -5752,34 +5668,14 @@
 	pt-BR=RECURSOS ONLINE;
 	}
 
-[Downloads, updates and a number only you hold]
-	{
-	pt-BR=Downloads, atualizações e um número que só você tem;
-	}
-
 [Get language packs, mods and map packs from Core Prime.]
 	{
 	pt-BR=Obtenha pacotes de idioma, mods e pacotes de mapas do Core Prime.;
 	}
 
-[Lists of what is new are checked as the game starts and when the Library opens.]
-	{
-	pt-BR=As listas de novidades são verificadas quando o jogo inicia e quando a Biblioteca abre.;
-	}
-
-[A random install ID, one per registry, is sent only when downloading from that registry.]
-	{
-	pt-BR=Um ID de instalação aleatório, um por repositório, é enviado só ao baixar daquele repositório.;
-	}
-
 [Your install ID]
 	{
 	pt-BR=Seu ID de instalação;
-	}
-
-[A random 128-bit number, made the first time you download from a registry, not when the game starts. Each registry that asks has its own. Core Prime asks for one. It is sent only when asking that registry for a download. Turning it off forgets it, and downloads from that registry stop. Built-in languages and files you open keep working.]
-	{
-	pt-BR=Um número aleatório de 128 bits, criado na primeira vez que você baixa de um repositório, não quando o jogo inicia. Cada repositório que pede tem o seu. O Core Prime pede um. Ele só é enviado ao pedir um download àquele repositório. Desligá-lo faz com que seja esquecido, e os downloads daquele repositório param. Os idiomas integrados e os arquivos que você abre continuam funcionando.;
 	}
 
 [Turn on online features]
@@ -5790,16 +5686,6 @@
 [Not now]
 	{
 	pt-BR=Agora não;
-	}
-
-[Check for content updates stays at Automatically, and Core Prime's install ID stays on.]
-	{
-	pt-BR=Procurar atualizações de conteúdo continua em Automaticamente, e o ID de instalação do Core Prime continua ligado.;
-	}
-
-[Check for content updates is set to Never, and Core Prime's install ID is turned off.]
-	{
-	pt-BR=Procurar atualizações de conteúdo fica em Nunca, e o ID de instalação do Core Prime é desligado.;
 	}
 
 [THE MAIN MENU]
@@ -5820,11 +5706,6 @@
 [Settings]
 	{
 	pt-BR=Configurações;
-	}
-
-[Get, update and switch mods, map packs and languages. The number counts every package you have added: mods, map packs, language packs and expansions.]
-	{
-	pt-BR=Obtenha, atualize e troque mods, pacotes de mapas e idiomas. O número conta todos os pacotes que você adicionou: mods, pacotes de mapas, pacotes de idioma e expansões.;
 	}
 
 [Open Annihilation's own settings: controls, graphics, the interface's size, downloads and your files.]
@@ -5887,11 +5768,6 @@
 	pt-BR=Rever o idioma, os recursos online e os botões do OA.;
 	}
 
-[File Type Registration]
-	{
-	pt-BR=Registro de tipos de arquivo;
-	}
-
 [File types]
 	{
 	pt-BR=Tipos de arquivo;
@@ -5940,11 +5816,6 @@
 [This system reads HTTPS registries over HTTP.]
 	{
 	pt-BR=Este sistema lê repositórios HTTPS por HTTP.;
-	}
-
-[Registries are in the Library.]
-	{
-	pt-BR=Os repositórios estão na Biblioteca.;
 	}
 
 [MOD]
@@ -6065,16 +5936,6 @@
 [Refreshing]
 	{
 	pt-BR=Atualizando lista;
-	}
-
-[refreshed {age}]
-	{
-	pt-BR=atualizado {age};
-	}
-
-[never refreshed]
-	{
-	pt-BR=nunca atualizado;
 	}
 
 [Signing key]
@@ -6308,16 +6169,6 @@
 [Campaign]
 	{
 	pt-BR=Campanha;
-	}
-
-[Cavedog tilesets]
-	{
-	pt-BR=Tilesets da Cavedog;
-	}
-
-[Cavedog units]
-	{
-	pt-BR=Unidades da Cavedog;
 	}
 
 [Chat in any language with players who have it; others see ? for letters they lack.]
@@ -6685,11 +6536,6 @@
 	pt-BR=Seu oaexp.yaml tem mais de 256 KiB.;
 	}
 
-[Locate another…]
-	{
-	pt-BR=Localizar outro…;
-	}
-
 [Lutris]
 	{
 	pt-BR=Lutris;
@@ -6703,11 +6549,6 @@
 [Mirrors the roles: the left pad points, the right pad moves the map, triggers and grips swap.]
 	{
 	pt-BR=Inverte os papéis: o trackpad esquerdo aponta, o direito move o mapa, e gatilhos e botões traseiros trocam de lado.;
-	}
-
-[Modern fonts for in-game text, including internationalization.]
-	{
-	pt-BR=Fontes modernas no texto do jogo, incluindo a internacionalização.;
 	}
 
 [NOW]
@@ -6813,11 +6654,6 @@
 [PLACES]
 	{
 	pt-BR=LOCAIS;
-	}
-
-[Past After zoom, each unit is a dot of its owner's colour, framed while selected.]
-	{
-	pt-BR=Além do Limite de zoom, cada unidade é um ponto da cor do dono, com moldura quando selecionada.;
 	}
 
 [Pause]
@@ -7085,11 +6921,6 @@
 	pt-BR=Este jogo salvo requer outro conteúdo;
 	}
 
-[To Documents › Open Annihilation › Games and Expansions]
-	{
-	pt-BR=Para Documentos › Open Annihilation › Games e Expansions;
-	}
-
 [Total Annihilation demo]
 	{
 	pt-BR=Demo de Total Annihilation;
@@ -7258,11 +7089,6 @@
 [Y]
 	{
 	pt-BR=Y;
-	}
-
-[about {seconds} seconds left]
-	{
-	pt-BR=faltam cerca de {seconds} segundos;
 	}
 
 [archive]
@@ -7638,11 +7464,6 @@
 	pt-BR=Buscar mutadores;
 	}
 
-[Search mutators, authors, tags]
-	{
-	pt-BR=Buscar mutadores, autores, tags;
-	}
-
 [No mutator matches these filters]
 	{
 	pt-BR=Nenhum mutador corresponde a estes filtros;
@@ -7656,11 +7477,6 @@
 [{version} · {author}]
 	{
 	pt-BR={version} · {author};
-	}
-
-[Not installed · {version}]
-	{
-	pt-BR=Não instalado · {version};
 	}
 
 [Not installed: switching it on downloads it]
@@ -7696,11 +7512,6 @@
 [Checking with {mod}…]
 	{
 	pt-BR=Verificando com {mod}…;
-	}
-
-[Not checked with No Mod]
-	{
-	pt-BR=Não verificado sem mod;
 	}
 
 [Not checked with {mod}]
@@ -7891,11 +7702,6 @@
 [Build menus]
 	{
 	pt-BR=Menus de construção;
-	}
-
-[Units and weapons]
-	{
-	pt-BR=Unidades e armas;
 	}
 
 [Game tables]
@@ -8657,11 +8463,6 @@
 
 // Graphics' Fog of War.
 
-[Fog of War]
-	{
-	pt-BR=Névoa de guerra;
-	}
-
 [Classic]
 	{
 	pt-BR=Clássico;
@@ -8774,11 +8575,6 @@
 [Built-in computer player]
 	{
 	pt-BR=Computador integrado;
-	}
-
-[Open Annihilation's own computer player. It plays as Total Annihilation's does.]
-	{
-	pt-BR=O computador do próprio Open Annihilation. Ele joga como o de Total Annihilation.;
 	}
 
 [Made for {names}]
@@ -9060,11 +8856,6 @@
 	}
 
 // Open Annihilation 0.8.6: Graphics' Full 3D camera and effects, and their lock lines.
-
-[Allow angles outside the ideal range for TA art.]
-	{
-	pt-BR=Permite ângulos fora da faixa ideal para a arte do TA.;
-	}
 
 [Coloured weapon lighting]
 	{
@@ -11301,11 +11092,6 @@
 	pt-BR=Editar teclas…;
 	}
 
-[Grey keys are free while playing. Select a key to see what it does in each place.]
-	{
-	pt-BR=As teclas cinza estão livres durante a partida. Selecione uma tecla para ver o que ela faz em cada situação.;
-	}
-
 [No unsaved edits]
 	{
 	pt-BR=Sem edições não salvas;
@@ -11470,11 +11256,6 @@
 [Latch Chips]
 	{
 	pt-BR=Indicadores de fixação;
-	}
-
-[Queue and the status strip latch: tap on, tap off. A chip shows each one on.]
-	{
-	pt-BR=A fila e a faixa de estado fixam: toque para ligar, toque para desligar. Um indicador mostra cada uma que estiver ligada.;
 	}
 
 [hold to confirm]
@@ -11679,11 +11460,6 @@
 [Accessibility]
 	{
 	pt-BR=Acessibilidade;
-	}
-
-[How soon a held camera, speed or page key repeats, and how fast.]
-	{
-	pt-BR=Quanto tempo uma tecla de câmera, de velocidade ou de página segurada leva para começar a repetir, e com que rapidez.;
 	}
 
 [Key repeat delay]
@@ -12210,11 +11986,6 @@
 [This recording was made with 256 weapon types and five sides. The mod you are playing has more.]
 	{
 	pt-BR=Esta gravação foi feita com 256 tipos de arma e cinco lados. O mod que você está jogando tem mais.;
-	}
-
-[Weapon types]
-	{
-	pt-BR=Tipos de arma;
 	}
 
 // Updates.
@@ -13708,11 +13479,6 @@
 	pt-BR=Mais;
 	}
 
-[More in the Library…]
-	{
-	pt-BR=Mais na Biblioteca…;
-	}
-
 [More options]
 	{
 	pt-BR=Mais opções;
@@ -13853,11 +13619,6 @@
 	pt-BR=O OA nunca verifica;
 	}
 
-[OA's screens in Barlow, a clear modern face.]
-	{
-	pt-BR=As telas do OA em Barlow, uma fonte moderna e legível.;
-	}
-
 [OA's screens in the game's own bitmap fonts.]
 	{
 	pt-BR=As telas do OA nas fontes bitmap do próprio jogo.;
@@ -13906,11 +13667,6 @@
 [Only with {mod}]
 	{
 	pt-BR=Só com {mod};
-	}
-
-[Open Annihilation's screens]
-	{
-	pt-BR=Telas do Open Annihilation;
 	}
 
 [Open mod folder]
@@ -14086,11 +13842,6 @@
 [Recovery could not finish.]
 	{
 	pt-BR=Não foi possível concluir a recuperação.;
-	}
-
-[Registries in the Library…]
-	{
-	pt-BR=Repositórios na Biblioteca…;
 	}
 
 [Regular]
@@ -14281,11 +14032,6 @@
 [Set]
 	{
 	pt-BR=Definir;
-	}
-
-[Set by the mod. Every player in a game has the same.]
-	{
-	pt-BR=Definido pelo mod. Todos os jogadores de uma partida têm o mesmo.;
 	}
 
 [Set them aside]
@@ -14536,16 +14282,6 @@
 [The letter {key}, wherever your keyboard has it]
 	{
 	pt-BR=A letra {key}, onde quer que o seu teclado a tenha;
-	}
-
-[The mod's data]
-	{
-	pt-BR=Os dados do mod;
-	}
-
-[The mod's hacks]
-	{
-	pt-BR=Os ajustes do mod;
 	}
 
 [The numpad moves the pointer; 5 clicks, 0 right-clicks.]
@@ -15445,11 +15181,6 @@
 	pt-BR=Mover sobreposições;
 	}
 
-[The keys overlay, the chat line and the latch chips show where you put them.]
-	{
-	pt-BR=A sobreposição de teclas, a linha de chat e os indicadores de fixação aparecem onde forem colocados.;
-	}
-
 [Off, they show where the game puts them.]
 	{
 	pt-BR=Desligado, aparecem onde o jogo os coloca.;
@@ -15595,11 +15326,6 @@
 [WORLD]
 	{
 	pt-BR=MUNDO;
-	}
-
-[World: {tag} ({count})]
-	{
-	pt-BR=Mundo: {tag} ({count});
 	}
 
 // Named keys: Option, the name a Mac gives the Alt key.
@@ -16070,11 +15796,6 @@
 [Speak the ticker]
 	{
 	pt-BR=Falar o ticker;
-	}
-
-[The ticker repeats, so it stays quiet until this is on.]
-	{
-	pt-BR=O ticker se repete, então fica em silêncio até isto ser ligado.;
 	}
 
 [Always show focus]
@@ -18957,26 +18678,11 @@
 	pt-BR=Modo aprimorado;
 	}
 
-[Plays Enhanced Mode, Revision {revision}, in skirmishes, campaigns and the battle rooms you host. Applies from the next game.]
-	{
-	pt-BR=Joga o Modo aprimorado, revisão {revision}, em escaramuças, campanhas e nas salas de batalha que você hospeda. Vale a partir da próxima partida.;
-	}
-
 // Graphics.
 
 [Lighter far units]
 	{
 	pt-BR=Unidades distantes mais leves;
-	}
-
-[In Enhanced Mode games, draws far units with simpler animated bodies on the graphics card. Changes how they look.]
-	{
-	pt-BR=Em partidas no Modo aprimorado, desenha unidades distantes com corpos animados mais simples na placa de vídeo. Muda como elas aparecem.;
-	}
-
-[Far units keep the full picture.]
-	{
-	pt-BR=Unidades distantes mantêm a imagem completa.;
 	}
 
 [Unit size]
@@ -19104,11 +18810,6 @@
 
 // Settings › Graphics: the page's headings, the Renderer choice, the Graphics card row and the 3D camera switch.
 
-[GRAPHICS MODE]
-	{
-	pt-BR=MODO GRÁFICO;
-	}
-
 [Renderer]
 	{
 	pt-BR=Renderizador;
@@ -19122,11 +18823,6 @@
 [Hardware 2D]
 	{
 	pt-BR=Hardware 2D;
-	}
-
-[Legacy 3D]
-	{
-	pt-BR=3D legado;
 	}
 
 [Full 3D]
@@ -19189,11 +18885,6 @@
 	pt-BR=Requer a câmera 3D;
 	}
 
-[Needs Legacy 3D or Full 3D]
-	{
-	pt-BR=Requer 3D legado ou 3D completo;
-	}
-
 [UNITS]
 	{
 	pt-BR=UNIDADES;
@@ -19214,11 +18905,6 @@
 [Software: the processor draws every frame.]
 	{
 	pt-BR=Software: o processador desenha cada quadro.;
-	}
-
-[Hardware 2D lets the card scale it evenly.]
-	{
-	pt-BR=Hardware 2D deixa a placa de vídeo dimensionar a imagem por igual.;
 	}
 
 [Choose Software and back, or restore defaults.]
@@ -19249,11 +18935,6 @@
 [Hardware 2D takes effect from the next game.]
 	{
 	pt-BR=Hardware 2D vale a partir da próxima partida.;
-	}
-
-[Legacy 3D takes effect from the next game.]
-	{
-	pt-BR=3D legado vale a partir da próxima partida.;
 	}
 
 [Full 3D takes effect from the next game.]
@@ -19294,26 +18975,6 @@
 [Hardware 2D on another driver: one failed.]
 	{
 	pt-BR=Hardware 2D com outro driver: um deles falhou.;
-	}
-
-[Hardware 2D; no smoothing when zoomed out here.]
-	{
-	pt-BR=Hardware 2D ativo, sem suavização ao afastar aqui.;
-	}
-
-[Here the view is drawn as with Software.]
-	{
-	pt-BR=Aqui a imagem é desenhada como com Software.;
-	}
-
-[Legacy 3D in use: the card draws the view.]
-	{
-	pt-BR=3D legado ativo: a placa de vídeo desenha a imagem.;
-	}
-
-[Legacy 3D in use: Full 3D could not start here.]
-	{
-	pt-BR=3D legado ativo: o 3D completo não conseguiu iniciar aqui.;
 	}
 
 [Full 3D in use: the card draws the view.]
@@ -19368,19 +19029,9 @@
 	pt-BR=No 3D, a placa desenha 16x16 amostras por pixel, o máximo que esta janela permite, e as reduz.;
 	}
 
-[As far as the view always went: 1/6 of normal size with a 3D renderer, else 1/2.]
-	{
-	pt-BR=Até onde a visão sempre foi: 1/6 do tamanho normal com um renderizador 3D, senão 1/2.;
-	}
-
 [Soft edges where the graphics card draws the battlefield (3D).]
 	{
 	pt-BR=Bordas suaves onde a placa de vídeo desenha o campo de batalha (3D).;
-	}
-
-[Softer aircraft shadows, laid under every unit and tree (3D).]
-	{
-	pt-BR=Sombras de aeronave mais suaves, colocadas sob cada unidade e árvore (3D).;
 	}
 
 // The main menu's notices when the game falls back to another renderer.
@@ -19393,11 +19044,6 @@
 [The graphics card could not draw the battlefield, so the game now uses Hardware 2D. You can try it again under Graphics in the OA settings.]
 	{
 	pt-BR=A placa de vídeo não conseguiu desenhar o campo de batalha, então o jogo agora usa Hardware 2D. Você pode tentar de novo em Gráficos, nas configurações do OA.;
-	}
-
-[Full 3D could not start on this graphics card, so the game now uses Legacy 3D. You can try it again under Graphics in the OA settings.]
-	{
-	pt-BR=O 3D completo não conseguiu iniciar nesta placa de vídeo, então o jogo agora usa o 3D legado. Você pode tentar de novo em Gráficos, nas configurações do OA.;
 	}
 
 // Brain Lab: Library › Brains › Open in Brain Lab, and its setup.
@@ -22667,11 +22313,6 @@
 	pt-BR=selecionar todas desse tipo;
 	}
 
-[{name} in the game's own key table loses {chord}.]
-	{
-	pt-BR={name}, na tabela de teclas do próprio jogo, perde {chord}.;
-	}
-
 [{name} takes only a mouse button.]
 	{
 	pt-BR={name} só aceita um botão do mouse.;
@@ -22849,4 +22490,531 @@
 [REPEAT]
 	{
 	pt-BR=REPETIR;
+	}
+
+// The keys of Kingdoms' orders and screens.
+
+[Heal]
+	{
+	pt-BR=Curar;
+	}
+
+[Arms Heal]
+	{
+	pt-BR=Prepara a ordem Curar;
+	}
+
+[Clear away]
+	{
+	pt-BR=Limpar;
+	}
+
+[Arms Clear away]
+	{
+	pt-BR=Prepara a ordem Limpar;
+	}
+
+[Gate]
+	{
+	pt-BR=Portão;
+	}
+
+[Opens or closes the selected gates]
+	{
+	pt-BR=Abre ou fecha os portões selecionados;
+	}
+
+[First weapon]
+	{
+	pt-BR=Primeira arma;
+	}
+
+[Readies the first weapon]
+	{
+	pt-BR=Prepara a primeira arma;
+	}
+
+[Second weapon]
+	{
+	pt-BR=Segunda arma;
+	}
+
+[Readies the second weapon]
+	{
+	pt-BR=Prepara a segunda arma;
+	}
+
+[Save game]
+	{
+	pt-BR=Salvar jogo;
+	}
+
+[Opens Save Game]
+	{
+	pt-BR=Abre a tela Salvar jogo;
+	}
+
+[Load game]
+	{
+	pt-BR=Carregar jogo;
+	}
+
+[Opens Load Game]
+	{
+	pt-BR=Abre a tela Carregar jogo;
+	}
+
+[Diplomacy]
+	{
+	pt-BR=Diplomacia;
+	}
+
+[Opens Diplomacy in a network battle]
+	{
+	pt-BR=Abre a Diplomacia em uma batalha em rede;
+	}
+
+[Scorecard]
+	{
+	pt-BR=Placar;
+	}
+
+[The players' scores on or off]
+	{
+	pt-BR=Liga ou desliga os pontos dos jogadores;
+	}
+
+[Briefing]
+	{
+	pt-BR=Briefing;
+	}
+
+[Opens the battle's briefing]
+	{
+	pt-BR=Abre o briefing da batalha;
+	}
+
+[Unit card]
+	{
+	pt-BR=Ficha da unidade;
+	}
+
+[What the game says of the selected unit]
+	{
+	pt-BR=O que o jogo diz da unidade selecionada;
+	}
+
+[Full map]
+	{
+	pt-BR=Mapa inteiro;
+	}
+
+[The radar over the whole battlefield on or off]
+	{
+	pt-BR=Liga ou desliga o radar sobre todo o campo de batalha;
+	}
+
+// The tenth group, and groups that move in formation.
+
+[Add group 10]
+	{
+	pt-BR=+ grupo 10;
+	}
+
+[Adds group 10]
+	{
+	pt-BR=Adiciona o grupo 10;
+	}
+
+[Assign group 10]
+	{
+	pt-BR=Atribuir grupo 10;
+	}
+
+[Select group 10]
+	{
+	pt-BR=Selecionar grupo 10;
+	}
+
+[Selects group 10; again centres on it]
+	{
+	pt-BR=Seleciona o grupo 10. Ao repetir, centraliza a visão nele;
+	}
+
+[Stores the selection as group 10]
+	{
+	pt-BR=Guarda a seleção como grupo 10;
+	}
+
+[Assign formation 1]
+	{
+	pt-BR=Formação 1;
+	}
+
+[Assign formation 2]
+	{
+	pt-BR=Formação 2;
+	}
+
+[Assign formation 3]
+	{
+	pt-BR=Formação 3;
+	}
+
+[Assign formation 4]
+	{
+	pt-BR=Formação 4;
+	}
+
+[Assign formation 5]
+	{
+	pt-BR=Formação 5;
+	}
+
+[Assign formation 6]
+	{
+	pt-BR=Formação 6;
+	}
+
+[Assign formation 7]
+	{
+	pt-BR=Formação 7;
+	}
+
+[Assign formation 8]
+	{
+	pt-BR=Formação 8;
+	}
+
+[Assign formation 9]
+	{
+	pt-BR=Formação 9;
+	}
+
+[Assign formation 10]
+	{
+	pt-BR=Formação 10;
+	}
+
+[Stores the selection as group 1, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 1, que se move em formação;
+	}
+
+[Stores the selection as group 2, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 2, que se move em formação;
+	}
+
+[Stores the selection as group 3, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 3, que se move em formação;
+	}
+
+[Stores the selection as group 4, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 4, que se move em formação;
+	}
+
+[Stores the selection as group 5, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 5, que se move em formação;
+	}
+
+[Stores the selection as group 6, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 6, que se move em formação;
+	}
+
+[Stores the selection as group 7, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 7, que se move em formação;
+	}
+
+[Stores the selection as group 8, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 8, que se move em formação;
+	}
+
+[Stores the selection as group 9, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 9, que se move em formação;
+	}
+
+[Stores the selection as group 10, which moves in formation]
+	{
+	pt-BR=Guarda a seleção como grupo 10, que se move em formação;
+	}
+
+// Brain Lab in Kingdoms.
+
+[A Brain Lab battle cannot be saved or loaded. Use replay in its panels to go back to a moment.]
+	{
+	pt-BR=Uma batalha do Laboratório de cérebros não pode ser salva nem carregada. Use o replay nos painéis dele para voltar a um momento.;
+	}
+
+[monarch]
+	{
+	pt-BR=monarca;
+	}
+
+[god]
+	{
+	pt-BR=deus;
+	}
+
+[dragon]
+	{
+	pt-BR=dragão;
+	}
+
+[Mana]
+	{
+	pt-BR=Mana;
+	}
+
+[Veteran level]
+	{
+	pt-BR=Nível de veterano;
+	}
+
+[Experience]
+	{
+	pt-BR=Experiência;
+	}
+
+[Armour]
+	{
+	pt-BR=Armadura;
+	}
+
+[Weapon chosen]
+	{
+	pt-BR=Arma escolhida;
+	}
+
+[paralysed]
+	{
+	pt-BR=paralisada;
+	}
+
+[turned to stone]
+	{
+	pt-BR=petrificada;
+	}
+
+[frozen]
+	{
+	pt-BR=congelada;
+	}
+
+[cannot be turned to stone]
+	{
+	pt-BR=não pode ser petrificada;
+	}
+
+[cannot be frozen]
+	{
+	pt-BR=não pode ser congelada;
+	}
+
+[Mind-controlled]
+	{
+	pt-BR=Sob controle mental;
+	}
+
+[taken from seat {number}]
+	{
+	pt-BR=tomada do lugar {number};
+	}
+
+[seat {number}: team {team} is not one of this game's {count} teams]
+	{
+	pt-BR=lugar {number}: a equipe {team} não é uma das {count} equipes deste jogo;
+	}
+
+[The battle could not start: {reason}]
+	{
+	pt-BR=Não foi possível iniciar a batalha: {reason};
+	}
+
+// Campaigns from the Library.
+
+[Install the campaign {name} {version} ({n} missions)?]
+	{
+	pt-BR=Instalar a campanha {name} {version} ({n} missões)?;
+	}
+
+[{count} mission]
+	{
+	pt-BR={count} missão;
+	}
+
+[{count} missions]
+	{
+	pt-BR={count} missões;
+	}
+
+[{campaign} is played with the mod {needs}. Choose it in the Library first.]
+	{
+	pt-BR=A campanha {campaign} é jogada com o mod {needs}. Escolha-o primeiro na Biblioteca.;
+	}
+
+[{campaign} needs the expansion {needs}. Turn it on in the Library first.]
+	{
+	pt-BR=A campanha {campaign} requer a expansão {needs}. Ative-a primeiro na Biblioteca.;
+	}
+
+[{campaign} cannot be played: {reason}]
+	{
+	pt-BR=Não é possível jogar a campanha {campaign}: {reason};
+	}
+
+[its files cannot be read]
+	{
+	pt-BR=os arquivos dela não podem ser lidos;
+	}
+
+// A player whose recorder is out of date.
+
+[{player} has an outdated recorder and needs to update it]
+	{
+	pt-BR={player} está com um gravador desatualizado e precisa atualizá-lo;
+	}
+
+[{player} has cheats enabled and an outdated recorder]
+	{
+	pt-BR={player} está com trapaças ativadas e um gravador desatualizado;
+	}
+
+// Hacks and the parts of the mod's settings.
+
+[Allied Build Queues]
+	{
+	pt-BR=Filas de construção aliadas;
+	}
+
+[Computer Players Reuse Slots]
+	{
+	pt-BR=Computadores reutilizam vagas de unidades;
+	}
+
+[Group Transport Orders]
+	{
+	pt-BR=Ordens de transporte em grupo;
+	}
+
+[Guards Forget Dead Attackers]
+	{
+	pt-BR=Proteger esquece atacantes mortos;
+	}
+
+[Guards Obey Standing Orders]
+	{
+	pt-BR=Proteger respeita ordens permanentes;
+	}
+
+[Hardened Unit Scripts]
+	{
+	pt-BR=Scripts de unidade reforçados;
+	}
+
+[Level Unloading]
+	{
+	pt-BR=Descarga nivelada;
+	}
+
+[Loaded Transports Hover on Stop]
+	{
+	pt-BR=Transportes carregados pairam ao parar;
+	}
+
+[Outdated Recorder Notice]
+	{
+	pt-BR=Aviso de gravador desatualizado;
+	}
+
+[Pathfinding]
+	{
+	pt-BR=Busca de caminho;
+	}
+
+[Projected Transport Capacity]
+	{
+	pt-BR=Capacidade de transporte prevista;
+	}
+
+[Reload Bars]
+	{
+	pt-BR=Barras de recarga;
+	}
+
+[Remote Health Display]
+	{
+	pt-BR=Exibição da vida de unidades remotas;
+	}
+
+[Remote Transport Animation]
+	{
+	pt-BR=Animação de transportes remotos;
+	}
+
+[Replay Starting Teams]
+	{
+	pt-BR=Equipes iniciais nos replays;
+	}
+
+[Script Variables Start at Zero]
+	{
+	pt-BR=Variáveis de script começam em zero;
+	}
+
+[Share Thresholds in Percent]
+	{
+	pt-BR=Limiares de compartilhamento em porcentagem;
+	}
+
+[Shared Units Keep Their Settings]
+	{
+	pt-BR=Unidades cedidas mantêm as configurações;
+	}
+
+[Shots Pass Through Allies]
+	{
+	pt-BR=Tiros atravessam aliados;
+	}
+
+[Single Pickup Claim]
+	{
+	pt-BR=Um só transporte por carga;
+	}
+
+[TADR Pathing]
+	{
+	pt-BR=Busca de caminho TADR;
+	}
+
+[Take Keeps Current Health]
+	{
+	pt-BR=Tomar mantém a vida atual;
+	}
+
+[Transports]
+	{
+	pt-BR=Transportes;
+	}
+
+[Unit Identity Digest]
+	{
+	pt-BR=Comparação de unidades;
+	}
+
+[Unit Scripts]
+	{
+	pt-BR=Scripts de unidade;
+	}
+
+[Version Reports]
+	{
+	pt-BR=Relatórios de versão;
 	}

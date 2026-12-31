@@ -770,3 +770,38 @@ of the pack.
   100% স্বাভাবিক, 200% সবচেয়ে বেশি.
 - Unit Set (the standard units or the Crusades') is ইউনিটের সেট. Speech is
   কথার ভাষা, Unit speech ইউনিটের কথা.
+
+## 0.9.15
+
+- Kingdoms' orders:
+  - Heal: সারিয়ে তোলো
+  - Clear away: সাফ করো
+  - Gate: ফটক
+  - First weapon: প্রথম অস্ত্র
+  - Second weapon: দ্বিতীয় অস্ত্র
+- Kingdoms' screens:
+  - Scorecard: স্কোরের বোর্ড
+  - Briefing: ব্রিফিং
+  - Unit card: ইউনিটের কার্ড
+  - Full map: পুরো ম্যাপ
+  - Diplomacy: কূটনীতি
+- Groups in formation:
+  - Assign formation 1: বিন্যাস বসাও 1
+- Brain Lab's words on a unit:
+  - monarch: অধিপতি
+  - god: দেবতা
+  - dragon: ড্রাগন
+  - Armour: বর্ম
+  - Veteran level: ভেটেরান স্তর
+  - Mind-controlled: মন দখলে
+  - paralysed: অচল
+  - turned to stone: পাথর হয়ে গেছে
+  - frozen: জমে গেছে
+- Rules of a mod:
+  - Pathfinding: পথ খোঁজা
+  - Transports: পরিবহন
+  - Unit Scripts: ইউনিটের স্ক্রিপ্ট
+  - Reload Bars: রিলোডের দণ্ড
+  - TADR Pathing: TADR পথ খোঁজা
+- TADR is a name and stays. The number of a formation ends its name after a
+  space, so the list of keys can leave it out.
